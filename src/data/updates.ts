@@ -2,6 +2,46 @@ import type { UpdateLog } from '../types';
 
 export const updateLogs: UpdateLog[] = [
   {
+    date: '2026-12-03',
+    title: 'Post-1.5 Follow-Up Additions: The Honored One Quest, Six Eyes & Dev Tracker',
+    summary: 'Follow-up content drops and developer Trello updates between December 1 and December 3, adding The Honored One secret questline, Six Eyes and Doom Repeller accessories, Silver Chariot EX card specs, Dolly Dagger’s move to Reworking, and code rotation cleanup.',
+    changes: [
+      '[New Side Quest & Boss] Added "The Honored One" questline from Homeless Magician (spawns at the 2nd construction zone near Bobby only during Thunderstorms), featuring artifact collection, Docks minigames, and a climax encounter against Crazy Theorist (Mandom user).',
+      '[New Accessories & Craft] Released Six Eyes (+6 Ability, +6 Health, Limitless Style aerial damage / grounded dash boost on pose, +6 Cursed Energy), Crumpled Tinfoil Hat (+1/+1/+1), and the Workbench-crafted Doom Repeller (10 Steel Ingot + 5 Arrow Part + 1 Poop + 1 Rokaka + 1 Crumpled Tinfoil Hat).',
+      '[Promo Code Rotation] Active working codes confirmed as IMSORRYBANDITS (1 Bizarre Arrow), 300KMEMBERS! (1 Bizarre, 1 Lucky, 3,000 Dalas, 30m 2x Dalas & 30m 2x EXP), and COOLPATCHBRO (10 Mysterious Arrows). Expired: REAL200KLIKES, THANKFULFORSTANDOUT, and SORRYFORSHUTDOWN.',
+      '[Silver Chariot Trello Specs] Verified Dec 2 card additions separating French Rotation (base 20s, 80% STR / 20% ABIL) from EX Awakening moves Rapier Uppercut (1 EX Bar, 16s CD, 11 base / 22.44 max STR) and Chariot Barrage (2 EX Bars, 22s CD, Armor Off).',
+      '[Unconfirmed / In-Testing Watchlist] Dolly Dagger (moved Nov 30 from Exclusive Stands to Unfinished / Testing / Reworking after Ranked ELO wipe), Weather Report & Manhattan Transfer (Part 6 teasers), Hierophant Green (card created & closed Dec 1), and Made in Heaven (explicitly labeled NOT GETTING ADDED ANYTIME SOON).'
+    ],
+    bugFixes: [
+      'Archived Josef Joseal’s standalone Enemy/Boss card as he now functions cleanly as an interactive NPC in the Seal The Deal questline.',
+      'Reclassified Bizarre Shark’s official Trello enemy card to Clash and updated Ranked / Badge totals (LEGENDARY: 37 earners, BETA #3: 3.03M+).'
+    ]
+  },
+  {
+    date: '2026-11-29',
+    title: 'UPDATE 1.5 – Six Pistols, White Album, Tower of Gray, Nijimura House Raid & Time Stop Rework',
+    summary: 'Massive milestone update introducing 3 live Stands, Nijimura House Raid (25+) + Shop, Mysterious Arrow [Part 4], Wandering Trader event, Ranked Mode’s ELO-wiped return, 3 new side quests & accessories, combat Time Stop & Barrage reworks, 50s Universal Evasive, and Tarkus Helmet buff.',
+    changes: [
+      '[New Live Stands] Released Six Pistols (Epic, Part 5), White Album (Mythical, Part 5), and fully reworked Tower of Gray (Rare, Part 3) back into active Arrow pools.',
+      '[Reworks & Emperor EX] Bad Company and Dolly Dagger listed under major reworks (Phantasmagoria Burst added to Steadier Than Hands); Emperor received 3 new EX skills in UPDATE 1.5 (awaiting official Trello individual move documentation).',
+      '[Ranked Mode Returns] Re-opened Ranked 1v1 with adjusted ELO gains, wiped prior ELO rankings, added region selection, and replaced permanent CTR rain with a repeating 30–60s dry / 60s rain cycle.',
+      '[New Raid: Nijimura House (25+)] Lower-level Morioh raid facing Okuyasu (The Hand) outside and Keicho (Bad Company) in the attic, stealth patrol keys for bonus EXP, Nijimura Father rescue, and Nijimura House Shop (Part 4 Arrow 57 Tokens, Keicho’s Bow/Earrings 100 Tokens, Crazy Diamond Chip 200 Tokens).',
+      '[Train Raid Progression Shift] Moved Train Raid recommended level from 25 to 40+, boosted Train EXP/Dalas by +25%, raised NPC HP +20% and NPC damage +10% (excl. Pesci), and shortened Coco Jumbo defense with denser waves.',
+      '[New Quests & Bandits] Added Number One (Bricky -> Angelo’s Eye + Lucky/Bizarre Arrows), Affordable Bamboozle (Distressed Designer -> +5 Arrows + First Clear Part 4 Arrow), Seal The Deal (Lazy Landscaper / Sealsar Zeppeli / Josef Joseal -> Joseal Badge), and added missing rewards to Bandit Problem (plus IMSORRYBANDITS code).',
+      '[World Events & Turkey Tendency End] Added Wandering Trader (Docks trades: 10 same-tier arrows for random loot, or boss encounter dropping Merchant Hat/Pants/Jacket). Ended Turkey Tendency while placing a turkey-dressed NPC near Lenny’s Mechanic to exchange Turkey Dinners for a bound Turkey Call mount.',
+      '[Time Stop & Barrage Reworks] Knockbacks/ragdolls trigger inside Time Stop while M1s/non-knockback hits apply post-TS protection (Time Stop no longer combo-starts); normal barrages ragdoll on finisher; sub-abilities deal 50% damage during Stand barrages; Tandem barrages track tighter and are blockable unless held for a guard-break M2.',
+      '[50s Evasive & Stacking Falloff] Taking hits now grants EX gauge (hit-dealt EX lowered); Universal Evasive cooldown raised to 50s and enabled for NPCs; stacked stat buffs/debuffs suffer diminishing falloff (Cinderella & Yellow Temperance resistance nerfed).',
+      '[Stand Balance Highlights] TWAU (Deadly Shots no combo extend; Arsenal usable in Tandem Flank; grounded Barbed Wire 50% CD, stackable, stops cars & ignites via Arsenal); The Hand (erases train/couches/benches, buffed Bring to Me, endlag on parried Rib Breaker); Beyond the Sea (nerfed chip/summons/Crosscurrent); Catch The Rainbow (nerfed dagger M1 & limb sever; Ocarina buffed to 3 EX Bars); Death 13 buffs; Rolling Stones disabled 1-tap in Ranked/Gang Wars; Mandom rewinds Lock stacks; B.I.G lockpicks doors.',
+      '[Hamon, Vampire & Pluck] Stand hybrids get 50% of Hamon/Vampire breathing & dash perks; Hamon breathing adds +10% DR (5% hybrid); Jonathan M1 ripple removed; Zeppeli hybrids get Sendo Hamon Overdrive; Vampiric Retaliation no longer guard breaks; VFT 10% slower & executes low-HP knockbacks; Pluck gained alt colors, +10% faster 1st M1 & higher posture dmg (MSO no longer combo extends).',
+      '[Items, Builder & Gangs] Tarkus’s Helmet buffed back to +12% DR; standalone 2x Boosters removed from Robux Shop; crafting consumes lowest-tier fruits first; RNG odds show 2 decimal places; Builder added HAIR type, converted WAIST to TORSO, 0.025 stud scaling; 2 Capos can queue Gang Wars; 10 gas can limit; no friendly combat tag in base; pre-made furniture exempt from cap.'
+    ],
+    bugFixes: [
+      'Fixed Train Raid vault-interruption softlocks (also targeting 77 Rings Raid), exit-spam bug on Highway Star car seats, and Bearing Toss headshots now ragdolling Highway Star.',
+      'Fixed The World’s knives passing through targets in Time Stop, SPTW Tandem Rushdown pushing foes out of barrage, Bad Company targeting glitches, Yellow Temperance jump/pose freezes, and Kraft Work VFX hidden with effects off.',
+      'Fixed Gang Raid sliding-bookshelf exploits, hidden core placements, and base-building softlocks.'
+    ]
+  },
+  {
     date: '2026-11-26',
     title: 'Thanksgiving Update (Turkey Tendency) & 200K Likes Codes',
     summary: 'Studio Umbra launched the limited-time Turkey Tendency Thanksgiving seasonal event and released the true 200K Likes milestone code REAL200KLIKES plus THANKFULFORSTANDOUT as game likes passed 205K.',

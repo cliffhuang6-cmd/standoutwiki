@@ -2,26 +2,70 @@ import type { Code } from '../types';
 
 export const codes: Code[] = [
   {
-    code: 'REAL200KLIKES',
-    reward: '2x Bizarre Arrows & 4,000 Dalas',
+    code: 'IMSORRYBANDITS',
+    reward: '1x Bizarre Arrow',
     status: 'Active',
     isNew: true,
     isNewServerOnly: false,
-    addedDate: '2026-11-26',
-    lastCheckedDate: '2026-11-27',
+    addedDate: '2026-11-29',
+    lastCheckedDate: '2026-12-04',
+    evidenceSource: 'Official Developer Trello (Codes List & UPDATE 1.5 Patch Notes)',
+    notes: 'UPDATE 1.5 apology code released Nov 29, 2026 to compensate players after the Bandit Problem quest briefly granted no rewards.'
+  },
+  {
+    code: '300KMEMBERS!',
+    reward: '1x Bizarre Arrow, 1x Lucky Arrow, 3,000 Dalas, 30 Minutes of 2x Dalas & 30 Minutes of 2x EXP',
+    status: 'Active',
+    isNew: true,
+    isNewServerOnly: false,
+    addedDate: '2026-11-29',
+    lastCheckedDate: '2026-12-04',
     evidenceSource: 'Official Developer Trello (Active Codes List)',
-    notes: 'True 200,000 Likes Milestone Code released on Nov 26, 2026 after STAND OUT officially crossed 200K upvotes (replacing the misnamed 150K code 200KLIKESMASSIVE).'
+    notes: 'Released Nov 29, 2026 alongside UPDATE 1.5 to celebrate crossing 300,000 community group members. Note the exclamation mark at the end.'
+  },
+  {
+    code: 'COOLPATCHBRO',
+    reward: '10x Mysterious Arrows',
+    status: 'Active',
+    isNew: true,
+    isNewServerOnly: false,
+    addedDate: '2026-11-29',
+    lastCheckedDate: '2026-12-04',
+    evidenceSource: 'Official Developer Trello (Active Codes List)',
+    notes: 'UPDATE 1.5 launch code granting 10 Mysterious Arrows for rolling Six Pistols, White Album, and the reworked Tower of Gray.'
+  },
+  {
+    code: 'SORRYFORSHUTDOWN',
+    reward: '50 Mysterious Arrows, 3 Bizarre Arrows, 3 Lucky Arrows, 1 Part 3 Arrow, 1 Part 4 Arrow, 1 Part 5 Arrow & C-Rank Opal Roka',
+    status: 'Expired',
+    isNewServerOnly: false,
+    addedDate: '2026-11-29',
+    expiryDate: '2026-11-30',
+    lastCheckedDate: '2026-12-04',
+    evidenceSource: 'Official Developer Trello (Moved to Expired Codes on Nov 30)',
+    notes: 'Massive UPDATE 1.5 shutdown compensation code distributing 50 Mysterious Arrows, 3 Bizarre/Lucky Arrows, all three Part Focus Arrows, and a C-Rank Opal Roka. Retired shortly after the post-patch restarts.'
+  },
+  {
+    code: 'REAL200KLIKES',
+    reward: '2x Bizarre Arrows & 4,000 Dalas',
+    status: 'Expired',
+    isNewServerOnly: false,
+    addedDate: '2026-11-26',
+    expiryDate: '2026-11-29',
+    lastCheckedDate: '2026-12-04',
+    evidenceSource: 'Official Developer Trello (Moved below Expired divider Nov 29)',
+    notes: 'True 200,000 Likes Milestone Code released on Nov 26, 2026 after STAND OUT crossed 200K upvotes. Retired on Nov 29 with UPDATE 1.5.'
   },
   {
     code: 'THANKFULFORSTANDOUT',
     reward: '3x Mysterious Arrows, 500 Dalas & 1 Hour of 2x EXP',
-    status: 'Active',
-    isNew: true,
+    status: 'Expired',
     isNewServerOnly: false,
     addedDate: '2026-11-26',
-    lastCheckedDate: '2026-11-27',
-    evidenceSource: 'Official Developer Trello (Active Codes List)',
-    notes: 'Thanksgiving Update celebration code (Turkey Tendency event, released Nov 26, 2026). Grants 3 Mysterious Arrows, 500 Dalas, and a 1-hour 2x EXP boost.'
+    expiryDate: '2026-11-29',
+    lastCheckedDate: '2026-12-04',
+    evidenceSource: 'Official Developer Trello (Moved below Expired divider Nov 29)',
+    notes: 'Thanksgiving Update celebration code (Turkey Tendency event, Nov 26–29, 2026). Deactivated when Turkey Tendency ended in UPDATE 1.5.'
   },
   {
     code: '200KLIKESMASSIVE',
@@ -30,7 +74,7 @@ export const codes: Code[] = [
     isNewServerOnly: false,
     addedDate: '2026-11-22',
     expiryDate: '2026-11-26',
-    lastCheckedDate: '2026-11-27',
+    lastCheckedDate: '2026-12-04',
     evidenceSource: 'Official Developer Trello (Moved to Expired Codes list on Nov 26)',
     notes: 'Update 1 celebration code that actually represented the 150,000 Likes milestone (misnamed 200K by the developer). Moved to the official Expired Codes list on Nov 26 when REAL200KLIKES launched.'
   },
@@ -41,7 +85,7 @@ export const codes: Code[] = [
     isNewServerOnly: false,
     addedDate: '2026-11-22',
     expiryDate: '2026-11-26',
-    lastCheckedDate: '2026-11-27',
+    lastCheckedDate: '2026-12-04',
     evidenceSource: 'Official Developer Trello (Moved to Expired Codes list on Nov 26)',
     notes: 'Released alongside Update 1 and Crazy Diamond on Nov 22. Moved to the official Expired Codes list on Nov 26 alongside the Thanksgiving update.'
   },
@@ -52,7 +96,7 @@ export const codes: Code[] = [
     isNewServerOnly: true,
     addedDate: '2026-11-16',
     expiryDate: '2026-11-22',
-    lastCheckedDate: '2026-11-27',
+    lastCheckedDate: '2026-12-04',
     evidenceSource: 'Official Developer Trello (Moved to Expired Codes list on Nov 22)',
     notes: '100K Likes celebration reward. Moved to the Expired Codes list on the official Trello upon Update 1 launch.'
   },
@@ -63,7 +107,7 @@ export const codes: Code[] = [
     isNewServerOnly: false,
     addedDate: '2026-11-16',
     expiryDate: '2026-11-16',
-    lastCheckedDate: '2026-11-27',
+    lastCheckedDate: '2026-12-04',
     evidenceSource: 'Official Developer Trello (Expired Codes)',
     notes: '12-hour limited code (expired Nov 16 at 20:11 UTC). Officially listed under Expired Codes on the developer board.'
   },
@@ -74,7 +118,7 @@ export const codes: Code[] = [
     isNewServerOnly: false,
     addedDate: '2026-11-15',
     expiryDate: '2026-11-16',
-    lastCheckedDate: '2026-11-27',
+    lastCheckedDate: '2026-12-04',
     evidenceSource: 'Official Developer Trello (Expired Codes)',
     notes: 'Emergency restart compensation following the Nov 15 combat overhaul. Officially moved to Expired Codes on Trello.'
   },
@@ -85,7 +129,7 @@ export const codes: Code[] = [
     isNewServerOnly: true,
     addedDate: '2026-11-15',
     expiryDate: '2026-11-16',
-    lastCheckedDate: '2026-11-27',
+    lastCheckedDate: '2026-12-04',
     evidenceSource: 'Official Patch Notes 16/11/2026',
     notes: 'Officially retired per developer patch notes on Nov 16: "50KLIKES and THANKYOUHUGERELEASETHANKS codes expired".'
   },
@@ -96,7 +140,7 @@ export const codes: Code[] = [
     isNewServerOnly: true,
     addedDate: '2026-11-14',
     expiryDate: '2026-11-16',
-    lastCheckedDate: '2026-11-27',
+    lastCheckedDate: '2026-12-04',
     evidenceSource: 'Official Patch Notes 16/11/2026',
     notes: 'Launch celebration reward. Officially retired in the Nov 16 update.'
   },
@@ -107,7 +151,7 @@ export const codes: Code[] = [
     isNewServerOnly: true,
     addedDate: '2026-11-14',
     expiryDate: '2026-11-16',
-    lastCheckedDate: '2026-11-27',
+    lastCheckedDate: '2026-12-04',
     evidenceSource: 'Official Developer Trello (Expired Codes)',
     notes: 'Launch-night code variant. Listed under Expired Codes on the official Trello.'
   },
@@ -118,7 +162,7 @@ export const codes: Code[] = [
     isNewServerOnly: false,
     addedDate: '2026-11-13',
     expiryDate: '2026-11-16',
-    lastCheckedDate: '2026-11-27',
+    lastCheckedDate: '2026-12-04',
     evidenceSource: 'Official Developer Trello (Expired Codes)',
     notes: 'Public launch release gift. Listed under Expired Codes on the official Trello.'
   },
@@ -129,7 +173,7 @@ export const codes: Code[] = [
     isNewServerOnly: false,
     addedDate: '2026-10-15',
     expiryDate: '2026-11-10',
-    lastCheckedDate: '2026-11-27',
+    lastCheckedDate: '2026-12-04',
     evidenceSource: 'Official Developer Trello (Expired Codes)',
     notes: 'Pre-release closed beta tester reward. Listed under Expired Codes on the official Trello.'
   }

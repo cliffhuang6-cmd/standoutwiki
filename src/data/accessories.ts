@@ -86,7 +86,7 @@ export const accessories: Accessory[] = [
     "name": "Coat of a Dedicated Bodyguard",
     "bonuses": {
       "health": 5,
-      "special": "+10 Strength \u00b7 +5% Guard"
+      "special": "+10 Strength · +5% Guard"
     },
     "setBonus": null,
     "dropsFrom": "Yo-Yo, What the hell, Ma?! (Exclusive to the fifth clear)",
@@ -247,7 +247,7 @@ export const accessories: Accessory[] = [
     "bonuses": {
       "health": 3,
       "ability": 3,
-      "special": "+7 Strength \u00b7"
+      "special": "+7 Strength ·"
     },
     "setBonus": null,
     "dropsFrom": "The Statue of Sorrow (if Rolling Stones lured)",
@@ -271,7 +271,7 @@ export const accessories: Accessory[] = [
     "bonuses": {
       "health": 4,
       "ability": 5,
-      "special": "+2 Strength \u00b7 +3% Guard"
+      "special": "+2 Strength · +3% Guard"
     },
     "setBonus": null,
     "dropsFrom": "Obtained by reaching INKED in the Catalog tab",
@@ -575,7 +575,7 @@ export const accessories: Accessory[] = [
     "bonuses": {
       "health": 1,
       "ability": 13,
-      "special": "Jodio , -5 Strength, , +15% Trail Speed \u00b7 Big Chop , -2 Strength, , +15% Trail Speed \u00b7 Lettuce Trader , -5 Strength, , +25% Trail Speed \u00b7 Meryl Mei Qi , +5 Strength, , +15% Trail Speed. All four carry Keeper's Instinct"
+      "special": "Jodio , -5 Strength, , +15% Trail Speed · Big Chop , -2 Strength, , +15% Trail Speed · Lettuce Trader , -5 Strength, , +25% Trail Speed · Meryl Mei Qi , +5 Strength, , +15% Trail Speed. All four carry Keeper's Instinct"
     },
     "setBonus": null,
     "dropsFrom": "Museum Errands",
@@ -597,7 +597,7 @@ export const accessories: Accessory[] = [
     "bonuses": {
       "health": 2,
       "ability": 3,
-      "special": "+1 Strength \u00b7 +3% Recovery"
+      "special": "+1 Strength · +3% Recovery"
     },
     "setBonus": null,
     "dropsFrom": "Obtained by reaching ROUGH SKETCH in the Catalog tab",
@@ -608,7 +608,7 @@ export const accessories: Accessory[] = [
     "name": "Rohan's G-Pen",
     "bonuses": {
       "ability": 5,
-      "special": "+3 Strength \u00b7 +3% Money Earned"
+      "special": "+3 Strength · +3% Money Earned"
     },
     "setBonus": null,
     "dropsFrom": "Obtained by reaching STORYBOARD in the Catalog tab",
@@ -620,7 +620,7 @@ export const accessories: Accessory[] = [
     "bonuses": {
       "health": 8,
       "ability": 12,
-      "special": "+8 Strength \u00b7 +8% Recovery"
+      "special": "+8 Strength · +8% Recovery"
     },
     "setBonus": {
       "setName": "Mangaka Elite Set",
@@ -639,7 +639,7 @@ export const accessories: Accessory[] = [
     "bonuses": {
       "health": 6,
       "ability": 8,
-      "special": "+6 Strength \u00b7 +5% Walkspeed"
+      "special": "+6 Strength · +5% Walkspeed"
     },
     "setBonus": {
       "setName": "Mangaka Elite Set",
@@ -692,7 +692,7 @@ export const accessories: Accessory[] = [
     "bonuses": {
       "health": 5,
       "ability": 5,
-      "special": "+3 Strength \u00b7"
+      "special": "+3 Strength ·"
     },
     "setBonus": null,
     "dropsFrom": "The Statue of Sorrow (if caught by Rolling Stones)",
@@ -761,7 +761,7 @@ export const accessories: Accessory[] = [
     "name": "Tarkus's Helmet",
     "bonuses": {
       "health": 3,
-      "special": "+1 Strength \u00b7 -10% Walk Speed \u00b7 +5% Damage Resistance"
+      "special": "+1 Strength · -10% Walk Speed · +12% Damage Resistance (UPDATE 1.5 Buff)"
     },
     "setBonus": null,
     "dropsFrom": "the 77 Rings raid",
@@ -772,7 +772,7 @@ export const accessories: Accessory[] = [
     "name": "This Coat is on Fire",
     "bonuses": {
       "health": 5,
-      "special": "+10 Strength \u00b7 +10% Fire Resistance"
+      "special": "+10 Strength · +10% Fire Resistance"
     },
     "setBonus": null,
     "dropsFrom": "Clean Business",
@@ -783,7 +783,7 @@ export const accessories: Accessory[] = [
     "name": "Trader's Sticky Hat",
     "bonuses": {
       "ability": 6,
-      "special": "+3 Strength \u00b7 +10% Crouch Speed \u00b7 +20% Search Party luck \u00b7 Yo-Yo Ma's favourite"
+      "special": "+3 Strength · +10% Crouch Speed · +20% Search Party luck · Yo-Yo Ma's favourite"
     },
     "setBonus": null,
     "dropsFrom": "Yo-Yo, What the hell, Ma?! (Exclusive to the first clear)",
@@ -795,7 +795,7 @@ export const accessories: Accessory[] = [
     "bonuses": {
       "health": -5,
       "ability": -6,
-      "special": "-15 Strength \u00b7 +15% Crop sale price \u00b7 +2% Delivery pay per gardening level \u00b7 +5% Seed discount"
+      "special": "-15 Strength · +15% Crop sale price · +2% Delivery pay per gardening level · +5% Seed discount"
     },
     "setBonus": null,
     "dropsFrom": "Yo-Yo, What the hell, Ma?! (Exclusive to the tenth clear)",
@@ -822,6 +822,151 @@ export const accessories: Accessory[] = [
     "setBonus": null,
     "dropsFrom": "Drops from Bounties",
     "image": "/images/accessories/usagi-s-pants.webp"
+  },
+  {
+    "slug": "angelo-s-eye",
+    "name": "Angelo's Eye",
+    "bonuses": {
+      "damage": 5,
+      "ability": 10,
+      "special": "+3% Damage Resistance · Angelo's Mark (heavy/10th-projectile stone eye marks enemy up to 3 stacks / petrifies limb or executes <10% HP; Gun Stands deal +5% vs marked)"
+    },
+    "setBonus": null,
+    "dropsFrom": "Side Quest: Number One (Bricky — Volcano / Big Chop's Garden)",
+    "image": "/images/accessories/angelo-s-eye.webp"
+  },
+  {
+    "slug": "crumpled-tinfoil-hat",
+    "name": "Crumpled Tinfoil Hat",
+    "bonuses": {
+      "health": 1,
+      "damage": 1,
+      "ability": 1,
+      "special": "Core crafting ingredient required to forge the Doom Repeller accessory at a Workbench"
+    },
+    "setBonus": null,
+    "dropsFrom": "Side Quest: The Honored One (Homeless Magician)",
+    "image": "/images/accessories/crumpled-tinfoil-hat.webp"
+  },
+  {
+    "slug": "doom-repeller",
+    "name": "Doom Repeller",
+    "bonuses": {
+      "damage": 4,
+      "ability": 6,
+      "special": "Aware (improves Ghost Research & shortens Lyin' Eyes timer; touching Rolling Stones kills & crumbles it) · Repel (every 40s weakens incoming debuff) · Uninterested (cannot dance under hypnosis)"
+    },
+    "setBonus": null,
+    "dropsFrom": "Crafted at Workbench (10 Steel Ingot + 5 Arrow Part + 1 Poop + 1 Rokaka + 1 Crumpled Tinfoil Hat)",
+    "image": "/images/accessories/doom-repeller.webp"
+  },
+  {
+    "slug": "joseal-badge",
+    "name": "Joseal Badge",
+    "bonuses": {
+      "health": -5,
+      "ability": 8,
+      "special": "Sand-Seeker (greet a living beach seal for +15% metal detector rare weight for 5m) · Marked (2x more likely to be selected as an elimination target)"
+    },
+    "setBonus": null,
+    "dropsFrom": "Side Quest: Seal The Deal (Lazy Landscaper / Josef Joseal)",
+    "image": "/images/accessories/joseal-badge.webp"
+  },
+  {
+    "slug": "keicho-s-bow",
+    "name": "Keicho's Bow",
+    "bonuses": {
+      "ability": 4,
+      "special": "+10% Projectile Speed · +15% Grounded Pilot Speed"
+    },
+    "setBonus": null,
+    "dropsFrom": "Nijimura House Raid (25+) / Nijimura House Shop (100 Tokens)",
+    "image": "/images/accessories/keicho-s-bow.webp"
+  },
+  {
+    "slug": "keicho-s-earrings",
+    "name": "Keicho's Earrings",
+    "bonuses": {
+      "ability": 2,
+      "special": "+5% Explosion Damage · +5% Bullet Damage"
+    },
+    "setBonus": null,
+    "dropsFrom": "Nijimura House Raid (25+) / Nijimura House Shop (100 Tokens)",
+    "image": "/images/accessories/keicho-s-earrings.webp"
+  },
+  {
+    "slug": "merchant-hat",
+    "name": "Merchant Hat",
+    "bonuses": {
+      "health": 2,
+      "ability": 5,
+      "special": "Trader's Eye (80 studs base rarity item aura; +80 studs per Merchant piece)"
+    },
+    "setBonus": {
+      "setName": "Merchant Set",
+      "requiredPieces": [
+        "Merchant Hat",
+        "Merchant Pants",
+        "Merchant Jacket"
+      ],
+      "effect": "Trader's Eye: Spot dropped items by their rarity glow color starting at 80 studs; each equipped Merchant piece adds +80 studs (up to 240 studs with all 3 pieces)."
+    },
+    "dropsFrom": "Wandering Trader World Event Boss ('I WANNA TALK TO THE MANAGER')",
+    "image": "/images/accessories/merchant-hat.webp"
+  },
+  {
+    "slug": "merchant-pants",
+    "name": "Merchant Pants",
+    "bonuses": {
+      "health": 4,
+      "damage": 3,
+      "ability": 2,
+      "special": "Trader's Eye (+80 studs rarity item aura)"
+    },
+    "setBonus": {
+      "setName": "Merchant Set",
+      "requiredPieces": [
+        "Merchant Hat",
+        "Merchant Pants",
+        "Merchant Jacket"
+      ],
+      "effect": "Trader's Eye: Spot dropped items by their rarity glow color starting at 80 studs; each equipped Merchant piece adds +80 studs (up to 240 studs with all 3 pieces)."
+    },
+    "dropsFrom": "Wandering Trader World Event Boss ('I WANNA TALK TO THE MANAGER')",
+    "image": "/images/accessories/merchant-pants.webp"
+  },
+  {
+    "slug": "merchant-jacket",
+    "name": "Merchant Jacket",
+    "bonuses": {
+      "health": 6,
+      "damage": 4,
+      "ability": 2,
+      "special": "Trader's Eye (+80 studs rarity item aura)"
+    },
+    "setBonus": {
+      "setName": "Merchant Set",
+      "requiredPieces": [
+        "Merchant Hat",
+        "Merchant Pants",
+        "Merchant Jacket"
+      ],
+      "effect": "Trader's Eye: Spot dropped items by their rarity glow color starting at 80 studs; each equipped Merchant piece adds +80 studs (up to 240 studs with all 3 pieces)."
+    },
+    "dropsFrom": "Wandering Trader World Event Boss ('I WANNA TALK TO THE MANAGER')",
+    "image": "/images/accessories/merchant-jacket.webp"
+  },
+  {
+    "slug": "six-eyes",
+    "name": "Six Eyes",
+    "bonuses": {
+      "health": 6,
+      "ability": 6,
+      "special": "Limitless Style (pose above opponent for damage buff; grounded pose extends dashes 10s, 30s CD) · +6 Cursed Energy"
+    },
+    "setBonus": null,
+    "dropsFrom": "Side Quest: The Honored One (Homeless Magician / Crazy Theorist)",
+    "image": "/images/accessories/six-eyes.webp"
   }
 ];
 
@@ -867,5 +1012,10 @@ export const accessorySets = [
     setName: "Ningbo Set",
     pieces: ["Ningbo's Jacket", "Ningbo's Pants"],
     effect: "+15% Fire and thermal burn resistance."
+  },
+  {
+    setName: "Merchant Set",
+    pieces: ["Merchant Hat", "Merchant Pants", "Merchant Jacket"],
+    effect: "Trader's Eye: Reveal dropped items by rarity glow starting at 80 studs (+80 studs per Merchant piece, up to 240 studs)."
   }
 ];

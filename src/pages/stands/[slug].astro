@@ -87,6 +87,14 @@ const faqSchema =
         </div>
       </div>
     )}
+    {stand.status === 'Rework Pending' && (
+      <div class="mb-8 p-4 rounded-2xl bg-violet-50 border border-violet-200 text-violet-950 text-sm flex items-start gap-3 shadow-xs">
+        <span class="text-xl leading-none">🛠️</span>
+        <div>
+          <strong class="font-black">Temporarily Unobtainable / Rework In Progress:</strong> Following Ranked Mode's UPDATE 1.5 return and ELO reset on November 29, 2026, {stand.name}'s official Trello card was moved from Exclusive Stands to <em>Unfinished / In Testing / Reworking</em> on November 30, 2026. The kit documented below reflects its latest verified moveset (including the <em>Phantasmagoria Burst</em> reactivation) while Ranked unlock availability is reworked.
+        </div>
+      </div>
+    )}
 
     <!-- Stand Entity Hero Banner -->
     <div class="bg-white rounded-3xl border border-slate-200 p-6 md:p-10 shadow-sm mb-10">
@@ -294,9 +302,9 @@ const faqSchema =
     {stand.slug === 'dolly-dagger' && (
       <div class="mb-10 p-5 rounded-2xl bg-violet-50 border border-violet-200 flex flex-col sm:flex-row items-center justify-between gap-4">
         <div>
-          <span class="text-xs font-black uppercase tracking-wider text-violet-800 bg-violet-100 px-2 py-0.5 rounded">1,850 ELO Ranked Exclusive</span>
-          <h3 class="text-base font-black text-slate-900 mt-1">Unlock Dolly Dagger via Competitive 1v1 Ranked Mode</h3>
-          <p class="text-xs text-slate-600 mt-0.5">Not rollable from Arrows. Reach Level 60+, enter 1v1 Ranked Arena, and climb to 1,850 ELO to permanently claim Dolly Dagger.</p>
+          <span class="text-xs font-black uppercase tracking-wider text-violet-800 bg-violet-100 px-2 py-0.5 rounded">Ranked Rework Active (Nov 30)</span>
+          <h3 class="text-base font-black text-slate-900 mt-1">Dolly Dagger Ranked Unlock &amp; ELO Reset Notice</h3>
+          <p class="text-xs text-slate-600 mt-0.5">Historically claimed at 1,850 ELO in 1v1 Ranked Arena (Level 60+). Following UPDATE 1.5's Ranked ELO wipe and Dolly Dagger's November 30 move into Reworking, verify live Ranked season rewards before grinding.</p>
         </div>
         <a href="/guides/ranked-mode/" class="px-4 py-2 rounded-xl bg-violet-700 text-white font-bold text-xs hover:bg-violet-600 transition-colors shrink-0">
           1v1 Ranked ELO Guide →
@@ -320,9 +328,9 @@ const faqSchema =
     {stand.slug === 'catch-the-rainbow' && (
       <div class="mb-10 p-5 rounded-2xl bg-teal-50 border border-teal-200 flex flex-col sm:flex-row items-center justify-between gap-4">
         <div>
-          <span class="text-xs font-black uppercase tracking-wider text-teal-800 bg-teal-100 px-2 py-0.5 rounded">Storyline Lock + Rain Ocarina Fix</span>
-          <h3 class="text-base font-black text-slate-900 mt-1">How to Roll Catch The Rainbow &amp; Activate It Without Natural Rain</h3>
-          <p class="text-xs text-slate-600 mt-0.5">Beat Storyline Quest 10 first to unlock Catch The Rainbow in Stand Arrows (Blackmore's side quest only rewards a Mysterious Arrow &amp; his outfit!). Use Update 1's Ocarina (5 EX Bars) to summon 30s of rain anywhere.</p>
+          <span class="text-xs font-black uppercase tracking-wider text-teal-800 bg-teal-100 px-2 py-0.5 rounded">Storyline Lock + 3 EX Ocarina Buff</span>
+          <h3 class="text-base font-black text-slate-900 mt-1">How to Roll Catch The Rainbow &amp; Use the Buffed Rain Ocarina</h3>
+          <p class="text-xs text-slate-600 mt-0.5">Beat Storyline Quest 10 first to unlock Catch The Rainbow in Stand Arrows (Blackmore's side quest only rewards a Mysterious Arrow &amp; his outfit!). UPDATE 1.5 buffed Generic Unbranded Ocarina to 3 EX Bars with longer duration, while Ranked Mode now cycles 30–60s dry and 60s rain phases instead of permanent rain.</p>
         </div>
         <a href="/stand-arrows/" class="px-4 py-2 rounded-xl bg-teal-700 text-white font-bold text-xs hover:bg-teal-600 transition-colors shrink-0">
           Arrow Rates &amp; Story Lock →

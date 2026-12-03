@@ -86,7 +86,7 @@ const relatedGuides = guides.filter((g) => g.slug !== guide.slug && g.category =
     )}
 
     <!-- Interactive Tool Embed (Contextual) -->
-    {(guide.slug === 'lucky-arrows' || guide.slug === 'bizarre-arrows' || guide.slug === 'arrow-rates-explained') && (
+    {(guide.slug === 'lucky-arrows' || guide.slug === 'bizarre-arrows' || guide.slug === 'part-4-arrow' || guide.slug === 'arrow-rates-explained') && (
       <div id="calculator" class="scroll-mt-24 mb-12">
         <div class="mb-3">
           <span class="text-xs font-black uppercase tracking-wider text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded-full">
@@ -240,14 +240,76 @@ const relatedGuides = guides.filter((g) => g.slug !== guide.slug && g.category =
     {guide.slug === 'ranked-mode' && (
       <div class="mt-10 p-5 rounded-2xl bg-violet-50 border border-violet-200 flex flex-col sm:flex-row items-center justify-between gap-4">
         <div>
-          <div class="text-xs font-black uppercase tracking-wider text-violet-800">1,850 ELO Exclusive Unlock</div>
+          <div class="text-xs font-black uppercase tracking-wider text-violet-800">Ranked Reward &amp; Nov 30 Rework Notice</div>
           <p class="text-sm font-bold text-slate-900 mt-0.5">
-            Inspect full moveset frames, 70% damage reflection math, and builds on our Dolly Dagger Stand page.
+            Inspect full moveset frames, Phantasmagoria Burst, and Dolly Dagger's Nov 30 Rework Pending status.
           </p>
         </div>
         <a href="/stands/dolly-dagger/" class="px-4 py-2 rounded-xl bg-violet-700 text-white text-xs font-bold hover:bg-violet-600 transition-colors shrink-0">
           Dolly Dagger Guide &rarr;
         </a>
+      </div>
+    )}
+
+    {guide.slug === 'nijimura-house-raid' && (
+      <div class="mt-10 p-5 rounded-2xl bg-emerald-50 border border-emerald-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div>
+          <div class="text-xs font-black uppercase tracking-wider text-emerald-800">Nijimura Raid Stands &amp; Arrow</div>
+          <p class="text-sm font-bold text-slate-900 mt-0.5">
+            Explore full movesets for raid bosses Bad Company &amp; The Hand or farm 57 Tokens for Mysterious Arrow [Part 4].
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-2 shrink-0">
+          <a href="/stands/bad-company/" class="px-3.5 py-2 rounded-xl bg-emerald-600 text-white text-xs font-bold hover:bg-emerald-700 transition-colors">Bad Company &rarr;</a>
+          <a href="/stands/the-hand/" class="px-3.5 py-2 rounded-xl bg-white border border-emerald-200 text-emerald-800 text-xs font-bold hover:bg-emerald-100 transition-colors">The Hand &rarr;</a>
+          <a href="/items/part-4-arrow/" class="px-3.5 py-2 rounded-xl bg-white border border-emerald-200 text-emerald-800 text-xs font-bold hover:bg-emerald-100 transition-colors">Part 4 Arrow &rarr;</a>
+        </div>
+      </div>
+    )}
+
+    {guide.slug === 'part-4-arrow' && (
+      <div class="mt-10 p-5 rounded-2xl bg-purple-50 border border-purple-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div>
+          <div class="text-xs font-black uppercase tracking-wider text-purple-800">Part 4 Jackpot &amp; Item Entry</div>
+          <p class="text-sm font-bold text-slate-900 mt-0.5">
+            Check Crazy Diamond's Pinnacle moveset (5% pull rate) or compare all Part 3, Part 4 &amp; Part 5 Arrows side-by-side.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-2 shrink-0">
+          <a href="/stands/crazy-diamond/" class="px-3.5 py-2 rounded-xl bg-purple-700 text-white text-xs font-bold hover:bg-purple-600 transition-colors">Crazy Diamond &rarr;</a>
+          <a href="/stand-arrows/" class="px-3.5 py-2 rounded-xl bg-white border border-purple-200 text-purple-800 text-xs font-bold hover:bg-purple-100 transition-colors">All Stand Arrows &rarr;</a>
+        </div>
+      </div>
+    )}
+
+    {guide.slug === 'update-1-5' && (
+      <div class="mt-10 p-5 rounded-2xl bg-amber-50 border border-amber-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div>
+          <div class="text-xs font-black uppercase tracking-wider text-amber-900">New UPDATE 1.5 Stands</div>
+          <p class="text-sm font-bold text-slate-900 mt-0.5">
+            Inspect full skill frames, scaling &amp; builds for UPDATE 1.5's newest Stands.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-2 shrink-0">
+          <a href="/stands/white-album/" class="px-3 py-2 rounded-xl bg-amber-600 text-white text-xs font-bold hover:bg-amber-700 transition-colors">White Album &rarr;</a>
+          <a href="/stands/six-pistols/" class="px-3 py-2 rounded-xl bg-white border border-amber-200 text-amber-900 text-xs font-bold hover:bg-amber-100 transition-colors">Six Pistols &rarr;</a>
+          <a href="/stands/tower-of-gray/" class="px-3 py-2 rounded-xl bg-white border border-amber-200 text-amber-900 text-xs font-bold hover:bg-amber-100 transition-colors">Tower of Gray &rarr;</a>
+        </div>
+      </div>
+    )}
+
+    {(guide.slug === 'wandering-trader' || guide.slug === 'six-eyes') && (
+      <div class="mt-10 p-5 rounded-2xl bg-teal-50 border border-teal-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div>
+          <div class="text-xs font-black uppercase tracking-wider text-teal-800">Accessory &amp; Quest Directory</div>
+          <p class="text-sm font-bold text-slate-900 mt-0.5">
+            Compare Six Eyes, Doom Repeller, Angelo's Eye, and Merchant Set stats across all 72 Accessories.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-2 shrink-0">
+          <a href="/accessories/" class="px-3.5 py-2 rounded-xl bg-teal-700 text-white text-xs font-bold hover:bg-teal-600 transition-colors">All 72 Accessories &rarr;</a>
+          <a href="/quests/#side-the-honored-one" class="px-3.5 py-2 rounded-xl bg-white border border-teal-200 text-teal-800 text-xs font-bold hover:bg-teal-100 transition-colors">Quests Directory &rarr;</a>
+        </div>
       </div>
     )}
 
@@ -344,7 +406,7 @@ const relatedGuides = guides.filter((g) => g.slug !== guide.slug && g.category =
         <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-2.5 text-xs">
           <span class="text-[11px] font-black uppercase tracking-wider text-purple-700 block">Quick Navigation</span>
           <h2 class="text-sm font-black text-slate-900">Essential STAND OUT Hubs</h2>
-          <a href="/stands/" class="block p-2.5 rounded-lg bg-slate-50 hover:bg-emerald-50 font-bold text-slate-800">All 55 Stands Database →</a>
+          <a href="/stands/" class="block p-2.5 rounded-lg bg-slate-50 hover:bg-emerald-50 font-bold text-slate-800">All 57 Stands Database →</a>
           <a href="/tier-list/" class="block p-2.5 rounded-lg bg-slate-50 hover:bg-emerald-50 font-bold text-slate-800">PvP &amp; Raid Tier List →</a>
           <a href="/codes/" class="block p-2.5 rounded-lg bg-slate-50 hover:bg-emerald-50 font-bold text-slate-800">Active Working Codes →</a>
           <a href="/stand-arrows/" class="block p-2.5 rounded-lg bg-slate-50 hover:bg-emerald-50 font-bold text-slate-800">Stand Arrows &amp; Drop Odds →</a>

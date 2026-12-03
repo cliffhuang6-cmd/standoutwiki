@@ -20,7 +20,7 @@ const PC_KEYS: KeyRow[] = [
   { input: 'R / RMB (Right Click)', action: 'Heavy Attack / Guardbreak', details: 'Breaks standard guard; Right Click Heavy can be unbound/rebound in Menu Settings', category: 'Combat' },
   { input: 'F', action: 'Block / Perfect Block (Parry)', details: 'Hold to block posture (35–50 HP); tap within 0.12s of hit to Parry (+0.2s attacker lag)', category: 'Combat' },
   { input: 'Q', action: 'Dash / Evasive Roll', details: 'Quick directional dodge with brief startup i-frames (1.2s standardized cooldown)', category: 'Combat' },
-  { input: 'X', action: 'Universal Evasive', details: 'Breaks hitstun or ragdoll (or cast standing) — costs 1 EX Bar, deals 10 DMG, 45s CD (30s Ranked)', category: 'Combat' },
+  { input: 'X', action: 'Universal Evasive', details: 'Breaks hitstun or ragdoll (or cast standing) — costs 1 EX Bar, deals 10 DMG, 50s CD (UPDATE 1.5; NPCs also use Evasive)', category: 'Combat' },
   { input: 'T (Hold) + Move', action: 'Awakening / EX Skills', details: 'Hold T and press skill keys (1–5 EX Bars consumed depending on Stand move)', category: 'Stand' },
   { input: 'Left Ctrl', action: 'Pilot Mode Toggle', details: 'Remotely control piloted Stands up to range; toggles climb/flex on The Hustle', category: 'Stand' },
   { input: 'P', action: 'Pose (Charge EX Meter)', details: 'Poses to fill Awakening/EX Bar at 1%/s (requires combat tag in Gang Wars)', category: 'Stand' },
@@ -102,7 +102,7 @@ export default function ControlsReference() {
             <kbd className="px-2 py-0.5 text-xs font-mono font-black rounded bg-slate-900 text-white">X / D-Pad ◀</kbd>
           </div>
           <p className="text-xs text-slate-700 leading-relaxed">
-            Breaks hitstun/ragdoll or bursts nearby enemies for <strong>10 DMG</strong>. Costs <strong>1 EX Bar</strong> (45s open world / 30s Ranked).
+            Breaks hitstun/ragdoll or bursts nearby enemies for <strong>10 DMG</strong>. Costs <strong>1 EX Bar</strong> (50s standardized CD; taking hits also builds EX).
           </p>
         </div>
 

@@ -37,13 +37,13 @@ export default function TierListFilter() {
   const [rarityFilter, setRarityFilter] = useState<string>('All');
   const [searchQuery, setSearchQuery] = useState<string>('');
 
-  const rarities = ['All', 'Pinnacle', 'Exclusive', 'Mythical', 'Legendary', 'Epic', 'Rare', 'Evolution', 'Alternative Universe', 'Quest', 'Historical'];
+  const rarities = ['All', 'Pinnacle', 'Exclusive', 'Mythical', 'Legendary', 'Epic', 'Rare', 'Evolution', 'Alternative Universe', 'Quest', 'Rework Pending', 'Historical'];
 
   const filteredStands = useMemo(() => {
     return stands.filter((s) => {
-      // Historical stands only shown if explicitly selected in rarity filter
-      if (s.status === 'Historical' && rarityFilter !== 'Historical') return false;
-      const matchesRarity = rarityFilter === 'All' || s.rarity === rarityFilter || (rarityFilter === 'Historical' && s.status === 'Historical');
+      // Historical and Rework Pending stands only shown if explicitly selected in filter
+      if ((s.status === 'Historical' || s.status === 'Rework Pending') && rarityFilter !== s.status) return false;
+      const matchesRarity = rarityFilter === 'All' || s.rarity === rarityFilter || ((rarityFilter === 'Historical' || rarityFilter === 'Rework Pending') && s.status === rarityFilter);
       const matchesQuery = s.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
                            s.canonicalUser.toLowerCase().includes(searchQuery.toLowerCase()) ||
                            s.jojoPart.toLowerCase().includes(searchQuery.toLowerCase());

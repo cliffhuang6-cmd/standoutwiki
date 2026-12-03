@@ -140,6 +140,10 @@ export const stands: Stand[] = [
       {
         "name": "Predator Instinct",
         "description": "Consecutive heavy attacks against staggered foes deal 15% increased physical damage."
+      },
+      {
+        "name": "UPDATE 1.5 Timestop & Knife Fixes",
+        "description": "Fixed knives clipping straight through targets during Time Stop. Note that Time Stop can no longer initiate combos from M1s or non-knockback skills—use knockback/ragdoll finishers or Tandem Flank (blockable unless held for M2 GB) carefully."
       }
     ],
     "moveset": [
@@ -233,7 +237,7 @@ export const stands: Stand[] = [
         "a": "The World functions primarily as an authentic Offense Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-11-16"
+    "verifiedDate": "2026-12-04"
   },
   {
     "slug": "king-crimson",
@@ -247,7 +251,7 @@ export const stands: Stand[] = [
       "farming": "A+"
     },
     "status": "Playable",
-    "obtainMethod": "Can be awakened using Mysterious Arrows (~0.50% tier chance), Lucky Arrows (1.5%), or Bizarre Arrows (4.4%). Focus rollable via Part 5 focus items (~5.0%).",
+    "obtainMethod": "Can be awakened using Mysterious Arrows (~0.50% Pinnacle tier), Lucky Arrows (1.5%), Bizarre Arrows (4.4%), or Mysterious Arrow [Part 5] (5.0% Pinnacle rate).",
     "lore": "King Crimson is a powerful Stand possessed by Diavolo / Vinegar Doppio in Part 5: Golden Wind.",
     "image": "/images/stands/king-crimson.webp",
     "combatRole": "Offense",
@@ -360,7 +364,7 @@ export const stands: Stand[] = [
         "a": "King Crimson functions primarily as an authentic Offense Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-11-16"
+    "verifiedDate": "2026-12-04"
   },
   {
     "slug": "star-platinum-the-world",
@@ -386,6 +390,10 @@ export const stands: Stand[] = [
       {
         "name": "Platinum Parry",
         "description": "With your stand summoned, hold F. Press m1 to try to catch a projectile or R to deflect it."
+      },
+      {
+        "name": "UPDATE 1.5 Timestop & Tandem Rework",
+        "description": "Fixed Tandem Rushdown pushing targets out of its own hits, though Tandem barrages are now blockable unless held for a guard-break M2. Sub-ability attacks used mid-barrage deal 50% damage, and Timestop no longer starts combos off M1s or non-knockback hits due to post-hit protection."
       }
     ],
     "moveset": [
@@ -481,7 +489,7 @@ export const stands: Stand[] = [
         "a": "Star Platinum: The World functions primarily as an authentic Offense Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-11-26"
+    "verifiedDate": "2026-12-04"
   },
   {
     "slug": "the-world-alternative-universe",
@@ -507,6 +515,10 @@ export const stands: Stand[] = [
       {
         "name": "Combat Resilience",
         "description": "Mastery over Stand manifestation grants increased resistance to stun and knockback."
+      },
+      {
+        "name": "UPDATE 1.5 Combat Adjustments",
+        "description": "Deadly Shots no longer combo extends; Arsenal can now be cast mid-Tandem Flank; grounded Barbed Wire halves its cooldown, stacks wider/larger, stops vehicles, and ignites into fire when struck by Arsenal. Tandem Flank also reflects the global Tandem rework (improved tracking, blockable unless held for a guard-break M2 variant)."
       }
     ],
     "moveset": [
@@ -540,7 +552,7 @@ export const stands: Stand[] = [
         "type": "Attack",
         "cooldown": "16s",
         "damage": "Combative Strike",
-        "description": "Tap to step back and toss a handful of firecrackers that burst together in the air with a blinding flash, burning enemies and setting off gasoline, or hold with your Stand out to have it throw barbed wire that binds the enemy in front of it or lies on the ground to trip whoever walks into it."
+        "description": "Tap to step back and toss a handful of firecrackers that burst together in the air with a blinding flash, burning enemies and setting off gasoline, or hold with your Stand out to have it throw barbed wire that binds the enemy in front of it or lies on the ground to trip whoever walks into it. UPDATE 1.5: Now usable during Tandem Flank and can ignite Barbed Wire on fire."
       },
       {
         "key": "Y",
@@ -572,7 +584,7 @@ export const stands: Stand[] = [
         "type": "Attack",
         "cooldown": "7s",
         "damage": "Ranged Projectile",
-        "description": "Draw your revolver for 1 EX bar and fire one heavy round at your cursor, then tap the move again after it hits while your Stand is out to have The World smack the target down for X damage at the cost of another bar and a 26 second cooldown. Ability Scaling: Damage scales 40% with Strength and 60% wi"
+        "description": "Draw your revolver for 1 EX bar and fire one heavy round at your cursor, then tap the move again after it hits while your Stand is out to have The World smack the target down for X damage at the cost of another bar and a 26 second cooldown. Ability Scaling: Damage scales 40% with Strength and 60% wi UPDATE 1.5: No longer combo extends."
       }
     ],
     "abilityScaling": [
@@ -608,7 +620,7 @@ export const stands: Stand[] = [
         "a": "The World: Alternative Universe functions primarily as an authentic Zoner Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-11-16"
+    "verifiedDate": "2026-12-04"
   },
   {
     "slug": "jojosapiens",
@@ -863,7 +875,7 @@ export const stands: Stand[] = [
       "farming": "S"
     },
     "status": "Playable",
-    "obtainMethod": "Rollable from Mysterious Arrows (~13.9% Mythic pool), Lucky Arrows (22.1% Mythic), Bizarre Arrows (37.7% Mythic), Part 4 Focus Arrows, OR farmed as a Stand Chip from the Highway Star Raid.",
+    "obtainMethod": "Story-Locked Arrow Stand: Defeat Highway Star in Storyline Quest Chapter 8 first to unlock rolls. Once unlocked, roll via Mysterious Arrows (~5.0% Mythical), Lucky Arrows (22.1%), Bizarre Arrows (37.7%), or Mysterious Arrow [Part 4] (~11.88% equal chance among 8 non-Pinnacle Part 4 Arrow Stands).",
     "lore": "Yuya Fungami's long-range pursuit Stand tracks foes by scent across 600 studs, splits into a wall-climbing pack of feet, and drains enemies' life Nutrients to heal its user.",
     "image": "/images/stands/highway-star.webp",
     "combatRole": "Speed / Hit-and-Run",
@@ -992,7 +1004,7 @@ export const stands: Stand[] = [
         "a": "Perfect Block (F) right at the moment the Pursuit feet touch you to deflect them, or wash off Scent/Pursuit feet using Soaked status (fire hydrants, Rain, November Rain) or a fast-moving vehicle."
       }
     ],
-    "verifiedDate": "2026-11-27",
+    "verifiedDate": "2026-12-04",
     "seoTitle": "Highway Star Stand Out – Mythical Rarity, Pursuit Chase & 225 SP Build",
     "seoDescription": "Highway Star (Mythical Stand) guide in Roblox STAND OUT: 600-stud Scent Pursuit, Nutrient heal thresholds, Nov 22 Barrage combo-extend & 18% EX heal, Foot Form climb & Raid Chip guide.",
     "showcaseImages": [
@@ -1085,6 +1097,10 @@ export const stands: Stand[] = [
       {
         "name": "Dual Revolver + Up-Close Shovel Kit",
         "description": "Combines long-range hitscan Deadeye/Ol' Reliable revolver pokes with Update 1 close-range EX brawling (Shovel Slam & Point Blank, usable even with Stand off as of Nov 22!)."
+      },
+      {
+        "name": "UPDATE 1.5 Lock Synergy",
+        "description": "Mandom's 6-second Rewind now successfully cleanses and rewinds accumulated stacks inflicted by Tamami Kobayashi's The Lock."
       }
     ],
     "moveset": [
@@ -1197,7 +1213,7 @@ export const stands: Stand[] = [
         "a": "Studio Umbra added two EX melee moves: Shovel Slam (1 EX Bar, 18s CD, guardbreak, 10–22 DMG) and Point Blank (2 EX Bars, 22s CD, grab through block, 8–18 DMG)—both fixed on Nov 22 to work even while Standless!"
       }
     ],
-    "verifiedDate": "2026-11-27",
+    "verifiedDate": "2026-12-04",
     "seoTitle": "Mandom Stand Out – Mythical Rarity, 6s Rewind, EX Moves & Build",
     "seoDescription": "Complete Mandom guide (Mythical Stand) in Roblox STAND OUT: 6-second Rewind & Watch Set mechanics, Deadeye sniping, Update 1 Point Blank (2 EX) & Shovel Slam (1 EX), True Man's World (5 EX) & 225 SP build.",
     "showcaseImages": [
@@ -1263,6 +1279,223 @@ export const stands: Stand[] = [
         "Rewinding AFTER spending 6 seconds running away already low HP—Rewind restores whatever HP you had 6 seconds ago!",
         "Standing motionless after setting Watch Set instead of actively flanking.",
         "Trying to pick up throwables mid-Rewind (auto-drops at arrival per Oct 26 patch)."
+      ]
+    }
+  },
+  {
+    "slug": "white-album",
+    "name": "White Album",
+    "canonicalUser": "Ghiaccio",
+    "jojoPart": "Part 5: Golden Wind",
+    "rarity": "Mythical",
+    "tier": {
+      "pvp": "S+",
+      "raid": "S",
+      "farming": "S"
+    },
+    "status": "Playable",
+    "obtainMethod": "Released in UPDATE 1.5 (November 29, 2026) inside the Part 5 Arrow Pool. Rollable via Mysterious Arrows (~5.0% Mythical tier), Lucky Arrows (22.1% Mythical tier), Bizarre Arrows (37.7% Mythical tier), or Mysterious Arrow [Part 5] (~11.88% equal chance among the 8 non-Pinnacle Part 5 Arrow Stands).",
+    "lore": "Break apart! Ghiaccio of La Squadra fights inside a cryokinetic suit of armor, skating across frozen pavement—and even freezing the air itself with Gently Weeps to bounce bullets back.",
+    "image": "/images/stands/white-album.webp",
+    "poseImage": "/images/stands/white-album-pose.webp",
+    "combatRole": "Offense",
+    "passives": [
+      {
+        "name": "Ice Armor (+15% Dash / +15% M1 / +10% DR / +20% Guard & Hazard Immunity)",
+        "description": "Wearing White Album's ice suit grants +15% dash power, +15% M1 damage, +10% damage resistance, and +20% guard capacity. It also regulates body temperature—preventing The Grateful Dead's Aging buildup and blocking extreme heat/cold temperature swings inside the 77 Rings Raid."
+      },
+      {
+        "name": "Chilled & Deep Freeze (225 Stacks)",
+        "description": "Cryokinetic attacks build Chilled stacks on enemies, progressively slowing movement, attack speed, and health regeneration. Reaching 225 Chilled freezes the target solid. Hitting Frozen/leg-frozen enemies with a knockback shatters the ice for +2.375 bonus damage and executes low-HP foes on lethal knockbacks."
+      },
+      {
+        "name": "Skates & Frozen Vehicles",
+        "description": "Walk and dash over ice trails without slipping while gliding across water with Ice Skating. Skating over or leaving ice ahead of vehicles applies frost buildup until they freeze to a complete stop."
+      }
+    ],
+    "moveset": [
+      {
+        "key": "LMB / M2",
+        "name": "Armored Ice Strikes",
+        "type": "Attack",
+        "damage": "+15% M1 damage via Ice Armor passive",
+        "description": "Close-range punches reinforced by White Album's +15% M1 passive damage bonus, chaining smoothly after leg freezes from Sub Zero."
+      },
+      {
+        "key": "Barrage",
+        "name": "Ice Barrage",
+        "type": "Barrage",
+        "cooldown": "23s",
+        "specialEffects": "+1 Chilled stack per hit; finisher ragdolls per UPDATE 1.5 | Blockable until finisher",
+        "description": "Unleash a flurry of freezing punches that stack +1 Chilled per hit. Following UPDATE 1.5's barrage rework, hits are blockable until the ragdoll knockback finisher."
+      },
+      {
+        "key": "Primary",
+        "name": "Shattering Cold",
+        "type": "Heavy",
+        "cooldown": "18s",
+        "damage": "11.4–20.9 (80% Ability / 20% Strength)",
+        "specialEffects": "Hyperarmor throughout the hook",
+        "description": "Surge forward with hyperarmor to land a devastating icy hook dealing 11.4–20.9 damage and slamming opponents off their feet. Shatters frozen legs or triggers execute on lethal knockback."
+      },
+      {
+        "key": "Secondary",
+        "name": "Arabesque Chill",
+        "type": "Attack",
+        "cooldown": "18s",
+        "damage": "13.11–24.04 total (80% Ability / 20% Strength)",
+        "specialEffects": "+20 Chilled total (8 on punch + 12 on kick)",
+        "description": "Stagger an opponent with a crisp punch (+8 Chilled) followed immediately by a launching kick (+12 Chilled), dealing 13.11–24.04 combined damage and resetting space."
+      },
+      {
+        "key": "Area Control",
+        "name": "Sub Zero",
+        "type": "Attack",
+        "cooldown": "16s",
+        "damage": "5.7–15.2 (+2.375 Shatter bonus; executes lethal knockbacks)",
+        "specialEffects": "Leg Freeze + +20 Chilled",
+        "description": "Stomp the ground to launch a floor wave of jagged ice that freezes an enemy's legs (+20 Chilled). Knocking back frozen targets adds 2.375 shatter damage and executes enemies when the knockback hit would be lethal."
+      },
+      {
+        "key": "Mobility",
+        "name": "Ice Skating (Tap / Hold Ramp)",
+        "type": "Movement",
+        "cooldown": "Tap / Hold",
+        "damage": "Ramp deals 7.6–20.9 (80% Ability / 20% Strength)",
+        "specialEffects": "Crosses water, freezes vehicles",
+        "description": "Tap to glide quickly along an ice path—even straight across open water—or hold to skate up an ascending ice ramp (7.6–20.9 damage). Landing any direct hit dealing more than 1 damage ends the glide."
+      },
+      {
+        "key": "EX [3 Bars]",
+        "name": "Titanic",
+        "type": "Awakening / EX",
+        "exCost": "3 Bars",
+        "cooldown": "30s",
+        "damage": "15.2–36.1 (80% Ability / 20% Strength)",
+        "description": "Smash the ground to unleash a surging wave of towering ice blocks straight ahead, punishing linear lanes for 15.2–36.1 damage."
+      },
+      {
+        "key": "EX [1 Bar]",
+        "name": "Gently Weeps",
+        "type": "Awakening / EX",
+        "exCost": "1 Bar",
+        "cooldown": "30s",
+        "specialEffects": "Redirects almost ANY projectile + AoE Chilling Fog",
+        "description": "Supercool the surrounding air to redirect almost any incoming projectile—turning zoner barrages like Six Pistols, Emperor, or knife throws right back—while surrounding enemies accumulate Chilled inside the frost fog."
+      }
+    ],
+    "abilityScaling": [
+      "All primary ice skills scale 80% Ability / 20% Strength: Sub Zero (5.7–15.2), Ice Skating Ramp (7.6–20.9), Shattering Cold (11.4–20.9), Arabesque Chill (13.11–24.04), and Titanic (15.2–36.1).",
+      "Ice Armor provides passive +15% M1 damage, +15% dash power, +10% damage resistance, and +20% guard capacity independent of point allocation.",
+      "Shatter bonus deals +2.375 extra damage when knocking back enemies with Sub Zero leg-freeze."
+    ],
+    "recommendedBuild": {
+      "points": {
+        "health": 80,
+        "damage": 35,
+        "ability": 110
+      },
+      "subAbility": "Vampire (or Caesar / Zeppeli Hamon)",
+      "synergyNotes": "Because Shattering Cold, Arabesque Chill, Sub Zero, Ice Skating ramps, and Titanic all scale 80% Ability / 20% Strength, push Ability to 100–115 at Level 75 (225 SP) while letting Ice Armor's passive +15% M1 / +10% DR / +20% Guard anchor your close-range brawls."
+    },
+    "pros": [
+      "Loaded passive suit bonuses (+15% dash power, +15% M1 damage, +10% damage resistance, +20% guard capacity)",
+      "Gently Weeps (1 EX) completely invalidates projectile zoners like Emperor, Six Pistols, and TW knives",
+      "Complete immunity to Aging (Grateful Dead) and 77 Rings Raid thermal hazards",
+      "Unmatched arena mobility via water-crossing Ice Skating + strong hyperarmor trading on Shattering Cold"
+    ],
+    "cons": [
+      "Only 2 EX moves total, leaving burst awakenings heavily tied to Titanic's 3-Bar cost and 30s cooldown",
+      "Sub Zero's execute and Chilled stacks reward multi-hit setup; direct hits exceeding 1 damage cancel Ice Skating glides",
+      "After UPDATE 1.5 buff-stacking falloff, stacking extra DR accessories gives diminishing returns on top of Ice Armor"
+    ],
+    "faqs": [
+      {
+        "q": "Can Gently Weeps reflect Six Pistols and Emperor bullets?",
+        "a": "Yes! Officially, Gently Weeps freezes the surrounding air for 1 EX Bar (30s cooldown) to redirect almost any projectile thrown at you while applying Chilled stacks inside its fog—making White Album a premier counterpick against ranged Stands."
+      },
+      {
+        "q": "Does White Album actually counter Aging and 77 Rings Raid temperature?",
+        "a": "Yes. White Album's Ice Armor passive explicitly regulates your body temperature, protecting you from The Grateful Dead's Aging buildup and stopping heat or cold from shifting your temperature bar in the 77 Rings Raid."
+      },
+      {
+        "q": "Should I invest SP into Strength or Ability for White Album?",
+        "a": "Invest heavily in Ability. Every major cryokinetic move—Shattering Cold, Arabesque Chill, Sub Zero, Ice Skating ramp, and Titanic—scales 80% Ability / 20% Strength, while Ice Armor already boosts M1 punches passively by +15%."
+      }
+    ],
+    "verifiedDate": "2026-12-04",
+    "seoTitle": "White Album Stand Out – Mythical Part 5 Moveset, Gently Weeps & Odds",
+    "seoDescription": "Complete White Album guide for Roblox STAND OUT UPDATE 1.5: Ice Armor passives, Gently Weeps projectile reflection, Titanic (3 EX), 77 Rings immunity, 37.7% Bizarre / 11.88% Part 5 odds & Ability build.",
+    "showcaseImages": [
+      {
+        "src": "/images/stands/white-album-pose.webp",
+        "alt": "Ghiaccio White Album Stand pose in Roblox STAND OUT",
+        "title": "White Album Ice Armor",
+        "caption": "Passive +15% dash, +15% M1 damage, +10% DR, +20% guard, and 77 Rings temperature immunity.",
+        "width": 307,
+        "height": 409
+      },
+      {
+        "src": "/images/stands/white-album-shattering-cold.webp",
+        "alt": "White Album Shattering Cold hyperarmor hook in STAND OUT",
+        "title": "Shattering Cold (18s CD)",
+        "caption": "Hyperarmor ice hook dealing 11.4–20.9 damage (80% Ability / 20% Strength).",
+        "width": 323,
+        "height": 221
+      },
+      {
+        "src": "/images/stands/white-album-ice-skating.webp",
+        "alt": "White Album Ice Skating water glide and ramp in STAND OUT",
+        "title": "Ice Skating & Sub Zero",
+        "caption": "Skate across water, freeze vehicles, and stomp legs for Sub Zero shatter executes.",
+        "width": 304,
+        "height": 336
+      },
+      {
+        "src": "/images/stands/white-album-gently-weeps.webp",
+        "alt": "White Album Gently Weeps 1 EX projectile redirect in STAND OUT",
+        "title": "Gently Weeps (1 EX Bar)",
+        "caption": "Freeze the air for 30s cooldown to redirect incoming projectiles back at zoners.",
+        "width": 287,
+        "height": 217
+      }
+    ],
+    "combatGuide": {
+      "quickSummary": "Use Ice Skating + Ice Armor's +15% dash power to force close-range trades, trap legs with Sub Zero, armor through counter-pokes with Shattering Cold, and pop 1-EX Gently Weeps on command whenever zoners load bullets or knives.",
+      "bestCombos": [
+        {
+          "name": "Sub Zero Leg Shatter",
+          "sequence": "Sub Zero (+20 Chilled leg freeze) -> M1 x3 -> Shattering Cold OR Arabesque Chill",
+          "notes": "Knockback shatters frozen legs for +2.375 bonus damage and triggers automatic execution on lethal hits."
+        },
+        {
+          "name": "Zoner Shutdown Push",
+          "sequence": "Gently Weeps (1 EX) -> Hold Ice Skating toward ranged target -> Arabesque Chill -> Ice Barrage",
+          "notes": "Redirects gunfire/knives mid-chase while layering massive Chilled slowdown inside the fog."
+        },
+        {
+          "name": "Mid-Range Wall Punish",
+          "sequence": "Sub Zero -> Titanic (3 EX, 15.2–36.1 dmg) -> Follow-up Ice Skating Ramp",
+          "notes": "Locks movement speed down with Chilled before dropping maximum Ability-scaled wave damage."
+        }
+      ],
+      "pvpStrategy": "Leverage Ice Armor's +20% higher guard capacity to bait reckless guard-pressure, armor straight through slow starters with Shattering Cold, and remember Gently Weeps costs just 1 EX Bar—making White Album miserable for Hol Horse (Emperor), Mista (Six Pistols), and TW/TWAU knife spam.",
+      "pveStrategy": "Because Ice Armor nullifies extreme heat and cold inside the 77 Rings Raid and ignores Aging, White Album is one of the safest solo-raid Mythicals. Skate past slow melee packs, group NPCs inside Gently Weeps fog, and cleave lines with Titanic.",
+      "howToCounter": [
+        "Do not fire projectiles while Gently Weeps fog is active—bait the 30s cooldown first or switch to melee sub-abilities.",
+        "Respect Shattering Cold's hyperarmor during exchanges; block or space back rather than trading M1s inside its hook frames.",
+        "Watch your Chilled stack buildup (225 = full freeze) and avoid eating knockback at low HP while leg-frozen from Sub Zero."
+      ],
+      "recommendedItems": [
+        "Mysterious Arrow [Part 5]",
+        "Bizarre Arrow (37.7% Mythical)",
+        "White Album Armor Set",
+        "Sub Zero / Frozen Utility"
+      ],
+      "commonMistakes": [
+        "Pouring 100+ SP into Strength—all of White Album's active skills are 80% Ability / 20% Strength.",
+        "Wasting Gently Weeps at zero threat distance instead of saving it as a 1-EX counter against gunfire or knives.",
+        "Over-stacking defensive accessories expecting uncapped immortality after UPDATE 1.5's buff-stacking falloff."
       ]
     }
   },
@@ -1524,7 +1757,7 @@ export const stands: Stand[] = [
       "farming": "A"
     },
     "status": "Playable",
-    "obtainMethod": "Can be awakened using Mysterious Arrows, Lucky Arrows, or Bizarre Arrows. Focus rollable via Part 5 focus items.",
+    "obtainMethod": "Can be awakened using Mysterious Arrows, Lucky Arrows, or Bizarre Arrows. Focus rollable via Mysterious Arrow [Part 5] (~11.88% equal chance across the 8 non-Pinnacle Part 5 Arrow Stands).",
     "lore": "Kraft Work is a powerful Stand possessed by Sale in Part 5: Golden Wind.",
     "image": "/images/stands/kraft-work.webp",
     "combatRole": "Disruption",
@@ -1536,6 +1769,10 @@ export const stands: Stand[] = [
       {
         "name": "Kinetic Control",
         "description": "With Kraft Work summoned, block just before a projectile reaches its front to freeze it. While blocking, use R just before a projectile hits to deflect and freeze it. You can freeze 15 objects at once. They unfreeze when you dismiss Kraft Work or ..."
+      },
+      {
+        "name": "UPDATE 1.5 Vehicle & VFX Fixes",
+        "description": "Kinetic-locked vehicles no longer explode prematurely as quickly, and Kraft Work VFX now render properly even with low-effects settings enabled."
       }
     ],
     "moveset": [
@@ -1637,7 +1874,225 @@ export const stands: Stand[] = [
         "a": "Kraft Work functions primarily as an authentic Disruption Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-11-16"
+    "verifiedDate": "2026-12-04"
+  },
+  {
+    "slug": "six-pistols",
+    "name": "Six Pistols",
+    "canonicalUser": "Guido Mista",
+    "jojoPart": "Part 5: Golden Wind",
+    "rarity": "Epic",
+    "tier": {
+      "pvp": "A+",
+      "raid": "A+",
+      "farming": "A"
+    },
+    "status": "Playable",
+    "obtainMethod": "Released in UPDATE 1.5 (November 29, 2026) inside the Part 5 Arrow Pool. Rollable via Mysterious Arrows (~10.0% Epic tier), Lucky Arrows (42.5% Epic tier), or Mysterious Arrow [Part 5] (~11.88% equal chance among the 8 non-Pinnacle Part 5 Arrow Stands). Bizarre Arrows exclude Epic Stands and cannot roll Six Pistols.",
+    "lore": "Assassination's the surer bet... as long as we're using my Six Pistols... Guido Mista's six tiny Stands ride the bullets from his revolver and kick rounds around cover to strike from blind angles.",
+    "image": "/images/stands/six-pistols.webp",
+    "poseImage": "/images/stands/six-pistols-pose.webp",
+    "combatRole": "Zoner",
+    "passives": [
+      {
+        "name": "Six Living Units & Ricochet Chain (+17.5% Per Kick)",
+        "description": "Six Pistols deploys six numbered miniature units alongside Guido Mista's revolver. Firing near any floating Pistol passes the round down placed Pistols before the last unit kicks it toward a visible enemy within 105 studs—including behind them. Every kick adds +17.5% damage, stacking up to +105% across all six kicks (multiplied 1.5x when empowered with Salami)."
+      },
+      {
+        "name": "Exposed Floating Vulnerability & Reload Recall",
+        "description": "Floating Pistols remain positioned after standard Revolver Shots and Rapid Fire. However, if an enemy melee-strikes an unfed floating Pistol, it snaps back to you, causing a brief self-flinch and chip self-damage. Hold Reload to immediately call all placed Pistols back—even on a full cylinder."
+      }
+    ],
+    "moveset": [
+      {
+        "key": "LMB",
+        "name": "Revolver Shot",
+        "type": "Attack",
+        "cooldown": "Ammo / Cylinder",
+        "damage": "Headshots deal +50% damage",
+        "description": "Fire a revolver round straight ahead. Shooting near a floating Pistol triggers an automatic ricochet chain down your placed network. Headshots deal 50% bonus damage, and kicked rounds keep Revolver Shot scaling.",
+        "specialEffects": "Blockable; angled behind guard via Bullet Control / Crossfire"
+      },
+      {
+        "key": "R / M2",
+        "name": "Pistol Whip",
+        "type": "Heavy",
+        "cooldown": "3s",
+        "damage": "100% Strength scaling",
+        "description": "With the revolver drawn, swing the grip into a close-range target to break blocking guards and knock enemies away to your left. Can be stopped by a Perfect Block.",
+        "specialEffects": "Breaks Block (Parryable)"
+      },
+      {
+        "key": "Reload",
+        "name": "Reload / Recall Pistols",
+        "type": "Utility",
+        "cooldown": "None",
+        "description": "Tap to load one revolver round into the cylinder at a time. Hold to recall all deployed Pistols back to you immediately—even if your cylinder is already full."
+      },
+      {
+        "key": "Primary",
+        "name": "Bullet Control",
+        "type": "Attack",
+        "cooldown": "0.16s",
+        "damage": "+17.5% per kick (up to +105% across 6 kicks)",
+        "description": "Send a Pistol 20 studs toward your aim; reactivate rapidly (0.16s CD) to chain a custom multi-angle bounce line. Pulls a unit from Crossfire if all six are active. The final Pistol auto-aims toward any visible enemy within 105 studs, carrying Revolver Shot's 80% STR / 20% ABIL scaling."
+      },
+      {
+        "key": "Secondary",
+        "name": "Crossfire Formation",
+        "type": "Utility",
+        "cooldown": "8s",
+        "description": "Spread all available Pistols evenly around your targeted location (including previously placed units); reactivate to relocate the ring. Shooting any Pistol bounces the bullet around the perimeter. If a Bullet Control chain is also out, the shot travels the first triggered group, switches through the other, then kicks at a nearby target."
+      },
+      {
+        "key": "Mobility",
+        "name": "Bullet Ride",
+        "type": "Movement",
+        "cooldown": "13s",
+        "specialEffects": "Knockdown + Camera Steering (0.3s per rider)",
+        "description": "Hold to load one riding Pistol every 0.3 seconds, then release to fly atop your bullet. Steer by looking around and clicking—each sharp turn drops one Pistol that stays on the field. Colliding with a placed Pistol ricochets mid-flight, or press again with a rider aboard to kick down an enemy ahead and launch them."
+      },
+      {
+        "key": "Finisher",
+        "name": "Rapid Fire",
+        "type": "Attack",
+        "damage": "Fires all remaining cylinder rounds",
+        "description": "Unload every remaining round in your revolver cylinder continuously toward your cursor. Floating Pistols along the line redirect every shot down the same route without despawning, though kicked Rapid Fire shots receive a smaller bonus per kick than single shots."
+      },
+      {
+        "key": "EX [1 Bar]",
+        "name": "A Little Salami as a Treat",
+        "type": "Awakening / EX",
+        "exCost": "1 Bar",
+        "cooldown": "18s",
+        "specialEffects": "30s Pistol Armor + 1.5x Kick Multiplier",
+        "description": "Feed salami slices to every Pistol beside you. For 30 seconds, the first enemy hit against an active floating Pistol only knocks it aside instead of sending it home (removing self-flinch/damage), and fed Pistols grant 1.5x normal kick damage scaling."
+      },
+      {
+        "key": "EX [1 Bar]",
+        "name": "RELOAD",
+        "type": "Awakening / EX",
+        "exCost": "1 Bar",
+        "description": "Every unplaced Pistol hovering beside you rapidly tosses rounds directly into the revolver cylinder—reload speed scales with how many Pistols are available to help."
+      }
+    ],
+    "abilityScaling": [
+      "Revolver Shot & Kicked Ricochets: 80% Strength / 20% Ability (headshots add +50% damage; each kick adds +17.5%, up to +105% across 6 kicks).",
+      "Bullet Control & Crossfire Formation: Ricochets preserve the damage scaling of the shot that entered them.",
+      "Rapid Fire: Rounds scale 70% Strength / 30% Ability (reduced per-kick bonus compared to single rounds).",
+      "Bullet Ride: Collision and kick-off damage scales 65% Ability / 35% Strength.",
+      "Pistol Whip: Scales 100% Strength (0% Ability).",
+      "Equipped Accessory Ability bonuses contribute directly to Ability scaling percentages."
+    ],
+    "recommendedBuild": {
+      "points": {
+        "health": 80,
+        "damage": 95,
+        "ability": 50
+      },
+      "subAbility": "Spin (or Vampire / Pluck Hybrid)",
+      "synergyNotes": "At Level 75 (225 SP), Six Pistols leans primarily on Strength (80% scaling on Revolver Shot/ricochets, 70% on Rapid Fire, 100% on Pistol Whip) with 50 Ability to empower ricochet chips and Bullet Ride mobility. Spend 1 EX early on Salami before setting Crossfire rings."
+    },
+    "pros": [
+      "0.16s Bullet Control cooldown enables rapid mid-fight trick shots around corners and blocks",
+      "Up to +105% six-kick damage amplification turns single revolver rounds into heavy burst punishes",
+      "105-stud final-kick auto-aim bypasses frontal guarding when angles are placed behind targets",
+      "A Little Salami (1 EX) prevents flinch punish and increases kick bonus by 1.5x for 30s"
+    ],
+    "cons": [
+      "Unfed floating Pistols inflict self-flinch and chip self-damage if struck by enemies",
+      "Manual tap Reload pauses pressure unless 1 EX RELOAD or recall management is timed well",
+      "Pistol Whip can be Perfect Blocked at close range, and Bizarre Arrows cannot roll Epic Stands"
+    ],
+    "faqs": [
+      {
+        "q": "What is the best Arrow to roll Six Pistols in Stand Out?",
+        "a": "Use Mysterious Arrow [Part 5] (crafted with 15 Arrow Parts + 2 Steel + 1 Wood or farmed via Train Raid) for an ~11.88% chance among the 8 non-Pinnacle Part 5 Arrow Stands, or a Lucky Arrow (42.5% Epic pool). Avoid Bizarre Arrows since Epic Stands are excluded."
+      },
+      {
+        "q": "Why do I sometimes take self-damage and flinch with Six Pistols?",
+        "a": "When unfed Pistols float out on the map from Bullet Control or Crossfire Formation, an opponent who hits one sends it flying back into you with a flinch and small self-damage. Activate A Little Salami as a Treat (1 EX, 30s duration) so the first hit only knocks Pistols away harmlessly."
+      },
+      {
+        "q": "Does Six Pistols scale better with Strength or Ability?",
+        "a": "Strength is the primary offensive stat: Revolver Shot (and kicked ricochets) scale 80% Strength / 20% Ability, Rapid Fire scales 70% Strength / 30% Ability, and Pistol Whip is 100% Strength. Bullet Ride is the only skill weighted toward Ability (65% Ability / 35% Strength)."
+      }
+    ],
+    "verifiedDate": "2026-12-04",
+    "seoTitle": "Six Pistols Stand Out – Epic Part 5 Moveset, 6-Kick Ricochet Odds & Build",
+    "seoDescription": "Complete Six Pistols guide for Roblox STAND OUT UPDATE 1.5: Bullet Control (0.16s CD), Crossfire Formation, Bullet Ride, A Little Salami (1 EX), 11.88% Part 5 Arrow odds & 225 SP build.",
+    "showcaseImages": [
+      {
+        "src": "/images/stands/six-pistols-pose.webp",
+        "alt": "Guido Mista Six Pistols Stand pose in Roblox STAND OUT",
+        "title": "Guido Mista & Six Pistols",
+        "caption": "Epic Part 5 zoner summoning six numbered units alongside Mista's revolver.",
+        "width": 500,
+        "height": 496
+      },
+      {
+        "src": "/images/stands/six-pistols-bullet-control.webp",
+        "alt": "Six Pistols Bullet Control 0.16s ricochet line in STAND OUT",
+        "title": "Bullet Control (0.16s CD)",
+        "caption": "Chain up to 6 kicks (+17.5% damage each, auto-aim within 105 studs).",
+        "width": 218,
+        "height": 208
+      },
+      {
+        "src": "/images/stands/six-pistols-crossfire.webp",
+        "alt": "Six Pistols Crossfire Formation surround ring in STAND OUT",
+        "title": "Crossfire Formation (8s CD)",
+        "caption": "Ring target areas with floating Pistols to bounce bullets around enemy blocks.",
+        "width": 276,
+        "height": 164
+      },
+      {
+        "src": "/images/stands/six-pistols-bullet-ride.webp",
+        "alt": "Six Pistols Bullet Ride directional flight in STAND OUT",
+        "title": "Bullet Ride & Salami EX",
+        "caption": "Steer across arenas on your shot and empower kicks 1.5x with 1 EX Salami.",
+        "width": 188,
+        "height": 238
+      }
+    ],
+    "combatGuide": {
+      "quickSummary": "Set Crossfire or 2–3 Bullet Control kicks before peaking, buff with A Little Salami (1 EX) so melee rushdowns cannot flinch you off your floating Pistols, and finish open targets with Rapid Fire into a bounce line.",
+      "bestCombos": [
+        {
+          "name": "Angled Crossfire Guard Bypass",
+          "sequence": "A Little Salami (1 EX) -> Crossfire Formation behind enemy -> Revolver Shot into Pistol 1 -> Rapid Fire",
+          "notes": "Kicks curve behind directional blocks while Salami boosts every kick by 1.5x and protects your floating units."
+        },
+        {
+          "name": "Close-Range Grip Punish",
+          "sequence": "Pistol Whip (Guard Break) -> Bullet Control x2 -> Revolver Headshot -> Hold Reload",
+          "notes": "Converts close rushdowns into instant ricochet chains, then recalls units before they get swatted."
+        },
+        {
+          "name": "Airborne Bullet Chase",
+          "sequence": "Hold Bullet Ride (load riders) -> Click to drop Pistols around target -> Reactivate Kick Off -> Rapid Fire",
+          "notes": "Chases evasive runners across large arena geometry while dropping live ricochet relays behind you."
+        }
+      ],
+      "pvpStrategy": "Never leave unfed Pistols hovering near aggressive rushdown Stands (like SPTW or White Album) without Salami active, or enemies will purposefully hit your floating units to trigger self-flinch. Hold Reload to reset your cylinder and pull Pistols home whenever an opponent dives inside 20 studs.",
+      "pveStrategy": "In Train Raid and Nijimura House Raid, deploy Crossfire Formation across bottlenecks and use Revolver Shot + Rapid Fire down the bounce network to shred clustered NPCs with 50% headshot bonuses and stacked kick multipliers.",
+      "howToCounter": [
+        "Rush and punch exposed floating Pistols before Mista activates A Little Salami to trigger self-flinch and recall his setup.",
+        "Perfect Block the 3s Pistol Whip at close range to halt guard-break extensions.",
+        "Respect 105-stud final-kick auto-aim—reposition behind hard walls rather than holding directional block facing Mista."
+      ],
+      "recommendedItems": [
+        "Mysterious Arrow [Part 5]",
+        "Six Eyes (Accessory)",
+        "Mista's Hat / Outfit",
+        "Generic Unbranded Ocarina"
+      ],
+      "commonMistakes": [
+        "Leaving Bullet Control units next to NPC bosses or rushdown players without Salami active.",
+        "Opening with Rapid Fire before placing Pistols or aiming headshots on stunned targets.",
+        "Pouring all 225 SP into Ability instead of Strength—Revolver Shot and Rapid Fire are Strength-primary."
+      ]
+    }
   },
   {
     "slug": "the-hustle",
@@ -1869,7 +2324,7 @@ export const stands: Stand[] = [
       "farming": "A+"
     },
     "status": "Playable",
-    "obtainMethod": "Can be awakened using Mysterious Arrows, Lucky Arrows, or Bizarre Arrows. Focus rollable via Part 5 focus items.",
+    "obtainMethod": "Can be awakened using Mysterious Arrows, Lucky Arrows, or Bizarre Arrows. Focus rollable via Mysterious Arrow [Part 5] (~11.88% equal chance across the 8 non-Pinnacle Part 5 Arrow Stands).",
     "lore": "Notorious B.I.G is a powerful Stand possessed by Carne in Part 5: Golden Wind.",
     "image": "/images/stands/notorious-big.webp",
     "combatRole": "Tank",
@@ -1889,6 +2344,10 @@ export const stands: Stand[] = [
       {
         "name": "Vengeful Life",
         "description": "the moment you would start Bleeding out, Notorious B.I.G emerges and you become it in the same life. Your health becomes Mass. It drains all the time and only eating brings it back, so you have to keep feeding. When your Mass runs out, you die for..."
+      },
+      {
+        "name": "UPDATE 1.5 Utility Buff",
+        "description": "Notorious B.I.G. can now lockpick locked doors (useful around raid objectives), and can be focus-rolled via Mysterious Arrow [Part 5] at ~11.88%."
       }
     ],
     "moveset": [
@@ -1990,7 +2449,7 @@ export const stands: Stand[] = [
         "a": "Notorious B.I.G functions primarily as an authentic Tank Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-11-16"
+    "verifiedDate": "2026-12-04"
   },
   {
     "slug": "rolling-stones",
@@ -2004,7 +2463,7 @@ export const stands: Stand[] = [
       "farming": "C"
     },
     "status": "Playable",
-    "obtainMethod": "Can be awakened using Mysterious Arrows, Lucky Arrows, or Bizarre Arrows. Focus rollable via Part 5 focus items.",
+    "obtainMethod": "Can be awakened using Mysterious Arrows, Lucky Arrows, or Bizarre Arrows. Focus rollable via Mysterious Arrow [Part 5] (~11.88% equal chance across the 8 non-Pinnacle Part 5 Arrow Stands).",
     "lore": "Rolling Stones is a powerful Stand possessed by Scolippi in Part 5: Golden Wind.",
     "image": "/images/stands/rolling-stones.webp",
     "combatRole": "Disruption",
@@ -2024,6 +2483,10 @@ export const stands: Stand[] = [
       {
         "name": "Ruthlessness Is Mercy",
         "description": "If the stone touches its current target, that target dies immediately and painlessly. Contact with anyone else is harmless."
+      },
+      {
+        "name": "UPDATE 1.5 Mode Safeguard",
+        "description": "Rolling Stones' lethal fate execution can no longer one-tap opponents inside competitive 1v1 Ranked matches or Gang Wars."
       }
     ],
     "moveset": [
@@ -2125,7 +2588,7 @@ export const stands: Stand[] = [
         "a": "Rolling Stones functions primarily as an authentic Disruption Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-11-16"
+    "verifiedDate": "2026-12-04"
   },
   {
     "slug": "harvest",
@@ -2139,7 +2602,7 @@ export const stands: Stand[] = [
       "farming": "Z"
     },
     "status": "Playable",
-    "obtainMethod": "Rollable from Mysterious Arrows (Epic tier), Lucky Arrows (42.5% Epic pool), or Part 4 Focus Arrows.",
+    "obtainMethod": "Rollable from Mysterious Arrows (~10.0% Epic pool), Lucky Arrows (42.5% Epic pool), or Mysterious Arrow [Part 4] (~11.88% equal chance across the 8 non-Pinnacle Part 4 Arrow Stands).",
     "lore": "“They're my friends… my precious Harvest!” Shigekiyo Yangu commands roughly 500 miniature colony units that scour whole cities for loose items/arrows and overwhelm foes with Poison.",
     "image": "/images/stands/harvest.webp",
     "combatRole": "Support",
@@ -2255,7 +2718,7 @@ export const stands: Stand[] = [
         "a": "Active Ambush squads planted on floors/walls prevent regular unsummon. Hold R to recall all planted squads first, then dismiss your Stand."
       }
     ],
-    "verifiedDate": "2026-11-27",
+    "verifiedDate": "2026-12-04",
     "seoTitle": "Harvest Stand Out – Epic Rarity, Item Finder Pool & Poison Moveset",
     "seoDescription": "Complete Harvest (Epic Stand) guide in Roblox STAND OUT: what Harvest Search Party finds (Arrows, Items & Players), Colony Carry wall hauling, Poison Ambush traps, Snatch steal (2 EX) & builds.",
     "showcaseImages": [
@@ -2463,7 +2926,7 @@ export const stands: Stand[] = [
       "farming": "C"
     },
     "status": "Playable",
-    "obtainMethod": "Can be awakened using Mysterious Arrows, Lucky Arrows, or Bizarre Arrows. Focus rollable via Part 4 focus items.",
+    "obtainMethod": "Rollable from Mysterious Arrows (~10.0% Epic pool), Lucky Arrows (42.5% Epic pool), or Mysterious Arrow [Part 4] (~11.88% equal chance across the 8 non-Pinnacle Part 4 Arrow Stands).",
     "lore": "Super Fly is a powerful Stand possessed by Toyohiro Kanedaichi in Part 4: Diamond is Unbreakable.",
     "image": "/images/stands/super-fly.webp",
     "combatRole": "Tank",
@@ -2560,7 +3023,7 @@ export const stands: Stand[] = [
         "a": "Super Fly functions primarily as an authentic Tank Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-11-16"
+    "verifiedDate": "2026-12-04"
   },
   {
     "slug": "under-world",
@@ -3002,7 +3465,7 @@ export const stands: Stand[] = [
       "farming": "S+"
     },
     "status": "Playable",
-    "obtainMethod": "Can be awakened using Mysterious Arrows, Lucky Arrows, or Bizarre Arrows. Focus rollable via Part 5 focus items.",
+    "obtainMethod": "Can be awakened using Mysterious Arrows, Lucky Arrows, or Bizarre Arrows. Focus rollable via Mysterious Arrow [Part 5] (~11.88% equal chance across the 8 non-Pinnacle Part 5 Arrow Stands).",
     "lore": "The Grateful Dead is a powerful Stand possessed by Prosciutto in Part 5: Golden Wind.",
     "image": "/images/stands/the-grateful-dead.webp",
     "combatRole": "Disruption",
@@ -3095,7 +3558,7 @@ export const stands: Stand[] = [
         "a": "The Grateful Dead functions primarily as an authentic Disruption Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-11-16"
+    "verifiedDate": "2026-12-04"
   },
   {
     "slug": "mr-president",
@@ -3109,7 +3572,7 @@ export const stands: Stand[] = [
       "farming": "B"
     },
     "status": "Playable",
-    "obtainMethod": "Can be awakened using Mysterious Arrows, Lucky Arrows, or Bizarre Arrows. Focus rollable via Part 5 focus items.",
+    "obtainMethod": "Can be awakened using Mysterious Arrows, Lucky Arrows, or Bizarre Arrows. Focus rollable via Mysterious Arrow [Part 5] (~11.88% equal chance across the 8 non-Pinnacle Part 5 Arrow Stands).",
     "lore": "Mr. President is a powerful Stand possessed by Coco Jumbo in Part 5: Golden Wind.",
     "image": "/images/stands/mr-president.webp",
     "combatRole": "Support",
@@ -3121,6 +3584,10 @@ export const stands: Stand[] = [
       {
         "name": "Combat Resilience",
         "description": "Mastery over Stand manifestation grants increased resistance to stun and knockback."
+      },
+      {
+        "name": "UPDATE 1.5 Part 5 Pool Note",
+        "description": "coco-jumbo NPC defense in the Train Raid was shortened with denser spawns while Mr. President itself remains focus-rollable (~11.88%) from Mysterious Arrow [Part 5]."
       }
     ],
     "moveset": [
@@ -3222,7 +3689,7 @@ export const stands: Stand[] = [
         "a": "Mr. President functions primarily as an authentic Support Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-11-16"
+    "verifiedDate": "2026-12-04"
   },
   {
     "slug": "emperor",
@@ -3236,52 +3703,52 @@ export const stands: Stand[] = [
       "farming": "A"
     },
     "status": "Playable",
-    "obtainMethod": "Can be awakened using Mysterious Arrows, Lucky Arrows, or Bizarre Arrows. Focus rollable via Part 3 focus items.",
+    "obtainMethod": "Rollable from Mysterious Arrows (~14.5% Legendary pool), Lucky Arrows (34.0% Legendary), Bizarre Arrows (57.9% Legendary), or Mysterious Arrow [Part 3] (~11.25% equal chance across the 8 non-Pinnacle Part 3 Stands).",
     "lore": "Emperor is a powerful Stand possessed by Hol Horse in Part 3: Stardust Crusaders.",
     "image": "/images/stands/emperor.webp",
     "combatRole": "Zoner",
     "passives": [
       {
-        "name": "Steerable Bullets",
-        "description": "Fired spiritual bullets possess no physical mass and can be steered around shields and obstacles."
-      },
-      {
-        "name": "Unholstered Reflexes",
-        "description": "Instant unholster speed with 0 frame draw time, allowing rapid retaliatory counters."
+        "name": "UPDATE 1.5 EX Expansion (3 New EX Skills)",
+        "description": "The official November 29, 2026 UPDATE 1.5 patch notes list 'Emperor: Has 3 NEW EX skills!'. While Emperor Pulemet (4 EX Bars) remains the documented EX skill on Hol Horse's current Trello card, check Emperor's EX Awakening wheel in-game while Trello documentation for the 3 new EX moves catches up."
       }
     ],
     "moveset": [
       {
-        "key": "LMB",
+        "key": "Skill 1",
+        "name": "Hol Horse Philosophy [HOLD]",
+        "type": "Movement",
+        "cooldown": "55s",
+        "description": "Hold to sprint swiftly in the direction you face, then release to stop. Taking stun or reaching the max run duration interrupts the sprint."
+      },
+      {
+        "key": "Skill 2",
         "name": "Blind Shots",
         "type": "Attack",
         "cooldown": "35s",
-        "damage": "Ranged Projectile",
-        "description": "Fire a group of bullets and guide them by moving your camera. Fire a group of bullets, then turn the camera to steer them. You stay in place while controlling them. Each bullet dissapears after a hit. Control ends when no bullets remain, the group hits a wall, or six seconds pass. ‌ [Fan The Hammer "
+        "description": "Fire a cluster of bullets and steer their flight path mid-air by turning your camera while standing in place. Ends after 6 seconds, wall collision, or when all bullets connect."
       },
       {
-        "key": "E",
-        "name": "Tap Variant",
+        "key": "Skill 3",
+        "name": "Fan The Hammer [TAP / HOLD]",
         "type": "Attack",
-        "cooldown": "16s",
-        "damage": "Combative Strike",
-        "description": "‌ [Emperor Shot [HOLD]: Charge a blast straight ahead, Holding increases its damage,size,reach and knockback. VARIATION: [HOLD] Hold to charge for up to two seconds, then release to fire. A full charge doubles the blast size, damage and knockback. The shot travels in the direction you face. You move"
+        "cooldown": "23s",
+        "description": "Tap to launch bullets that ricochet off surfaces, or hold through startup to unleash a slower close-range instant-hit volley."
       },
       {
-        "key": "R",
-        "name": "Held Variant",
+        "key": "Skill 4",
+        "name": "Emperor Shot [HOLD]",
         "type": "Attack",
-        "cooldown": "16s",
-        "damage": "Combative Strike",
-        "description": "EX [Awakening Moves]"
+        "cooldown": "28s",
+        "description": "Charge a heavy Stand gunshot up to 2 seconds; full charge doubles blast size, damage, and knockback while pushing Hol Horse backward. Movement slows and jumping is disabled while charging."
       },
       {
-        "key": "T",
+        "key": "EX [4 Bars]",
         "name": "Emperor Pulemet",
-        "type": "Attack",
+        "type": "Awakening / EX",
+        "exCost": "4 EX Bars",
         "cooldown": "120s",
-        "damage": "Combative Strike",
-        "description": "Requires 4 bars of Charge up, then keep firing across a wide area in front of you. After a short charge, fire continously for nearly four seconds. You cannot move while firing, but you can turn to aim. Repeated hits push enemies back and wear down their guard."
+        "description": "Charge briefly, then unleash nearly 4 seconds of continuous automatic gunfire across a wide frontal cone—you stay stationary but can turn to aim while shredding guard. Note: UPDATE 1.5 also added 3 new EX skills pending official Trello card documentation."
       }
     ],
     "abilityScaling": [
@@ -3317,7 +3784,7 @@ export const stands: Stand[] = [
         "a": "Emperor functions primarily as an authentic Zoner Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-11-16"
+    "verifiedDate": "2026-12-04"
   },
   {
     "slug": "burning-down-the-house",
@@ -3470,6 +3937,10 @@ export const stands: Stand[] = [
       {
         "name": "Maelstrom Sense",
         "description": "Detects vibrations in wet surfaces, boosting dodge window during rain weather."
+      },
+      {
+        "name": "UPDATE 1.5 Nerfs",
+        "description": "Chip damage was reduced across Beyond the Sea's kit alongside shorter summon lifetimes. Crosscurrent deals lower damage, is now blockable, and no longer applies a true stun."
       }
     ],
     "moveset": [
@@ -3571,7 +4042,7 @@ export const stands: Stand[] = [
         "a": "Beyond the Sea functions primarily as an authentic Disruption Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-11-16"
+    "verifiedDate": "2026-12-04"
   },
   {
     "slug": "magicians-red",
@@ -3585,7 +4056,7 @@ export const stands: Stand[] = [
       "farming": "S"
     },
     "status": "Playable",
-    "obtainMethod": "Can be awakened using Mysterious Arrows, Lucky Arrows, or Bizarre Arrows. Focus rollable via Part 3 focus items.",
+    "obtainMethod": "Can be awakened using Mysterious Arrows, Lucky Arrows, or Bizarre Arrows. Focus rollable via Mysterious Arrow [Part 3] (~11.25% equal chance across the 8 non-Pinnacle Part 3 Arrow Stands).",
     "lore": "Magician's Red is a powerful Stand possessed by Muhammad Avdol in Part 3: Stardust Crusaders.",
     "image": "/images/stands/magicians-red.webp",
     "combatRole": "Zoner",
@@ -3682,7 +4153,7 @@ export const stands: Stand[] = [
         "a": "Magician's Red functions primarily as an authentic Zoner Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-11-16"
+    "verifiedDate": "2026-12-04"
   },
   {
     "slug": "death-13",
@@ -3696,7 +4167,7 @@ export const stands: Stand[] = [
       "farming": "B"
     },
     "status": "Playable",
-    "obtainMethod": "Can be awakened using Mysterious Arrows, Lucky Arrows, or Bizarre Arrows. Focus rollable via Part 3 focus items.",
+    "obtainMethod": "Can be awakened using Mysterious Arrows, Lucky Arrows, or Bizarre Arrows. Focus rollable via Mysterious Arrow [Part 3] (~11.25% equal chance across the 8 non-Pinnacle Part 3 Arrow Stands).",
     "lore": "Death 13 is a powerful Stand possessed by Mannish Boy in Part 3: Stardust Crusaders.",
     "image": "/images/stands/death-13.webp",
     "combatRole": "Disruption",
@@ -3708,6 +4179,10 @@ export const stands: Stand[] = [
       {
         "name": "Slumber",
         "description": "Slumber lasts 6 seconds, up to 12 with more Ability. Taking damage shortens it by 1 second. Damage over 4 wakes sleeping targets instantly. After waking, the target resists Drowsiness and Slumber for 3 seconds."
+      },
+      {
+        "name": "UPDATE 1.5 Sleep Realm & Scythe Buffs",
+        "description": "Scythe M1 attacks were slightly sped up, Pan Smack now links smoothly into fist M1s, Sleep Realm damage increased across the board, and several Universal Evasive (50s CD) bugs against Death 13 moves were resolved."
       }
     ],
     "moveset": [
@@ -3809,7 +4284,7 @@ export const stands: Stand[] = [
         "a": "Death 13 functions primarily as an authentic Disruption Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-11-16"
+    "verifiedDate": "2026-12-04"
   },
   {
     "slug": "catch-the-rainbow",
@@ -3839,6 +4314,10 @@ export const stands: Stand[] = [
       {
         "name": "Hidden Aerial Controls (Rain Transport)",
         "description": "While floating in Rain Walk, press E to activate Rain Transport and hide inside the rain; aim at an enemy and press M1 for a teleport ambush follow-up. With the mask on, Left Ctrl launches Body Projectile."
+      },
+      {
+        "name": "UPDATE 1.5 Ranked Weather Cycle (30–60s Dry / 60s Rain)",
+        "description": "Ranked arenas no longer spawn permanent rain. Instead, matches begin dry for 30–60 seconds before transitioning into 60 seconds of active rain on a repeating cycle—making the newly buffed 3-EX Generic Unbranded Ocarina essential for dry-phase offense."
       }
     ],
     "moveset": [
@@ -3847,7 +4326,7 @@ export const stands: Stand[] = [
         "name": "M1 Strikes / Frozen Dagger Slashes",
         "type": "Attack",
         "damage": "Buffed Frozen Knife DMG",
-        "description": "Standard light combo; when Frozen Rain EX is active, M1 and M2 are replaced by bleeding frozen dagger slashes with buffed Update 1 damage."
+        "description": "Standard M1 rushes and frozen rain-blade slashes. UPDATE 1.5 nerfed dagger M1 damage and reduced overly frequent limb-severing procs."
       },
       {
         "key": "E",
@@ -3903,10 +4382,10 @@ export const stands: Stand[] = [
         "key": "T (Hold) + R",
         "name": "Generic Unbranded Ocarina",
         "type": "Awakening / EX",
-        "exCost": "5 Bars",
+        "exCost": "3 Bars",
         "cooldown": "90s",
         "damage": "30s Summoned Rain",
-        "description": "Play Rhapsody of Rain (low D, F, and high D twice) to summon 30 seconds of rainfall on demand, enabling Catch The Rainbow anywhere. Can be played even with your mask off."
+        "description": "UPDATE 1.5 Buff: Spend 3 EX Bars (down from 5 EX Bars) to summon artificial rain around the battlefield for an extended duration (90s base cooldown), letting Blackmore trigger Motionless Rain and Weapons of Rain without waiting for server weather or Ranked rain phases."
       }
     ],
     "abilityScaling": [
@@ -3947,7 +4426,7 @@ export const stands: Stand[] = [
         "a": "Catch The Rainbow is a Legendary Stand wielded by Blackmore from JoJo Part 7: Steel Ball Run."
       }
     ],
-    "verifiedDate": "2026-11-27",
+    "verifiedDate": "2026-12-04",
     "seoTitle": "Catch The Rainbow Stand Out – Story Unlock, Rain Ocarina & Moveset",
     "seoDescription": "How to get Catch The Rainbow (Legendary) in Roblox STAND OUT: requires beating Storyline Chapter 10 first to unlock in Stand Arrows (Blackmore quest gives outfit/arrow). Includes Update 1 Rain Ocarina (5 EX), Rain Walk & Lv75 build.",
     "showcaseImages": [
@@ -4028,7 +4507,7 @@ export const stands: Stand[] = [
       "farming": "A"
     },
     "status": "Playable",
-    "obtainMethod": "Rollable from Mysterious Arrows (~14.5% Legendary pool), Lucky Arrows (34.0% Legendary), Bizarre Arrows (57.9% Legendary), or crafted Part 3 Focus Arrows.",
+    "obtainMethod": "Rollable from Mysterious Arrows (~14.5% Legendary pool), Lucky Arrows (34.0% Legendary), Bizarre Arrows (57.9% Legendary), or Mysterious Arrow [Part 3] (~11.25% equal chance across the 8 non-Pinnacle Part 3 Stands).",
     "lore": "“I'm going to turn you into a pin-cushion!” Jean Pierre Polnareff's armored rapier Stand delivers blistering thrust speed and can shed its silver armor for larger hitboxes and faster swings.",
     "image": "/images/stands/silver-chariot.webp",
     "combatRole": "Speed / Hit-and-Run",
@@ -4047,71 +4526,73 @@ export const stands: Stand[] = [
         "key": "LMB / M2",
         "name": "Rapier Thrust Combo & Heavy",
         "type": "Attack",
-        "damage": "Fast Piercing Combo",
-        "description": "High-speed rapier pokes with crisp Nov 22 hit VFX; gains extended hitbox reach and speed when Armor Toggle is active."
+        "cooldown": "None",
+        "description": "Fast piercing rapier M1 string capped by an M2 thrust. Shedding armor via Armor Toggle increases attack speed and expands rapier hitboxes."
       },
       {
         "key": "E",
         "name": "Rapier Rush",
         "type": "Barrage",
         "cooldown": "23s",
-        "damage": "Multi-Hit Rapid Thrusts",
-        "description": "Signature lightning-fast flurry of rapier thrusts with superior close-range frame speed."
+        "description": "Unleash a lightning-fast flurry of rapier thrusts. Following UPDATE 1.5's barrage rework, normal barrages ragdoll cleanly on knockback so opponents can no longer be camped effortlessly post-barrage.",
+        "specialEffects": "Blockable until ragdoll finisher"
       },
       {
-        "key": "R",
-        "name": "Rapier Uppercut (Update 1 Guardbreak)",
-        "type": "Heavy",
-        "cooldown": "18s",
-        "blockable": false,
-        "damage": "Guardbreak Launcher",
-        "description": "Added in Update 1 as Silver Chariot's dedicated guardbreak move (replacing French Rotation's guardbreak). Launches blocking opponents upward for immediate combo extensions."
-      },
-      {
-        "key": "T",
-        "name": "Chariot Barrage / French Rotation",
+        "key": "Base Skill",
+        "name": "French Rotation",
         "type": "Attack",
         "cooldown": "20s",
-        "damage": "80% Strength / 20% Ability + Bleed",
-        "specialEffects": "Bleed + Stun Evasive Spin",
-        "description": "French Rotation spins 360° inflicting Bleed (castable while stunned with longer windup as an internal evasive). Note per Nov 22 Update 1: French Rotation NO LONGER breaks guard; Update 1 also added Chariot Barrage for extended sword pressure."
+        "damage": "Bleed AoE (80% Strength / 20% Ability)",
+        "description": "Silver Chariot spins cleanly and slices all nearby targets, applying Bleed, knocking enemies back, and breaking blocking guards unless Perfect Blocked.",
+        "specialEffects": "Breaks Block (Parryable)"
       },
       {
         "key": "Y",
         "name": "Blade Eject (Ricochet)",
         "type": "Attack",
         "cooldown": "30s",
-        "damage": "High-Speed Projectile",
-        "description": "Launch Silver Chariot's rapier blade at high velocity (can ricochet off arena walls). Walk over your dropped blade to pick it up immediately and skip the disarm downtime."
+        "description": "Launch the rapier blade off its hilt as a high-speed ricocheting projectile. You cannot use any Stand skills until retrieving or recalling the blade."
       },
       {
         "key": "V",
         "name": "Your Last Moments",
         "type": "Heavy",
         "cooldown": "34s",
-        "damage": "Finisher / Execute",
-        "description": "Precision skewer finisher designed to confirm kills on low-HP opponents."
+        "description": "Deliver a heavy rapier thrust engineered to execute weakened opponents cleanly."
       },
       {
-        "key": "Hold T + G",
-        "name": "Stand Jump [1 Bar]",
+        "key": "EX [1 Bar]",
+        "name": "Rapier Uppercut",
         "type": "Awakening / EX",
         "exCost": "1 EX Bar",
-        "description": "Explosive upward launch using Silver Chariot's thrust to escape ground traps or close vertical gaps."
+        "cooldown": "16s",
+        "damage": "11 base (22.44 at max Strength; 80% STR / 20% ABIL)",
+        "description": "Added to EX Awakening (Trello-updated Dec 2, 2026). Sweep the rapier upward (armor on or off) to break guard and launch the opponent slightly forward. Catch falling foes with M2 or follow-ups before they touch the ground.",
+        "specialEffects": "Breaks Block (Parryable — red flash & chime telegraph)"
       },
       {
-        "key": "Hold T + H",
-        "name": "Armor Toggle [1 Bar]",
+        "key": "EX [1 Bar]",
+        "name": "Armor Toggle",
         "type": "Awakening / EX",
-        "cooldown": "20s",
         "exCost": "1 EX Bar + Drain",
-        "description": "Sheds Silver Chariot's heavy armor for faster attack speed and bigger hitboxes while slowly draining EX. Press again anytime to re-equip armor."
+        "cooldown": "20s",
+        "description": "Spend 1 EX Bar to shed Silver Chariot's silver armor for faster swings, enhanced agility, and expanded hitboxes (drains EX slowly while active). Toggle again to re-equip armor."
+      },
+      {
+        "key": "EX [2 Bars]",
+        "name": "Chariot Barrage",
+        "type": "Awakening / EX",
+        "exCost": "2 EX Bars",
+        "cooldown": "22s",
+        "damage": "4x3 base + 7 finisher (6.12x4 + 14.28 at max STR; 80% STR / 20% ABIL)",
+        "specialEffects": "Requires Armor Off + Rapier equipped; moves at 80% walk speed | First 4 hits blockable; 5th breaks guard (Parryable)",
+        "description": "Updated Dec 2, 2026: With Silver Chariot's armor shed, execute five linked rapier lunges while walking at 80% speed. The first four hits link cleanly (blockable), and the telegraphed fifth strike breaks guard, knocks back, and ragdolls."
       }
     ],
     "abilityScaling": [
-      "French Rotation damage scales 80% with Strength (Damage stat) and 20% with Ability.",
-      "High Damage/Strength investment maximizes Rapier Rush, Rapier Uppercut, and Armor-Off M1 rushdown DPS.",
-      "Blade Eject ricochets reward wall-angled aim in closed rooms/arenas."
+      "French Rotation: Scales 80% Strength / 20% Ability with Bleed DoT.",
+      "Rapier Uppercut [1 EX]: 11 base damage (up to 22.44 at full Strength before combo scaling), scaling 80% Strength / 20% Ability.",
+      "Chariot Barrage [2 EX]: Four linking strikes deal 3 base damage (up to 6.12 max STR) and the guard-breaking finisher deals 7 base damage (up to 14.28 max STR), scaling 80% Strength / 20% Ability."
     ],
     "recommendedBuild": {
       "points": {
@@ -4147,41 +4628,41 @@ export const stands: Stand[] = [
         "a": "75 Health, 95 Damage, and 55 Ability with Caesar Hamon or Vampire maximizes rapid rapier burst while keeping enough Ability for French Rotation (20% Ability) and EX upkeep."
       }
     ],
-    "verifiedDate": "2026-11-27",
+    "verifiedDate": "2026-12-04",
     "seoTitle": "Silver Chariot Stand Out – Legendary Rarity, Rework Moveset & Best Build",
     "seoDescription": "Silver Chariot (Legendary Stand) guide in Roblox STAND OUT: Update 1 Rapier Uppercut guardbreak, Chariot Barrage, Armor Toggle (1 EX) hitbox boost, Blade Eject ricochet & Lv75 build.",
     "showcaseImages": [
       {
         "src": "/images/stands/silver-chariot-pose.webp",
         "alt": "Jean Pierre Polnareff Silver Chariot pose in Roblox STAND OUT",
-        "title": "Silver Chariot Pose",
-        "caption": "Legendary Part 3 rapier duelist with Armor-On/Off stance switching.",
+        "title": "Silver Chariot Pose (Legendary)",
+        "caption": "Part 3 Legendary duelist balancing Armor defense vs EX speed modes.",
         "width": 720,
         "height": 274
       },
       {
-        "src": "/images/stands/silver-chariot-rapier-rush.webp",
-        "alt": "Silver Chariot Rapier Rush flurry in STAND OUT",
-        "title": "Rapier Rush (23s)",
-        "caption": "Rapid piercing thrust flurry chaining directly off Rapier Uppercut.",
-        "width": 324,
-        "height": 281
+        "src": "/images/stands/silver-chariot-uppercut.webp",
+        "alt": "Silver Chariot 1 EX Rapier Uppercut guard break in STAND OUT",
+        "title": "Rapier Uppercut (1 EX Bar)",
+        "caption": "Updated Dec 2: 16s CD guard break dealing 11–22.44 damage for airborne M2 extensions.",
+        "width": 227,
+        "height": 218
+      },
+      {
+        "src": "/images/stands/silver-chariot-barrage.webp",
+        "alt": "Silver Chariot 2 EX Armor-Off Chariot Barrage in STAND OUT",
+        "title": "Chariot Barrage (2 EX Bars)",
+        "caption": "Requires Armor Toggle off: 5-hit moving rapier chain ending in a telegraphed guard break.",
+        "width": 270,
+        "height": 215
       },
       {
         "src": "/images/stands/silver-chariot-blade-eject.webp",
-        "alt": "Silver Chariot Blade Eject ricochet projectile in STAND OUT",
-        "title": "Blade Eject & Ricochet",
-        "caption": "Fires the blade off the hilt; pick it up manually to regain abilities immediately.",
+        "alt": "Silver Chariot Blade Eject projectile in STAND OUT",
+        "title": "Blade Eject & Armor Off",
+        "caption": "Fire a ricocheting blade at long range, trading skill access until retrieved.",
         "width": 397,
         "height": 283
-      },
-      {
-        "src": "/images/stands/silver-chariot-armor-off.webp",
-        "alt": "Silver Chariot Armor Toggle off speed boost in STAND OUT",
-        "title": "Armor Toggle (1 EX)",
-        "caption": "Sheds armor for faster swings and wider hitboxes while draining EX.",
-        "width": 365,
-        "height": 229
       }
     ],
     "combatGuide": {
@@ -4229,7 +4710,7 @@ export const stands: Stand[] = [
       "farming": "B"
     },
     "status": "Playable",
-    "obtainMethod": "Can be awakened using Mysterious Arrows, Lucky Arrows, or Bizarre Arrows. Focus rollable via Part 3 focus items.",
+    "obtainMethod": "Can be awakened using Mysterious Arrows, Lucky Arrows, or Bizarre Arrows. Focus rollable via Mysterious Arrow [Part 3] (~11.25% equal chance across the 8 non-Pinnacle Part 3 Arrow Stands).",
     "lore": "Strength is a powerful Stand possessed by Forever in Part 3: Stardust Crusaders.",
     "image": "/images/stands/strength.webp",
     "combatRole": "Tank",
@@ -4310,7 +4791,7 @@ export const stands: Stand[] = [
         "a": "Strength functions primarily as an authentic Tank Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-11-16"
+    "verifiedDate": "2026-12-04"
   },
   {
     "slug": "yellow-temperance",
@@ -4324,7 +4805,7 @@ export const stands: Stand[] = [
       "farming": "A"
     },
     "status": "Playable",
-    "obtainMethod": "Can be awakened using Mysterious Arrows, Lucky Arrows, or Bizarre Arrows. Focus rollable via Part 3 focus items.",
+    "obtainMethod": "Can be awakened using Mysterious Arrows, Lucky Arrows, or Bizarre Arrows. Focus rollable via Mysterious Arrow [Part 3] (~11.25% equal chance across the 8 non-Pinnacle Part 3 Arrow Stands).",
     "lore": "Yellow Temperance is a powerful Stand possessed by Rubber Soul in Part 3: Stardust Crusaders.",
     "image": "/images/stands/yellow-temperance.webp",
     "combatRole": "Tank",
@@ -4344,6 +4825,10 @@ export const stands: Stand[] = [
       {
         "name": "Assimilation",
         "description": "Spread slime in front of you to consume loose props or finish downed enemies, filling your yellow bar. Hold to empty the bar into a puddle beneath you. More stored slime makes a larger puddle. Base cooldown: 8s"
+      },
+      {
+        "name": "UPDATE 1.5 Resistance Nerf & Fixes",
+        "description": "Living Armor resistance values were nerfed alongside global stat buff/debuff stacking falloff. Fixed ability timing bugs, pose lockouts, and jump-stuck states after interrupted casts."
       }
     ],
     "moveset": [
@@ -4437,7 +4922,7 @@ export const stands: Stand[] = [
         "a": "Yellow Temperance functions primarily as an authentic Tank Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-11-16"
+    "verifiedDate": "2026-12-04"
   },
   {
     "slug": "yo-yo-ma",
@@ -4578,7 +5063,7 @@ export const stands: Stand[] = [
       "farming": "A"
     },
     "status": "Playable",
-    "obtainMethod": "Can be awakened using Mysterious Arrows, Lucky Arrows, or Bizarre Arrows. Focus rollable via Part 4 focus items.",
+    "obtainMethod": "Rollable from Mysterious Arrows (~75% Rare pool) or Mysterious Arrow [Part 4] (~11.88% equal chance across the 8 non-Pinnacle Part 4 Arrow Stands). Excluded from Lucky and Bizarre Arrows.",
     "lore": "Cinderella is a powerful Stand possessed by Aya Tsuji in Part 4: Diamond is Unbreakable.",
     "image": "/images/stands/cinderella.webp",
     "combatRole": "Support",
@@ -4590,6 +5075,10 @@ export const stands: Stand[] = [
       {
         "name": "Faces and fate",
         "description": "Choose one of five faces with Enhancement Selector, then apply it with Change of Face; hold to treat yourself. Miracle lasts until death. Botching the treatment on yourself or a non-user gives Misfortune for 60 seconds, up to 90 with Ability, and ..."
+      },
+      {
+        "name": "UPDATE 1.5 Resistance Nerf",
+        "description": "Resistance enhancement buffs were tuned down alongside UPDATE 1.5's global stat buff/debuff stacking falloff so stacked buffs no longer make targets unkillable."
       }
     ],
     "moveset": [
@@ -4691,7 +5180,7 @@ export const stands: Stand[] = [
         "a": "Cinderella functions primarily as an authentic Support Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-11-16"
+    "verifiedDate": "2026-12-04"
   },
   {
     "slug": "smooth-operators",
@@ -4717,6 +5206,10 @@ export const stands: Stand[] = [
       {
         "name": "Combat Resilience",
         "description": "Mastery over Stand manifestation grants increased resistance to stun and knockback."
+      },
+      {
+        "name": "UPDATE 1.5 Visual Refresh",
+        "description": "Smooth Operators received a completely redone Alternate Color Scheme 1 alongside the UPDATE 1.5 global 50s Universal Evasive cooldown shift."
       }
     ],
     "moveset": [
@@ -4818,7 +5311,7 @@ export const stands: Stand[] = [
         "a": "Smooth Operators functions primarily as an authentic Disruption Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-11-16"
+    "verifiedDate": "2026-12-04"
   },
   {
     "slug": "beach-boy",
@@ -4832,7 +5325,7 @@ export const stands: Stand[] = [
       "farming": "B"
     },
     "status": "Playable",
-    "obtainMethod": "Can be awakened using Mysterious Arrows, Lucky Arrows, or Bizarre Arrows. Focus rollable via Part 5 focus items.",
+    "obtainMethod": "Can be awakened using Mysterious Arrows, Lucky Arrows, or Bizarre Arrows. Focus rollable via Mysterious Arrow [Part 5] (~11.88% equal chance across the 8 non-Pinnacle Part 5 Arrow Stands).",
     "lore": "Beach Boy is a powerful Stand possessed by Pesci in Part 5: Golden Wind.",
     "image": "/images/stands/beach-boy.webp",
     "combatRole": "Zoner",
@@ -4945,7 +5438,7 @@ export const stands: Stand[] = [
         "a": "Beach Boy functions primarily as an authentic Zoner Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-11-16"
+    "verifiedDate": "2026-12-04"
   },
   {
     "slug": "hey-ya",
@@ -5161,7 +5654,7 @@ export const stands: Stand[] = [
       "farming": "A"
     },
     "status": "Playable",
-    "obtainMethod": "Can be awakened using Mysterious Arrows, Lucky Arrows, or Bizarre Arrows. Focus rollable via Part 3 focus items.",
+    "obtainMethod": "Can be awakened using Mysterious Arrows, Lucky Arrows, or Bizarre Arrows. Focus rollable via Mysterious Arrow [Part 3] (~11.25% equal chance across the 8 non-Pinnacle Part 3 Arrow Stands).",
     "lore": "The Sun is a powerful Stand possessed by Arabia Fats in Part 3: Stardust Crusaders.",
     "image": "/images/stands/the-sun.webp",
     "combatRole": "Zoner",
@@ -5258,7 +5751,7 @@ export const stands: Stand[] = [
         "a": "The Sun functions primarily as an authentic Zoner Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-11-16"
+    "verifiedDate": "2026-12-04"
   },
   {
     "slug": "lyin-eyes",
@@ -5280,6 +5773,10 @@ export const stands: Stand[] = [
       {
         "name": "Piling Nematodes",
         "description": "Attacks and Stress, up to 20 stacks. Each stack gives the next damaging skill 3% more damage, up to 60%, or 5% per stack for a skill. That skill spends the Stress and keeps the bonus for all its hits. Those hits do not add Stress. After 15 seconds..."
+      },
+      {
+        "name": "UPDATE 1.5 PvE Buff",
+        "description": "Buffed in PvE encounters—NPC opponents no longer guess Lyin' Eyes prompts correctly 100% of the time."
       }
     ],
     "moveset": [
@@ -5365,7 +5862,7 @@ export const stands: Stand[] = [
         "a": "Lyin' Eyes functions primarily as an authentic Disruption Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-11-16"
+    "verifiedDate": "2026-12-04"
   },
   {
     "slug": "the-mattekudasai",
@@ -5932,7 +6429,7 @@ export const stands: Stand[] = [
       "farming": "S"
     },
     "status": "Playable",
-    "obtainMethod": "Awakened from the Arrow Pool as a Pinnacle Stand: Mysterious Arrows (~0.5% Pinnacle tier), Lucky Arrows (1.5% Pinnacle), or Bizarre Arrows (4.4% Pinnacle). Not obtainable from Part 3 or Part 5 Focus Arrows.",
+    "obtainMethod": "Awakened from the Arrow Pool as a Pinnacle Stand: Mysterious Arrows (~0.5% Pinnacle tier), Lucky Arrows (1.5% Pinnacle), Bizarre Arrows (4.4% Pinnacle), or Mysterious Arrow [Part 4] (5.0% Pinnacle rate). Cannot be rolled by Part 3 or Part 5 Focus Arrows.",
     "lore": "Josuke Higashikata’s Crazy Diamond can punch a wall to pieces and put it back together. It can mend someone else’s wounds the same way. Josuke can’t use it on himself or bring anyone back from the dead.",
     "image": "/images/stands/crazy-diamond.webp",
     "combatRole": "Support",
@@ -5948,6 +6445,10 @@ export const stands: Stand[] = [
       {
         "name": "Hair Rage (WHAT DID YOU SAY?)",
         "description": "With 5 EX bars and Crazy Diamond summoned, nearby opponents (within 24 studs) insulting your hair—or activating the 5-EX skill—triggers Rage. Light attacks deal double damage/healing, heavy Stand punches and eligible base moves deal +15% damage, base cooldowns run 20% faster on foot, and Heaven's Door cannot turn you into a book or write new commands."
+      },
+      {
+        "name": "Nov 24 / UPDATE 1.5 Polish",
+        "description": "Crazy Diamond's Wall Creation is no longer interrupted or cancelled by stun, and Crazy Diamond is now target-rollable at 5.0% Pinnacle odds via the new Mysterious Arrow [Part 4]."
       }
     ],
     "moveset": [
@@ -5989,7 +6490,7 @@ export const stands: Stand[] = [
         "name": "Diamond Wall / Bearing Shot (Restore) / Yo Angelo (Rage)",
         "type": "Utility",
         "cooldown": "20s (Wall) / 14s (Bearing)",
-        "description": "Barrage the ground to raise an 80-HP protective wall for 6 seconds that blocks projectiles (Nov 24 update: wall creation is NO LONGER cancelled by stun). Enemy punches tip it back; 3 lights topple it, heavies scatter shards, uppercuts rain rocks. With Restoration on, swaps to Bearing Shot (390-stud projectile, +15% headshot damage, tracks Blood Knife marks). With Rage on (Restore off), swaps to Yo Angelo, turning <10% HP or downed targets into throwable rock statues."
+        "description": "Barrage the ground to raise an 80-HP protective wall for 6 seconds that blocks projectiles (Nov 24 update: wall creation is NO LONGER cancelled by stun). Enemy punches tip it back; 3 lights topple it, heavies scatter shards, uppercuts rain rocks. With Restoration on, swaps to Bearing Shot (390-stud projectile, +15% headshot damage, tracks Blood Knife marks). With Rage on (Restore off), swaps to Yo Angelo, turning <10% HP or downed targets into throwable rock statues. (Wall creation is no longer cancelled if stunned mid-cast.)"
       },
       {
         "key": "H",
@@ -6080,7 +6581,7 @@ export const stands: Stand[] = [
         "a": "Toggle Restoration Mode with G and hit a downed ally who is bleeding out using light attacks or Dora Barrage to bring them back onto their feet."
       }
     ],
-    "verifiedDate": "2026-11-27",
+    "verifiedDate": "2026-12-04",
     "seoTitle": "Crazy Diamond Stand Out – Pinnacle Rarity, Moveset, Rage & 225 SP Build",
     "seoDescription": "Crazy Diamond (Pinnacle Stand) guide in Roblox STAND OUT: 0.5%–4.4% arrow rates, Restoration ally/bleedout healing, Nov 24 Diamond Wall stun fix, Yo Angelo & Rage mode + Lv75 build.",
     "showcaseImages": [
@@ -6161,7 +6662,7 @@ export const stands: Stand[] = [
       "farming": "A+"
     },
     "status": "Playable",
-    "obtainMethod": "Awakened from the Arrow Pool using Mysterious Arrows (~1.5% Mythical tier chance), Lucky Arrows (~4.5%), or Bizarre Arrows (~12%).",
+    "obtainMethod": "Rollable from Mysterious Arrows (~5.0% Mythical pool), Lucky Arrows (22.1% Mythical), Bizarre Arrows (37.7% Mythical), or Mysterious Arrow [Part 4] (~11.88% equal chance across the 8 non-Pinnacle Part 4 Arrow Stands).",
     "lore": "Okuyasu Nijimura’s The Hand erases whatever its right palm scrapes away. The space on either side closes the gap instantly.",
     "image": "/images/stands/the-hand.webp",
     "combatRole": "Offense",
@@ -6173,6 +6674,10 @@ export const stands: Stand[] = [
       {
         "name": "Projectile Erasure",
         "description": "Right-palm scraping swipes automatically erase incoming projectiles directly in front of The Hand."
+      },
+      {
+        "name": "UPDATE 1.5 Train Raid & Balance Fixes",
+        "description": "The Hand can now erase far more map objects—including the moving train, couches, and benches inside the Train Raid—while Bring to Me received improved aim, larger area, and stronger slow. Rib Breaker now carries proper endlag if Perfect Blocked."
       }
     ],
     "moveset": [
@@ -6205,7 +6710,7 @@ export const stands: Stand[] = [
         "type": "Heavy",
         "cooldown": "20s",
         "damage": "Grab / 10-24 Damage",
-        "description": "Grab an enemy through their guard and drive a knee into their ribs, dealing 10-24 damage and stunning for 1.4 seconds for guaranteed follow-up."
+        "description": "Grab an enemy through their guard and drive a knee into their ribs, dealing 10-24 damage and stunning for 1.4 seconds for guaranteed follow-up. UPDATE 1.5 added missing endlag when parried."
       },
       {
         "key": "Y",
@@ -6229,7 +6734,7 @@ export const stands: Stand[] = [
         "exCost": "1 Bar",
         "cooldown": "20s",
         "damage": "4-12 Damage",
-        "description": "Erase space to pull enemies from up to 87.36 studs into punching range. Marked enemies move 30% slower (buffed from 20% in Update 1) and are stunned for 0.3s. Can also catch one loose throwable."
+        "description": "Erase space to pull enemies from up to 87.36 studs into punching range. Marked enemies move 30% slower (buffed from 20% in Update 1) and are stunned for 0.3s. Can also catch one loose throwable. UPDATE 1.5 buffed pull area, slow strength, and aim reliability."
       },
       {
         "key": "B",
@@ -6285,7 +6790,7 @@ export const stands: Stand[] = [
         "a": "Erasure, Erasure Leap, Bring to Me, and Rib Breaker each roll a 10% chance to sever an arm and 5% chance to sever a leg."
       }
     ],
-    "verifiedDate": "2026-11-27",
+    "verifiedDate": "2026-12-04",
     "seoTitle": "The Hand (Za Hando) Stand Out – Mythical Rarity, Limb Erase & Build",
     "seoDescription": "Complete The Hand (Za Hando) guide for Roblox STAND OUT (Mythical Stand): 20–42 DMG Erasure + wall destruction, 10% limb erase passive, Bring to Me pull, Za Hando Za Warudo (5 EX) & 225 SP Vampire build.",
     "showcaseImages": [
@@ -6366,7 +6871,7 @@ export const stands: Stand[] = [
       "farming": "S"
     },
     "status": "Playable",
-    "obtainMethod": "Awakened from the Arrow Pool using Mysterious Arrows (~5.0% Mythical tier chance), Lucky Arrows (22.1% Mythical), or Bizarre Arrows (37.7% Mythical). Part 3 and Part 5 Focus Arrows cannot pull Part 4 Stands.",
+    "obtainMethod": "Rollable from Mysterious Arrows (~5.0% Mythical pool), Lucky Arrows (22.1% Mythical), Bizarre Arrows (37.7% Mythical), or Mysterious Arrow [Part 4] (~11.88% equal chance across the 8 non-Pinnacle Part 4 Arrow Stands).",
     "lore": "Keicho Nijimura commands Bad Company, a miniature army of riflemen, Green Berets, tanks and attack helicopters. Their weapons fire live rounds.",
     "image": "/images/stands/bad-company.webp",
     "combatRole": "Zoner",
@@ -6413,9 +6918,9 @@ export const stands: Stand[] = [
         "key": "E",
         "name": "Focus Fire",
         "type": "Attack",
-        "cooldown": "15s",
+        "cooldown": "10s",
         "damage": "100% Ability Scaling (1.75x at 166)",
-        "description": "Mark an enemy for 6 seconds so Infantry, Tanks, and Helicopters open fire as soon as the target enters range. Tap again to switch targets. Ends immediately if you cast a Sub-Ability move; cooldown increased from 10s to 15s in Update 1."
+        "description": "Mark an enemy for 6 seconds so Infantry, Tanks, and Helicopters engage automatically on sight (fixed target-tracking bugs on November 29 in UPDATE 1.5). Reactivate cleanly on a 10s base cooldown to switch targets."
       },
       {
         "key": "R",
@@ -6500,9 +7005,9 @@ export const stands: Stand[] = [
       "Piloted Helicopters move 2x faster and Infantry/Green Berets move 50% faster"
     ],
     "cons": [
-      "Drastically reduced unit HP (Infantry 10, Green Berets 5, Helicopters 15) makes units easy to wipe with AoE",
+      "Drastically reduced unit HP (Infantry 10, Green Berets 5, Helicopters 15) makes squads easy to wipe with AoE",
       "Destroyed Tanks (25s) and Helicopters (30s) lock Military Might for long periods if not recalled manually",
-      "Focus Fire has a 15s cooldown and cancels immediately upon using a Sub-Ability move"
+      "10s Focus Fire pauses cleanly into tactical resets, and UPDATE 1.5 reduced hit-dealt EX gain overall"
     ],
     "faqs": [
       {
@@ -6518,7 +7023,7 @@ export const stands: Stand[] = [
         "a": "Snipe low-HP Helicopters (15 HP) and Infantry (10 HP) with projectiles to lock their Military Might for 10-30s, dash twice to shake off Green Berets, perfect block Tank shells and Airstrike missiles on their flash warning, and break Focus Fire line of sight."
       }
     ],
-    "verifiedDate": "2026-11-27",
+    "verifiedDate": "2026-12-04",
     "seoTitle": "Bad Company Stand Out – Mythical Rarity, Nov 24 Rework & 225 SP Build",
     "seoDescription": "Complete Bad Company guide (Mythical Stand) updated for the Nov 24 rework: 180-stud Maneuver, Flanking, Landmine, Airstrike (2 EX), Paratroopers (1 EX), unit cooldowns & Lv75 225 SP build.",
     "showcaseImages": [
@@ -6599,7 +7104,7 @@ export const stands: Stand[] = [
       "farming": "A"
     },
     "status": "Playable",
-    "obtainMethod": "Awakened from the Arrow Pool using Mysterious Arrows (~5.0% Legendary tier chance), Lucky Arrows (~15.0%), or Bizarre Arrows.",
+    "obtainMethod": "Rollable from Mysterious Arrows (~14.5% Legendary pool), Lucky Arrows (34.0% Legendary), Bizarre Arrows (57.9% Legendary), or Mysterious Arrow [Part 4] (~11.88% equal chance across the 8 non-Pinnacle Part 4 Arrow Stands).",
     "lore": "Tamami Kobayashi manifests The Lock upon anyone burdened by guilt. As guilt grows in the victim heart, the lock expands and weighs them down.",
     "image": "/images/stands/the-lock.webp",
     "combatRole": "Disruption",
@@ -6737,7 +7242,7 @@ export const stands: Stand[] = [
         "a": "Settlement extorts 20 to 100 Dalas from a locked enemy, resetting their Guilt while putting coins directly into your pocket."
       }
     ],
-    "verifiedDate": "2026-11-26"
+    "verifiedDate": "2026-12-04"
   },
   {
     "slug": "cheap-trick",
@@ -6751,7 +7256,7 @@ export const stands: Stand[] = [
       "farming": "B"
     },
     "status": "Playable",
-    "obtainMethod": "Awakened from the Arrow Pool using Mysterious Arrows (~10.0% Epic tier chance), Lucky Arrows, or Bizarre Arrows.",
+    "obtainMethod": "Rollable from Mysterious Arrows (~10.0% Epic pool), Lucky Arrows (42.5% Epic pool), or Mysterious Arrow [Part 4] (~11.88% equal chance across the 8 non-Pinnacle Part 4 Arrow Stands).",
     "lore": "A Stand that clings to its host back and turns attention against them. Cheap Trick cannot be directly unsummoned by its host and seeks to trick enemies into viewing the host back.",
     "image": "/images/stands/cheap-trick.webp",
     "combatRole": "Disruption",
@@ -6763,6 +7268,10 @@ export const stands: Stand[] = [
       {
         "name": "Host Vulnerability",
         "description": "Host permanently takes 10% increased damage from behind and attracts NPC aggression from double the normal radius."
+      },
+      {
+        "name": "UPDATE 1.5 Stand Buff",
+        "description": "Received overall combat buffs in UPDATE 1.5 alongside Part 4 Arrow Focus accessibility (~11.88% via Mysterious Arrow [Part 4])."
       }
     ],
     "moveset": [
@@ -6847,7 +7356,7 @@ export const stands: Stand[] = [
         "a": "Viewing Cheap Trick on someone back rips off the host back, killing the host and transferring Cheap Trick to the viewer."
       }
     ],
-    "verifiedDate": "2026-11-23"
+    "verifiedDate": "2026-12-04"
   },
   {
     "slug": "dolly-dagger",
@@ -6860,9 +7369,9 @@ export const stands: Stand[] = [
       "raid": "A",
       "farming": "B"
     },
-    "status": "Playable",
-    "obtainMethod": "Achieve 1850+ ELO in the 1v1 Ranked Arena. Exclusive competitive milestone reward; not rollable from standard or lucky arrows.",
-    "lore": "Vittorio Cataldi carries Dolly Dagger, a Stand bound to a Scottish dirk dagger. When someone is reflected in the blade, seven tenths of the damage dealt to Vittorio passes to them.",
+    "status": "Rework Pending",
+    "obtainMethod": "Historically claimed at 1,850 ELO in 1v1 Ranked Arena (Level 60+). Following UPDATE 1.5's Ranked Mode return & ELO wipe on November 29, 2026, Dolly Dagger's Trello card moved to 'Unfinished / In Testing / Reworking' on November 30, 2026 pending rework adjustments.",
+    "lore": "Come on. Your Stand... and my Dolly Dagger... which one has the right to exist? Let's find out! Vittorio Cataldi fights with a blade bound to Dolly Dagger, passing 70% of incoming damage onto whoever is reflected inside the steel.",
     "image": "/images/stands/dolly-dagger.webp",
     "combatRole": "Speed / Hit-and-Run",
     "passives": [
@@ -6912,7 +7421,8 @@ export const stands: Stand[] = [
         "name": "Steadier Than Hands",
         "type": "Utility",
         "cooldown": "22s",
-        "description": "Drive Dolly Dagger into the ground. While staying within 12 studs, 100% of incoming attack damage reflects back to whoever dealt it. Press again within 45 studs to trigger Phantasmagoria Burst, blinding nearby foes."
+        "description": "Drive Dolly Dagger into the ground below your right arm. While within 12 studs, incoming attack damage is returned to whoever dealt it (leaving attackers at least 1 HP). Press again within 45 studs to trigger Phantasmagoria Burst: a bright flash strikes and briefly blinds nearby enemies while the returning dagger slices everyone in its path. Enemies can kick the planted dagger loose before the flash.",
+        "specialEffects": "12-stud melee reflect + Phantasmagoria Burst reactivation (45-stud blind & slash)"
       },
       {
         "key": "G",
@@ -6957,15 +7467,19 @@ export const stands: Stand[] = [
     ],
     "faqs": [
       {
-        "q": "How do you unlock Dolly Dagger?",
-        "a": "Dolly Dagger is exclusively unlocked by achieving 1850 ELO in the Ranked Mode Beta playlist (requires Level 60+)."
+        "q": "Can you currently unlock Dolly Dagger in 1v1 Ranked?",
+        "a": "Dolly Dagger is temporarily marked Rework Pending after moving to the developer's 'Unfinished / In Testing / Reworking' Trello list on November 30, 2026—one day after UPDATE 1.5 reset old Ranked ELO. Historically it required 1,850 ELO at Level 60+; check active Ranked season rewards in-game while its rework completes."
       },
       {
-        "q": "How does Shed the Blame work?",
-        "a": "First hold G to capture an opponent reflection in the blade for 1.5s, then press V with 2 EX bars. For 12 seconds, 70% of all damage you take transfers to them."
+        "q": "What is Phantasmagoria Burst on Dolly Dagger?",
+        "a": "Added alongside the latest Dolly Dagger rework card: reactivating Steadier Than Hands within 45 studs triggers Phantasmagoria Burst, unleashing a blinding flash and calling the blade back through any opponent in its path (unless an enemy kicks the planted blade loose beforehand)."
+      },
+      {
+        "q": "Does Capture Reflection + Shed the Blame (2 EX) kill opponents from reflect alone?",
+        "a": "No—both Steadier Than Hands and Shed the Blame pass 70% of incoming combat hits to the captured target (leaving at least 1 HP), so you still need to land a dagger poke or Swift Stabs bleed to finish them off."
       }
     ],
-    "verifiedDate": "2026-11-27",
+    "verifiedDate": "2026-12-04",
     "seoTitle": "Dolly Dagger Stand Out – 1,850 ELO Unlock, 70% Reflection & Build",
     "seoDescription": "Complete Dolly Dagger (Exclusive Stand) guide for Roblox STAND OUT: unlock at 1,850 ELO in 1v1 Ranked, Shed the Blame 70% damage reflection mechanics, Steadier Than Hands, combos & 225 SP Vampire build.",
     "showcaseImages": [
@@ -7207,79 +7721,198 @@ export const stands: Stand[] = [
     "name": "Tower of Gray",
     "canonicalUser": "Gray Fly",
     "jojoPart": "Part 3: Stardust Crusaders",
-    "rarity": "Historical",
+    "rarity": "Rare",
     "tier": {
       "pvp": "A",
-      "raid": "C",
+      "raid": "B",
       "farming": "B"
     },
-    "status": "Historical",
-    "obtainMethod": "Historical Kit (Pre-rework reference). Temporarily removed from active arrow rolls pending trajectory reworks.",
-    "lore": "Tower of Gray is a stag beetle Stand possessing supersonic flight agility and a lethal predatory tongue. Removed from the live arrow pool while developers rework its flight path and hitboxes.",
+    "status": "Playable",
+    "obtainMethod": "Reworked and returned to the live Arrow Pool in UPDATE 1.5 (November 29, 2026) as a Rare Part 3 Stand. Rollable from Mysterious Arrows (~75% Rare tier) or Mysterious Arrow [Part 3] (~11.25% equal chance across the 8 non-Pinnacle Part 3 Stands). Excluded from Lucky and Bizarre Arrows.",
+    "lore": "It is a Stand that enjoys massacres. Gray Fly's supersonic stag beetle strikes faster than the human eye can follow, tearing out tongues to feed amplified acid and high-speed pass attacks.",
     "image": "/images/stands/tower-of-gray.webp",
+    "poseImage": "/images/stands/tower-of-gray-pose.webp",
     "combatRole": "Speed / Hit-and-Run",
     "passives": [
       {
-        "name": "Supersonic Evasion",
-        "description": "Grants a passive 15% evasion chance against standard single-target projectiles."
+        "name": "Ripped Tongues Resource (Up to 3 Held)",
+        "description": "Every enemy stabbed by Tower Needle loses their tongue to Tower of Gray (holding up to 3 max). Each held tongue adds +15% reach to Tower Needle. Acid Spit and Gray Blitz burn 1 tongue on tap plus 1 extra every 0.5s held for massive AoE scaling, MASSACRE spends tongues for up to 4 passes, and Devour converts a tongue into 1 full EX Bar."
+      },
+      {
+        "name": "Remote Beetle Piloting (Ctrl)",
+        "description": "Press Ctrl to take direct control of Tower of Gray. While piloting, Gray Blitz slashes from the beetle's current remote position, and M1 beside your own body triggers Devour (0.5s CD) to eat a held tongue for instant +1 EX Bar."
       }
     ],
     "moveset": [
       {
-        "key": "LMB",
-        "name": "Needle Dart",
+        "key": "Primary",
+        "name": "Acid Spit",
         "type": "Attack",
-        "cooldown": "18s",
-        "damage": "Rapid Pierce",
-        "description": "Dart forward in an erratic zigzag trajectory, tearing through opponents with supersonic mandibles."
+        "cooldown": "26s",
+        "damage": "11.25 direct (70% ABIL / 30% STR) + 0.75/0.5s puddle (100% ABIL)",
+        "specialEffects": "Melts breakable walls; dissolves loose props/cars/corpses",
+        "description": "Spit corrosive acid ahead leaving a wide puddle. Burns 1 ripped tongue on cast plus 1 per 0.5s held: 1 enlarges the puddle, 2 splits into dual globs, and 3 fires a fan of four globs—each capable of melting holes in breakable walls. Overlapping puddles do not stack."
       },
       {
-        "key": "E",
-        "name": "Blinding Buzz",
-        "type": "Utility",
-        "cooldown": "30s",
-        "damage": "Disorientation",
-        "description": "Generate high-frequency wing vibrations that scramble opponent screen controls and sound cues."
-      },
-      {
-        "key": "R",
-        "name": "Tongue Drill",
+        "key": "Heavy / Hold",
+        "name": "Tower Needle",
         "type": "Heavy",
-        "cooldown": "32s",
-        "damage": "Heavy Guardbreak",
-        "description": "Unfurl a concealed barbed tongue to rip through guard postures and inflict bleed."
+        "cooldown": "20s",
+        "damage": "16.5 damage (80% Strength / 20% Ability)",
+        "specialEffects": "Steals tongue (up to 3) + applies Mute | Tap is Blockable; 1s Full Hold Breaks Guard",
+        "description": "Charge in front of you and dart forward—holding for 1 second grants 4x reach and Guard Break. Carries hit targets along the needle before dropping them, inflicts Mute, and rips a tongue (+15% reach per held tongue up to +45%)."
+      },
+      {
+        "key": "Area Control",
+        "name": "Gray Blitz",
+        "type": "Attack",
+        "cooldown": "23s",
+        "damage": "60% Ability / 40% Strength",
+        "specialEffects": "User retains full combat/sub-ability action while beetle slashes",
+        "description": "Send Tower of Gray above your cursor (or slash directly from its piloted position) while your character remains free to attack and cast sub-abilities. Burns 1 tongue + 1 per 0.5s held, widening the slash radius by +50% per tongue spent."
+      },
+      {
+        "key": "Finisher",
+        "name": "MASSACRE",
+        "type": "Attack",
+        "cooldown": "22s",
+        "damage": "7.5 per pass (60% Strength / 40% Ability; reduced repeat damage)",
+        "specialEffects": "Targets lowest-HP nearby foe + Mutes + Up to 4 Passes via tongues",
+        "description": "Flashes red before darting through the lowest-HP enemy nearby for 7.5 damage, knockback, and Mute. Each held ripped tongue triggers an extra pass (up to 4 total), rotating targets when multiple foes are in range while you fight freely."
+      },
+      {
+        "key": "Ctrl + M1",
+        "name": "Devour",
+        "type": "Utility",
+        "cooldown": "0.5s",
+        "specialEffects": "Converts 1 Ripped Tongue -> +1 EX Bar",
+        "description": "Pilot Tower of Gray right beside your character and press M1 to consume one stored Ripped Tongue, instantly granting 1 full EX Bar on a 0.5s cooldown."
+      },
+      {
+        "key": "EX [1 Bar+]",
+        "name": "Gray Fly",
+        "type": "Awakening / EX",
+        "exCost": "1 Bar + 10%/s drain",
+        "cooldown": "0.5s",
+        "specialEffects": "Up to 10s aerial flight while riding Tower of Gray",
+        "description": "Take off riding your Stand for up to 10 seconds of true aerial flight. Costs 1 EX Bar on takeoff and drains 10% of your EX gauge per second until released or empty."
       }
     ],
     "abilityScaling": [
-      "Tongue Drill bleed ticks scale with Ability stat.",
-      "Needle Dart burst damage scales with Physical Strength."
+      "Tower Needle: 16.5 base damage scaling 80% Strength / 20% Ability (+15% reach per held Ripped Tongue; 4x reach & Guard Break at 1s full hold).",
+      "Acid Spit: 11.25 direct impact scales 70% Ability / 30% Strength; 0.75 per 0.5s puddle tick scales 100% Ability.",
+      "Gray Blitz: Scales 60% Ability / 40% Strength (+50% slash AoE per burned tongue).",
+      "MASSACRE: 7.5 per pass scales 60% Strength / 40% Ability (repeat passes on the same enemy deal reduced damage)."
     ],
     "recommendedBuild": {
       "points": {
-        "health": 55,
-        "damage": 70,
-        "ability": 100
+        "health": 75,
+        "damage": 75,
+        "ability": 75
       },
-      "subAbility": "Jonathan Hamon",
-      "synergyNotes": "Blinding Buzz ensures uninterrupted Hamon charging during combat resets."
+      "subAbility": "Jonathan / Zeppeli Hamon or Pluck",
+      "synergyNotes": "Because Tower Needle (80% STR) and MASSACRE (60% STR) lean Strength while Acid Spit (70–100% ABIL) and Gray Blitz (60% ABIL) lean Ability, a balanced 75/75/75 Lv75 spread lets every tongue spend hit cleanly while Hamon/Pluck sub-abilities overlap during Gray Blitz & MASSACRE."
     },
     "pros": [
-      "Extremely erratic movement makes tracking difficult",
-      "Heavy guardbreak attack with bleed damage",
-      "High passive evasion against ranged attacks"
+      "Unique Ripped Tongues economy fuels either massive +50%/+150% AoE clears, 4-pass MASSACRE executes, or instant +1 EX via Devour",
+      "Independent autonomy during Gray Blitz and MASSACRE allows simultaneous Stand + Sub-Ability/M1 pressure",
+      "1-second charged Tower Needle reaches 4x farther and breaks guard while inflicting Mute",
+      "Gray Fly provides 10-second controllable air traversal and Acid Spit melts destructible raid walls"
     ],
     "cons": [
-      "Temporarily archived and not obtainable via arrows",
-      "Fragile posture against heavy AoE slams",
-      "Low impact in PvE raid boss DPS rotations"
+      "Reliant on landing Tower Needle to build tongues before Acid Spit, Gray Blitz, and MASSACRE peak",
+      "Base cooldowns across Acid Spit (26s), Gray Blitz (23s), MASSACRE (22s), and Needle (20s) punish sloppy whiffs",
+      "MASSACRE flashes a clear red telegraph before every pass, giving experienced duelists time to block or dash"
     ],
     "faqs": [
       {
-        "q": "Why was Tower of Gray removed from arrows?",
-        "a": "Its flight trajectory caused hitbox desync issues in earlier builds, prompting the developers to vault it for a full trajectory rework."
+        "q": "Is Tower of Gray back in Stand Arrows in UPDATE 1.5?",
+        "a": "Yes! After spending months archived for a full overhaul, Tower of Gray officially returned to active Mysterious Arrows and Mysterious Arrow [Part 3] (~11.25% Part 3 roll rate) as a Rare Stand on November 29, 2026."
+      },
+      {
+        "q": "How do you earn extra EX Bars with Tower of Gray's Ripped Tongues?",
+        "a": "Land Tower Needle to steal up to 3 tongues, press Ctrl to pilot Tower of Gray next to your own avatar, and press M1 (Devour, 0.5s CD) to eat a tongue for an immediate +1 EX Bar—perfect for fueling Gray Fly flights or Universal Evasives."
+      },
+      {
+        "q": "What does Mute from Tower Needle and MASSACRE do?",
+        "a": "Both Tower Needle stabs and MASSACRE passes inflict Mute on targets while ripping tongues (on Needle), disrupting enemy counterplay while you stack sub-ability or M1 extensions alongside autonomous beetle passes."
       }
     ],
-    "verifiedDate": "2026-11-23"
+    "verifiedDate": "2026-12-04",
+    "seoTitle": "Tower of Gray Stand Out – Reworked Moveset, Ripped Tongues & Build",
+    "seoDescription": "Complete reworked Tower of Gray guide for Roblox STAND OUT UPDATE 1.5: Ripped Tongues passive, Tower Needle (4x GB), Acid Spit fan, MASSACRE 4-pass finisher, Devour EX & Gray Fly.",
+    "showcaseImages": [
+      {
+        "src": "/images/stands/tower-of-gray-pose.webp",
+        "alt": "Gray Fly Tower of Gray reworked pose in Roblox STAND OUT",
+        "title": "Tower of Gray Rework (Rare)",
+        "caption": "Overhauled in UPDATE 1.5 around the 3-stack Ripped Tongues combat resource.",
+        "width": 270,
+        "height": 370
+      },
+      {
+        "src": "/images/stands/tower-of-gray-needle.webp",
+        "alt": "Tower of Gray charged Tower Needle stab stealing tongues in STAND OUT",
+        "title": "Tower Needle (20s CD)",
+        "caption": "Hold 1s for 4x reach and Guard Break, Muting targets and ripping up to 3 tongues.",
+        "width": 247,
+        "height": 226
+      },
+      {
+        "src": "/images/stands/tower-of-gray-acid-spit.webp",
+        "alt": "Tower of Gray Acid Spit wall melt and fan globs in STAND OUT",
+        "title": "Acid Spit & Gray Blitz",
+        "caption": "Burn up to 3 tongues while holding to split spit into 4 globs or expand Gray Blitz AoE +150%.",
+        "width": 269,
+        "height": 207
+      },
+      {
+        "src": "/images/stands/tower-of-gray-massacre.webp",
+        "alt": "Tower of Gray MASSACRE multi-pass autonomous strike in STAND OUT",
+        "title": "MASSACRE & Gray Fly (1 EX)",
+        "caption": "Spend tongues for up to 4 low-HP hunter passes or Devour tongues to fly with Gray Fly.",
+        "width": 294,
+        "height": 218
+      }
+    ],
+    "combatGuide": {
+      "quickSummary": "Your opening priority in every fight is landing Tower Needle (hold 1s for 4x reach + Guard Break) to rip a tongue, then spending stacks to charge Acid Spit/Gray Blitz AoE, stack Mutes via MASSACRE, or Devour adjacent tongues for free EX Bars.",
+      "bestCombos": [
+        {
+          "name": "Tongue-Steal Setup",
+          "sequence": "M1 x3 -> Charged Tower Needle (1s Hold) -> Acid Spit (Tap) -> Sub-Ability Rush",
+          "notes": "1s Needle breaks blocking opponents, steals a tongue, and immediately drops a burned-tongue puddle underneath them."
+        },
+        {
+          "name": "Autonomous Pincer Pressure",
+          "sequence": "Cast Gray Blitz -> MASSACRE -> Follow with Pluck/Hamon M1s",
+          "notes": "Both Gray Blitz and MASSACRE attack independently while your avatar pressures with sub-abilities."
+        },
+        {
+          "name": "Emergency EX Battery",
+          "sequence": "Tower Needle stab -> Ctrl Pilot beside avatar -> M1 Devour -> Gray Fly / Evasive",
+          "notes": "Turns stored tongues into instant EX gauge on a 0.5s Devour cooldown."
+        }
+      ],
+      "pvpStrategy": "Play hit-and-run around walls and spacing: hold Tower Needle around corners for surprise 4x-reach Guard Breaks, melt blocking terrain in destructible stages with Acid Spit, and eat spare tongues mid-reset so you always have 1 EX for Gray Fly retreats or Universal Evasive protection.",
+      "pveStrategy": "In Nijimura House Raid and open mobs, steal 3 tongues from weaker spawns first, then hold Acid Spit into a 4-glob fan or multi-pass MASSACRE to clear wave rooms while keeping Acid puddles ticking across props and chokepoints.",
+      "howToCounter": [
+        "Watch Tower of Gray flashing red before every MASSACRE pass and time dashes or blocks cleanly.",
+        "Bait out the 1s hold on Tower Needle—at 20s CD without tongues, Tower of Gray's AoE shrinks dramatically.",
+        "Keep moving out of single Acid Spit puddles; non-overlapping direct globs hurt, while multiple puddles don't stack."
+      ],
+      "recommendedItems": [
+        "Mysterious Arrow [Part 3]",
+        "Crumpled Tinfoil Hat (Accessory)",
+        "Vampire / Hamon Sub-Ability",
+        "Steel / Craft Materials"
+      ],
+      "commonMistakes": [
+        "Spending Gray Blitz and Acid Spit before landing Tower Needle to secure Ripped Tongues.",
+        "Expecting overlapping Acid Spit puddles to stack DoT damage on stationary targets (they do not stack).",
+        "Forgetting Devour exists—Ctrl + M1 beside yourself turns extra tongues directly into free EX Bars."
+      ]
+    }
   },
   {
     "slug": "west-end-girl",

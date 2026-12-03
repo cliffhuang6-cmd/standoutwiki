@@ -14,16 +14,20 @@ import { updateLogs } from '../data/updates';
 import { guides } from '../data/guides';
 import { siteConfig } from '../data/site';
 
-const featuredStands = stands.filter((s) => ['Pinnacle', 'Mythical', 'Evolution'].includes(s.rarity)).slice(0, 8);
+const playableStands = stands.filter((s) => s.status !== 'Historical' && s.status !== 'Rework Pending');
+const featuredPriority = ['white-album', 'six-pistols', 'star-platinum', 'the-world', 'king-crimson', 'crazy-diamond', 'bad-company', 'the-hand'];
+const featuredStands = featuredPriority
+  .map((slug) => stands.find((s) => s.slug === slug))
+  .filter((s): s is (typeof stands)[number] => Boolean(s));
 const activeCodes = codes.filter((c) => c.status === 'Active');
 const latestUpdate = updateLogs[0];
 ---
 
 <Layout
-  title="Stand Out Roblox Wiki – Stands, Codes, Tier List & Guides"
-  description={`Stand Out Roblox Wiki – Comprehensive database for Roblox STAND OUT. View all ${stands.length} playable Stands, active codes, PvP/Raid tier lists, arrow drop rates, items, and progression guides.`}
+  title="Stand Out Roblox Wiki – Stands, Codes, Tier List & Guides (UPDATE 1.5)"
+  description={`Stand Out Roblox Wiki – Complete database for Roblox STAND OUT UPDATE 1.5. View ${playableStands.length} live playable Stands, Six Pistols, White Album, active codes, Nijimura House Raid, PvP/Raid tier lists, and guides.`}
   canonicalPath=""
-  dateModified="2026-11-27"
+  dateModified="2026-12-04"
 >
   <!-- Hero Section -->
   <section class="relative bg-gradient-to-b from-emerald-950 via-teal-950 to-slate-900 text-white py-12 md:py-20 overflow-hidden border-b border-emerald-900/50">
@@ -35,7 +39,7 @@ const latestUpdate = updateLogs[0];
           <!-- Live status badge -->
           <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs font-bold mb-5 backdrop-blur-md">
             <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-            <span>Updated Nov 27, 2026 • Verified Studio Umbra Game Data</span>
+            <span>Updated Dec 4, 2026 • UPDATE 1.5 Live</span>
           </div>
 
           <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight text-white">
@@ -43,7 +47,7 @@ const latestUpdate = updateLogs[0];
           </h1>
 
           <p class="mt-4 text-base sm:text-lg text-slate-300 leading-relaxed font-medium">
-            Comprehensive, uncompromised game database for Studio Umbra's premier JoJo action RPG. Explore <strong>all {stands.length} playable Stands</strong>, exact arrow drop math, current working codes, competitive tier lists, interactive calculators, and deep crafting walkthroughs.
+            Comprehensive game database for Studio Umbra's JoJo action RPG updated through <strong>UPDATE 1.5</strong>. Explore <strong>{playableStands.length} live playable Stands</strong> (plus {stands.length} total documented), <strong>Part 4 Focus Arrow</strong> drop math, working promo codes, competitive tier lists, interactive tools, and raid guides.
           </p>
 
           <!-- Call-to-Action Buttons -->
@@ -216,29 +220,29 @@ const latestUpdate = updateLogs[0];
         </a>
       </div>
 
-      <!-- November 2026 Incremental Highlights Strip -->
+      <!-- UPDATE 1.5 December 2026 Incremental Highlights Strip -->
       <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
-        <a href="/guides/bad-company-rework/" class="p-4 bg-emerald-50/70 rounded-xl border border-emerald-200 hover:border-emerald-400 transition-all flex items-center justify-between gap-3">
+        <a href="/stands/white-album/" class="p-4 bg-emerald-50/70 rounded-xl border border-emerald-200 hover:border-emerald-400 transition-all flex items-center justify-between gap-3">
           <div>
-            <span class="text-[10px] font-black uppercase tracking-wider text-emerald-800">Nov 24 Rework Spotlight</span>
-            <div class="text-sm font-black text-slate-900 mt-0.5">Bad Company Rework Guide</div>
-            <p class="text-[11px] text-slate-600 mt-0.5">180-stud Maneuver, Flanking, Landmine &amp; Airstrike meta</p>
+            <span class="text-[10px] font-black uppercase tracking-wider text-emerald-800">UPDATE 1.5 New Stands</span>
+            <div class="text-sm font-black text-slate-900 mt-0.5">White Album &amp; Six Pistols</div>
+            <p class="text-[11px] text-slate-600 mt-0.5">Plus reworked Tower of Gray (Rare) &amp; Silver Chariot EX moves</p>
           </div>
           <span class="text-emerald-700 font-black shrink-0">&rarr;</span>
         </a>
-        <a href="/badges/" class="p-4 bg-amber-50/70 rounded-xl border border-amber-200 hover:border-amber-400 transition-all flex items-center justify-between gap-3">
+        <a href="/guides/nijimura-house-raid/" class="p-4 bg-amber-50/70 rounded-xl border border-amber-200 hover:border-amber-400 transition-all flex items-center justify-between gap-3">
           <div>
-            <span class="text-[10px] font-black uppercase tracking-wider text-amber-800">New Official Tracker</span>
-            <div class="text-sm font-black text-slate-900 mt-0.5">Stand Out Badges (3)</div>
-            <p class="text-[11px] text-slate-600 mt-0.5">LEGENDARY Top 10, BETA #3 &amp; DAY ONE live counts</p>
+            <span class="text-[10px] font-black uppercase tracking-wider text-amber-800">New 25+ Raid &amp; Arrow</span>
+            <div class="text-sm font-black text-slate-900 mt-0.5">Nijimura House &amp; Part 4 Arrow</div>
+            <p class="text-[11px] text-slate-600 mt-0.5">57-Token Part 4 Arrow, Wandering Trader &amp; Six Eyes Quest</p>
           </div>
           <span class="text-amber-700 font-black shrink-0">&rarr;</span>
         </a>
         <a href="/updates/" class="p-4 bg-slate-900 text-white rounded-xl border border-slate-800 hover:border-slate-600 transition-all flex items-center justify-between gap-3">
           <div>
-            <span class="text-[10px] font-black uppercase tracking-wider text-amber-400">Nov 22–25 Patch Archive</span>
-            <div class="text-sm font-black mt-0.5">Latest Balance &amp; Raid Notes</div>
-            <p class="text-[11px] text-slate-300 mt-0.5">Universal Evasive 30s, Ranked scoring &amp; 3rd Gang Plot</p>
+            <span class="text-[10px] font-black uppercase tracking-wider text-amber-400">Nov 29 – Dec 3 Changelog</span>
+            <div class="text-sm font-black mt-0.5">UPDATE 1.5 Patch Notes</div>
+            <p class="text-[11px] text-slate-300 mt-0.5">Time Stop &amp; Barrage reworks, 50s Evasive &amp; Ranked return</p>
           </div>
           <span class="text-amber-400 font-black shrink-0">&rarr;</span>
         </a>

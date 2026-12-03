@@ -5,7 +5,7 @@ import AdNative from '../components/ads/AdNative.astro';
 import { standsBySlug } from '../data/stands';
 
 // Filter stands for key roles
-const pvpTop = ['star-platinum', 'the-world', 'king-crimson', 'dolly-dagger', 'mandom', 'kraft-work']
+const pvpTop = ['star-platinum', 'the-world', 'king-crimson', 'white-album', 'mandom', 'kraft-work']
   .map(slug => standsBySlug.get(slug))
   .filter(Boolean);
 
@@ -43,7 +43,7 @@ const beginnerTop = ['beach-boy', 'yellow-temperance', 'smooth-operators', '200-
       <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-xs font-black uppercase tracking-wider mb-3 border border-amber-200">
         <span>Meta Strategy &amp; Role Analysis</span>
         <span>•</span>
-        <span>Update 1 Balanced</span>
+        <span>UPDATE 1.5 Balanced (Dec 2026)</span>
       </div>
 
       <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight leading-tight">

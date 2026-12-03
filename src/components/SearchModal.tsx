@@ -101,8 +101,8 @@ export default function SearchModal() {
       { title: 'Rokakaka Fruit Mutations', url: '/rokakaka/', desc: 'Stand reset & 33 mutations' },
       { title: 'Gardening & Crops', url: '/gardening/', desc: 'Seeds, soil, water & greenhouse' },
       { title: 'Stand Storage & D\'Arby', url: '/stand-storage/', desc: 'Stand chips and slots' },
-      { title: 'Quests & NPC Directory', url: '/quests/', desc: '54 Chapters, 12 side quests & 13 bounties' },
-      { title: 'Accessories & Sets', url: '/accessories/', desc: '62 items across 8 gear sets' },
+      { title: 'Quests & NPC Directory', url: '/quests/', desc: '54 Chapters, 16 side/repeatable quests & 13 bounties' },
+      { title: 'Accessories & Sets', url: '/accessories/', desc: '72 items across 9 gear sets' },
       { title: 'Stand Out Badges (3)', url: '/badges/', desc: 'LEGENDARY Top 10, BETA #3 & DAY ONE official badges' },
       { title: 'Bad Company Rework Guide', url: '/guides/bad-company-rework/', desc: 'Nov 24 rework: 180-stud Maneuver, Airstrike, Flanking & Landmine' },
       { title: 'Gang System & Territory', url: '/gang-wars/', desc: '3rd Gang Plot, 25k Dalas baseless raids & base rooms' }
@@ -184,7 +184,7 @@ export default function SearchModal() {
               {filtered.length === 0 ? (
                 <div className="p-8 text-center text-slate-500">
                   <p className="text-base font-semibold">No results found for "{query}"</p>
-                  <p className="text-sm mt-1 text-slate-400">Try searching for "Crazy Diamond", "REAL200KLIKES", "Ranked Mode", or "Hamon".</p>
+                  <p className="text-sm mt-1 text-slate-400">Try searching for "Six Pistols", "300KMEMBERS!", "Nijimura House", or "White Album".</p>
                 </div>
               ) : (
                 filtered.map((item) => (

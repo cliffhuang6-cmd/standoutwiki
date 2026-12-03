@@ -16,11 +16,11 @@ const arrowFaqs = [
   },
   {
     q: 'How do you craft Lucky Arrows and Bizarre Arrows in STAND OUT?',
-    a: 'Bring Mysterious Arrows and Dalas to the Crafting Station: 3x Mysterious Arrows + $10,000 Dalas crafts 1x Lucky Arrow, while 9x Mysterious Arrows + $25,000 Dalas crafts 1x Bizarre Arrow. You can also craft 1x Mysterious Arrow from 3x Arrow Parts + 1x Steel Ingot.',
+    a: 'Use the Workbench at Big Chop’s Garden: combine 3x Arrow Parts + 2x Steel Ingots + 1x Wood for 1x Mysterious Arrow, 3x Mysterious Arrows for 1x Lucky Arrow, and 9x Mysterious Arrows for 1x Bizarre Arrow.',
   },
   {
-    q: 'How do Part 3, Part 4, and Part 5 Focus Arrows work?',
-    a: 'Focus Arrows lock the summon pool strictly to a single JoJo Part. Part 3 Arrow (craft with 5x Steel Ingots + 1x Mysterious Arrow) rolls only Part 3 Stands with Star Platinum and The World each at a flat 5.0% rate. Part 5 Arrow (40 Train Tokens or crafted) boosts King Crimson to 5.0%. Part 4 Arrow drops directly from the Highway Star Raid.',
+    q: 'How do Part 3, Part 4, and Part 5 Focus Arrows (and Part 9 Mysterious Rock) work?',
+    a: 'All three Part Focus Arrows are crafted from 15x Arrow Parts + 2x Steel Ingots + 1x Wood. Part 3 gives Star Platinum & The World 5.0% each and 11.25% across the other 8 Part 3 Arrow Stands (Hermit Purple is excluded). Part 4 (also 57 Tokens at Nijimura Shop & Affordable Bamboozle First Clear) gives Crazy Diamond 5.0% and 11.88% across the other 8 Part 4 Arrow Stands. Part 5 (also 40 Tokens at Train/HS Shops) gives King Crimson 5.0% and 11.88% across the other 8 Part 5 Stands (incl. Six Pistols & White Album). Mysterious Rock (15x Arrow Parts) rolls all 9 Part 9 Stands equally at 11.11%.',
   },
   {
     q: 'How do you get Arrow Parts (Arrow Shards) and Mysterious Arrows fast?',
@@ -45,11 +45,11 @@ const faqSchema = {
 
 <Layout
   title="Stand Out Arrows Guide – Mysterious, Lucky, Bizarre, Part 3/4/5 & Crafting | Stand Out Wiki"
-  description="How to get and craft every Stand Arrow in Roblox STAND OUT. Compare Mysterious, Lucky (1.5% Pinnacle), Bizarre (4.4% Pinnacle), Part 3/4/5 Focus Arrows, Arrow Parts, and Train Shop prices."
+  description="How to get and craft every Stand Arrow in Roblox STAND OUT (UPDATE 1.5). Compare Mysterious, Lucky (1.5% Pinnacle), Bizarre (4.4% Pinnacle), Part 3/4/5 Focus Arrows, Mysterious Rock, and Shop prices."
   canonicalPath="stand-arrows"
   breadcrumbs={[{ label: 'Stand Arrows' }]}
   schemaType="CollectionPage"
-  dateModified="2026-11-27"
+  dateModified="2026-12-04"
 >
   <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
 
@@ -111,44 +111,44 @@ const faqSchema = {
             <tr class="hover:bg-slate-50">
               <td class="py-3 px-4 font-bold text-slate-900">Mysterious Arrow</td>
               <td class="py-3 px-4">Full pool (Rare–Pinnacle)</td>
-              <td class="py-3 px-4 font-mono font-bold text-slate-700">~0.5%</td>
-              <td class="py-3 px-4">3x Arrow Parts + 1x Steel • 7 Tokens • 39–199 Robux</td>
+              <td class="py-3 px-4 font-mono font-bold text-slate-700">~0.50%</td>
+              <td class="py-3 px-4">3x Arrow Parts + 2x Steel + 1x Wood • 7 Tokens • 39–199 Robux</td>
               <td class="py-3 px-4">Starter pulls &amp; bulk Crafting material</td>
             </tr>
             <tr class="hover:bg-slate-50">
               <td class="py-3 px-4 font-bold text-emerald-900">Lucky Arrow</td>
-              <td class="py-3 px-4">Excludes Rare (42.5% Epic / 34% Leg / 22.1% Myth)</td>
-              <td class="py-3 px-4 font-mono font-bold text-emerald-700">1.5%</td>
-              <td class="py-3 px-4">3x Mysterious + $10,000 • 17 Tokens • Lucky Turkey</td>
-              <td class="py-3 px-4">Cost-efficient Legendary &amp; Mythical hunting</td>
+              <td class="py-3 px-4">Excludes Rare (42.50% Epic / 34.00% Leg / 22.10% Myth)</td>
+              <td class="py-3 px-4 font-mono font-bold text-emerald-700">1.50%</td>
+              <td class="py-3 px-4">3x Mysterious Arrows • 17 Train/HS, 21 Nijimura, or 40 77-Rings Tokens</td>
+              <td class="py-3 px-4">Cost-efficient Epic (Six Pistols), Legendary &amp; Mythical hunting</td>
             </tr>
             <tr class="hover:bg-slate-50">
               <td class="py-3 px-4 font-bold text-purple-900">Bizarre Arrow</td>
-              <td class="py-3 px-4">Excludes Rare &amp; Epic (57.9% Leg / 37.7% Myth)</td>
-              <td class="py-3 px-4 font-mono font-bold text-purple-700">4.4%</td>
-              <td class="py-3 px-4">9x Mysterious + $25,000 • 33 Tokens • Bizarre Turkey</td>
-              <td class="py-3 px-4">Highest odds for Star Platinum, TW, KC &amp; Crazy Diamond</td>
+              <td class="py-3 px-4">Excludes Rare &amp; Epic (57.90% Leg / 37.70% Myth)</td>
+              <td class="py-3 px-4 font-mono font-bold text-purple-700">4.40%</td>
+              <td class="py-3 px-4">9x Mysterious Arrows • 33 Train/HS, 63 Nijimura, or 80 77-Rings Tokens</td>
+              <td class="py-3 px-4">Highest tier odds for Star Platinum, TW, KC, CD &amp; White Album (37.7%)</td>
             </tr>
             <tr class="hover:bg-slate-50">
               <td class="py-3 px-4 font-bold text-sky-900">Part 3 Focus Arrow</td>
-              <td class="py-3 px-4">Part 3 pool only (equal non-Pinnacle share)</td>
-              <td class="py-3 px-4 font-mono font-bold text-sky-700">5% SP / 5% TW</td>
-              <td class="py-3 px-4">1x Mysterious + 5x Steel Ingots</td>
-              <td class="py-3 px-4">Target farming Star Platinum, The World, or Silver Chariot</td>
+              <td class="py-3 px-4">Part 3 pool (10 Stands; excludes Hermit Purple)</td>
+              <td class="py-3 px-4 font-mono font-bold text-sky-700">5.00% SP / 5.00% TW</td>
+              <td class="py-3 px-4">15x Arrow Parts + 2x Steel + 1x Wood</td>
+              <td class="py-3 px-4">Target farming SP, TW, Silver Chariot, or reworked Tower of Gray (11.25% others)</td>
             </tr>
             <tr class="hover:bg-slate-50">
               <td class="py-3 px-4 font-bold text-teal-900">Part 4 Focus Arrow</td>
-              <td class="py-3 px-4">Part 4 pool (Crazy Diamond, The Hand, Highway Star, Harvest)</td>
-              <td class="py-3 px-4 font-mono font-bold text-teal-700">Part 4 Focused</td>
-              <td class="py-3 px-4">Fixed drop from <a href="/guides/highway-star-raid/" class="underline font-bold text-emerald-700">Highway Star Raid</a></td>
-              <td class="py-3 px-4">Targeted Morioh / Update 1 Part 4 Stand hunting</td>
+              <td class="py-3 px-4">Part 4 pool (9 Stands; 11.88% equal share others)</td>
+              <td class="py-3 px-4 font-mono font-bold text-teal-700">5.00% CD</td>
+              <td class="py-3 px-4">15x Arrow Parts + 2x Steel + 1x Wood • 57 Nijimura Tokens • <a href="/guides/part-4-arrow/" class="underline font-bold text-emerald-700">Guide</a></td>
+              <td class="py-3 px-4">Targeted Morioh / Crazy Diamond, The Hand, Bad Company &amp; Harvest hunting</td>
             </tr>
             <tr class="hover:bg-slate-50">
               <td class="py-3 px-4 font-bold text-rose-900">Part 5 Focus Arrow</td>
-              <td class="py-3 px-4">Part 5 pool only (equal non-KC share)</td>
-              <td class="py-3 px-4 font-mono font-bold text-rose-700">5.0% KC</td>
-              <td class="py-3 px-4">1x Mysterious + 5x Steel • 40 Train Tokens</td>
-              <td class="py-3 px-4">Target farming King Crimson, Kraft Work, or Little Bomber/Squad</td>
+              <td class="py-3 px-4">Part 5 pool (9 unique Stands; 11.88% equal share others)</td>
+              <td class="py-3 px-4 font-mono font-bold text-rose-700">5.00% KC</td>
+              <td class="py-3 px-4">15x Arrow Parts + 2x Steel + 1x Wood • 40 Train/HS Tokens</td>
+              <td class="py-3 px-4">Target farming King Crimson, White Album (11.88%), or Six Pistols (11.88%)</td>
             </tr>
           </tbody>
         </table>
@@ -253,8 +253,8 @@ const faqSchema = {
             class="w-12 h-12 rounded-lg object-contain bg-white border border-slate-200 p-1"
           />
           <div class="text-xs">
-            <strong class="block text-slate-900">Arrow Part Formula</strong>
-            <span class="text-slate-600 font-mono">3x Arrow Parts + 1x Steel = 1x Arrow</span>
+            <strong class="block text-slate-900">Workbench Base Formula</strong>
+            <span class="text-slate-600 font-mono">3x Arrow Parts + 2x Steel + 1x Wood = 1x Arrow</span>
           </div>
         </div>
       </div>
@@ -263,20 +263,20 @@ const faqSchema = {
         <div class="p-5 bg-slate-50 rounded-xl border border-slate-200">
           <h3 class="font-bold text-slate-900 text-sm mb-2">Crafting Lucky Arrows</h3>
           <p class="leading-relaxed mb-3">
-            Visit the <strong>Crafting Bench</strong> (or buy from Train Shop for <strong>17 Train Tokens</strong>). Combines 3 standard pulls into 1 Rare-free roll (1.5% Pinnacle).
+            Visit Big Chop's <strong>Workbench</strong> (or buy for <strong>17 Train/HS Tokens</strong>, <strong>21 Nijimura Tokens</strong>, or <strong>40 77-Rings Tokens</strong>). Combines 3 standard pulls into 1 Rare-free roll (1.50% Pinnacle).
           </p>
           <div class="p-3 bg-white rounded-lg border border-slate-200 font-mono text-[11px] text-emerald-800">
-            3x Mysterious Arrows + $10,000 Dalas = 1x Lucky Arrow
+            3x Mysterious Arrows = 1x Lucky Arrow
           </div>
         </div>
 
         <div class="p-5 bg-slate-50 rounded-xl border border-slate-200">
-          <h3 class="font-bold text-slate-900 text-sm mb-2">Forging Bizarre Arrows</h3>
+          <h3 class="font-bold text-slate-900 text-sm mb-2">Forging Bizarre &amp; Focus Arrows</h3>
           <p class="leading-relaxed mb-3">
-            Combine 9 Mysterious Arrows (or buy for <strong>33 Train Tokens</strong> in the Train Shop). Excludes Rare &amp; Epic tiers for a <strong>4.4% Pinnacle rate</strong>.
+            Combine 9 Mysterious Arrows for 1 Bizarre Arrow (4.40% Pinnacle), or 15x Arrow Parts + 2x Steel + 1x Wood for any Part 3, Part 4, or Part 5 Focus Arrow (15x Arrow Parts alone crafts Mysterious Rock for Part 9).
           </p>
           <div class="p-3 bg-white rounded-lg border border-slate-200 font-mono text-[11px] text-purple-800">
-            9x Mysterious Arrows + $25,000 Dalas = 1x Bizarre Arrow
+            9x Mysterious = Bizarre · 15 Parts+2 Steel+1 Wood = P3/4/5
           </div>
         </div>
 

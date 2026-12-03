@@ -8,11 +8,11 @@ const MAX_STAT_POINTS = MAX_LEVEL * 3; // 225 points
 const SINGLE_STAT_CAP = 166; // Live single-stat cap verified from Nov 16 patch notes
 
 const SUB_ABILITIES = [
-  { id: 'none', name: 'None (Pure Stand)', desc: 'Standard Stand combat without sub-ability moveset' },
-  { id: 'hamon-jonathan', name: 'Hamon: Jonathan Path', desc: 'Direct heavy physical overdrive, Sunlight Yellow Overdrive, healing breath' },
-  { id: 'hamon-caesar', name: 'Hamon: Caesar Path', desc: 'Bubble Launcher, Bubble Cutter, and Bubble Barrier projectile control' },
-  { id: 'hamon-zeppeli', name: 'Hamon: Zeppeli Path', desc: 'Zoom Punch, Life Magnetism Overdrive, and Torquoise Blue Overdrive' },
-  { id: 'vampire', name: 'Vampire (Stone Mask)', desc: 'High night regeneration, Space Ripper Stingy Eyes, contact freeze' }
+  { id: 'none', name: 'None (Pure Stand)', desc: 'Standard Stand combat without sub-ability moveset (100% pure Stand kit)' },
+  { id: 'hamon-jonathan', name: 'Hamon: Jonathan Path', desc: 'UPDATE 1.5: Half breathing/dash perks with Stand active; ripple no longer applies on Stand M1s' },
+  { id: 'hamon-caesar', name: 'Hamon: Caesar Path', desc: 'Bubble Launcher/Cutter/Barrier; 50% sub-ability damage during Stand barrages (UPDATE 1.5)' },
+  { id: 'hamon-zeppeli', name: 'Hamon: Zeppeli Path', desc: 'Stand users receive Sendo Hamon Overdrive instead of Wave Kick (UPDATE 1.5)' },
+  { id: 'vampire', name: 'Vampire (Stone Mask)', desc: 'UPDATE 1.5: Half dash/reduced regen with Stand; VFT executes low-HP knockbacks' }
 ];
 
 export default function BuildMaker() {

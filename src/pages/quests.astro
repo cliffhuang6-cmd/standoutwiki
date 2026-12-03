@@ -28,11 +28,22 @@ const questCategories = [
   },
   {
     id: 'side-quest',
-    name: 'Side Quests & Exploration',
+    name: 'Side & Repeatable Quests',
     category: 'Side Quest',
     badgeClass: 'bg-emerald-100 text-emerald-800 border-emerald-200',
-    description: 'Local neighborhood errands, botanical seed requests, and scrap collection tasks providing useful baseline items.',
+    description: 'Local neighborhood errands, UPDATE 1.5 accessory quests (Number One, Affordable Bamboozle, Seal The Deal, The Honored One), and repeatable daily requests.',
   },
+];
+
+const update15Npcs = [
+  { name: 'Wandering Trader', role: 'World Event NPC & Optional Boss', location: 'The Docks / Random Overworld Spawns', note: 'Trade 10 Mysterious, Lucky, or Bizarre Arrows of the same type for a random reward. Choosing "I WANNA TALK TO THE MANAGER" starts a boss fight dropping Merchant Hat, Pants, and Jacket.' },
+  { name: 'Homeless Magician', role: 'Quest Giver (The Honored One)', location: '2nd Construction Zone (near Bobby) — Thunderstorm Only', note: 'Rewards +3,000 Dalas, Crumpled Tinfoil Hat, and Six Eyes after artifact hunts, Docks Go Fish/Arm Wrestling, and fighting Crazy Theorist.' },
+  { name: 'Crazy Theorist', role: 'Quest Boss (Stand User: Mandom)', location: 'Clock Tower Crash Site (The Honored One)', note: 'Added Dec 1–3 alongside The Honored One. Uses Mandom in combat during the quest climax.' },
+  { name: 'Bricky', role: 'Quest Giver (Number One)', location: 'Beside Big Chop\'s Garden / Volcano Side', note: 'Collects 15 Rokaka fruits and guides you to Angelo\'s Stone; awards +2,500 Dalas, 1 Lucky Arrow, 1 Bizarre Arrow, and Angelo\'s Eye.' },
+  { name: 'Distressed Designer', role: 'Quest Giver (Affordable Bamboozle)', location: 'Behind Rohan\'s Villa', note: 'Villa stealth heist paying +2,500 Dalas, +5 Mysterious Arrows, plus First Clear +3 Mysterious Arrows and +1 Mysterious Arrow [Part 4].' },
+  { name: 'Lazy Landscaper', role: 'Quest Giver (Seal The Deal)', location: 'The Shore / Beachfront', note: 'Starts the beachfront seal chain leading to Sealsar Zeppeli and Josef Joseal for +5,000 Dalas and the Joseal Badge.' },
+  { name: 'Sealsar Zeppeli & Josef Joseal', role: 'Seal The Deal Quest Combatant & NPC', location: 'The Shore / Offshore', note: 'Battle Sealsar Zeppeli, then ride Josef Joseal offshore to defeat Clash. Note: Josef Joseal\'s standalone Enemy/Boss Trello card was retired—he now operates strictly as an active NPC in Seal The Deal.' },
+  { name: 'Clash (formerly Bizarre Shark)', role: 'Ocean Hazard / Seal The Deal Target', location: 'Open Sea (Combat-Tag Escape Spawn)', note: 'Renamed from Bizarre Shark to Clash in UPDATE 1.5. Spawns if you try swimming into deep water while combat-tagged, and acts as the offshore target in Seal The Deal.' }
 ];
 
 ---
@@ -127,7 +138,7 @@ const questCategories = [
                   <div>
                     <div class="flex items-center justify-between gap-2 mb-2">
                       <span class={`px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider rounded ${cat.badgeClass}`}>
-                        {quest.category}
+                        {quest.category === 'Daily Quest' ? 'Repeatable Quest' : quest.category}
                       </span>
                       <span class="text-xs font-semibold text-slate-500">
                         📍 {quest.location}
@@ -200,6 +211,40 @@ const questCategories = [
         );
       })}
     </div>
+
+    <!-- UPDATE 1.5 NPCs, Bosses & World Events Directory -->
+    <section id="update-15-npcs" class="mt-16 scroll-mt-24 bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 mb-6 border-b border-slate-200">
+        <div>
+          <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[11px] font-extrabold mb-1">
+            UPDATE 1.5 &amp; Dec 1–3 Directory
+          </span>
+          <h2 class="text-2xl font-black text-slate-900 tracking-tight">
+            New NPCs, Bosses &amp; Raid Encounters
+          </h2>
+        </div>
+        <div class="flex flex-wrap gap-2 text-xs font-bold">
+          <a href="/guides/nijimura-house-raid/" class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">Nijimura House Raid (25+) →</a>
+          <a href="/guides/wandering-trader/" class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">Wandering Trader →</a>
+          <a href="/guides/six-eyes/" class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">The Honored One &amp; Six Eyes →</a>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+        {update15Npcs.map((entry) => (
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col justify-between">
+            <div>
+              <span class="text-[10px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded">
+                {entry.role}
+              </span>
+              <h3 class="text-base font-black text-slate-900 mt-2">{entry.name}</h3>
+              <p class="text-[11px] font-bold text-slate-500 mt-0.5">📍 {entry.location}</p>
+              <p class="text-xs text-slate-700 leading-relaxed mt-2">{entry.note}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
 
   </div>
 </Layout>

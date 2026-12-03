@@ -129,7 +129,7 @@ export const guides: Guide[] = [
     "category": "Combat & Moves",
     "description": "Full Roblox STAND OUT controls for PC, Xbox/PS controller & Mobile. Includes Shift Lock (Left Alt), Inventory (Tab/Z), Universal Evasive (X), EX moves (T), and Nov 24 console D-pad layout.",
     "readingTime": "6 min read",
-    "updatedDate": "2026-11-27",
+    "updatedDate": "2026-12-04",
     "tableOfContents": [
       {
         "id": "pc-keybinds",
@@ -194,7 +194,7 @@ export const guides: Guide[] = [
         "id": "troubleshooting",
         "title": "Common Beginner Input Mistakes & Fixes",
         "content": "Most new player control issues come from Roblox muscle memory conflicting with STAND OUT defaults. If a skill stops responding after a cutscene or ragdoll, press Esc twice or recall and resummon your Stand with E (or unequip items with Tab/Z).",
-        "warning": "Do not press Left Shift expecting Shiftlock—it triggers Sprint. Use Left Alt on PC or R3 on controller. Also remember Universal Evasive costs 1 EX Bar with a 45-second cooldown (30 seconds in 1v1 Ranked) and cannot activate at 0 EX.",
+        "warning": "Do not press Left Shift expecting Shiftlock—it triggers Sprint. Use Left Alt on PC or R3 on controller. Also note UPDATE 1.5 raised Universal Evasive to a standardized 50-second cooldown (1 EX Bar), enabled EX gain when taking hits, and allowed NPCs to trigger Universal Evasive too.",
         "tips": [
           "Always unlock your Smartphone from Meryl Mei Qi Quest 2 first so Z-key Fast Travel, Map, and Code Redemption work properly.",
           "Crouch (C) whenever infiltrating Rohan's villa or camera-guarded rooms so you can see and avoid red CCTV vision cones."
@@ -414,11 +414,11 @@ export const guides: Guide[] = [
   },
   {
     "slug": "lucky-arrows",
-    "title": "Stand Out Lucky Arrows Guide: Obtainment, Rates & Pity Math",
+    "title": "Stand Out Lucky Arrows Guide: Crafting, Rates & Odds Math",
     "category": "Starter",
-    "description": "Everything you need to know about Lucky Arrows in Stand Out. Discover crafting table recipes, 1.5% Pinnacle drop rates, world spawns, and pity mechanics.",
+    "description": "Complete Lucky Arrow guide for Roblox STAND OUT (UPDATE 1.5): verified 42.5% Epic / 34.0% Legendary / 22.1% Mythical / 1.5% Pinnacle odds, Workbench recipe (3x Mysterious), and Raid Shop token prices.",
     "readingTime": "6 min read",
-    "updatedDate": "2026-11-16",
+    "updatedDate": "2026-12-04",
     "tableOfContents": [
       {
         "id": "lucky-rates",
@@ -445,72 +445,73 @@ export const guides: Guide[] = [
       {
         "id": "lucky-rates",
         "title": "Drop Probabilities & 1.5% Pinnacle Math",
-        "content": "The Lucky Arrow represents the primary bridge between standard arrow grinding and high-rarity Stand acquisition. Unlike standard Mysterious Arrows which feature a baseline ~0.50% Pinnacle tier probability, Lucky Arrows elevate Pinnacle Stand chances to an impressive 1.5%—a 3x statistical improvement. Furthermore, Common and low Rare tier outcomes are drastically suppressed.",
+        "content": "The Lucky Arrow eliminates Rare Stands entirely while matching the cumulative Pinnacle probability of rolling 3 standard Mysterious Arrows (1 - 0.995^3 = 1.50%). There is no Common tier in STAND OUT; lowest natural arrow rarity is Rare, and UPDATE 1.5 displays in-game RNG percentages to two decimal places.",
         "table": {
           "headers": [
             "Stand Rarity",
-            "Mysterious Arrow Chance",
-            "Lucky Arrow Chance",
-            "Statistical Difference"
+            "Mysterious Arrow (Est.)",
+            "Lucky Arrow (Official)",
+            "Pool Advantage"
           ],
           "rows": [
             [
-              "Pinnacle (SP, TW, KC)",
+              "Pinnacle (SP, TW, KC, CD)",
               "~0.50%",
               "1.50%",
-              "+200% Increase (3x)"
+              "3x baseline rate"
             ],
             [
-              "Mythical (November Rain, etc.)",
-              "0.43%",
-              "4.50%",
-              "+946% Increase (10.5x)"
+              "Mythical (White Album, Bad Co, etc.)",
+              "~5.00%",
+              "22.10%",
+              "High-tier focus"
             ],
             [
-              "Legendary (MR, SC, etc.)",
-              "4.00%",
-              "22.00%",
-              "+450% Increase (5.5x)"
+              "Legendary (Silver Chariot, Emperor, etc.)",
+              "~14.50%",
+              "34.00%",
+              "More than double baseline"
             ],
             [
-              "Epic (Kraft Work, etc.)",
-              "13.50%",
-              "42.00%",
-              "+211% Increase (3.1x)"
+              "Epic (Six Pistols, Kraft Work, etc.)",
+              "~35.00%",
+              "42.50%",
+              "Most common floor"
             ],
             [
-              "Rare / Common Pool",
-              "82.00%",
-              "30.00%",
-              "-63.4% Reduction"
+              "Rare (Tower of Gray, Beach Boy, etc.)",
+              "~45.00%",
+              "0.00% (Excluded)",
+              "Completely eliminated"
             ]
           ]
         }
       },
       {
         "id": "crafting-recipe",
-        "title": "Crafting Bench Materials & Recipes",
-        "content": "Players do not need to rely solely on world RNG to obtain Lucky Arrows. Any Advanced Crafting Bench (located in Downtown and the Beach Warehouse) can assemble a Lucky Arrow using: 1 Mysterious Arrow, 10 High-Grade Scrap Metal, and 3 Gold Ingots. Scrap drops from robotic mobs and vehicle wreckage, while Gold Ingots are mined or awarded from raid chests.",
+        "title": "Workbench Recipe & Raid Token Prices",
+        "content": "You can craft Lucky Arrows directly at Big Chop's Garden Workbench using 3x Mysterious Arrows (no extra scrap or gold ingots needed per official Workbench recipes), or buy them cleanly using raid tokens.",
         "steps": [
-          "Collect 1 standard Mysterious Arrow from story quests or map drops.",
-          "Farm 10 Scrap Metal by destroying scrap cars in the Industrial Yard.",
-          "Acquire 3 Gold Ingots from Passione Train Raid chests or mineral nodes.",
-          "Approach the Advanced Crafting Bench and craft the Lucky Arrow (takes 30s)."
+          "Craft at Big Chop's Workbench: Combine 3x Mysterious Arrows = 1x Lucky Arrow.",
+          "Train Raid Shop & Highway Star Shop: Purchase 1x Lucky Arrow for 17 Raid Tokens.",
+          "Nijimura House Shop (25+): Purchase 1x Lucky Arrow for 21 Tokens.",
+          "77 Rings Shop (45+): Purchase 1x Lucky Arrow for 40 Tokens.",
+          "Free Quests & Codes: Claim +1 Lucky Arrow from Side Quest 'Number One' (Bricky) and active promo code 300KMEMBERS!."
         ]
       },
       {
         "id": "map-spawns",
-        "title": "Fixed World Spawn Coordinates & Timers",
-        "content": "Lucky Arrows have a natural map spawn cycle of once every 90 minutes across four dedicated world locations: the Colosseum upper arches, the Park fountain hidden recess, the Sewer maintenance walkway, and the Rooftop air duct behind the Police Station. Spawns announce a subtle golden ambient chime across the server.",
+        "title": "World Drops, Trader & Bounties",
+        "content": "Beyond crafting and raid shops, Lucky Arrows can drop from overworld spawn tables, event encounters, and quests. Once you accumulate 10 identical Lucky Arrows, you can even gamble all 10 with the Docks Wandering Trader for a randomized pool item.",
         "tips": [
-          "Use a high-mobility Stand like Walking Heart or Hermit Purple to reach rooftop spawn points before other players arrive."
+          "Complete Distressed Designer's 'Affordable Bamboozle' (+5 Mysterious Arrows + First Clear +3) and feed leftover Mysterious Arrows directly into Lucky Arrow crafting."
         ]
       },
       {
         "id": "pity-system",
-        "title": "Arrow Pity Counter & Guaranteed Rarity",
-        "content": "Every non-Pinnacle arrow consumed increases your internal server Pity Counter by +0.02% for standard arrows and +0.15% for Lucky Arrows. Once your pity reaches 100%, the next arrow consumed guarantees a Pinnacle tier Stand (Star Platinum, The World, or King Crimson). Pity resets to zero upon rolling any Pinnacle Stand.",
-        "warning": "Pity counters are bound to your player account, but eating an unmutated Rokakaka fruit does NOT wipe your arrow pity counter. You can safely reset low-tier Stands without losing built pity."
+        "title": "Does Stand Out Have an Arrow Pity System?",
+        "content": "No. Per official Studio Umbra probability documentation, STAND OUT uses independent Bernoulli trials with zero hidden pity counter—no roll guarantees a Pinnacle drop after X failed attempts. Lucky Arrows match 3 standard arrows specifically because 1 - (1 - 0.005)^3 = 1.49%, matching the published 1.50% odds.",
+        "warning": "Before spending Lucky Arrows hunting Story-Locked Stands (Catch The Rainbow, Burning Down the House, Strength, Cinderella, Rolling Stones, Super Fly, Lyin' Eyes), complete Storyline Chapter 10 first or use Part Focus Arrows (Part 3 / Part 4 / Part 5)."
       },
       {
         "id": "when-to-use",
@@ -526,9 +527,9 @@ export const guides: Guide[] = [
     "slug": "bizarre-arrows",
     "title": "Bizarre Arrow Farming Guide: Train Raids & 4.4% Pinnacle Strategy",
     "category": "Endgame & Raids",
-    "description": "Focused farming strategy for Bizarre Arrows in STAND OUT: Passione Train Raid token loops (33 Tokens), 9x Mysterious forging routes, and when to roll vs save.",
+    "description": "Complete Bizarre Arrow guide for UPDATE 1.5: official 57.9% Legendary / 37.7% Mythical / 4.4% Pinnacle rates, 9x Mysterious Workbench craft, and Raid Shop prices.",
     "readingTime": "5 min read",
-    "updatedDate": "2026-11-16",
+    "updatedDate": "2026-12-04",
     "tableOfContents": [
       {
         "id": "bizarre-rates",
@@ -555,71 +556,65 @@ export const guides: Guide[] = [
       {
         "id": "bizarre-rates",
         "title": "4.4% Pinnacle Rate & Rare Pool Elimination",
-        "content": "The Bizarre Arrow is the premier summon artifact in STAND OUT. Offering an unprecedented 4.4% base Pinnacle rate (over 62 times higher than a standard Mysterious Arrow), its true power lies in its total elimination of the Common and Rare tiers. Every single roll is guaranteed to result in an Epic, Legendary, Mythical, or Pinnacle tier Stand.",
+        "content": "The Bizarre Arrow is the highest-tier general arrow in STAND OUT, matching 9 standard Mysterious Arrows for Pinnacle odds (4.40%) while excluding all Rare and Epic Stands completely. With White Album (Mythical) added in UPDATE 1.5 alongside Bad Company and The Hand, a 37.70% Mythical chance makes Bizarre Arrows devastating value.",
         "table": {
           "headers": [
             "Rarity Tier",
             "Bizarre Arrow Rate",
-            "Guaranteed Quality",
-            "Pool Comparison"
+            "Included Highlights",
+            "Comparison"
           ],
           "rows": [
             [
               "Pinnacle",
               "4.40%",
-              "Star Platinum, The World, King Crimson",
-              "Highest in the game"
+              "Star Platinum, The World, King Crimson, Crazy Diamond",
+              "Matches 9 Mysterious Arrows"
             ],
             [
               "Mythical",
-              "12.60%",
-              "November Rain, Highway Star, Mandom",
-              "3x Lucky Arrow rate"
+              "37.70%",
+              "White Album, Bad Company, The Hand, Mandom, Highway Star",
+              "Top chance for Mythicals"
             ],
             [
               "Legendary",
-              "45.00%",
-              "Silver Chariot, Magician's Red, etc.",
-              "Near 1 in 2 probability"
+              "57.90%",
+              "Silver Chariot, Emperor, Magician's Red, Death 13",
+              "Floor outcome"
             ],
             [
-              "Epic",
-              "38.00%",
-              "Kraft Work, Notorious B.I.G, etc.",
-              "Baseline floor result"
-            ],
-            [
-              "Common / Rare",
+              "Rare & Epic",
               "0.00%",
               "Completely Excluded",
-              "Zero trash roll risk"
+              "Zero Rare/Six Pistols/Harvest rolls"
             ]
           ]
         }
       },
       {
         "id": "raid-obtainment",
-        "title": "Passione Train Raid Drop Conditions",
-        "content": "Bizarre Arrows cannot be purchased from standard NPC stores. Their primary acquisition source is completing the Passione Train Raid on Hard or Nightmare difficulty. The final reward chest awards a guaranteed Bizarre Arrow to the party MVP (highest damage contribution) and has a 25% drop rate for all surviving squad members.",
+        "title": "Raid Shops, Quests & Active Codes",
+        "content": "Bizarre Arrows drop across all major Raid token vendors (Level 25+ Nijimura House through Level 45+ 77 Rings) and side quests. You can currently claim free Bizarre Arrows directly via promo codes IMSORRYBANDITS (+1) and 300KMEMBERS! (+1).",
         "steps": [
-          "Form a coordinated 4-player party (1 Tank, 2 DPS, 1 Support).",
-          "Queue for Passione Train Raid: Nightmare difficulty at the Train Station.",
-          "Successfully clear all 3 train car defense phases and defeat the Boss.",
-          "Open the Golden Vault Chest in the conductor cabin."
+          "Passione Train Raid (40+) & Highway Star Shop: Purchase for 33 Raid Tokens (cheapest shop price).",
+          "Nijimura House Raid Shop (25+): Purchase for 63 Tokens while farming Part 4 materials.",
+          "77 Rings Raid Shop (45+): Purchase for 80 Tokens alongside Pluck Sword components.",
+          "Quests: Claim from Bricky's 'Number One' (+1), Old Lady's 'The Statue of Sorrow' (+1), and Angelo's 'Big Business' (+1)."
         ]
       },
       {
         "id": "crafting-formula",
-        "title": "High-Tier Crafting Bench Blueprint",
-        "content": "Players who master the crafting profession can forge a Bizarre Arrow at the Master Forge in the Industrial District. The blueprint requires: 3 Lucky Arrows, 1 Refined Meteorite Shard, and 50,000 Dalas. Meteorite Shards drop exclusively from world meteor impact events.",
-        "warning": "Forging at the Master Forge has a 10% critical failure chance without the Blacksmith Apprentice gang perk. Ensure your guild active buffs are running."
+        "title": "Workbench Recipe (9x Mysterious Arrows)",
+        "content": "You can forge a Bizarre Arrow reliably at Big Chop's Garden Workbench using 9x Mysterious Arrows (or chain 3x Mysterious -> 1x Lucky if hunting Epics too). There is zero crafting failure RNG.",
+        "warning": "Bizarre Arrows exclude Epics—if you want UPDATE 1.5's new Epic Stand Six Pistols, use Mysterious Arrow [Part 5] (11.88%) or a Lucky Arrow (42.5% Epic tier) instead!"
       },
       {
         "id": "focus-rolling",
-        "title": "Stacking Focus Items with Bizarre Arrows",
-        "content": "Combining a Bizarre Arrow with a Part 3 or Part 5 Focus Artifact guarantees that the 4.4% Pinnacle pull can ONLY produce the specific Pinnacle Stand of that era. For example, using a Part 3 Focus Artifact with a Bizarre Arrow isolates the Pinnacle outcome to Star Platinum or The World, preventing King Crimson from diluting your target.",
+        "title": "Choosing Between Bizarre Arrows & Part Focus Arrows",
+        "content": "Focus items (Mysterious Arrow [Part 3], [Part 4], and [Part 5]) are separate arrows rather than modifiers stacked onto Bizarre Arrows. If you only want Star Platinum / TW (5% each on Part 3), Crazy Diamond (5% on Part 4), or King Crimson / White Album (5% KC / 11.88% WA on Part 5), craft Part Focus Arrows (15x Arrow Parts + 2x Steel + 1x Wood) instead of burning general Bizarre Arrows.",
         "tips": [
-          "Always use Bizarre Arrows inside private server safe zones to prevent open-world gankers from interrupting the 6-second summon animation."
+          "Bank any duplicate Pinnacle onto a Stand Storage Chip at D'Arby before rolling Bizarre Arrows."
         ]
       },
       {
@@ -1044,9 +1039,9 @@ export const guides: Guide[] = [
     "slug": "hamon",
     "title": "Hamon Mastery Guide: Lisa Lisa Quest, Breathing & Path Branches",
     "category": "Progression",
-    "description": "Master the ancient Ripple martial art in Stand Out. Lisa Lisa training locations, breathing rhythm bar mechanics, and Jonathan vs Caesar vs Zeppeli paths.",
+    "description": "Master Hamon in UPDATE 1.5: Lisa Lisa's 300-breath trial, new +10% breathing DR, 50% hybrid Stand scaling, Zeppeli Sendo Hamon Overdrive swap & Pluck synergy.",
     "readingTime": "6 min read",
-    "updatedDate": "2026-11-16",
+    "updatedDate": "2026-12-04",
     "tableOfContents": [
       {
         "id": "hamon-obtainment",
@@ -1085,7 +1080,7 @@ export const guides: Guide[] = [
       {
         "id": "breathing-rhythm",
         "title": "Ripple Bar Management & Overdrive Breath",
-        "content": "Hamon introduces a dedicated yellow Ripple Bar beneath your health. Holding the Breath key (B) charges your Ripple bar at 15% per second. All Hamon combat moves consume Ripple energy; maintaining above 75% Ripple grants a passive +10% melee damage boost and reduces incoming physical damage.",
+        "content": "Hamon charges a golden Ripple gauge below your HP bar. In UPDATE 1.5 (November 29, 2026), Hamon breathing now also grants a +10% Damage Resistance boost—however, Stand users only gain HALF (50%) of breathing benefits (5% DR) and half of Hamon dash buffs compared to pure Hamon fighters.",
         "table": {
           "headers": [
             "Path Specialization",
@@ -1118,9 +1113,9 @@ export const guides: Guide[] = [
       {
         "id": "path-branches",
         "title": "Jonathan vs Caesar vs Zeppeli Specializations",
-        "content": "At Hamon Mastery Level 3, Lisa Lisa allows you to choose one of three specialization paths. Jonathan Path provides maximum raw physical scaling and guardbreak pressure; Caesar Path offers exceptional ranged bubbles for zoning; Zeppeli Path provides the iconic Zoom Punch stun extender. Crucially, as of the Nov 16 update, Zeppeli and Caesar Hamon automatically infuse Hamon into your Stand strikes passively without requiring manual breathing, and the Hamon training mask can now be re-obtained if lost.",
+        "content": "Choose Jonathan (raw overdrive burst), Caesar (bubbles & lenses), or Zeppeli (mobility & spin). Following UPDATE 1.5: Jonathan Hamon no longer applies Hamon ripple procs onto Stand M1 swings, and Zeppeli Hamon Stand hybrids receive Sendo Hamon Overdrive instead of Sendo Wave Kick (whereas pure Zeppeli fighters retain Wave Kick). Additionally, sub-abilities deal 50% damage if cast mid-Stand barrage.",
         "tips": [
-          "Jonathan Path is recommended for aggressive melee brawlers, while Caesar Path is ideal for tactical zoning playstyles."
+          "Pure (Standless) Hamon builds keep the full +10% breathing damage resistance and full dash bonuses after UPDATE 1.5."
         ]
       },
       {
@@ -1143,9 +1138,9 @@ export const guides: Guide[] = [
     "slug": "vampire",
     "title": "Vampire Sub-Ability Guide: Stone Mask, Blood Bar & Sunlight Gear",
     "category": "Progression",
-    "description": "Master the Vampire Sub-Ability in Stand Out. Covers Stone Mask obtainment, 250 max Blood scaling, Vaporatization Freezing Technique (freeze trigger fixed Nov 22), downed Blood Drain execution, and Shadow Cloak protection.",
+    "description": "Master Vampire in UPDATE 1.5: Ancient Stone Mask (Train Shop/DIO), hybrid regen & dash nerfs, Vampiric Retaliation change, Vaporization Freeze execute & Shadow Cloak.",
     "readingTime": "6 min read",
-    "updatedDate": "2026-11-26",
+    "updatedDate": "2026-12-04",
     "tableOfContents": [
       {
         "id": "stone-mask",
@@ -1183,50 +1178,50 @@ export const guides: Guide[] = [
       {
         "id": "blood-meter",
         "title": "Blood Bar Drain Rate & M2 Siphon Mechanics",
-        "content": "Vampires use a Blood Reserve scaling up to 250 Blood at max Ability. You regenerate 20% faster with Blood and 20% slower without it (PvP healing requires blood). In Update 1, Blood Drain can also execute downed enemies to prevent Mandom or Crazy Diamond revives, and the Nov 22 patch fixed Vaporatization Freezing Technique sometimes failing to trigger freeze.",
+        "content": "Vampires manage a Blood Reserve scaling up to 250 with Ability. In UPDATE 1.5 (Nov 29), Vampire regeneration and dash buffs were reduced/halved while using an active Stand, Vampiric Retaliation no longer breaks guard, and Vaporization Freezing Technique received updated visuals/audio alongside a 10% slower startup and the ability to execute low-HP opponents if knocked back during the freeze.",
         "table": {
           "headers": [
             "Vampire Ability",
             "Resource / Mechanic",
             "Cooldown",
-            "Combat Effect"
+            "UPDATE 1.5 Effect"
           ],
           "rows": [
             [
               "Blood Drain",
               "Refills Blood + Heals",
               "18s",
-              "Grabs enemy, heals, throws left; executes downed targets"
+              "Throws target & executes downed enemies cleanly"
             ],
             [
               "Space Ripper Stingy Eyes",
-              "2 HP Cost (+10% Range)",
+              "2 HP Cost",
               "12s",
-              "Uninterruptible eye lasers; extra headshot damage"
+              "Pressurized eye lasers (usable safely in ranged pokes)"
             ],
             [
-              "Vaporatization Freezing Technique",
-              "3s Solid Freeze",
+              "Vaporization Freezing Technique",
+              "Slowed 10% + Visual Rework",
               "18s",
-              "Freeze trigger fixed Nov 22; heavy blow shatters for +25 DMG"
+              "Freezes target; executes low-HP foes when knocked back mid-freeze"
             ],
             [
               "Hypnosis",
-              "Hold to Choose Command",
+              "Hold Command",
               "16s",
-              "Dance, follow, flee, stay, or drop held item"
+              "Follow/flee/drop/dance (blocked partially by Doom Repeller)"
             ],
             [
               "Vampiric Retaliation (2 EX)",
-              "Evasive Spin Lasers",
+              "No Longer Guard Breaks",
               "60s",
-              "Usable while stunned/ragdolled; breaks guard (parriable)"
+              "Usable out of hitstun; no longer breaks blocking enemies post-1.5"
             ],
             [
               "Zombie Transformation (1 EX)",
               "Up to 3 Zombies",
               "—",
-              "Raises corpses within 8 studs at 30% HP/DMG"
+              "Raises nearby corpses at 30% HP/DMG"
             ]
           ]
         }
@@ -1257,11 +1252,11 @@ export const guides: Guide[] = [
   },
   {
     "slug": "raids",
-    "title": "Stand Out Raids Guide: Passione Train & 77 Rings Walkthrough",
+    "title": "Stand Out Raids Guide: Nijimura House (25+), Passione Train (40+) & 77 Rings (45+)",
     "category": "Endgame & Raids",
-    "description": "Conquer endgame raids in Stand Out. Master Passione Train and 77 Rings Raid strategies, boss telegraphs, team comps, and exclusive loot drops.",
+    "description": "Master all 3 Raids in UPDATE 1.5: new Level 25+ Nijimura House Raid & Token Shop, Level 40+ buffed Passione Train Raid (+25% rewards), and 77 Rings Tarkus/DIO raid.",
     "readingTime": "8 min read",
-    "updatedDate": "2026-11-16",
+    "updatedDate": "2026-12-04",
     "tableOfContents": [
       {
         "id": "raid-entry",
@@ -1287,30 +1282,33 @@ export const guides: Guide[] = [
     "sections": [
       {
         "id": "raid-entry",
-        "title": "Passione Train & 77 Rings Requirements",
-        "content": "Raids represent the pinnacle collaborative content in STAND OUT. Passione Train Raid unlocks at Level 45 and pits 4 players against moving train car waves before fighting Boss Prosciutto & Pesci. The 77 Rings Raid is started through Donatello in Honolulu, featuring a 5-stage trial: Graveyard undead waves, broken bridge parkour, Training Hall, Tarkus boss fight, frozen mountain scaling with hypothermia campfires, and the Shrine of DIO boss battle. Following the Nov 16 update, defeating any raid boss grants an instant 100% full health heal, losing a raid no longer incurs a cooldown penalty, and Top 3 weekly raid leaderboard finishers receive the exclusive Heaven's Door Prime Stand Chip.",
+        "title": "All 3 Raids: Nijimura House (25+), Train (40+) & 77 Rings (45+)",
+        "content": "TALK to Donatello near the Museum of Oahu park to queue Bizarre Adventure Raids. UPDATE 1.5 introduced the lower-level Nijimura House Raid (Recommended Level 25+), pushed the Passione Train Raid up from Level 25 to 40+ with +25% more EXP/Dalas and +20% NPC HP (+10% NPC damage excluding Pesci), added a visible raid timer for invaders, shortened Coco Jumbo defense with denser enemy waves, and fixed vault-interruption softlocks (benefiting both Train and 77 Rings).",
         "table": {
           "headers": [
             "Raid Name",
-            "Level Req.",
-            "Party Size",
-            "Primary Boss",
-            "Key Rewards"
+            "Rec. Level",
+            "Boss Encounters",
+            "Notable Shop & Drops"
           ],
           "rows": [
             [
+              "Nijimura House Raid",
+              "Level 25+",
+              "Okuyasu (Exterior) & Keicho Nijimura (Attic)",
+              "Part 4 Arrow (57 Tokens), Keicho's Bow & Earrings (100), Crazy Diamond Chip (200)"
+            ],
+            [
               "Passione Train Raid",
-              "Level 45+",
-              "2 - 4 Players",
-              "Prosciutto & Pesci",
-              "Bizarre Arrow, High Scrap, Train Passes"
+              "Level 40+ (was 25)",
+              "Prosciutto (Grateful Dead) & Pesci",
+              "+25% EXP/Dalas buff, Part 5 Arrow (40), Pesci's Jacket (25), King Crimson Chip (200)"
             ],
             [
               "77 Rings Raid",
-              "Level 50 (Max)",
-              "3 - 5 Players",
-              "SWAT Commander & Rings",
-              "DIO's Diary, Opal Roka, Master Chips"
+              "Level 45+",
+              "Tarkus & Dio Brando (Shrine)",
+              "Pluck Sword parts, Tarkus's Helmet (+12% DR), Stone Mask (10 Tokens), Bizarre Arrow (80)"
             ]
           ]
         }
@@ -1353,9 +1351,9 @@ export const guides: Guide[] = [
     "slug": "bosses",
     "title": "Stand Out Bosses Guide: World Spawn Timers, Movesets & Drops",
     "category": "Progression",
-    "description": "Defeat every world boss in Stand Out. Spawn timers, attack telegraphs, guardbreak counters, and loot tables for Bobby Jean, SWAT Captain, and Prosciutto.",
+    "description": "Defeat every Boss in Stand Out (UPDATE 1.5): Wandering Trader boss (Merchant Set), Okuyasu & Keicho, Crazy Theorist (Mandom), Clash, Prosciutto, Tarkus & DIO.",
     "readingTime": "7 min read",
-    "updatedDate": "2026-11-16",
+    "updatedDate": "2026-12-04",
     "tableOfContents": [
       {
         "id": "world-boss-timers",
@@ -1381,44 +1379,57 @@ export const guides: Guide[] = [
     "sections": [
       {
         "id": "world-boss-timers",
-        "title": "World Boss Spawn Timers & Locations",
-        "content": "World bosses roam designated public zones across O'ahu and drop unique legendary accessories and large cash bounties. When a boss spawns, a global server notification appears in chat. Bosses despawn after 15 minutes if not engaged.",
+        "title": "Boss Roster, Event Bosses & Quest Fights (UPDATE 1.5)",
+        "content": "Beyond regular overworld spawns (Jotaro [Day, 800 HP, SP Chip] and DIO [Night, 1000 HP, Stone Mask / TW Chip]), UPDATE 1.5 added several notable Boss encounters and adjusted Universal Evasive—every NPC and Boss now uses the 50-second Universal Evasive to break long combos! Note that Josef Joseal's standalone Enemy/Boss card was retired on Trello as he now operates purely as an interactive NPC in Seal The Deal, while Bizarre Shark was officially renamed Clash.",
         "table": {
           "headers": [
-            "World Boss",
-            "Spawn Interval",
-            "Location",
-            "Recommended Level",
-            "Signature Drop"
+            "Boss / Encounter",
+            "Trigger / Location",
+            "Recommended Lv",
+            "Signature Drops / Purpose"
           ],
           "rows": [
             [
-              "SWAT Captain",
-              "Every 30 mins",
-              "Downtown Bank Plaza",
+              "Wandering Trader",
+              "Docks World Event ('I WANNA TALK TO THE MANAGER')",
               "Level 35+",
-              "Tactical Vest (+20 HP)"
+              "Merchant Hat, Merchant Pants & Merchant Jacket (Merchant Set)"
             ],
             [
-              "Bobby Jean",
-              "Every 45 mins",
-              "Harbor Shipping Pier",
+              "Okuyasu & Keicho Nijimura",
+              "Nijimura House Raid (Donatello Queue)",
+              "Level 25+",
+              "Raid Tokens for Part 4 Arrow (57) & Keicho's Bow/Earrings (100)"
+            ],
+            [
+              "Crazy Theorist (Mandom)",
+              "The Honored One Quest Climax (Clock Tower)",
+              "Level 40+",
+              "Progression fight unlocking Docks dumpster -> Six Eyes & Tinfoil Hat"
+            ],
+            [
+              "Sealsar Zeppeli & Clash",
+              "Seal The Deal Side Quest / Deep Sea Combat-Escape",
+              "Level 25+",
+              "Clash (formerly Bizarre Shark) must be defeated with basic attacks offshore"
+            ],
+            [
+              "Jotaro (800 HP) / DIO (1000 HP)",
+              "Day / Night World Spawns",
+              "Level 40+",
+              "Jotaro Set / SP Chip · DIO Set / Stone Mask / TW Chip"
+            ],
+            [
+              "Tarkus & Dio Brando",
+              "77 Rings Raid Stages 3 & 5",
               "Level 45+",
-              "Glory Holster (+15% Gun DMG)"
+              "Tarkus's Helmet (+12% DR), Pluck Sword parts & Bizarre Tokens"
             ],
             [
-              "Prosciutto & Pesci",
-              "Every 60 mins",
-              "Train Station Platform 3",
-              "Level 45+",
-              "Passione Overcoat (+12% DMG)"
-            ],
-            [
-              "Vampire Lord",
-              "Midnight Only",
-              "Catacombs Crypt",
-              "Level 50 (Max)",
-              "Ancient Stone Mask"
+              "Prosciutto & Highway Star",
+              "Passione Train Raid (40+) / HS Raid (35+)",
+              "Level 35–40+",
+              "Part 5 Tokens, Pesci's Jacket, HS Stand Chip & KC Chip (Headshot Bearing Toss ragdolls HS!)"
             ]
           ]
         }
@@ -1585,9 +1596,9 @@ export const guides: Guide[] = [
     "slug": "crafting",
     "title": "Stand Out Crafting Guide: Workbenches, Recipes & Materials",
     "category": "Economy",
-    "description": "Master the crafting system in Stand Out. Verified Workbench recipes for Lucky Arrows (3x Mysterious), Bizarre Arrows (9x Mysterious), Part 3/5 Focus Arrows, Pluck Sword, and 2x EXP/Coin Boosters.",
+    "description": "Complete Workbench crafting recipes in STAND OUT (UPDATE 1.5): Mysterious/Lucky/Bizarre Arrows, Part 3/4/5 Focus Arrows, Mysterious Rock, Pluck Sword, and Doom Repeller.",
     "readingTime": "6 min read",
-    "updatedDate": "2026-11-26",
+    "updatedDate": "2026-12-04",
     "tableOfContents": [
       {
         "id": "crafting-benches",
@@ -1614,50 +1625,58 @@ export const guides: Guide[] = [
       {
         "id": "crafting-benches",
         "title": "Workbench Locations Across the City",
-        "content": "Crafting in STAND OUT takes place at Workbenches (including Big Chop's Garden Workbench and Blacksmith). Crafting consumes bound materials first, and Nov 18 fixed benches failing during another player's Time Stop.",
+        "content": "Workbenches (such as Big Chop's Garden Workbench) handle every Stand Arrow, Part Focus Arrow, weapon, and accessory recipe. Per UPDATE 1.5, crafting now automatically consumes your lowest-tier Rokakaka fruit first so valuable S/SSS fruits aren't wasted.",
         "table": {
           "headers": [
             "Crafted Item",
-            "Bench / NPC",
-            "Verified Materials Needed",
-            "Notes"
+            "Exact Workbench Recipe",
+            "Notes & Tips"
           ],
           "rows": [
             [
               "Mysterious Arrow",
-              "Basic Workbench",
-              "3x Arrow Parts + 1x Steel Ingot",
-              "Core Stand awakening catalyst"
+              "3x Arrow Parts + 2x Steel Ingots + 1x Wood",
+              "Baseline Stand summoning arrow"
             ],
             [
               "Lucky Arrow",
-              "Blacksmith / Bench",
-              "3x Mysterious Arrows + 10,000 Dalas",
-              "Excludes Rare tier (1.5% Pinnacle)"
+              "3x Mysterious Arrows",
+              "Excludes Rare tier (1.50% Pinnacle)"
             ],
             [
               "Bizarre Arrow",
-              "Master Forge / Bench",
-              "9x Mysterious Arrows + 25,000 Dalas",
-              "Excludes Rare & Epic (4.4% Pinnacle)"
+              "9x Mysterious Arrows",
+              "Excludes Rare & Epic (4.40% Pinnacle / 37.70% Mythical)"
             ],
             [
-              "Mysterious Arrow [Part 3 / 5]",
-              "Workbench",
-              "1x Mysterious Arrow + 5x Steel Ingots",
-              "5% focus rate for SP/TW or KC"
+              "Mysterious Arrow [Part 3]",
+              "15x Arrow Parts + 2x Steel Ingots + 1x Wood",
+              "5% SP / 5% TW; 11.25% other 8 Part 3 Arrow Stands"
+            ],
+            [
+              "Mysterious Arrow [Part 4]",
+              "15x Arrow Parts + 2x Steel Ingots + 1x Wood",
+              "5% Crazy Diamond; 11.88% other 8 Part 4 Arrow Stands"
+            ],
+            [
+              "Mysterious Arrow [Part 5]",
+              "15x Arrow Parts + 2x Steel Ingots + 1x Wood",
+              "5% King Crimson; 11.88% other 8 Part 5 Stands (incl. Six Pistols & White Album)"
+            ],
+            [
+              "Mysterious Rock (Part 9)",
+              "15x Arrow Parts",
+              "11.11% equal chance across all 9 Part 9 Stands"
+            ],
+            [
+              "Doom Repeller (Accessory)",
+              "10x Steel Ingot + 5x Arrow Part + 1x Poop + 1x Rokaka + 1x Crumpled Tinfoil Hat",
+              "+6 Abil, +4 Str, Aware, 40s Repel, Uninterested (uses lowest-tier Roka first!)"
             ],
             [
               "Pluck Sword",
-              "Workbench",
               "Pluck Blade + Pluck Guard + Pluck Handle",
-              "Parts drop in 77 Rings Raid (100 Tokens each)"
-            ],
-            [
-              "2x EXP / Coins Boosters",
-              "Workbench",
-              "Rokakaka strains",
-              "Higher grade Roka = longer boost duration"
+              "Materials farmed in 77 Rings Raid (45+)"
             ]
           ]
         }
@@ -1675,10 +1694,10 @@ export const guides: Guide[] = [
       },
       {
         "id": "arrow-recipes",
-        "title": "Crafting Lucky Arrows & Bizarre Arrows",
-        "content": "Crafting your own Lucky Arrows is the single most cost-effective path to obtaining high-tier Stands. Buying a Lucky Arrow from the Black Market Dealer costs over $45,000 Dalas, whereas farming raw Scrap Metal and Gold Ingots allows you to craft one for less than $8,000 Dalas in consumable supplies.",
+        "title": "Crafting Lucky, Bizarre & Focus Arrows Efficiently",
+        "content": "Farm Arrow Parts from Meteorites, Metal Detecting along beaches, Money Transport SWAT vans (+6 Arrow Parts + $10,000), and Raid Token Shops (8 Tokens for 4x Parts). Combine every 3 Mysterious Arrows into 1 Lucky Arrow, or save 15 Arrow Parts + 2 Steel + 1 Wood to guarantee your preferred JoJo Part focus arrow!",
         "tips": [
-          "Form a crafting partnership with a guildmate who has the Blacksmith specialization to boost item output yields by +20%."
+          "Check Wandering Trader at The Docks if you have 10 surplus Mysterious, Lucky, or Bizarre Arrows to trade for rare rolled items."
         ]
       },
       {
@@ -1959,9 +1978,9 @@ export const guides: Guide[] = [
     "slug": "combat-mechanics",
     "title": "Stand Out Combat Mechanics Guide: Perfect Block, Posture & Combos",
     "category": "Combat & Moves",
-    "description": "Master the complete combat system in Roblox STAND OUT. Covers the 0.12s Perfect Block parry window, 35-50 Block Posture HP, 25% Barrage Clash chip, 40% Combo Scaling cap, and 30s Universal Evasive (1 EX Bar, X key).",
+    "description": "Master UPDATE 1.5 combat mechanics in STAND OUT: Time Stop non-combo-start rework, Barrage finisher ragdoll, 50% sub-ability barrage scaling, Tandem hold-GB, 50s Universal Evasive & EX gain on hit.",
     "readingTime": "9 min read",
-    "updatedDate": "2026-11-26",
+    "updatedDate": "2026-12-04",
     "tableOfContents": [
       {
         "id": "perfect-block",
@@ -2051,11 +2070,11 @@ export const guides: Guide[] = [
       },
       {
         "id": "barrage-clashes",
-        "title": "Barrage Clash Chip Damage (25% Rate)",
-        "content": "When two players initiate stand barrages (E) into each other simultaneously, a Barrage Clash triggers. Following the November 16 combat tuning, Barrage Clashes now inflict only 25% of each hit as chip damage (massively reduced from the oppressive 65% chip damage rate previously). This makes clashes much safer for testing opponent reaction times without losing half your health bar.",
+        "title": "Barrage Rework, 50% Sub-Abilities & Tandem Hold Variants",
+        "content": "UPDATE 1.5 fundamentally reshaped Stand barrages and team attacks. Barrage clashes still deal 25% chip damage, but all standard barrages now ragdoll cleanly on finisher knockback—eliminating effortless infinite exit-camping. Furthermore, firing sub-ability skills during active Stand barrages (like SPTW + Caesar Bubbles) halves sub-ability damage (50%). Meanwhile, Tandem barrages track much tighter but are now blockable unless you hold the input down for a guard-breaking M2 variant.",
         "tips": [
-          "Use barrage clashes to stall out enemy awakening buffs or reposition team members.",
-          "If your barrage is nearing its final strike, buffer a Dash (Q) or Evasive to avoid the opponent's finisher."
+          "Tap vs. Hold Tandem skills: tap for reliable tracking pressure or hold down cleanly to crack blocking turtles with the guard-break M2 variant.",
+          "Stat buffs and debuffs now suffer diminishing falloff when stacked—nerfing extreme Cinderella / Yellow Temperance resistance stacking."
         ]
       },
       {
@@ -2093,27 +2112,26 @@ export const guides: Guide[] = [
       },
       {
         "id": "time-stop-mechanics",
-        "title": "Time Stop Durations & Overwriting Tech",
-        "content": "Time Stop (TS) remains one of the premier mechanics in Stand Out, available to Star Platinum, The World, SPTW, and TWAU. As of the Nov 16 update, Full Time Stop lasts 5.0 seconds at base Ability up to 10.0 seconds at max Ability (down from 6s to 14s). Quick Time Stop lasts 2.5 seconds base up to 6.0 seconds max (down from 3s to 7s). At 100 Ability, Time Stop duration doubles.",
+        "title": "UPDATE 1.5 Time Stop Rework & Overwriting",
+        "content": "UPDATE 1.5 reworked how Time Stop resolves damage and knockbacks so freeze frames no longer guarantee effortless zero-counterplay 100-0 starts. Abilities with knockback or ragdoll now trigger knockback directly inside frozen time. If you only land M1s or non-knockback skills during Time Stop, the victim gains post-Time-Stop hit protection—meaning TIME STOP NO LONGER COMBO STARTS!",
         "steps": [
-          "Overwriting Time Stop: If an opponent initiates Time Stop, any player holding a Time Stop stand can press their TS input during the freeze to overwrite and seize control of the freeze window.",
-          "Road Roller Tuning: Road Roller now flies higher into the sky, lands approximately 2.0s after activation, and requires 1 EX Bar.",
-          "Anti-Camping: Combat-tagged players who jump into the ocean to stall out Time Stop or combat tags are now attacked by a predatory offshore shark."
+          "No Combo Start Off M1s: Using M1s or non-knockback moves in Time Stop applies protective recovery frames afterward so true infinite confirms break.",
+          "Bypass Finishers: Moves with built-in finishers (such as Barrages or Zeppeli's Tornado Overdrive spin) bypass post-TS i-frames and keep connecting until their animation completes—even after TS ends!",
+          "Overwriting Time Stop: Any opposing Time Stop Stand user can press their TS key inside an enemy's freeze to hijack control.",
+          "White Album Counter & Anti-Stall: Time-Stop knives were fixed passing through targets in TS, while combat-tagged swimmers trying to stall out in deep water face Clash (renamed from Bizarre Shark)."
         ]
       },
       {
         "id": "universal-evasive",
-        "title": "Universal Evasive (30s Cooldown Burst Break)",
-        "content": "Introduced in Update 1 and tuned across the Nov 22–24 hotfixes, Universal Evasive gives every player a standardized combo breaker regardless of Stand. Press X (or D-Pad Left on console / mobile Evasive button) to spend 1 EX Bar, break hitstun or ragdoll, and knock nearby attackers away. Note: The initial 45s cooldown was lowered to 30s on Nov 22, and the 10 flat burst damage was removed on Nov 24.",
+        "title": "Universal Evasive (50s Cooldown) & Damage-Taken EX Gain",
+        "content": "In UPDATE 1.5 (November 29, 2026), Universal Evasive (default X key / D-Pad Left) received major pacing adjustments: taking damage now builds your EX gauge (so you cannot easily get 100-0 combo'd before earning 1 EX Bar), while EX gain from hitting enemies was tuned down slightly to compensate. Universal Evasive cooldown increased to 50 seconds globally—and NPCs/Bosses now actively use Universal Evasive too!",
         "steps": [
-          "Keybind / Activation: Press X on PC (D-Pad Left on Console) while grounded, stunned, or caught in an enemy combo.",
-          "EX Gauge Requirement: Consumes exactly 1 EX Bar (25% of your total EX meter). Cannot be activated with an empty EX bar.",
-          "Base Cooldown: 30.0 seconds (reduced from 45.0s in the Update 1 evening patch). Can also be toggled into the skill list.",
-          "Zero Burst Damage (Nov 24 Hotfix): The original 10 flat burst damage was removed on November 24; Universal Evasive is now a pure defensive knockback and combo breaker."
+          "Keybind & Cost: Press X (D-Pad Left on Console) while in hitstun, ragdoll, or neutral to spend 1 EX Bar and knock attackers away.",
+          "UPDATE 1.5 Cooldown: Standardized 50.0 seconds across open world, Ranked, and NPCs.",
+          "EX Economy Rebalance: Getting comboed fills EX gradually toward your 1-Bar Evasive threshold, shifting neutral toward baiting and punishing opponent Evasive windows."
         ],
         "tips": [
-          "Save your 1 EX Bar to break high-commitment setups like The Hand Erasure Combo or Crazy Diamond launchers.",
-          "If an opponent baits out your Universal Evasive early, you remain vulnerable to full combo chains for the next 30 seconds."
+          "Wait out an opponent's 50-second Evasive cooldown—and watch NPC bosses carefully so your heavy combo doesn't get burst mid-string!"
         ]
       }
     ]
@@ -2124,7 +2142,7 @@ export const guides: Guide[] = [
     "category": "Combat & Moves",
     "description": "Complete guide to the November 24 Bad Company rework in Roblox STAND OUT. Covers tripled pilot range, 180-stud Maneuver, Flanking, Landmine, Airstrike (2 EX), unit HP nerfs, optimal builds, and counters.",
     "readingTime": "10 min read",
-    "updatedDate": "2026-11-26",
+    "updatedDate": "2026-12-04",
     "tableOfContents": [
       {
         "id": "before-after",
@@ -2245,7 +2263,7 @@ export const guides: Guide[] = [
           "rows": [
             [
               "Focus Fire (E)",
-              "15s CD (6s mark)",
+              "10s CD (6s mark)",
               "100% Ability (1.75x at 166)",
               "All units fire on marked target; ends on sub-ability cast"
             ],
@@ -2346,7 +2364,7 @@ export const guides: Guide[] = [
             ],
             [
               "Flanking + 3-charge Landmines control melee space",
-              "Focus Fire (15s CD) cancels if user casts a Sub-Ability",
+              "10s Focus Fire cancels if user casts a Sub-Ability (Nov 29 fixed targeting bugs)",
               "Dash twice immediately to shake off Green Beret ambushes"
             ],
             [
@@ -2681,9 +2699,9 @@ export const guides: Guide[] = [
     "slug": "ranked-mode",
     "title": "Stand Out 1v1 Ranked Mode Guide: ELO Rules, Combat & Rewards",
     "category": "Endgame & Raids",
-    "description": "Competitive 1v1 Ranked Mode rules in Roblox STAND OUT: Level 60 requirement, 5s respawns, removed health packs, 3x ELO climbing tips, 30s Universal Evasive, and hitting 1,850 ELO.",
+    "description": "Competitive 1v1 Ranked Mode in UPDATE 1.5: ELO reset & region selector, fixed maps, 50s Universal Evasive, CTR rain cycle, Time Stop rework, and Dolly Dagger's Nov 30 Rework Pending status.",
     "readingTime": "8 min read",
-    "updatedDate": "2026-11-26",
+    "updatedDate": "2026-12-04",
     "tableOfContents": [
       {
         "id": "entry-requirements",
@@ -2729,13 +2747,12 @@ export const guides: Guide[] = [
       {
         "id": "competitive-rules",
         "title": "Competitive Rules & Arena Mechanics",
-        "content": "Ranked Mode Beta enforces strict competitive 1v1 rules updated during Update 1 (Nov 22–24): health packs were completely removed from Ranked arenas, respawn timers are fixed at 5 seconds with restored spawn invulnerability, combat tags remain active between stocks, and Ranked point gain was tripled (3x).",
+        "content": "Ranked Mode officially returned in UPDATE 1.5 (November 29, 2026) with wiped prior ELO, tuned ELO adjustments, new Region Selection before queuing, and fixed Ranked arena geometry. Inside the ring: health packs remain removed, Catch The Rainbow no longer enjoys permanent rain (cycles 30–60s dry -> 60s rain), Rolling Stones cannot one-tap execute, and Universal Evasive sits on a 50-second cooldown.",
         "steps": [
-          "5-Second Respawns & No Health Packs: Health packs are removed in Ranked; respawns take 5 seconds with spawn invulnerability restored.",
-          "Tripled (3x) Point Gain & Persistent Combat Tag: Ranked points earn at 3x rate, and combat tags stay active between stocks to prevent disconnect dodging.",
-          "Consumable Lock & Rain Walk Cap: Healing items, food, and Rokakakas are disabled; Catch The Rainbow Rain Walk height/duration is capped in Ranked.",
-          "Universal Evasive: Press X (1 EX Bar, 30s cooldown, 0 burst damage) to break out of hitstun or ragdoll.",
-          "Time Stop & Bug Fixes: Fixed Time Stop failing to freeze opponents, King Crimson frog spawns, Hamon Pluck moves, and Cheap Trick killing NPCs in Ranked."
+          "Region Selection & Adjusted ELO (Nov 29): All historical Ranked ELO was wiped on UPDATE 1.5 launch alongside adjusted gain tuning and preferred server region selection.",
+          "CTR Ranked Rain Cycle: Every Ranked match begins dry for 30–60 seconds before transitioning into 60 seconds of active rain on a repeating loop (buffed 3-EX Ocarina is vital for Catch The Rainbow players).",
+          "No Health Packs & Mode Safeguards: Rolling Stones cannot one-tap in Ranked/Gang Wars, and 5-second respawns retain persistent combat tags.",
+          "UPDATE 1.5 Combat Rules: 50s Universal Evasive, EX gain when getting hit, Time Stop non-combo-start protection, and Barrage finisher ragdolls."
         ],
         "warning": "Disabling player shadows or using uncapped FPS external injectors that tamper with physics ticks is monitored and subject to competitive matchmaking bans."
       },
@@ -2798,8 +2815,8 @@ export const guides: Guide[] = [
       },
       {
         "id": "dolly-dagger-unlock",
-        "title": "1,850 ELO Milestone: Unlocking Dolly Dagger",
-        "content": "The crowning achievement of Ranked Mode Beta is reaching 1,850 ELO (Master division). Upon reaching this rating, the system automatically deposits the Dolly Dagger Stand Chip into your inventory or D'Arby vault. Dolly Dagger (inspired by Purple Haze Feedback's Vittorio Cataldi) features unparalleled damage-reflection counterplay (70% standard reflect, 100% ground pin reflect), making it one of the most fearsome duelists in the entire game.",
+        "title": "1,850 ELO History & Dolly Dagger Rework Status (Nov 30)",
+        "content": "Historically, reaching 1,850 ELO in Ranked Arena unlocked Dolly Dagger. However, following Ranked Mode's ELO wipe on November 29, Dolly Dagger's official Trello card was moved into 'Unfinished / In Testing / Reworking' on November 30, 2026 (introducing Phantasmagoria Burst on Steadier Than Hands). Check the live in-game Ranked rewards panel before grinding solely for a Dolly Dagger unlock chip while its rework finishes.",
         "steps": [
           "Reach 1,850 ELO in standard 1v1 Ranked ladder.",
           "Collect your Dolly Dagger Chip directly from the ranked rewards tab in your Phone.",
@@ -2812,13 +2829,13 @@ export const guides: Guide[] = [
       {
         "id": "top-meta-picks",
         "title": "Ranked Meta Stand Tier Picks & Matchups",
-        "content": "In Season 1, mobility, burst punishers, and defensive counters dominate the high-ELO ladder.",
+        "content": "Following UPDATE 1.5's Time Stop non-combo-start protection and Barrage ragdoll finisher rework, projectile counterplay, sustained trades, and Evasive baits dominate high-ELO queues.",
         "steps": [
-          "Star Platinum & SPTW (Z Tier): Reliable 0.12s parry punishes, +15% Nov 22 SPTW damage buff, and Time Stop combo extensions.",
-          "Crazy Diamond (Pinnacle / S+ Tier): Stun-immune Diamond Wall (Nov 24), buffed Uppercut/Shining Kick/Tandem Uppercut damage, and strong close-range boxing.",
-          "The Hand (S+ Tier): Hyperarmor on base Erasure, 30% Bring to Me slow, and limb-erasing palm strikes.",
-          "Bad Company (S Tier Rework): 180-stud Maneuver/Paratroopers, Flanking orbits, 3-charge Landmines, and 2-EX Airstrike zoning.",
-          "Dolly Dagger (S+ Tier): 70% damage reflection via Shed the Blame and 100% ground zone reflection."
+          "White Album (S+ Tier): Ice Armor's +10% DR / +15% dash / +20% guard + 1-EX Gently Weeps shuts down Emperor, Six Pistols, and knife zoners cold.",
+          "King Crimson & SPTW (Z / S+ Tier): Time Erase evades traps while SPTW adapts with bearing confirms and 50% sub-ability barrage trades.",
+          "Six Pistols (A+ Tier): A Little Salami (1 EX) + Crossfire rings curve ricochets behind opponent guards with 105-stud final kick lock-on.",
+          "Catch The Rainbow (A+ Adjusted): Must survive 30–60s dry phases and pop the buffed 3-EX Ocarina after dagger M1 nerfs.",
+          "Silver Chariot (S Tier Dec 2): Armor-off 2-EX Chariot Barrage & 1-EX Rapier Uppercut give sharp frame traps off guard breaks."
         ]
       },
       {
@@ -3124,11 +3141,11 @@ export const guides: Guide[] = [
   },
   {
     "slug": "side-quests",
-    "title": "Stand Out Side Quests Guide: All 12 Quests, NPCs & Locations",
+    "title": "Stand Out Side & Repeatable Quests Guide: All 16 Quests, NPCs & Rewards",
     "category": "Progression",
-    "description": "Complete directory and walkthrough for all 12 side quests in Roblox STAND OUT. Objectives, requirements, NPC spots, and exclusive accessory rewards.",
+    "description": "Complete guide to all 16 Side & Repeatable Quests in UPDATE 1.5: Number One (Angelo's Eye), Affordable Bamboozle (Part 4 Arrow), Seal The Deal (Joseal Badge), The Honored One (Six Eyes), and Bandit Problem fix.",
     "readingTime": "11 min read",
-    "updatedDate": "2026-11-23",
+    "updatedDate": "2026-12-04",
     "tableOfContents": [
       {
         "id": "overview",
@@ -3155,7 +3172,7 @@ export const guides: Guide[] = [
       {
         "id": "overview",
         "title": "Side Quests Overview & Mechanics",
-        "content": "Side quests in STAND OUT offer essential progression milestones beyond the main storyline. Unlike repeatable daily bounties, side quests reward unique equippable accessories (such as Blackmore's Set, Hand of Fate, Record Keeper's Monocle, and Trader's Sticky Hat) that cannot be obtained through standard mob grinding.",
+        "content": "Side quests and repeatable errands reward vital Progression arrows and unique combat Accessories that never drop from standard mobs. UPDATE 1.5 and follow-up December 1–3 updates added 4 major Side Quests (Number One, Affordable Bamboozle, Seal The Deal, The Honored One), added proper turn-in rewards to Bandit Problem (+ promo code IMSORRYBANDITS), and categorized repeatable tasks separately under Repeatable Quests.",
         "tips": [
           "Check the in-game weather icon before seeking out weather-dependent quest givers like Blackmore or the Old Lady.",
           "Many side quests require specific story chapters completed before the NPC will offer dialogue."
@@ -3163,18 +3180,19 @@ export const guides: Guide[] = [
       },
       {
         "id": "weather-quests",
-        "title": "Weather-Dependent Quests (Rain & Fog)",
-        "content": "Two major side quests require specific dynamic server weather events: Catch The Rainbow (Rain) and The Statue of Sorrow (Fog).",
+        "title": "Weather-Dependent Quests (Rain, Fog & Thunderstorm)",
+        "content": "Three major side quests now require dynamic server weather: Catch The Rainbow (Rain), The Statue of Sorrow (Fog), and The Honored One (Thunderstorm).",
         "steps": [
-          "Catch The Rainbow: Wait for rain in Honolulu. Head to the McKinley High School courtyard behind the gym to find Blackmore. Follow the rainbow trajectory to defeat the leprechaun, seize the cauldron, and deliver it before sunshine resumes.",
-          "The Statue of Sorrow: Wait for dense fog. Speak with the Old Lady behind IKO IKO. Inspect the cracked fissures near Angelo Rock, defeat the CEO of Fighting, and lure Rolling Stones into the containment net."
+          "The Honored One (Thunderstorm Only): Wait for a Thunderstorm and find Homeless Magician at the 2nd construction zone near Bobby. Gather 3 artifacts (Construction zones, Sketchy Man, Donatello), beat his Arm Wrestling & Go Fish Docks challenges, breathe on the beach, look up at the Clock Tower, defeat Crazy Theorist (Mandom), and open the Docks dumpster for +3,000 Dalas, Crumpled Tinfoil Hat, and Six Eyes.",
+          "Catch The Rainbow (Rain Only): Speak with Blackmore behind McKinley High School during rain and secure the cauldron.",
+          "The Statue of Sorrow (Fog Only): Speak with Old Lady behind IKO IKO during fog to hunt Rolling Stones."
         ],
         "warning": "During The Statue of Sorrow, if Rolling Stones makes physical contact with your character, you receive the Slave of Fate accessory instead of the Hand of Fate."
       },
       {
         "id": "school-quests",
-        "title": "McKinley High School Quests",
-        "content": "McKinley High School is a major quest hub featuring Usagi Alohaoe and Bobby. Usagi offers 'Bandit Problem' (defeating 5 perimeter thugs for a Mysterious Arrow), while Bobby provides 'Bubble Practice' (creating 50 Hamon bubbles and defeating Training Humu for the Hawaii Warrior's Jacket)."
+        "title": "High School, Morioh & Beachfront Quests (UPDATE 1.5)",
+        "content": "Usagi's Bandit Problem outside McKinley High (defeat 5 bandits) now properly grants turn-in rewards after UPDATE 1.5 (with code IMSORRYBANDITS granting 1 Bizarre Arrow compensation). Elsewhere in town, tackle Bricky's Number One beside Big Chop's Garden (15 Rokakas -> Angelo's Eye + Lucky/Bizarre Arrows), Distressed Designer's Affordable Bamboozle behind Rohan's Villa (villa sketchbook stealth -> +5 Mysterious Arrows + First Clear Part 4 Arrow!), and Lazy Landscaper's Seal The Deal at The Shore (defeat 3 seals, Sealsar Zeppeli, ride Josef Joseal offshore & beat Clash with basic attacks -> $5,000 + Joseal Badge)."
       },
       {
         "id": "museum-quests",
@@ -3194,44 +3212,44 @@ export const guides: Guide[] = [
             "Quest Name",
             "NPC Giver",
             "Primary Reward",
-            "Key Stat Buff"
+            "Key Effect / Value"
           ],
           "rows": [
             [
-              "Catch The Rainbow",
-              "Blackmore",
-              "Blackmore's Set",
-              "+2 Ability, +2 Damage, +4 HP"
+              "Number One",
+              "Bricky",
+              "Angelo's Eye + Lucky & Bizarre Arrow",
+              "+10 Abil, +5 Str, +3% DR & Mark Execute"
             ],
             [
-              "The Statue of Sorrow",
-              "Old Lady",
-              "Hand Of Fate",
-              "+3 Ability, +7 Strength, +3 HP"
+              "Affordable Bamboozle",
+              "Distressed Designer",
+              "5x Arrows (+3 & 1 Part 4 First Clear)",
+              "+2,500 Dalas & Part 4 Arrow access"
             ],
             [
-              "Museum Errands",
-              "Receptionist",
-              "Record Keeper's Monocle",
-              "+13 Ability / +15% Trail Speed"
+              "Seal The Deal",
+              "Lazy Landscaper",
+              "Joseal Badge + $5,000 Dalas",
+              "+8 Abil, -5 HP, +15% Detector rare weight"
             ],
             [
-              "Bubble Practice",
-              "Bobby",
-              "Hawaii Warrior's Jacket",
-              "+1 Ability, +4 Damage, +1 HP"
+              "The Honored One (Storm)",
+              "Homeless Magician",
+              "Six Eyes + Crumpled Tinfoil Hat",
+              "+6 Abil, +6 HP, Limitless Pose & Tinfoil catalyst"
+            ],
+            [
+              "Bandit Problem (Fixed)",
+              "Usagi",
+              "Fixed UPDATE 1.5 Quest Payouts",
+              "Defeat 5 Bandits (+ code IMSORRYBANDITS)"
             ],
             [
               "Yo-Yo, What the hell, Ma?!",
               "Lettuce Trader",
-              "Trader's Sticky Hat",
-              "+6 Ability, +3 Strength, +10% Crouch"
-            ],
-            [
-              "Space Oddity",
-              "Major Tom",
-              "Jojosapiens Stand Chip",
-              "Permanent Stand Unlock"
+              "Trader's Sticky Hat (1st Clear)",
+              "+6 Abil, +3 Str, +10% Crouch"
             ]
           ]
         }
@@ -3484,7 +3502,7 @@ export const guides: Guide[] = [
     "category": "Progression",
     "description": "Navigate the entire STAND OUT map. Find all NPC trainers, black market dealers, crafting workbenches, raid portals, and safe zones across Honolulu.",
     "readingTime": "11 min read",
-    "updatedDate": "2026-11-23",
+    "updatedDate": "2026-12-04",
     "tableOfContents": [
       {
         "id": "honolulu-map",
@@ -3516,68 +3534,68 @@ export const guides: Guide[] = [
       {
         "id": "merchants-trainers",
         "title": "Key Merchants & Ability Trainers",
-        "content": "Notable NPC locations throughout the world:",
+        "content": "Notable NPCs, Trainers, and UPDATE 1.5 Quest Givers across the map (note: Josef Joseal's standalone Enemy/Boss card was archived as he now appears exclusively during the Seal The Deal NPC quest sequence):",
         "table": {
           "headers": [
             "NPC Name",
-            "Role / Service",
-            "Zone / District",
-            "Coordinates / Landmark"
+            "Role / Quest",
+            "Zone / Location",
+            "Condition / Reward"
           ],
           "rows": [
             [
-              "Tutorial Instructor",
-              "Starter Combat Training",
-              "Central Plaza",
-              "Main Fountain Square"
+              "Meryl Mei Qi & D'Arby",
+              "Storyline & Stand Chip Vault",
+              "Downtown / Royal Palm Casino",
+              "Smartphone (Z) & Stand Storage"
             ],
             [
-              "Meryl Mei Qi",
-              "Storyline & Heist Operations",
-              "Downtown",
-              "IKO IKO Boutique"
+              "Donatello",
+              "Raid Queue NPC",
+              "Park near Museum of Oahu",
+              "Nijimura House (25+), Train (40+), 77 Rings (45+)"
             ],
             [
-              "Lisa Lisa",
-              "Hamon Master Trainer",
-              "Venice Canal Grounds",
-              "Roman Training Pillar"
+              "Wandering Trader",
+              "10-Arrow Trades & Manager Boss",
+              "The Docks / Overworld Roam",
+              "Trade 10 identical arrows or battle for Merchant Set"
             ],
             [
-              "Daniel J. D'Arby",
-              "Stand Storage & Chip Vault",
-              "Casino Cellar",
-              "Royal Palm Casino B1"
+              "Homeless Magician",
+              "The Honored One Quest",
+              "2nd Construction Site (near Bobby)",
+              "Thunderstorm Only -> Six Eyes & Tinfoil Hat"
             ],
             [
-              "Big Chop",
-              "Botanical Seeds & Gardening",
-              "Greenhouse Gardens",
-              "North Botanical Park"
+              "Bricky",
+              "Number One Quest",
+              "Beside Big Chop's Garden (Volcano Side)",
+              "15 Rokakas -> Angelo's Eye & Lucky/Bizarre Arrows"
             ],
             [
-              "Lenny the Mechanic",
-              "Vehicle Upgrades & Garage",
-              "Auto Repair Yard",
-              "Industrial District"
+              "Distressed Designer",
+              "Affordable Bamboozle Quest",
+              "Behind Rohan's Villa",
+              "+5 Mysterious Arrows + First Clear Part 4 Arrow"
             ],
             [
-              "Blackmore",
-              "Catch The Rainbow Quest",
-              "McKinley High",
-              "Behind Gymnasium (Rain Only)"
+              "Lazy Landscaper",
+              "Seal The Deal Quest",
+              "The Shore / Beachfront",
+              "Leads into Sealsar Zeppeli & Josef Joseal -> Joseal Badge"
             ],
             [
-              "Lettuce Trader",
-              "Daily Fruit & Chip Trade",
-              "Market Street",
-              "Produce Stall (Sunny Only)"
+              "Turkey-Clad NPC",
+              "Post-Event Mount Exchange",
+              "Near Lenny's Mechanic",
+              "Trades Turkey Dinners for permanent Turkey Call mount"
             ],
             [
-              "Major Tom",
-              "Space Oddity / Jojosapiens",
-              "Museum of History",
-              "Beneath Grand Staircase"
+              "Lisa Lisa / Big Chop",
+              "Hamon / Gardening & Workbench",
+              "Volcano / Botanical Park",
+              "Hamon Paths & ALL 8 Workbench Crafting Recipes"
             ]
           ]
         }
@@ -3590,7 +3608,7 @@ export const guides: Guide[] = [
       {
         "id": "raid-portals",
         "title": "Raid Entrances & Dungeon Waypoints",
-        "content": "Raid queuing waypoints are stationed outside the main city: Passione Train Raid departs from Honolulu Central Station track 3; Highway Star Raid is located at the North Bypass Tunnel; and the 77 Rings Raid portal sits at the Ancient Colosseum ruins past the northern mountain pass."
+        "content": "Speak with Donatello in the park near the Museum of Oahu to launch any Raid (Nijimura House 25+, Highway Star 35+, Passione Train 40+, or 77 Rings 45+). Each Raid carries its own dedicated Token Shop vendor featuring exclusive Arrows, Accessories, and Pinnacle Stand Chips."
       }
     ]
   },
@@ -3733,11 +3751,11 @@ export const guides: Guide[] = [
   },
   {
     "slug": "world-events",
-    "title": "Stand Out World Events Guide: Meteors, Airdrops & Boss Spawns",
+    "title": "Stand Out World Events Guide: Wandering Trader, Money Transport & Weather",
     "category": "Progression",
-    "description": "Master dynamic world events in STAND OUT. Meteor crashes, supply airdrops, server weather cycles, and high-tier loot timings.",
+    "description": "Complete World Events guide for UPDATE 1.5: Docks Wandering Trader trades & boss drops, Money Transport ($10k + 6 Arrow Parts), Turkey Tendency wrap-up, Meteors, and Thunderstorms.",
     "readingTime": "9 min read",
-    "updatedDate": "2026-11-23",
+    "updatedDate": "2026-12-04",
     "tableOfContents": [
       {
         "id": "event-types",
@@ -3778,14 +3796,14 @@ export const guides: Guide[] = [
       },
       {
         "id": "supply-airdrops",
-        "title": "Supply Crate Airdrops",
-        "content": "Cargo planes periodically drop parachuted supply crates across industrial docks and public parks. Crates contain military consumables, high-tier Dalas cash bundles ($5,000 to $15,000), 2x EXP Boosters, and rare Steel Ingots.",
-        "warning": "Opening an airdrop requires holding E for 10 uninterrupted seconds. Any incoming damage resets your capture progress."
+        "title": "Wandering Trader (Docks) & Money Transport SWAT Van",
+        "content": "UPDATE 1.5 replaced static event downtime with the Docks Wandering Trader while Money Transport continues patrolling city roads. Hitting the Money Transport SWAT van detonates it, ejects 4 Cop NPCs, and drops 6 Arrow Parts plus 10,000 Coins. Meanwhile, the Wandering Trader spawns near The Docks carrying a randomized item pool—exchange 10 Mysterious, Lucky, or Bizarre Arrows of the same type for a random reward, or wait a few minutes for 'I WANNA TALK TO THE MANAGER' to trigger his Stand-user Boss fight for the Merchant Set (Hat, Pants, Jacket).",
+        "warning": "Combat-tagged players fleeing into open ocean trigger Clash (formerly Bizarre Shark), who leaps from the water if it smells blood."
       },
       {
         "id": "weather-cycles",
-        "title": "Weather Cycles: Sunny, Rain & Fog",
-        "content": "Server weather shifts every 20-30 minutes. Rain activates Blackmore's 'Catch The Rainbow' quest and boosts water stand damage (Catch The Rainbow, Smoke On The Water). Fog spawns the Old Lady and Angelo Rock fissures. Clear sunny weather is required to find the Lettuce Trader."
+        "title": "Weather Cycles (Rain, Fog, Thunderstorm, Lāhainā Noon) & Turkey Wrap-Up",
+        "content": "Server weather unlocks key quests: Rain enables Blackmore (and CTR abilities), Fog spawns Old Lady behind IKO IKO, Lāhainā Noon accelerates crop growth 5x, and Thunderstorms summon Homeless Magician at the 2nd construction zone for 'The Honored One' (Six Eyes). Meanwhile, Thanksgiving's 'Turkey Tendency' event ended on November 29—look for a strange man dressed as a turkey hiding near Lenny's Mechanic to exchange leftover Turkey Dinners for a bound Turkey Call mount permanently."
       }
     ]
   },
@@ -4190,6 +4208,436 @@ export const guides: Guide[] = [
         "id": "payout-strategies",
         "title": "Maximizing Minigame Currency Payouts",
         "content": "To maximize Dalas generation, cycle between high-yield minigames during server cooldowns: complete 1 batting streak, run 1 casino table round with D'Arby gear equipped, and finish with a timed food delivery route for optimal hourly currency yield."
+      }
+    ]
+  },
+  {
+    "slug": "nijimura-house-raid",
+    "title": "Nijimura House Raid Guide (25+): Walkthrough, Okuyasu, Keicho & Token Shop",
+    "category": "Endgame & Raids",
+    "description": "Complete walkthrough for STAND OUT's UPDATE 1.5 Nijimura House Raid (Level 25+): finding the gas can & house key, Okuyasu outside fight rules, attic stealth sightlines, Keicho Bad Company boss, and all 8 Nijimura Shop prices.",
+    "readingTime": "7 min read",
+    "updatedDate": "2026-12-04",
+    "tableOfContents": [
+      {
+        "id": "entry-req",
+        "title": "Entry Requirements & Raid Overview (Level 25+)"
+      },
+      {
+        "id": "step-by-step",
+        "title": "Full 6-Step Nijimura House Walkthrough"
+      },
+      {
+        "id": "boss-strats",
+        "title": "Beating Okuyasu (The Hand) & Keicho (Bad Company)"
+      },
+      {
+        "id": "nijimura-shop",
+        "title": "Nijimura House Shop Token Prices (Part 4 Arrow & Gear)"
+      }
+    ],
+    "sections": [
+      {
+        "id": "entry-req",
+        "title": "Entry Requirements & Raid Overview (Level 25+)",
+        "content": "Introduced in UPDATE 1.5 (November 29, 2026), the Nijimura Household Raid is designed specifically as the accessible entry raid for mid-level players (Recommended Level 25+) now that the Passione Train Raid moved up to Level 40+. Speak with Donatello in the park near the Museum of Oahu to queue solo or with a party.",
+        "tips": [
+          "You get both combat stages and an optional stealth key-hunt phase inside the estate that awards bonus EXP if you stay outside patrol cones.",
+          "Invaders can now track exact remaining raid time live on-screen per UPDATE 1.5."
+        ]
+      },
+      {
+        "id": "step-by-step",
+        "title": "Full 6-Step Nijimura House Walkthrough",
+        "content": "Unlike endless combat corridors, Nijimura House mixes street exploration, mandatory exterior boss triggers, and attic key retrieval.",
+        "steps": [
+          "1. Street Gasoline Can: Search the street outside the property for a spawned Gasoline Can and haul it straight back to the front entrance of the Nijimura House.",
+          "2. Ground-Floor House Key: Once inside, sweep the bottom rooms carefully—the House Key spawns at randomized interior locations on the ground floor.",
+          "3. Fight Okuyasu Outside: Confront Okuyasu Nijimura and The Hand. Crucial rule: you MUST fight Okuyasu outdoors—he will not engage you inside the house.",
+          "4. Crouch Stealth Key Hunt (Bonus EXP): Hold C (Crouch) to visualize NPC patrol sightlines while collecting the Attic Key, Handcuff Key, and Bow. Avoid enemy cones completely to trigger bonus clear EXP.",
+          "5. Attic Showdown vs. Keicho: Unlock the attic stairs, climb up, and defeat Keicho Nijimura commanding Bad Company.",
+          "6. Free the Nijimura Father: Interact using the Handcuff Key to release the Nijimura Father and secure clear Tokens!"
+        ]
+      },
+      {
+        "id": "boss-strats",
+        "title": "Beating Okuyasu (The Hand) & Keicho (Bad Company)",
+        "content": "Remember that UPDATE 1.5 enabled NPCs to trigger the 50-second Universal Evasive—do not burn your entire cooldown burst blindly when Okuyasu or Keicho still have Evasive ready. Lure Okuyasu smoothly onto the front lawn where his Erasure leaps have room to dodge, then watch visual flash warnings in the cramped attic when Keicho fires Tank shells and Helicopter missiles.",
+        "tips": [
+          "White Album (+10% Suit DR), Six Pistols (Crossfire corners), and Crazy Diamond co-op heals make farming Nijimura House effortless from Level 25 onward."
+        ]
+      },
+      {
+        "id": "nijimura-shop",
+        "title": "Nijimura House Shop Token Prices (Part 4 Arrow & Gear)",
+        "content": "Spend earned Nijimura Tokens at the dedicated raid vendor for targeted Diamond is Unbreakable (Part 4) drops:",
+        "table": {
+          "headers": [
+            "Shop Item",
+            "Token Cost",
+            "Notes / Value"
+          ],
+          "rows": [
+            [
+              "Mysterious Arrow",
+              "7 Tokens",
+              "Matches Train & 77 Rings baseline arrow price"
+            ],
+            [
+              "4x Arrow Parts",
+              "8 Tokens",
+              "Great filler for Workbench crafting recipes"
+            ],
+            [
+              "Lucky Arrow",
+              "21 Tokens",
+              "Excludes Rare tier (42.5% Epic / 22.1% Mythical)"
+            ],
+            [
+              "Mysterious Arrow [Part 4]",
+              "57 Tokens",
+              "5.0% Crazy Diamond; 11.88% The Hand / Bad Co / Harvest"
+            ],
+            [
+              "Bizarre Arrow",
+              "63 Tokens",
+              "Excludes Rare & Epic (4.4% Pinnacle / 37.7% Mythical)"
+            ],
+            [
+              "Keicho's Bow",
+              "100 Tokens",
+              "+4 Abil, +10% Projectile Speed, +15% Grounded Pilot Speed"
+            ],
+            [
+              "Keicho's Earrings",
+              "100 Tokens",
+              "+2 Abil, +5% Explosion Damage, +5% Bullet Damage"
+            ],
+            [
+              "Crazy Diamond Stand Chip",
+              "200 Tokens",
+              "Guaranteed stored unlock of Part 4's Pinnacle Stand"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "part-4-arrow",
+    "title": "Stand Out Mysterious Arrow [Part 4] Guide: Crafting, 5% Crazy Diamond Odds & Pool",
+    "category": "Progression",
+    "description": "Everything about Mysterious Arrow [Part 4] added in UPDATE 1.5: Workbench crafting recipe (15 Arrow Parts + 2 Steel + 1 Wood), 57-Token Nijimura Shop price, Affordable Bamboozle First Clear, and exact per-Stand probabilities.",
+    "readingTime": "5 min read",
+    "updatedDate": "2026-12-04",
+    "tableOfContents": [
+      {
+        "id": "how-to-get",
+        "title": "All 3 Ways to Obtain Mysterious Arrow [Part 4]"
+      },
+      {
+        "id": "part-4-pool",
+        "title": "Complete Part 4 Arrow Pool & Individual Odds"
+      },
+      {
+        "id": "vs-arrows",
+        "title": "Part 4 Arrow vs. Bizarre & Lucky Arrows"
+      }
+    ],
+    "sections": [
+      {
+        "id": "how-to-get",
+        "title": "All 3 Ways to Obtain Mysterious Arrow [Part 4]",
+        "content": "Previously unavailable at launch, the official Diamond is Unbreakable Focus Arrow — Mysterious Arrow [Part 4] — went live across multiple F2P sources in UPDATE 1.5.",
+        "steps": [
+          "1. Fastest Guaranteed Copy (First Clear): Talk to Distressed Designer behind Rohan's Villa for 'Affordable Bamboozle'. Finishing it the first time awards +1 Mysterious Arrow [Part 4] on top of +8 total Mysterious Arrows and $2,500 Dalas!",
+          "2. Big Chop's Workbench (Craftable): Combine 15x Arrow Parts + 2x Steel Ingots + 1x Wood—the exact same material recipe used by Part 3 and Part 5 Focus Arrows.",
+          "3. Nijimura House Raid Shop: Queue the Level 25+ raid with Donatello and buy repeatable copies for 57 Raid Tokens each."
+        ]
+      },
+      {
+        "id": "part-4-pool",
+        "title": "Complete Part 4 Arrow Pool & Individual Odds",
+        "content": "Per the official Trello card: 'It only awakens Part 4 Stands, each at the same chance, except Crazy Diamond at 5%.' Across all 9 active Part 4 Arrow Stands, Crazy Diamond sits at 5.00% while the other 8 split 95% equally (~11.88% per Stand).",
+        "table": {
+          "headers": [
+            "Part 4 Stand",
+            "Rarity",
+            "Individual Pull Rate",
+            "Prerequisite Note"
+          ],
+          "rows": [
+            [
+              "Crazy Diamond",
+              "Pinnacle",
+              "5.00% (Fixed)",
+              "Target Pinnacle jackpot (or 200 Nijimura Tokens Chip)"
+            ],
+            [
+              "The Hand",
+              "Mythical",
+              "11.88% (95% / 8)",
+              "Erases Train & objects in UPDATE 1.5"
+            ],
+            [
+              "Bad Company",
+              "Mythical",
+              "11.88% (95% / 8)",
+              "Full Nov 24 tactical squad rework"
+            ],
+            [
+              "Highway Star",
+              "Mythical",
+              "11.88% (95% / 8)",
+              "Must beat Highway Star (Story Quest 8) first!"
+            ],
+            [
+              "The Lock",
+              "Legendary",
+              "11.88% (95% / 8)",
+              "Note Mandom can rewind Lock stacks post-1.5"
+            ],
+            [
+              "Cheap Trick",
+              "Epic",
+              "11.88% (95% / 8)",
+              "Buffed in UPDATE 1.5"
+            ],
+            [
+              "Harvest",
+              "Epic",
+              "11.88% (95% / 8)",
+              "Top economy farming Stand"
+            ],
+            [
+              "Super Fly",
+              "Epic",
+              "11.88% (95% / 8)",
+              "Unlocked post-Story Quest 10"
+            ],
+            [
+              "Cinderella",
+              "Rare",
+              "11.88% (95% / 8)",
+              "Unlocked post-Story Quest 10"
+            ]
+          ]
+        },
+        "warning": "Hermit Purple / Heaven's Door (Quest/Part 9) are NOT in the Part 4 Arrow pool, and Highway Star requires beating Storyline Quest 8 before arrows can roll it!"
+      },
+      {
+        "id": "vs-arrows",
+        "title": "Part 4 Arrow vs. Bizarre & Lucky Arrows",
+        "content": "If you specifically want Crazy Diamond (5.00% vs. Bizarre Arrow's 4.40% shared across 4 Pinnacles = ~1.1% specific CD!) or Bad Company / The Hand / Harvest (11.88% each), crafting Mysterious Arrow [Part 4] is dramatically better odds than rolling general Lucky or Bizarre Arrows. Use our interactive calculator below to simulate pull budgets."
+      }
+    ]
+  },
+  {
+    "slug": "wandering-trader",
+    "title": "Stand Out Wandering Trader Guide: Docks Spawns, Arrow Trades & Merchant Set Drops",
+    "category": "Economy",
+    "description": "Find and defeat the Wandering Trader world event in STAND OUT UPDATE 1.5: Docks spawn behavior, trading 10 identical arrows for random loot, 'I WANNA TALK TO THE MANAGER' boss trigger, and full Merchant Set bonuses.",
+    "readingTime": "5 min read",
+    "updatedDate": "2026-12-04",
+    "tableOfContents": [
+      {
+        "id": "spawn-mechanics",
+        "title": "Where Wandering Trader Spawns & Trading Rules"
+      },
+      {
+        "id": "boss-fight",
+        "title": "Triggering 'I WANNA TALK TO THE MANAGER' Boss"
+      },
+      {
+        "id": "merchant-set",
+        "title": "Merchant Set Stats & Trader's Eye Aura (80–240 Studs)"
+      }
+    ],
+    "sections": [
+      {
+        "id": "spawn-mechanics",
+        "title": "Where Wandering Trader Spawns & Trading Rules",
+        "content": "Added in UPDATE 1.5 as a dynamic World Event, the Wandering Trader strolls around The Docks (and nearby map routes) holding a randomized rotating pool of tradeable items generated per spawn.",
+        "steps": [
+          "Check your audio/event alerts for World Event spawns and check around The Docks boardwalks.",
+          "Inspect the Wandering Trader's current randomized pool before trading.",
+          "Hand over 10 identical Mysterious Arrows, 10 Lucky Arrows, OR 10 Bizarre Arrows (all 10 must be the same type) to receive one randomly pulled item from their active stock."
+        ],
+        "tips": [
+          "Do not dump 10 Lucky or Bizarre Arrows if the Trader's randomly rolled table doesn't hold drops you actually need!"
+        ]
+      },
+      {
+        "id": "boss-fight",
+        "title": "Triggering 'I WANNA TALK TO THE MANAGER' Boss",
+        "content": "After the Wandering Trader spends a few minutes wandering during his World Event window, a special prompt unlocks: 'I WANNA TALK TO THE MANAGER'. Selecting it provokes the Wandering Trader into a full Stand-User boss fight.",
+        "tips": [
+          "Like all NPCs after UPDATE 1.5, expect him to pop the 50s Universal Evasive when caught in extended strings.",
+          "Landing solid damage earns rolls at his three exclusive drop pieces—none of which drop elsewhere in town."
+        ]
+      },
+      {
+        "id": "merchant-set",
+        "title": "Merchant Set Stats & Trader's Eye Aura (80–240 Studs)",
+        "content": "The Wandering Trader drops the complete 3-piece Merchant Set, which reveals overworld dropped items by rarity glow color—indispensable for scavenging Arrow Parts, Steel, and random spawns!",
+        "table": {
+          "headers": [
+            "Piece",
+            "Stat Bonuses",
+            "Passive / Set Effect"
+          ],
+          "rows": [
+            [
+              "Merchant Hat",
+              "+5 Ability · +2 Health",
+              "Trader's Eye: 80 studs base rarity item glow"
+            ],
+            [
+              "Merchant Pants",
+              "+2 Ability · +3 Strength · +4 Health",
+              "+80 studs Trader's Eye range"
+            ],
+            [
+              "Merchant Jacket",
+              "+2 Ability · +4 Strength · +6 Health",
+              "+80 studs Trader's Eye range (Total 240 studs with all 3 pieces!)"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "six-eyes",
+    "title": "How to Get Six Eyes & Doom Repeller in Stand Out (The Honored One Quest Guide)",
+    "category": "Progression",
+    "description": "Complete walkthrough for 'The Honored One' post-1.5 secret quest in Roblox STAND OUT: spawning Homeless Magician during Thunderstorms, artifact locations, beating Crazy Theorist (Mandom), Six Eyes stats & Doom Repeller crafting recipe.",
+    "readingTime": "6 min read",
+    "updatedDate": "2026-12-04",
+    "tableOfContents": [
+      {
+        "id": "prerequisites",
+        "title": "Thunderstorm Requirement & Quest Start"
+      },
+      {
+        "id": "walkthrough",
+        "title": "Step-by-Step: Artifacts, Minigames & Crazy Theorist"
+      },
+      {
+        "id": "rewards-doom",
+        "title": "Six Eyes Stats, Crumpled Tinfoil Hat & Doom Repeller Recipe"
+      }
+    ],
+    "sections": [
+      {
+        "id": "prerequisites",
+        "title": "Thunderstorm Requirement & Quest Start",
+        "content": "Added between December 1 and December 3, 2026, 'The Honored One' is one of STAND OUT's most elaborate multi-stage secret quests. Its quest giver, Homeless Magician, ONLY spawns during an active Thunderstorm weather event at the second construction zone near Bobby.",
+        "warning": "Wait until Thunderstorm clouds & lightning start naturally (avoid getting struck outside!) before traveling near Bobby's construction site."
+      },
+      {
+        "id": "walkthrough",
+        "title": "Step-by-Step: Artifacts, Minigames & Crazy Theorist",
+        "content": "Follow the exact sequence logged from Homeless Magician's Trello quest chain:",
+        "steps": [
+          "1. Collect 3 Artifacts: Search construction zones for the Rod of Eldritch Powers, ask Sketchy Man for the Lens of Eternal Horizons, and visit Donatello (near Museum) for the Cap of Repelling Doom.",
+          "2. Deliver Artifacts: Return all 3 items to Homeless Magician beside the construction site's trash can.",
+          "3. Docks Duels: Defeat Homeless Magician at Arm Wrestling by the Docks, then beat the one-armed Homeless Magician at Go Fish by the Docks.",
+          "4. Beach & Clock Tower: Practice breathing alongside Homeless Magician on the beach, then stand directly in front of the Clock Tower and look up.",
+          "5. Crazy Theorist & Docks Dumpster: Investigate where Homeless Magician landed—defeating Crazy Theorist (who wields Mandom!)—then unlock the Docks dumpster to finish."
+        ]
+      },
+      {
+        "id": "rewards-doom",
+        "title": "Six Eyes Stats, Crumpled Tinfoil Hat & Doom Repeller Recipe",
+        "content": "Finishing The Honored One grants +3,000 Dalas alongside two unique Accessories—one immediately competitive for aerial/dash builds, and the other acting as the core catalyst for Doom Repeller:",
+        "table": {
+          "headers": [
+            "Accessory",
+            "Stats & Effects",
+            "Obtainment / Recipe"
+          ],
+          "rows": [
+            [
+              "Six Eyes",
+              "+6 Ability · +6 Health · +6 Cursed Energy · Limitless Style (pose above target for damage; grounded pose extends dashes 10s on 30s CD)",
+              "Direct quest reward from The Honored One"
+            ],
+            [
+              "Crumpled Tinfoil Hat",
+              "+1 Ability · +1 Strength · +1 Health",
+              "Direct quest reward (Crafting catalyst)"
+            ],
+            [
+              "Doom Repeller",
+              "+6 Ability · +4 Strength · Aware (Ghost Research & faster Lyin' Eyes; Rolling Stones contact kills you & crumbles it) · Repel (40s CD debuff reduction) · Uninterested (cannot dance on Hypnosis)",
+              "Craft at Workbench: 10 Steel Ingot + 5 Arrow Part + 1 Poop + 1 Rokaka + 1 Crumpled Tinfoil Hat"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "update-1-5",
+    "title": "Stand Out UPDATE 1.5 Patch Guide: Time Stop Rework, 50s Evasive & Meta Checklist",
+    "category": "Combat & Moves",
+    "description": "Everything changed in Roblox STAND OUT UPDATE 1.5 (Nov 29) and Dec 1–3 follow-ups: Six Pistols, White Album, Tower of Gray, Time Stop & Barrage rework, Hamon/Vampire hybrid changes, codes, and action checklist.",
+    "readingTime": "8 min read",
+    "updatedDate": "2026-12-04",
+    "tableOfContents": [
+      {
+        "id": "new-stands",
+        "title": "Six Pistols, White Album, Tower of Gray & Emperor EX"
+      },
+      {
+        "id": "combat-overhaul",
+        "title": "Combat Rework: Time Stop, Barrage, Tandem & 50s Evasive"
+      },
+      {
+        "id": "progression-shift",
+        "title": "Nijimura House Raid (25+), Train Raid (40+) & Part 4 Arrow"
+      },
+      {
+        "id": "player-checklist",
+        "title": "Day-One Action Checklist & Working Codes"
+      }
+    ],
+    "sections": [
+      {
+        "id": "new-stands",
+        "title": "Six Pistols, White Album, Tower of Gray & Emperor EX",
+        "content": "UPDATE 1.5 dramatically expanded Part 3 and Part 5 options while rebalancing top counters. White Album (Mythical, Part 5) brings +15% dash/+15% M1/+10% DR Ice Armor and Gently Weeps projectile reflection; Six Pistols (Epic, Part 5) brings 0.16s Bullet Control ricochets; Tower of Gray returned completely reworked with Ripped Tongues EX steals; Silver Chariot's Dec 2 card formalizes 1-EX Rapier Uppercut & 2-EX Chariot Barrage; and Emperor received 3 new EX moves (awaiting individual card specs). Meanwhile, Dolly Dagger moved to Reworking on Nov 30 after Phantasmagoria Burst.",
+        "tips": [
+          "White Album completely counters Ages-inducing Grateful Dead, 77 Rings cold/heat, AND zoner projectiles via 1-EX Gently Weeps."
+        ]
+      },
+      {
+        "id": "combat-overhaul",
+        "title": "Combat Rework: Time Stop, Barrage, Tandem & 50s Evasive",
+        "content": "PvP fundamentals shifted permanently on November 29:",
+        "steps": [
+          "Time Stop No Longer Combo Starts: Knockbacks trigger inside TS while M1s apply post-TS protection. Only true finisher moves bypass i-frames and finish post-TS.",
+          "Barrages Ragdoll & Halve Sub-Abilities: Standard barrages ragdoll cleanly at the end, and casting sub-ability skills during barrages cuts sub-ability damage by 50%.",
+          "50s Universal Evasive & Hit-Taken EX: Universal Evasive cooldown rose to 50s (and NPCs use it now!), while getting hit fills EX bar so 100-0 lockdowns are harder.",
+          "Hybrid Nerfs & Pluck: Stand hybrids receive 50% Hamon/Vampire dash & breathing perks; Hamon breathing gives +10% DR; Pluck gains faster 1st M1, posture dmg & alt colors."
+        ]
+      },
+      {
+        "id": "progression-shift",
+        "title": "Nijimura House Raid (25+), Train Raid (40+) & Part 4 Arrow",
+        "content": "Leveling routes also evolved: queue Nijimura House Raid at Level 25+ for Keicho's Bow/Earrings and 57-Token Part 4 Focus Arrows, wait until Level 40+ for the buffed Passione Train Raid (+25% EXP/Dalas, +20% NPC HP), or clear Distressed Designer's 'Affordable Bamboozle' for a guaranteed First Clear Part 4 Arrow."
+      },
+      {
+        "id": "player-checklist",
+        "title": "Day-One Action Checklist & Working Codes",
+        "content": "Follow this quick checklist to capture every UPDATE 1.5 & December 1–3 upgrade immediately:",
+        "steps": [
+          "Redeem all 3 live Codes (Z key Phone -> Gifts): IMSORRYBANDITS (1 Bizarre Arrow), 300KMEMBERS! (1 Bizarre, 1 Lucky, 3,000 Dalas, 30m 2x Dalas & 2x EXP), and COOLPATCHBRO (10 Mysterious Arrows).",
+          "Clear 'Affordable Bamboozle' (behind Rohan's Villa) for +8 First Clear Mysterious Arrows + 1 free Part 4 Focus Arrow, and 'Number One' (Bricky) for Angelo's Eye + Lucky & Bizarre Arrows.",
+          "Wait for a Thunderstorm to complete 'The Honored One' near Bobby for Six Eyes + Crumpled Tinfoil Hat (and craft Doom Repeller), and clear 'Seal The Deal' at The Shore for Joseal Badge.",
+          "Farm Nijimura House Raid (25+) tokens for Part 4 Focus Arrows, or spend Tarkus's Helmet (+12% DR buff!) in 77 Rings Raid (45+)."
+        ]
       }
     ]
   }

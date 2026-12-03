@@ -2,16 +2,17 @@
 import Layout from '../layouts/Layout.astro';
 import AdTopBanner from '../components/ads/AdTopBanner.astro';
 import AdNative from '../components/ads/AdNative.astro';
-import { accessories } from '../data/accessories';
+import { accessories, accessorySets } from '../data/accessories';
 
 const setAccessories = accessories.filter((a) => a.setBonus);
 const standaloneAccessories = accessories.filter((a) => !a.setBonus);
+const fmtStat = (n: number) => (n > 0 ? `+${n}` : `${n}`);
 
 ---
 
 <Layout
   title="Stand Out Accessories & Set Bonuses – Stats, Drops & Gear Guide | Stand Out Wiki"
-  description="Complete guide to accessories and gear set bonuses in Roblox STAND OUT. View stat buffs for DIO's Set, Jotaro's Set, SWAT Armor, and D'Arby's Dalas set."
+  description={`Complete guide to all ${accessories.length} accessories and ${accessorySets.length} gear sets in Roblox STAND OUT (UPDATE 1.5). Includes Angelo's Eye, Six Eyes, Doom Repeller, Keicho's Bow, Merchant Set, and buffed Tarkus's Helmet (+12% DR).`}
   canonicalPath="accessories"
   breadcrumbs={[{ label: 'Accessories' }]}
   schemaType="CollectionPage"
@@ -19,9 +20,9 @@ const standaloneAccessories = accessories.filter((a) => !a.setBonus);
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-16">
     <div class="max-w-3xl mb-10">
       <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold mb-3 border border-emerald-200">
-        <span>Equipment &amp; Synergies</span>
+        <span>{accessories.length} Verified Accessories</span>
         <span>•</span>
-        <span>Verified Set Bonuses</span>
+        <span>{accessorySets.length} Gear Sets</span>
       </div>
 
       <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight">
@@ -29,7 +30,7 @@ const standaloneAccessories = accessories.filter((a) => !a.setBonus);
       </h1>
 
       <p class="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
-        Accessories in Roblox <strong>STAND OUT</strong> grant substantial flat stat boosts to Health, Damage, and Ability attributes. Equipping matching 2-piece sets triggers powerful synergistic set bonuses like extended Time Stop or permanent walkspeed buffs.
+        Accessories in Roblox <strong>STAND OUT</strong> grant flat bonuses to Health, Damage, and Ability alongside special passives. Equipping matching 2-piece or 3-piece sets activates synergistic bonuses like extended Time Stop or expanded item detection via the <strong>Merchant Set</strong>.
       </p>
     </div>
 
@@ -42,20 +43,44 @@ const standaloneAccessories = accessories.filter((a) => !a.setBonus);
         {setAccessories.map((item) => (
           <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm flex flex-col justify-between hover:border-emerald-400 transition-all">
             <div>
-              <div class="flex items-center justify-between mb-2">
+              <div class="flex items-center justify-between mb-3">
                 <span class="px-2 py-0.5 text-[10px] font-bold rounded bg-amber-100 text-amber-900">
                   {item.setBonus?.setName}
                 </span>
               </div>
 
-              <h3 class="text-base font-black text-slate-900 mt-1">{item.name}</h3>
+              <div class="flex items-center gap-3.5">
+                {item.image && (
+                  <img
+                    src={item.image}
+                    alt={item.name}
+                    width={56}
+                    height={56}
+                    loading="lazy"
+                    class="w-14 h-14 rounded-xl bg-slate-50 border border-slate-200 object-contain p-1 shrink-0"
+                  />
+                )}
+                <h3 class="text-base font-black text-slate-900">{item.name}</h3>
+              </div>
 
               <!-- Flat Stat Bonuses -->
               <div class="my-3 flex flex-wrap gap-2 text-xs font-mono font-bold">
-                {item.bonuses.ability && <span class="px-2 py-0.5 rounded bg-teal-50 text-teal-800 border border-teal-200">+{item.bonuses.ability} Ability</span>}
-                {item.bonuses.damage && <span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200">+{item.bonuses.damage} Damage</span>}
-                {item.bonuses.health && <span class="px-2 py-0.5 rounded bg-rose-50 text-rose-800 border border-rose-200">+{item.bonuses.health} HP</span>}
+                {item.bonuses.ability !== undefined && item.bonuses.ability !== 0 && (
+                  <span class="px-2 py-0.5 rounded bg-teal-50 text-teal-800 border border-teal-200">{fmtStat(item.bonuses.ability)} Ability</span>
+                )}
+                {item.bonuses.damage !== undefined && item.bonuses.damage !== 0 && (
+                  <span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200">{fmtStat(item.bonuses.damage)} Damage</span>
+                )}
+                {item.bonuses.health !== undefined && item.bonuses.health !== 0 && (
+                  <span class="px-2 py-0.5 rounded bg-rose-50 text-rose-800 border border-rose-200">{fmtStat(item.bonuses.health)} HP</span>
+                )}
               </div>
+
+              {item.bonuses.special && (
+                <p class="text-xs font-semibold text-emerald-800 bg-emerald-50 p-2.5 rounded-lg border border-emerald-200 mb-3">
+                  {item.bonuses.special}
+                </p>
+              )}
 
               <p class="text-xs text-slate-500">
                 <strong>Drops From:</strong> {item.dropsFrom}
@@ -64,7 +89,7 @@ const standaloneAccessories = accessories.filter((a) => !a.setBonus);
 
             {item.setBonus && (
               <div class="mt-4 pt-3 border-t border-slate-100 text-xs bg-amber-50/50 p-3 rounded-xl border border-amber-100">
-                <span class="font-bold text-amber-900 block mb-0.5">2-Piece Set Bonus:</span>
+                <span class="font-bold text-amber-900 block mb-0.5">{item.setBonus.requiredPieces.length}-Piece Set Bonus:</span>
                 <p class="text-amber-800 font-semibold">{item.setBonus.effect}</p>
               </div>
             )}
@@ -77,17 +102,35 @@ const standaloneAccessories = accessories.filter((a) => !a.setBonus);
 
     <!-- Standalone Accessories -->
     <section>
-      <h2 class="text-2xl font-black text-slate-900 mb-6">Special Standalone Accessories</h2>
+      <h2 class="text-2xl font-black text-slate-900 mb-6">Special Standalone Accessories ({standaloneAccessories.length})</h2>
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {standaloneAccessories.map((item) => (
           <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm flex flex-col justify-between hover:border-emerald-400 transition-all">
             <div>
-              <h3 class="text-base font-black text-slate-900">{item.name}</h3>
+              <div class="flex items-center gap-3.5">
+                {item.image && (
+                  <img
+                    src={item.image}
+                    alt={item.name}
+                    width={56}
+                    height={56}
+                    loading="lazy"
+                    class="w-14 h-14 rounded-xl bg-slate-50 border border-slate-200 object-contain p-1 shrink-0"
+                  />
+                )}
+                <h3 class="text-base font-black text-slate-900">{item.name}</h3>
+              </div>
               <!-- Flat Stat Bonuses -->
               <div class="my-2.5 flex flex-wrap gap-2 text-xs font-mono font-bold">
-                {item.bonuses.ability && <span class="px-2 py-0.5 rounded bg-teal-50 text-teal-800 border border-teal-200">+{item.bonuses.ability} Ability</span>}
-                {item.bonuses.damage && <span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200">+{item.bonuses.damage} Damage</span>}
-                {item.bonuses.health && <span class="px-2 py-0.5 rounded bg-rose-50 text-rose-800 border border-rose-200">+{item.bonuses.health} HP</span>}
+                {item.bonuses.ability !== undefined && item.bonuses.ability !== 0 && (
+                  <span class="px-2 py-0.5 rounded bg-teal-50 text-teal-800 border border-teal-200">{fmtStat(item.bonuses.ability)} Ability</span>
+                )}
+                {item.bonuses.damage !== undefined && item.bonuses.damage !== 0 && (
+                  <span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200">{fmtStat(item.bonuses.damage)} Damage</span>
+                )}
+                {item.bonuses.health !== undefined && item.bonuses.health !== 0 && (
+                  <span class="px-2 py-0.5 rounded bg-rose-50 text-rose-800 border border-rose-200">{fmtStat(item.bonuses.health)} HP</span>
+                )}
               </div>
               {item.bonuses.special && (
                 <p class="text-xs font-semibold text-emerald-800 bg-emerald-50 p-2.5 rounded-lg border border-emerald-200 mt-2">

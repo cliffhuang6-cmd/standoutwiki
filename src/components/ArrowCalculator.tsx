@@ -16,53 +16,64 @@ const arrowConfigs: ArrowConfig[] = [
   {
     id: 'mysterious',
     name: 'Mysterious Arrow (Standard)',
-    costDesc: 'Basic drops, 3x Arrow Parts + 1x Steel, or 7 Train Tokens',
+    costDesc: 'Craft: 3x Arrow Parts + 2x Steel + 1x Wood, quests, or 7 Raid Tokens',
     targets: [
-      { label: 'Pinnacle Tier (SP, TW, KC, Crazy Diamond)', rate: 0.005, desc: '~0.5% base chance (matches Lucky 1-(1-p)^3=1.5%)' },
-      { label: 'Mythical Sub-Tier (November Rain, Highway Star, etc.)', rate: 0.05, desc: '~5.0% estimated tier chance' },
-      { label: 'Legendary Tier (Kiss, Silver Chariot, Magician\'s Red)', rate: 0.145, desc: '~14.5% tier chance' },
-      { label: 'Epic Tier (Kraft Work, The Hustle, Harvest)', rate: 0.35, desc: '~35.0% tier chance' },
-      { label: 'Rare Tier (Yellow Temperance, Beach Boy, Smooth Ops)', rate: 0.45, desc: '~45.0% tier chance' }
+      { label: 'Pinnacle Tier (SP, TW, KC, Crazy Diamond)', rate: 0.005, desc: '~0.50% base chance (matches Lucky 1-(1-p)^3=1.5%)' },
+      { label: 'Mythical Tier (White Album, Bad Company, The Hand, etc.)', rate: 0.05, desc: '~5.00% estimated tier chance' },
+      { label: 'Legendary Tier (Silver Chariot, Emperor, The Lock, etc.)', rate: 0.145, desc: '~14.50% tier chance' },
+      { label: 'Epic Tier (Six Pistols, Kraft Work, Harvest, etc.)', rate: 0.35, desc: '~35.00% tier chance' },
+      { label: 'Rare Tier (Tower of Gray, Yellow Temperance, Beach Boy)', rate: 0.45, desc: '~45.00% tier chance (No Common tier exists)' }
     ]
   },
   {
     id: 'lucky',
     name: 'Lucky Arrow (Rare Excluded)',
-    costDesc: 'Craft with 3x Mysterious Arrows + $10k or buy for 17 Train Tokens',
+    costDesc: 'Craft: 3x Mysterious Arrows or Raid Shops (17–40 Tokens)',
     targets: [
-      { label: 'Pinnacle Tier (1.5% Verified — SP, TW, KC, CD)', rate: 0.015, desc: 'Official developer rate: 1.5%' },
-      { label: 'Mythical Tier (22.1% Verified)', rate: 0.221, desc: 'Official developer rate: 22.1%' },
-      { label: 'Legendary Tier (34.0% Verified)', rate: 0.340, desc: 'Official developer rate: 34.0%' },
-      { label: 'Epic Tier (42.5% Verified)', rate: 0.425, desc: 'Official developer rate: 42.5%' }
+      { label: 'Pinnacle Tier (1.50% Verified — SP, TW, KC, CD)', rate: 0.015, desc: 'Official developer tier rate: 1.50%' },
+      { label: 'Mythical Tier (22.10% Verified)', rate: 0.221, desc: 'Official developer tier rate: 22.10%' },
+      { label: 'Legendary Tier (34.00% Verified)', rate: 0.340, desc: 'Official developer tier rate: 34.00%' },
+      { label: 'Epic Tier (42.50% Verified — incl. Six Pistols)', rate: 0.425, desc: 'Official developer tier rate: 42.50%' }
     ]
   },
   {
     id: 'bizarre',
     name: 'Bizarre Arrow (Rare & Epic Excluded)',
-    costDesc: 'Craft with 9x Mysterious Arrows + $25k or buy for 33 Train Tokens',
+    costDesc: 'Craft: 9x Mysterious Arrows or Raid Shops (33–80 Tokens)',
     targets: [
-      { label: 'Pinnacle Tier (4.4% Verified — SP, TW, KC, CD)', rate: 0.044, desc: 'Official developer rate: 4.4%' },
-      { label: 'Mythical Tier (37.7% Verified)', rate: 0.377, desc: 'Official developer rate: 37.7%' },
-      { label: 'Legendary Tier (57.9% Verified)', rate: 0.579, desc: 'Official developer rate: 57.9%' }
+      { label: 'Pinnacle Tier (4.40% Verified — SP, TW, KC, CD)', rate: 0.044, desc: 'Official developer tier rate: 4.40%' },
+      { label: 'Mythical Tier (37.70% Verified — incl. White Album)', rate: 0.377, desc: 'Official developer tier rate: 37.70%' },
+      { label: 'Legendary Tier (57.90% Verified)', rate: 0.579, desc: 'Official developer tier rate: 57.90%' }
     ]
   },
   {
     id: 'part3',
     name: 'Mysterious Arrow [Part 3]',
-    costDesc: '5x Steel Ingot + 1x Mysterious Arrow at Crafting Station',
+    costDesc: 'Craft: 15x Arrow Parts + 2x Steel + 1x Wood at Workbench',
     targets: [
-      { label: 'Star Platinum (5.0% Flat Rate)', rate: 0.05, desc: 'Explicitly locked at 5.0% on Part 3 arrow' },
-      { label: 'The World (5.0% Flat Rate)', rate: 0.05, desc: 'Explicitly locked at 5.0% on Part 3 arrow' },
-      { label: 'Any Top Tier (SP or The World Combined: 10.0%)', rate: 0.10, desc: '10.0% combined probability per pull' }
+      { label: 'Specific Non-Pinnacle Part 3 Stand (11.25% Equal Share)', rate: 0.1125, desc: '90% split across 8 non-Pinnacle arrow Stands (incl. Tower of Gray, Silver Chariot)' },
+      { label: 'Star Platinum (5.00% Flat Rate)', rate: 0.05, desc: 'Explicitly fixed at 5.00% on Part 3 Focus Arrow' },
+      { label: 'The World (5.00% Flat Rate)', rate: 0.05, desc: 'Explicitly fixed at 5.00% on Part 3 Focus Arrow' },
+      { label: 'Any Pinnacle (SP or The World Combined: 10.00%)', rate: 0.10, desc: '10.00% combined Pinnacle rate per pull (Hermit Purple excluded — Quest-only)' }
+    ]
+  },
+  {
+    id: 'part4',
+    name: 'Mysterious Arrow [Part 4]',
+    costDesc: 'Craft: 15x Arrow Parts + 2x Steel + 1x Wood, 57 Nijimura Tokens, or Quest',
+    targets: [
+      { label: 'Specific Non-Pinnacle Part 4 Stand (11.88% Equal Share)', rate: 0.11875, desc: '95% split equally across 8 Stands (The Hand, Bad Company, Highway Star*, Harvest, etc.)' },
+      { label: 'Crazy Diamond (5.00% Flat Rate)', rate: 0.05, desc: 'Explicitly fixed at 5.00% on Part 4 Focus Arrow' },
+      { label: 'Any Mythical Part 4 Stand (The Hand / Bad Co / Highway Star*)', rate: 0.35625, desc: '~35.63% combined chance when all 3 Mythicals are unlocked (*requires Quest 8 for Highway Star)' }
     ]
   },
   {
     id: 'part5',
     name: 'Mysterious Arrow [Part 5]',
-    costDesc: '5x Steel Ingot + 1x Mysterious Arrow or Train Raid Drop',
+    costDesc: 'Craft: 15x Arrow Parts + 2x Steel + 1x Wood or Train/HS Shop (40 Tokens)',
     targets: [
-      { label: 'King Crimson Full (5.0% Flat Rate)', rate: 0.05, desc: 'Explicitly locked at 5.0% on Part 5 arrow' },
-      { label: 'Kraft Work (Equal Share ~11.8%)', rate: 0.118, desc: 'Equal weight among non-KC Part 5 pool' }
+      { label: 'Specific Non-Pinnacle Part 5 Stand (11.88% Equal Share)', rate: 0.11875, desc: '95% split across 8 Stands (Six Pistols, White Album, Kraft Work, B.I.G, etc.)' },
+      { label: 'King Crimson Full (5.00% Flat Rate)', rate: 0.05, desc: 'Explicitly fixed at 5.00% on Part 5 Focus Arrow' }
     ]
   }
 ];
@@ -166,7 +177,7 @@ export default function ArrowCalculator() {
                 <div className="flex items-center justify-between">
                   <span className="font-bold text-xs">{tgt.label}</span>
                   <span className={`text-xs font-mono font-extrabold ${targetIndex === idx ? 'text-amber-200' : 'text-emerald-700'}`}>
-                    {(tgt.rate * 100).toFixed(1)}%
+                    {(tgt.rate * 100).toFixed(2)}%
                   </span>
                 </div>
                 <div className={`text-[11px] mt-1 ${targetIndex === idx ? 'text-emerald-100' : 'text-slate-500'}`}>

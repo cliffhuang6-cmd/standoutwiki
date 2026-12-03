@@ -93,6 +93,7 @@ export default function StandCompare() {
     Epic: 'bg-sky-100 text-sky-800 border-sky-200',
     Rare: 'bg-emerald-100 text-emerald-800 border-emerald-200',
     Evolution: 'bg-teal-100 text-teal-800 border-teal-200',
+    'Rework Pending': 'bg-violet-100 text-violet-900 border-violet-200',
     Historical: 'bg-slate-200 text-slate-800 border-slate-300',
   };
 

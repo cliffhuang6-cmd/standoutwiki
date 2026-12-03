@@ -6,14 +6,14 @@ export const items: Item[] = [
     "name": "Mysterious Arrow",
     "category": "Arrow",
     "description": "The fundamental golden artifact of STAND OUT. Pierces the user to awaken an initial Stand or reroll an existing one across the full standard rarity pool.",
-    "obtainMethod": "Tutorial completion, Story Quests 1 & 4, repeatable NPC bounties, Passione Train Raid drops, and Crafting Station (3x Arrow Parts).",
+    "obtainMethod": "Tutorial completion, Storyline Quests, repeatable NPC bounties, Passione/Nijimura/Highway Star/77 Rings Raid Shops (7 Tokens), Side Quests (Affordable Bamboozle gives +5 + 3 First Clear), and Workbench crafting (3x Arrow Parts + 2x Steel Ingots + 1x Wood).",
     "image": "/images/arrows/mysterious-arrow.webp",
     "rarity": "Common",
     "sellPrice": "$500 Dalas",
     "uses": [
-      "Awakens a Stand from the full obtainable rarity pool (Rare through Pinnacle: ~0.50% tier chance).",
-      "Rerolls your current active Stand (overwrites previous ability unless stored).",
-      "Essential baseline material required for crafting Lucky Arrows and Bizarre Arrows."
+      "Awakens a Stand from the active Arrow rarity pool (Rare through Pinnacle: ~0.50% Pinnacle chance). No Common tier exists.",
+      "Rerolls your currently active Stand unless saved onto a Stand Storage Chip at D'Arby.",
+      "Base ingredient crafted at Big Chop's Workbench for Lucky Arrows (3x Mysterious) and Bizarre Arrows (9x Mysterious). UPDATE 1.5 displays RNG odds to 2 decimal places."
     ]
   },
   {
@@ -21,7 +21,7 @@ export const items: Item[] = [
     "name": "Lucky Arrow",
     "category": "Arrow",
     "description": "An enriched, polished Stand Arrow that completely filters out Rare Stands. Guarantees Epic rarity or higher, matching the odds of at least one Pinnacle in 3 standard rolls (1.5%).",
-    "obtainMethod": "Crafted at Crafting Station with 3x Mysterious Arrows (+ Dalas), purchased from Passione Train Shop for 17 Tokens, Lucky Turkey drops, or rare world spawns.",
+    "obtainMethod": "Crafted at Big Chop's Workbench with 3x Mysterious Arrows, purchased from Train/Highway Star Shops (17 Tokens), Nijimura House Shop (21 Tokens), 77 Rings Shop (40 Tokens), Number One quest, and promo code 300KMEMBERS!.",
     "image": "/images/arrows/lucky-arrow.webp",
     "rarity": "Legendary",
     "sellPrice": "$25,000 Dalas",
@@ -36,7 +36,7 @@ export const items: Item[] = [
     "name": "Bizarre Arrow",
     "category": "Arrow",
     "description": "The premier summon artifact in STAND OUT. Delivers a 4.4% Pinnacle rate (matching 9 regular arrows) and completely excludes both Rare and Epic pools.",
-    "obtainMethod": "Crafted at Crafting Station with 9x Mysterious Arrows (+ Dalas), purchased from Train Shop for 33 Tokens, Bizarre Turkey drops, or Hard Train Raid drops.",
+    "obtainMethod": "Crafted at Big Chop's Workbench with 9x Mysterious Arrows, purchased from Train/Highway Star Shops (33 Tokens), Nijimura House Shop (63 Tokens), 77 Rings Shop (80 Tokens), Number One quest, and promo codes IMSORRYBANDITS / 300KMEMBERS!.",
     "image": "/images/arrows/bizarre-arrow.webp",
     "rarity": "Pinnacle",
     "sellPrice": "$75,000 Dalas",
@@ -51,14 +51,29 @@ export const items: Item[] = [
     "name": "Mysterious Arrow [Part 3]",
     "category": "Arrow",
     "description": "An ancient arrow inscribed with Egyptian hieroglyphs. Exclusively awakens Stands from JoJo Part 3: Stardust Crusaders, with elevated 5% rates for SP and The World.",
-    "obtainMethod": "Crafted at Crafting Bench with 1x Mysterious Arrow + 5x Steel Ingot, or Cairo Bazaar vendor for $8,000 Dalas.",
+    "obtainMethod": "Crafted at Big Chop's Workbench using 15x Arrow Parts + 2x Steel Ingots + 1x Wood.",
     "image": "/images/arrows/mysterious-arrow-part-3.webp",
     "rarity": "Epic",
     "sellPrice": "$8,000 Dalas",
     "uses": [
-      "Restricts the summon banner exclusively to Part 3 Stands (Star Platinum, The World, Silver Chariot, Magician's Red, etc.).",
-      "Gives a boosted 5.0% individual pull probability for Star Platinum and The World.",
-      "Eliminates all Part 4, Part 5, Part 7, Part 8, and Part 9 Stands from the result."
+      "Restricts summons strictly to the 10 Part 3 Arrow-pool Stands (Star Platinum, The World, Tower of Gray, Yellow Temperance, The Sun, Emperor, Magician's Red, Death 13, Silver Chariot, Strength).",
+      "Gives Star Platinum and The World 5.0% each while the remaining 8 Part 3 Arrow Stands share 90% equally (11.25% each).",
+      "Does NOT roll Hermit Purple, which remains exclusive to Billy's questline."
+    ]
+  },
+  {
+    "slug": "part-4-arrow",
+    "name": "Mysterious Arrow [Part 4]",
+    "category": "Arrow",
+    "description": "Added in UPDATE 1.5 (November 29, 2026). Awaken exclusively from the Diamond is Unbreakable (Part 4) Stand pool, featuring a boosted 5.0% Crazy Diamond rate while all other Part 4 Arrow Stands share 95% equally (~11.88% each).",
+    "obtainMethod": "Crafted at Big Chop's Workbench (15x Arrow Parts + 2x Steel Ingots + 1x Wood), purchased from the Nijimura House Raid Shop for 57 Tokens, or earned on First Clear of Distressed Designer's 'Affordable Bamboozle' side quest (+1).",
+    "image": "/images/arrows/mysterious-arrow-part-4.webp",
+    "rarity": "Epic",
+    "sellPrice": "$8,000 Dalas",
+    "uses": [
+      "Restricts summons strictly to the 9 Part 4 Arrow-pool Stands (Crazy Diamond, The Hand, Bad Company, Highway Star [once unlocked], The Lock, Cheap Trick, Harvest, Super Fly, Cinderella).",
+      "Grants a 5.0% individual chance for Pinnacle Stand Crazy Diamond and ~11.88% equal chance for every other Part 4 Arrow Stand.",
+      "Fastest targeted method for farming The Hand, Bad Company, or Harvest without Part 3, Part 5, or Part 9 dilution."
     ]
   },
   {
@@ -66,14 +81,14 @@ export const items: Item[] = [
     "name": "Mysterious Arrow [Part 5]",
     "category": "Arrow",
     "description": "A golden beetle clings to this arrow's head. Exclusively awakens Stands from JoJo Part 5: Golden Wind, featuring a 5% boosted chance for King Crimson.",
-    "obtainMethod": "Crafted at Crafting Bench with 1x Mysterious Arrow + 5x Steel Ingot, or dropped from Passione Train Raid cars.",
+    "obtainMethod": "Crafted at Big Chop's Workbench (15x Arrow Parts + 2x Steel Ingots + 1x Wood), Train Raid / Highway Star Shop (40 Tokens), or Train Raid drops.",
     "image": "/images/arrows/mysterious-arrow-part-5.webp",
     "rarity": "Epic",
     "sellPrice": "$8,000 Dalas",
     "uses": [
-      "Restricts summons strictly to Part 5 Stands (King Crimson, Kraft Work, The Grateful Dead, Beach Boy, Notorious B.I.G).",
-      "Grants a boosted 5.0% chance of pulling King Crimson directly.",
-      "Ideal for players targeting Diavolo or Sale builds without cross-part dilution."
+      "Restricts summons exclusively to the 9 Part 5 Arrow-pool Stands (King Crimson, Six Pistols, White Album, Beach Boy, Mr. President, Notorious B.I.G, Kraft Work, Rolling Stones, The Grateful Dead).",
+      "Grants King Crimson a 5.0% rate while the remaining 8 Part 5 Arrow Stands share 95% equally (~11.88% each)—including UPDATE 1.5 additions Six Pistols and White Album.",
+      "Optimal item for hunting White Album or Six Pistols without cross-part dilution."
     ]
   },
   {
@@ -86,8 +101,9 @@ export const items: Item[] = [
     "rarity": "Rare",
     "sellPrice": "$200 Dalas",
     "uses": [
-      "Combine 3x Arrow Parts at any Basic Workbench to forge 1 Mysterious Arrow.",
-      "Component in upgrading high-tier crafting stations and repairing meteorite tools."
+      "Combine 3x Arrow Parts + 2x Steel Ingots + 1x Wood at Big Chop's Workbench to craft 1 Mysterious Arrow.",
+      "Combine 15x Arrow Parts + 2x Steel Ingots + 1x Wood to craft Mysterious Arrow [Part 3], [Part 4], or [Part 5].",
+      "Combine 15x Arrow Parts alone for Mysterious Rock (Part 9), or 5x Arrow Parts in Doom Repeller."
     ]
   },
   {
@@ -323,15 +339,15 @@ export const items: Item[] = [
   {
     "slug": "mysterious-rock",
     "name": "Mysterious Geode",
-    "category": "Material",
-    "description": "An unrefined mineral geode cracked open from deep mountain boulders. Radiates a subtle spiritual frequency.",
-    "obtainMethod": "Mining sparkling crystal nodes inside the Mountain Caves or deep sewer waterways.",
+    "category": "Arrow",
+    "description": "A heavy obsidian-like crystal stone, warm to the touch. Crush it to awaken exclusively from the 9 Part 9 (The JOJOLands) Arrow Stands at equal ~11.11% odds per Stand.",
+    "obtainMethod": "Crafted at Big Chop's Garden Workbench using 15x Arrow Parts.",
     "image": "/images/items/mysterious-rock.webp",
     "rarity": "Rare",
     "sellPrice": "$1,500 Dalas",
     "uses": [
-      "Can be cut at the Jewelry bench to yield high-grade quartz and opal gemstones.",
-      "Component in crafting high-capacity Garden Pots and alchemy crucibles."
+      "Crushes to roll one of 9 Part 9 Arrow Stands at equal ~11.11% chance each (Smooth Operators, 200 Balloons, Lyin' Eyes, The MATTEKUDASAI, The Hustle, Glory Days, Heaven's Door, November Rain, Big Mouth Strikes Again).",
+      "Functions as the dedicated Part 9 focus awakening item alongside Part 3, Part 4, and Part 5 Focus Arrows."
     ]
   },
   {
@@ -380,8 +396,8 @@ export const items: Item[] = [
     "slug": "2x-exp-booster",
     "name": "2x EXP Booster (1 Hour)",
     "category": "Consumable",
-    "description": "A pressurized booster vial that temporarily doubles all experience gained from quest completions, mob farming, and raid bosses for 60 minutes.",
-    "obtainMethod": "Redeemed via promotional codes, awarded on milestone level achievements, or event drops.",
+    "description": "Experience booster granting double EXP gains. Note: Standalone 2x boosters were removed from the Robux Shop in UPDATE 1.5 (November 29, 2026) due to Roblox platform rules, though active boosters remain obtainable via codes, Starter Pack, and Rokaka crafting.",
+    "obtainMethod": "Active promo code 300KMEMBERS! (30 minutes 2x EXP), Starter Pack (399 Robux), or Rokaka booster crafting (standalone Robux shop purchase removed Nov 29).",
     "image": "/images/items/2x-exp-booster.webp",
     "rarity": "Epic",
     "sellPrice": "$5,000 Dalas",
@@ -394,8 +410,8 @@ export const items: Item[] = [
     "slug": "2x-coins-booster",
     "name": "2x Dalas Coin Booster (1 Hour)",
     "category": "Consumable",
-    "description": "A shimmering golden token that doubles all cash drops, bounty payouts, and produce crate export sales for 60 minutes.",
-    "obtainMethod": "Redeemed from promo codes, daily login gifts, or high-tier raid vaults.",
+    "description": "Dalas coin booster doubling eligible income. Note: Standalone 2x boosters were removed from the Robux Shop in UPDATE 1.5 (November 29, 2026), while code rewards (300KMEMBERS!), Starter Pack, and Roka booster crafting keep the buff active.",
+    "obtainMethod": "Active promo code 300KMEMBERS! (30 minutes 2x Dalas), Starter Pack (399 Robux), or Rokaka booster crafting (standalone Robux shop purchase removed Nov 29).",
     "image": "/images/items/2x-coins-booster.webp",
     "rarity": "Epic",
     "sellPrice": "$5,000 Dalas",

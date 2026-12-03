@@ -1043,8 +1043,9 @@ export const quests: Quest[] = [
     "location": "McKinley High School Cafeteria",
     "prerequisites": "Level 15+",
     "objectives": [
-      "Meet Usagi Alohaoe behind the high school bleachers.",
-      "Defeat 5 harassing street bandits lurking near the perimeter fence (0/5)."
+      "Talk to Usagi outside McKinley Highschool.",
+      "Defeat 5 Bandits spawned in town (0/5).",
+      "UPDATE 1.5 fixed missing reward payouts on turn-in (plus promo code IMSORRYBANDITS compensates 1 Bizarre Arrow)."
     ],
     "rewards": {
       "dalas": 800,
@@ -1196,14 +1197,15 @@ export const quests: Quest[] = [
   },
   {
     "slug": "side-big-chops-garden",
-    "title": "Big Chop's Daily Garden Harvest",
+    "title": "Big Chop's Daily / Repeatable Garden Harvest",
     "npc": "Big Chop",
     "category": "Daily Quest",
     "location": "Botanical Greenhouse",
     "prerequisites": "Gardening Unlocked",
     "objectives": [
-      "Harvest 5 mature botanical crops in your personal or gang greenhouse (0/5).",
-      "Apply high-grade fertilizer to 2 growing soil beds."
+      "Plant 1 fresh Rokakaka or Lettuce Seed at Big Chop's Garden or your Gang Base pot.",
+      "Mix and package the harvested crop via Crafting Bench or Big Chop dialogue.",
+      "Repeatable quest: Deliver the packaged crop back to Big Chop for coins, EXP, and seeds."
     ],
     "rewards": {
       "dalas": 1200,
@@ -1517,6 +1519,89 @@ export const quests: Quest[] = [
         "D'Arby's Jacket",
         "D'Arby's Pants",
         "Stand Storage Chip"
+      ]
+    }
+  },
+  {
+    "slug": "side-number-one",
+    "title": "Number One",
+    "npc": "Bricky",
+    "category": "Side Quest",
+    "location": "Beside Big Chop's Garden (Side of Volcano)",
+    "objectives": [
+      "Bring Bricky 15 standard Rokaka fruits (0/15).",
+      "Speak with Bricky after handing over the fruit.",
+      "Locate The Rock (Angelo stone landmark).",
+      "Return to Bricky and interact with the pile of rocks to finish."
+    ],
+    "rewards": {
+      "dalas": 2500,
+      "items": [
+        "1x Lucky Arrow",
+        "1x Bizarre Arrow",
+        "1x Angelo's Eye"
+      ]
+    }
+  },
+  {
+    "slug": "side-affordable-bamboozle",
+    "title": "Affordable Bamboozle",
+    "npc": "Distressed Designer",
+    "category": "Side Quest",
+    "location": "Behind Rohan's Villa",
+    "objectives": [
+      "Sneak inside Rohan's Villa and steal one of his sketchbooks (0/1).",
+      "Carry the stolen sketchbook back to the wall behind Rohan's Villa (0/1).",
+      "Track down the passenger who caught Cheap Trick's eye (0/1)."
+    ],
+    "rewards": {
+      "dalas": 2500,
+      "items": [
+        "5x Mysterious Arrows",
+        "First Clear Bonus: +3 Mysterious Arrows",
+        "First Clear Bonus: +1 Mysterious Arrow [Part 4]"
+      ]
+    }
+  },
+  {
+    "slug": "side-seal-the-deal",
+    "title": "Seal The Deal",
+    "npc": "Lazy Landscaper (w/ Sealsar Zeppeli & Josef Joseal)",
+    "category": "Side Quest",
+    "location": "The Shore / Beachfront",
+    "objectives": [
+      "Eliminate 3 wild beach seals along The Shore (0/3).",
+      "Speak with Sealsar Zeppeli and defeat him in combat (0/1).",
+      "Listen to Josef Joseal's deal, follow the seals to the beachfront, and climb onto Josef Joseal.",
+      "Chase Clash (formerly Bizarre Shark) offshore and defeat it using basic attacks only.",
+      "Return to the marked beach and bid farewell to Josef Joseal."
+    ],
+    "rewards": {
+      "dalas": 5000,
+      "items": [
+        "1x Joseal Badge"
+      ]
+    }
+  },
+  {
+    "slug": "side-the-honored-one",
+    "title": "The Honored One",
+    "npc": "Homeless Magician (w/ Crazy Theorist, Sketchy Man & Donatello)",
+    "category": "Side Quest",
+    "location": "2nd Construction Zone (near Bobby), Docks & Clock Tower",
+    "prerequisites": "Active Thunderstorm Weather Event required for Homeless Magician to spawn",
+    "objectives": [
+      "Collect 3 artifacts: Rod of Eldritch Powers (construction zones), Lens of Eternal Horizons (Sketchy Man), and Cap of Repelling Doom (Donatello).",
+      "Deliver all 3 artifacts to Homeless Magician by the construction site's trash can.",
+      "Beat Homeless Magician at Arm Wrestling and Go Fish by the Docks.",
+      "Practice breathing beside Homeless Magician on the beach, then stand before the clock tower and look up.",
+      "Search Homeless Magician where he landed (faces Crazy Theorist [Mandom]) and open the locked dumpster at the Docks."
+    ],
+    "rewards": {
+      "dalas": 3000,
+      "items": [
+        "1x Crumpled Tinfoil Hat",
+        "1x Six Eyes"
       ]
     }
   }

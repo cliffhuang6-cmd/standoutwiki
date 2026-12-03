@@ -6,31 +6,60 @@ import AdRectangle from '../components/ads/AdRectangle.astro';
 import AdNative from '../components/ads/AdNative.astro';
 import { recentCodes, expiredCodes } from '../data/codes';
 
+const codeFaqs = [
+  {
+    q: 'How often are new Stand Out codes released?',
+    a: 'New codes are typically released during community like milestones (50K, 100K, 150K, 200K, and the upcoming 250K Likes target at ~244.9K / 250K upvotes), major updates like UPDATE 1.5, group milestones (300KMEMBERS!), and shutdown compensations.'
+  },
+  {
+    q: 'Can I redeem a code more than once?',
+    a: 'No. Each promotional code can only be redeemed once per Roblox account inside the Smartphone Gifts app.'
+  },
+  {
+    q: 'What do Bizarre Arrows, Lucky Arrows, and 2x Boosters do?',
+    a: 'Lucky Arrows exclude Rare Stands and give 1.5% Pinnacle odds, Bizarre Arrows exclude both Rare and Epic Stands with 4.4% Pinnacle odds, and timed 2x EXP / 2x Dalas boosters (like those in 300KMEMBERS!) double XP or cash gains for 30 minutes toward Level 75.'
+  },
+  {
+    q: 'Has the 250K Likes Stand Out code been released yet?',
+    a: 'Not yet. As of December 4, 2026, Roblox STAND OUT has 244,868 upvotes (~244.9K / 250K Goal) and still lists "NEXT CODE AT 250K LIKES!" in the official game description. Wait for official developer announcements before trusting third-party rumors.'
+  }
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: codeFaqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a }
+  }))
+};
 ---
 
 <Layout
-  title="Stand Out Codes (November 2026) – Working Roblox Codes & Rewards"
-  description="Redeem active Roblox Stand Out codes for November 27, 2026: REAL200KLIKES (2 Bizarre Arrows + 4,000 Dalas) and THANKFULFORSTANDOUT (3 Mysterious Arrows, 500 Dalas & 1 Hour of 2x EXP)."
+  title="Stand Out Codes (December 2026) – Working Roblox Codes & Rewards"
+  description="Redeem all 3 active Roblox Stand Out codes verified December 4, 2026 (UPDATE 1.5): 300KMEMBERS!, IMSORRYBANDITS, and COOLPATCHBRO for Lucky & Bizarre Arrows, 10x Mysterious Arrows, 3,000 Dalas & 2x boosts."
   canonicalPath="codes"
   breadcrumbs={[{ label: 'Codes' }]}
   schemaType="CollectionPage"
-  dateModified="2026-11-27"
+  dateModified="2026-12-04"
 >
+  <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-16">
     <!-- Header + Above-The-Fold Sidebar MPU -->
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-8">
       <div class="lg:col-span-8">
         <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold mb-3 border border-emerald-200">
           <span class="w-2 h-2 rounded-full bg-emerald-600 animate-pulse"></span>
-          <span>Verified November 27, 2026</span>
+          <span>Verified December 4, 2026 • UPDATE 1.5</span>
         </div>
 
         <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight">
-          Roblox Stand Out Codes (November 2026)
+          Roblox Stand Out Codes (December 2026)
         </h1>
 
         <p class="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
-          Looking for the latest free promo codes for Roblox <strong>STAND OUT</strong>? Both <code>REAL200KLIKES</code> (2 Bizarre Arrows + 4,000 Dalas) and <code>THANKFULFORSTANDOUT</code> (3 Mysterious Arrows, 500 Dalas &amp; 1 Hour of 2x EXP) are confirmed active as of November 27, 2026, while older codes like <code>200KLIKESMASSIVE</code> and <code>CRAZYDIAMOND</code> have expired. Copy any code below and redeem it inside the in-game Smartphone Gifts app.
+          Looking for working promo codes for Roblox <strong>STAND OUT</strong> after UPDATE 1.5? All three active codes—<code>300KMEMBERS!</code> (1 Bizarre Arrow, 1 Lucky Arrow, 3,000 Dalas, 30m 2x Dalas &amp; 30m 2x EXP), <code>IMSORRYBANDITS</code> (1 Bizarre Arrow), and <code>COOLPATCHBRO</code> (10 Mysterious Arrows)—are verified live as of December 4, 2026, while <code>SORRYFORSHUTDOWN</code>, <code>REAL200KLIKES</code>, and <code>THANKFULFORSTANDOUT</code> have moved to Expired. Copy any code below and redeem it inside the in-game Smartphone Gifts app.
         </p>
 
         <AdTopBanner pageType="codes" className="mt-6 mb-0" />
@@ -41,21 +70,21 @@ import { recentCodes, expiredCodes } from '../data/codes';
       </div>
     </div>
 
-    <!-- 200K Likes Milestone & Next 250K Likes Goal -->
+    <!-- 250K Likes Milestone & 300K Members Tracker -->
     <section class="mb-10 p-5 sm:p-6 rounded-2xl bg-amber-50 border border-amber-200 text-amber-950">
       <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
         <span class="px-2.5 py-0.5 rounded-full bg-amber-200 text-amber-900 text-xs font-black uppercase tracking-wider">
-          200K Likes Reached • Next Goal: 250K
+          300K Members Reached • Next Goal: 250K Likes
         </span>
         <span class="text-xs font-mono font-bold text-amber-800">
-          Roblox Likes: ~205.2K / 250K Goal
+          Roblox Likes: ~244.9K / 250K Goal (244,868 Upvotes)
         </span>
       </div>
       <h2 class="text-lg font-black text-slate-900">
-        True 200K Likes Code (<code>REAL200KLIKES</code>) &amp; Upcoming 250K Likes Target
+        UPDATE 1.5 Active Codes (<code>300KMEMBERS!</code>, <code>IMSORRYBANDITS</code>, <code>COOLPATCHBRO</code>) &amp; 250K Likes Progress
       </h2>
       <p class="text-xs text-amber-900/90 mt-1.5 leading-relaxed">
-        Roblox STAND OUT has officially crossed 200,000 likes (~205,223 upvotes as of November 27, 2026). Alongside the Thanksgiving event, the developer released the genuine 200K milestone code <strong><code>REAL200KLIKES</code></strong> and event code <strong><code>THANKFULFORSTANDOUT</code></strong>, while moving the misnamed 150K milestone code (<code>200KLIKESMASSIVE</code>) and <code>CRAZYDIAMOND</code> to Expired. The official Roblox game page now lists <em>"NEXT CODE AT 250K LIKES!"</em> as the next community milestone.
+        Roblox STAND OUT has climbed to <strong>244,868 upvotes (~244.9K / 250K Goal)</strong> as of December 4, 2026, leaving just ~5,132 likes before the official game page's <em>"NEXT CODE AT 250K LIKES!"</em> target triggers. Meanwhile, Studio Umbra released <strong><code>300KMEMBERS!</code></strong>, <strong><code>IMSORRYBANDITS</code></strong>, and <strong><code>COOLPATCHBRO</code></strong> for UPDATE 1.5, while retiring <code>SORRYFORSHUTDOWN</code>, <code>REAL200KLIKES</code>, and <code>THANKFULFORSTANDOUT</code> to Expired.
       </p>
     </section>
 
@@ -164,14 +193,14 @@ import { recentCodes, expiredCodes } from '../data/codes';
         <div class="p-4 bg-white rounded-xl border border-slate-200">
           <h3 class="font-bold text-sm text-slate-900 mb-1">1. New Server Instance Required</h3>
           <p class="text-slate-600 leading-relaxed">
-            Milestone and event codes such as <code>REAL200KLIKES</code> and <code>THANKFULFORSTANDOUT</code> are enabled on updated servers. If you are sitting in an older server running prior patch builds, rejoin a fresh public or private server and retry.
+            UPDATE 1.5 and milestone codes such as <code>300KMEMBERS!</code>, <code>IMSORRYBANDITS</code>, and <code>COOLPATCHBRO</code> require servers running updated patch builds. If an error appears on an older instance, rejoin a fresh server and retry.
           </p>
         </div>
 
         <div class="p-4 bg-white rounded-xl border border-slate-200">
-          <h3 class="font-bold text-sm text-slate-900 mb-1">2. Case Sensitivity</h3>
+          <h3 class="font-bold text-sm text-slate-900 mb-1">2. Case Sensitivity &amp; Punctuation</h3>
           <p class="text-slate-600 leading-relaxed">
-            Roblox promo codes are strictly case-sensitive. All STAND OUT codes use uppercase letters with numbers (e.g. <code>REAL200KLIKES</code>). Use the copy button above to avoid typing mistakes.
+            Roblox promo codes are strictly case-sensitive and include trailing punctuation when present (for example, <code>300KMEMBERS!</code> requires the exclamation point). Use the one-click copy button above to avoid typing mistakes.
           </p>
         </div>
 
@@ -185,7 +214,7 @@ import { recentCodes, expiredCodes } from '../data/codes';
         <div class="p-4 bg-white rounded-xl border border-slate-200">
           <h3 class="font-bold text-sm text-slate-900 mb-1">4. Promotional Period Ended</h3>
           <p class="text-slate-600 leading-relaxed">
-            Milestone and celebration codes (such as <code>200KLIKESMASSIVE</code>, <code>CRAZYDIAMOND</code>, and <code>STANDOUTAGAIN</code>) deactivate automatically once a new milestone rotation or seasonal patch arrives.
+            Shutdown and seasonal codes (such as <code>SORRYFORSHUTDOWN</code>, <code>REAL200KLIKES</code>, and <code>THANKFULFORSTANDOUT</code>) deactivate quickly once hotfix windows or seasonal events conclude.
           </p>
         </div>
       </div>
@@ -195,33 +224,12 @@ import { recentCodes, expiredCodes } from '../data/codes';
     <section class="mb-14">
       <h2 class="text-2xl font-black text-slate-900 mb-6">Frequently Asked Questions</h2>
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <div class="p-5 bg-white rounded-xl border border-slate-200">
-          <h3 class="font-extrabold text-sm text-slate-900">How often are new Stand Out codes released?</h3>
-          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
-            New codes are typically released during community like milestones (50K, 100K, 150K, 200K, and the upcoming <strong>250K Likes</strong> target), seasonal events like Thanksgiving (Turkey Tendency), and major content updates.
-          </p>
-        </div>
-
-        <div class="p-5 bg-white rounded-xl border border-slate-200">
-          <h3 class="font-extrabold text-sm text-slate-900">Can I redeem a code more than once?</h3>
-          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
-            No. Each promotional code can only be redeemed once per Roblox account.
-          </p>
-        </div>
-
-        <div class="p-5 bg-white rounded-xl border border-slate-200">
-          <h3 class="font-extrabold text-sm text-slate-900">What do Lucky Arrows, Bizarre Arrows, and 2x EXP do?</h3>
-          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
-            Lucky Arrows boost your odds of awakening Pinnacle and Mythical Stands, Bizarre Arrows roll rare and alternative Stand pools, and 2x EXP boosts (from <code>THANKFULFORSTANDOUT</code>) double experience gains toward Level 75.
-          </p>
-        </div>
-
-        <div class="p-5 bg-white rounded-xl border border-slate-200">
-          <h3 class="font-extrabold text-sm text-slate-900">Do I need to spend Robux to claim codes?</h3>
-          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
-            Never. All codes listed on Stand Out Wiki are 100% free to redeem in-game.
-          </p>
-        </div>
+        {codeFaqs.map((faq) => (
+          <div class="p-5 bg-white rounded-xl border border-slate-200">
+            <h3 class="font-extrabold text-sm text-slate-900">{faq.q}</h3>
+            <p class="text-xs text-slate-600 mt-2 leading-relaxed">{faq.a}</p>
+          </div>
+        ))}
       </div>
     </section>
   </div>
