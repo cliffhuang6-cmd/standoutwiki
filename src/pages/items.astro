@@ -39,15 +39,15 @@ const categorySections = [
     name: 'Stand Storage Chips',
     category: 'Stand Chip',
     badgeClass: 'bg-rose-50 text-rose-800 border-rose-200',
-    description: "Memory chips utilized by D'Arby in the casino cellar to safely store and switch Stand slots.",
+    description: "Memory chips utilized by D'Arby at The Docks (plus expanded storage and character Stand slots in UPDATE 2) to safely store and switch Stand slots.",
   },
 ];
 
 ---
 
 <Layout
-  title="Stand Out Items & Crafting Recipes – Materials, Consumables & Arrows | Stand Out Wiki"
-  description={`Complete ${items.length}-item database for Roblox STAND OUT. View high-resolution item graphics, crafting bench formulas, consumable fruit effects, Steel Ingot locations, and Stand Chip storage.`}
+  title="Stand Out Items & Weapons – Part 6 Arrow, Ihe & Crafting | Stand Out Wiki"
+  description={`Complete ${items.length}-item database for Roblox STAND OUT UPDATE 2. Browse Part 6 Arrow, Tropical Underworld's Ihe spear, Weather Report Stand Chip, crafting recipes, consumables, and Stand Chips.`}
   canonicalPath="items"
   breadcrumbs={[{ label: 'Items' }]}
   schemaType="CollectionPage"
@@ -56,17 +56,17 @@ const categorySections = [
     <!-- Header -->
     <div class="max-w-3xl mb-8">
       <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-black uppercase tracking-wider mb-3 border border-emerald-200">
-        <span>Verified Item Encyclopedia</span>
+        <span>Verified UPDATE 2 Encyclopedia</span>
         <span>•</span>
         <span>{items.length} Tracked Game Items</span>
       </div>
 
       <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight leading-tight">
-        Stand Out Items &amp; Materials
+        Stand Out Items, Weapons &amp; Arrows
       </h1>
 
       <p class="mt-4 text-base text-slate-600 leading-relaxed font-medium">
-        Browse the complete item catalog of Studio Umbra's <strong>STAND OUT</strong>. Click any item thumbnail to open an enlarged high-resolution image preview. Check obtainment sources for metallurgy materials, consumable recovery fruits, and rare raid Stand Chips.
+        Browse the complete item catalog of Studio Umbra's <strong>STAND OUT</strong> updated through <strong>UPDATE 2 (Dec 2026)</strong>. Includes the new <strong>Part 6 Arrow</strong>, Tropical Underworld's <strong>Ihe</strong> weapon spear, D'Arby Stand Chips, crafting materials, and Rokakaka catalysts. Click any thumbnail to inspect the asset.
       </p>
     </div>
 
@@ -81,7 +81,27 @@ const categorySections = [
       <p class="text-xs text-amber-900/80 mb-3">
         Looking for specific endgame gear or evolution catalysts? Check our dedicated in-depth guides:
       </p>
-      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+        <a
+          href="/items/part-6-arrow/"
+          class="p-3 rounded-xl bg-white border border-sky-200 hover:border-sky-400 hover:shadow-xs transition-all flex items-center justify-between"
+        >
+          <div>
+            <div class="font-bold text-xs text-slate-900">Part 6 Arrow</div>
+            <div class="text-[11px] text-sky-700 font-medium">New Stone Ocean Arrow</div>
+          </div>
+          <span class="text-xs text-slate-400">→</span>
+        </a>
+        <a
+          href="/items/ihe/"
+          class="p-3 rounded-xl bg-white border border-rose-200 hover:border-rose-400 hover:shadow-xs transition-all flex items-center justify-between"
+        >
+          <div>
+            <div class="font-bold text-xs text-slate-900">Ihe Spear</div>
+            <div class="text-[11px] text-rose-700 font-medium">Tropical Underworld Weapon</div>
+          </div>
+          <span class="text-xs text-slate-400">→</span>
+        </a>
         <a
           href="/items/shadow-cloak/"
           class="p-3 rounded-xl bg-white border border-amber-200 hover:border-purple-400 hover:shadow-xs transition-all flex items-center justify-between"
@@ -108,7 +128,7 @@ const categorySections = [
         >
           <div>
             <div class="font-bold text-xs text-slate-900">Pluck Sword</div>
-            <div class="text-[11px] text-amber-700 font-medium">77 Rings Raid Relic</div>
+            <div class="text-[11px] text-amber-700 font-medium">Weapon Slot Blade</div>
           </div>
           <span class="text-xs text-slate-400">→</span>
         </a>

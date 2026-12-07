@@ -11,20 +11,28 @@ const historicalStands = stands.filter(s => s.status === 'Historical');
 
 const inDevStands = [
   {
-    name: 'Weather Report',
-    part: 'Part 6 — Stone Ocean',
-    status: 'In Testing / Reworking',
-    tags: 'Element / Physical',
-    image: '/images/stands/weather-report-teaser.webp',
-    note: 'Officially teased on the Unfinished / In Testing / Reworking board. Excluded from active Arrow summon pools and tier rankings until live release.'
+    name: 'Hierophant Green',
+    part: 'Part 3 — Stardust Crusaders',
+    status: 'In Testing',
+    tags: 'Trello Dev Watchlist',
+    image: null,
+    note: 'Listed on the official Unfinished / In Testing / Reworking board (Dec 4 card update). Excluded from live Part 3 Arrow pools and playable roster counts.'
   },
   {
-    name: 'Manhattan Transfer',
-    part: 'Part 6 — Stone Ocean',
-    status: 'In Testing / Reworking',
-    tags: 'Sniper / Projectile Tracking',
-    image: '/images/stands/manhattan-transfer-teaser.webp',
-    note: 'Listed on the Unfinished / In Testing / Reworking board with early visual previews. No live obtainment method or finalized cooldown values yet.'
+    name: 'Steel Ball Run',
+    part: 'Part 7 — Steel Ball Run',
+    status: 'In Testing',
+    tags: 'Trello Dev Watchlist',
+    image: null,
+    note: 'Tracked on the official Unfinished / In Testing / Reworking board (updated Dec 4). No finalized live obtainment method or moveset released yet.'
+  },
+  {
+    name: 'Rock Human / Metallica / Sticky Fingers / Whitesnake',
+    part: 'Part 5 / Part 6 / Part 8 Concepts',
+    status: 'Unreleased Roster',
+    tags: '11 Non-Historical Dev Cards',
+    image: null,
+    note: 'Includes Rock Human, Metallica, Sticky Fingers, Pearl Jam, Dark Blue Moon, Doggy Style, In a Silent Way, Eclipse Eight, Anubis, Whitesnake, and C-Moon—strictly excluded from live counts and arrow tables.'
   },
   {
     name: 'Made in Heaven',
@@ -32,26 +40,19 @@ const inDevStands = [
     status: 'Delayed Concept',
     tags: 'Not Getting Added Anytime Soon',
     image: null,
-    note: 'Explicitly labeled "(NOT GETTING ADDED ANYTIME SOON)" on the development board—tracked for transparency only, not an active UPDATE 1.5 target.'
-  },
-  {
-    name: 'Hierophant Green',
-    part: 'Part 3 — Stardust Crusaders',
-    status: 'Board Activity (Dec 1)',
-    tags: 'Card Created & Closed Dec 1',
-    image: null,
-    note: 'An Unfinished / Testing card was created and closed on December 1, 2026. Wait for live in-game implementation before counting it in Part 3 Arrow pools.'
+    note: 'Explicitly labeled "(NOT GETTING ADDED ANYTIME SOON)" alongside C-Moon and Whitesnake on the development board—tracked for transparency only, not in Part 6 Focus Arrow pools.'
   }
 ];
 
 ---
 
 <Layout
-  title="All Stands – Stand Out Database & Roster | Stand Out Wiki"
-  description={`Complete Stand database for Roblox STAND OUT (UPDATE 1.5). Browse ${playableStands.length} live playable Stands, ${reworkPendingStands.length} rework-pending Stand, and ${historicalStands.length} historical kits with verified movesets.`}
+  title="All Stands – Stand Out Database & Roster (UPDATE 2) | Stand Out Wiki"
+  description={`Complete Stand database for Roblox STAND OUT (UPDATE 2). Browse ${playableStands.length} live playable Stands (including Weather Report, Manhattan Transfer & restored Dolly Dagger) and ${historicalStands.length} historical vaulted kits (${stands.length} total documented).`}
   canonicalPath="stands"
   breadcrumbs={[{ label: 'Stands' }]}
   schemaType="CollectionPage"
+  dateModified="2026-12-07"
 >
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-16">
     <!-- Header -->
@@ -59,11 +60,11 @@ const inDevStands = [
       <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold mb-3 border border-emerald-200">
         <span>{playableStands.length} Live Playable Stands</span>
         <span>•</span>
-        <span>{reworkPendingStands.length} Rework Pending</span>
-        <span>•</span>
         <span>{historicalStands.length} Historical Kits</span>
         <span>•</span>
         <span>{stands.length} Total Documented</span>
+        <span>•</span>
+        <span>14 Unreleased Dev Concepts</span>
       </div>
 
       <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight">
@@ -71,7 +72,7 @@ const inDevStands = [
       </h1>
 
       <p class="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
-        Explore every Stand implemented in Roblox <strong>STAND OUT</strong> through <strong>UPDATE 1.5</strong> (including <strong>Six Pistols</strong>, <strong>White Album</strong>, and the reworked <strong>Tower of Gray</strong>). Browse complete movesets, damage scaling, EX bar costs, and build recommendations.
+        Explore every Stand implemented in Roblox <strong>STAND OUT</strong> through <strong>UPDATE 2</strong> (including <strong>Weather Report</strong>, <strong>Manhattan Transfer</strong>, and the reworked &amp; restored Ranked exclusive <strong>Dolly Dagger</strong>). Browse complete movesets, Ability/Strength scaling, EX bar costs, and Level 100 / 300 SP builds.
       </p>
     </div>
 

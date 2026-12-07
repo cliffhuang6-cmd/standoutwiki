@@ -2,6 +2,34 @@ import type { UpdateLog } from '../types';
 
 export const updateLogs: UpdateLog[] = [
   {
+    date: '2026-12-06',
+    title: 'UPDATE 2 Hotfixes: Dio\'s Castle Tuning, 2.5x Manhattan Transfer Buff & Weather Report Swap Fix',
+    summary: 'Rapid post-UPDATE 2 hotfix batch (Dec 6 UTC) tuning Dio\'s Castle waves and solo DIO difficulty, multiplying Manhattan Transfer\'s sniper range by 2.5x, adding Cane Hyperarmor, and enabling mid-action elemental swapping on Weather Report.',
+    changes: [
+      '[Manhattan Transfer Buffs] Sniper range increased by 2.5x, can now target players who are out of combat, and Cane skills gained Hyperarmor.',
+      '[Weather Report & World Boss Adjustments] Weather Report can now swap elements mid-action; Weather Report World Boss renders only your own Heavy Weather rainbow to save server FPS.',
+      '[Dio\'s Castle & Raid Invasions] Reduced waves in several Dio\'s Castle encounters (replacing some with knife/vampire NPCs), gave Part 1 Dio boss expanded combos while nerfing solo-mode DIO difficulty, enabled raid invasions across the new UPDATE 2 raids, and fixed invader wins in Dio\'s Castle.',
+      '[Gang Base & Bounties] Turned two more objects inside Burning Down The House rooms into utility slots (supporting 3 Passione Shotgun Traps per room). Expanded Valentine dialogue confirming he sends items to the recipient slot\'s Gifts tab.'
+    ],
+    bugFixes: [
+      'Restored weapon quickslot, stopped Elimination Tickets from counting as an item on bounties, and removed decimals on Ghiaccio\'s Glasses Chilled stacks.',
+      'Fixed Under World summoning the updated Hawaiian volcano warrior, Donatello softlock, Tarkus room floors, Eijkman outfit, mobile decoration menu, Silver Chariot invisibility, and Manhattan Transfer Archive/Xbox camera bugs.',
+      'Fixed Cloud Suit hiding head accessories, new D\'Arby Stand Storage slots & Robux Stand Slot 3 purchases, and added deeper Archive stat-cap explanations (confirming Mandom shovel was NOT nerfed).'
+    ]
+  },
+  {
+    date: '2026-12-05',
+    title: 'UPDATE 2 – Weather Report, Manhattan Transfer, Level 100 Cap, Two New Raids & Part 6 Arrow',
+    summary: 'Major Part 6 Stone Ocean & Part 1 Phantom Blood expansion raising the max level cap to 100 (300 SP), adding Pinnacle Weather Report & Legendary Manhattan Transfer, Part 6 Arrow, Tropic Underworld (50+) & Dio\'s Castle (65+) raids, 33+ new accessories, and Pure Stand Universal Mode.',
+    changes: [
+      '[2 New Playable Stands + Dolly Dagger Restored] Released Weather Report (Pinnacle, Part 6, Element/Physical) and Manhattan Transfer (Legendary, Part 6). Dolly Dagger finished its rework and returned to Exclusive Stands (Ranked ELO).',
+      '[Level 100 Cap & Part 6 Arrow] Raised the live maximum character level from 75 to Level 100 (300 total Stat Points at 3 SP/level). Added the Part 6 Arrow and replaced the Deluxe Bundle with the Part 6 Bundle (plus non-gambling alternatives for restricted regions).',
+      '[Two New Raids & 77 Rings Overhaul] Added Tropic Underworld / Tropical Underworld (50+, drops Pure Stand Mode, Ihe Spear & Mysterious Doctor Gear) and Dio\'s Castle (65+, Part 1 Dio, Bruford, Doobie & Eijkman drops). Changed 77 Rings Stage 5 shrine boss to Part 1 Dio, added DIO\'s Diary to 77 Rings, and increased Raid EXP by +15% Normal / +5% Hard.',
+      '[World Boss, Valentine & Slots] Added Weather Report World Boss (drops scale with damage dealt: Weather Report\'s Jacket/Pants & Stand Chip). Added Valentine NPC behind Docks clocktower (1,000 Dalas item transfers), Passione Shotgun Traps, seal petting rewards (Sailor Hat/Scarf 1% each), D\'Arby storage expansion, 2 new Stand slots (1 Dalas, 1 Robux), and Universal Stand Mode / Stand Proud (Lv50+) / Weapon Slot customization for Pure Stands (Pluck/Ihe usable without skills).',
+      '[Stand Balance, Accessories & Ranked/Eliminations] Part 3 DIO & Jotaro outfit stats cut by 35% plus Archive accessory rebalances; M2 hyperarmor tightened to hit frames only; backward sprint slowed. Lyin\' Eyes, 200 Balloons, Yellow Temperance, Tower of Gray, MATTEKUDASAI, Highway Star (2-EX Footprint Storm), White Album, Emperor, Walking Heart, Six Pistols (Pistol Whip EX + Salami heal), Vampire (2-EX Hypnosis replacement & 50-stack Chilled VFT), and Zeppeli Sendo updated. Eliminations switched to 5-ticket cap (+200 Dalas/win + Risotto drops); Ranked ELO range widened 200 -> 300 (+40% gain / -50% loss / 2x EXP / Rokakakas in Shop / Heavy Hitters -> Ranked Leaderboard). Codes 300KLIKESWOW & WEATHERREPORT live.'
+    ]
+  },
+  {
     date: '2026-12-03',
     title: 'Post-1.5 Follow-Up Additions: The Honored One Quest, Six Eyes & Dev Tracker',
     summary: 'Follow-up content drops and developer Trello updates between December 1 and December 3, adding The Honored One secret questline, Six Eyes and Doom Repeller accessories, Silver Chariot EX card specs, Dolly Dagger’s move to Reworking, and code rotation cleanup.',

@@ -18,11 +18,11 @@ const arrowConfigs: ArrowConfig[] = [
     name: 'Mysterious Arrow (Standard)',
     costDesc: 'Craft: 3x Arrow Parts + 2x Steel + 1x Wood, quests, or 7 Raid Tokens',
     targets: [
-      { label: 'Pinnacle Tier (SP, TW, KC, Crazy Diamond)', rate: 0.005, desc: '~0.50% base chance (matches Lucky 1-(1-p)^3=1.5%)' },
-      { label: 'Mythical Tier (White Album, Bad Company, The Hand, etc.)', rate: 0.05, desc: '~5.00% estimated tier chance' },
-      { label: 'Legendary Tier (Silver Chariot, Emperor, The Lock, etc.)', rate: 0.145, desc: '~14.50% tier chance' },
-      { label: 'Epic Tier (Six Pistols, Kraft Work, Harvest, etc.)', rate: 0.35, desc: '~35.00% tier chance' },
-      { label: 'Rare Tier (Tower of Gray, Yellow Temperance, Beach Boy)', rate: 0.45, desc: '~45.00% tier chance (No Common tier exists)' }
+      { label: 'Pinnacle Tier (SP, TW, KC, Crazy Diamond, Weather Report)', rate: 0.005, desc: '~0.50% tier chance (individual Stand rate Not officially published)' },
+      { label: 'Mythical Tier (White Album, Bad Company, The Hand, etc.)', rate: 0.05, desc: '~5.00% tier chance' },
+      { label: 'Legendary Tier (Manhattan Transfer, Silver Chariot, Emperor, etc.)', rate: 0.145, desc: '~14.50% tier chance' },
+      { label: 'Epic Tier (Six Pistols, Under World, Kraft Work, Harvest, etc.)', rate: 0.35, desc: '~35.00% tier chance' },
+      { label: 'Rare Tier (Tower of Gray, Yellow Temperance, Yo-Yo Ma)', rate: 0.45, desc: '~45.00% tier chance (No Common tier exists)' }
     ]
   },
   {
@@ -30,10 +30,10 @@ const arrowConfigs: ArrowConfig[] = [
     name: 'Lucky Arrow (Rare Excluded)',
     costDesc: 'Craft: 3x Mysterious Arrows or Raid Shops (17–40 Tokens)',
     targets: [
-      { label: 'Pinnacle Tier (1.50% Verified — SP, TW, KC, CD)', rate: 0.015, desc: 'Official developer tier rate: 1.50%' },
-      { label: 'Mythical Tier (22.10% Verified)', rate: 0.221, desc: 'Official developer tier rate: 22.10%' },
-      { label: 'Legendary Tier (34.00% Verified)', rate: 0.340, desc: 'Official developer tier rate: 34.00%' },
-      { label: 'Epic Tier (42.50% Verified — incl. Six Pistols)', rate: 0.425, desc: 'Official developer tier rate: 42.50%' }
+      { label: 'Pinnacle Tier (1.50% Tier Total — incl. Weather Report, SP, TW, KC, CD)', rate: 0.015, desc: 'Rarity-tier total is 1.50% (per-Stand weights within Pinnacle are Not officially published)' },
+      { label: 'Mythical Tier (22.10% Tier Total)', rate: 0.221, desc: 'Official rarity-tier rate: 22.10%' },
+      { label: 'Legendary Tier (34.00% Tier Total — incl. Manhattan Transfer)', rate: 0.340, desc: 'Official rarity-tier rate: 34.00% across all Legendary Stands' },
+      { label: 'Epic Tier (42.50% Tier Total — incl. Six Pistols, Under World)', rate: 0.425, desc: 'Official rarity-tier rate: 42.50%' }
     ]
   },
   {
@@ -41,9 +41,9 @@ const arrowConfigs: ArrowConfig[] = [
     name: 'Bizarre Arrow (Rare & Epic Excluded)',
     costDesc: 'Craft: 9x Mysterious Arrows or Raid Shops (33–80 Tokens)',
     targets: [
-      { label: 'Pinnacle Tier (4.40% Verified — SP, TW, KC, CD)', rate: 0.044, desc: 'Official developer tier rate: 4.40%' },
-      { label: 'Mythical Tier (37.70% Verified — incl. White Album)', rate: 0.377, desc: 'Official developer tier rate: 37.70%' },
-      { label: 'Legendary Tier (57.90% Verified)', rate: 0.579, desc: 'Official developer tier rate: 57.90%' }
+      { label: 'Pinnacle Tier (4.40% Tier Total — incl. Weather Report, SP, TW, KC, CD)', rate: 0.044, desc: 'Rarity-tier total is 4.40% (per-Stand weights within Pinnacle are Not officially published)' },
+      { label: 'Mythical Tier (37.70% Tier Total — incl. White Album)', rate: 0.377, desc: 'Official rarity-tier rate: 37.70%' },
+      { label: 'Legendary Tier (57.90% Tier Total — incl. Manhattan Transfer)', rate: 0.579, desc: 'Official rarity-tier rate: 57.90% across all Legendary Stands' }
     ]
   },
   {
@@ -74,6 +74,14 @@ const arrowConfigs: ArrowConfig[] = [
     targets: [
       { label: 'Specific Non-Pinnacle Part 5 Stand (11.88% Equal Share)', rate: 0.11875, desc: '95% split across 8 Stands (Six Pistols, White Album, Kraft Work, B.I.G, etc.)' },
       { label: 'King Crimson Full (5.00% Flat Rate)', rate: 0.05, desc: 'Explicitly fixed at 5.00% on Part 5 Focus Arrow' }
+    ]
+  },
+  {
+    id: 'part6',
+    name: 'Mysterious Arrow [Part 6] (UPDATE 2)',
+    costDesc: 'Added in UPDATE 2 — exact crafting recipe & shop price Not officially published',
+    targets: [
+      { label: 'Part 6 Arrow Pool & Odds (Not officially published)', rate: 0, desc: 'Do NOT assume equal rarity weights or Part 3–5 5% Pinnacle odds. Released Part 6 Stands: Weather Report (Pinnacle), Manhattan Transfer (Legendary), Burning Down The House (Legendary), Kiss (Legendary), Smoke On The Water (Epic), Under World (Epic), Yo-Yo Ma (Rare).' }
     ]
   }
 ];
@@ -174,10 +182,10 @@ export default function ArrowCalculator() {
                     : 'border-slate-200 bg-white text-slate-800 hover:border-slate-300 hover:bg-slate-50'
                 }`}
               >
-                <div className="flex items-center justify-between">
+                <div className="flex items-center justify-between gap-2">
                   <span className="font-bold text-xs">{tgt.label}</span>
-                  <span className={`text-xs font-mono font-extrabold ${targetIndex === idx ? 'text-amber-200' : 'text-emerald-700'}`}>
-                    {(tgt.rate * 100).toFixed(2)}%
+                  <span className={`text-xs font-mono font-extrabold shrink-0 ${targetIndex === idx ? 'text-amber-200' : tgt.rate > 0 ? 'text-emerald-700' : 'text-amber-700'}`}>
+                    {tgt.rate > 0 ? `${(tgt.rate * 100).toFixed(2)}%` : 'Not published'}
                   </span>
                 </div>
                 <div className={`text-[11px] mt-1 ${targetIndex === idx ? 'text-emerald-100' : 'text-slate-500'}`}>
@@ -224,6 +232,31 @@ export default function ArrowCalculator() {
         </div>
 
         {/* Output Hero Result */}
+        {currentTarget.rate <= 0 ? (
+          <div className="bg-amber-950 rounded-2xl p-6 text-white shadow-xl border border-amber-700/60 space-y-3">
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-amber-300">
+              <ShieldAlert className="w-4 h-4" />
+              Official Data Policy — Part 6 Arrow
+            </div>
+            <div className="text-2xl sm:text-3xl font-black text-amber-200">
+              Drop Rates: Not officially published
+            </div>
+            <p className="text-xs sm:text-sm text-amber-100/90 leading-relaxed">
+              Studio Umbra added the <strong>Part 6 Arrow</strong> in UPDATE 2 alongside <strong>Weather Report</strong> (Pinnacle) and <strong>Manhattan Transfer</strong> (Legendary), but has not yet published a dedicated Part 6 Arrow Trello card with confirmed pool weights, equal-share guarantees, or Pinnacle fixed rates. We refuse to extrapolate Part 3/4/5 5% rates or assume equal distribution until officially published.
+            </p>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1 text-xs">
+              <div className="p-3 rounded-xl bg-black/25 border border-amber-800/60">
+                <strong className="text-amber-300 block mb-1">Released Part 6 Stands (7 Total):</strong>
+                <span className="text-amber-100/80">Weather Report (Pinnacle), Manhattan Transfer (Legendary), Burning Down The House (Legendary — story lock), Kiss (Legendary), Smoke On The Water (Epic), Under World (Epic), Yo-Yo Ma (Rare).</span>
+              </div>
+              <div className="p-3 rounded-xl bg-black/25 border border-amber-800/60">
+                <strong className="text-emerald-300 block mb-1">General Arrow Compatibility:</strong>
+                <span className="text-amber-100/80">Both Weather Report and Manhattan Transfer are in Mysterious/Lucky/Bizarre Arrow pools: Lucky = 1.50% Pinnacle tier / 34.0% Legendary tier; Bizarre = 4.40% Pinnacle tier / 57.9% Legendary tier (tier totals only).</span>
+              </div>
+            </div>
+          </div>
+        ) : (
+        <>
         <div className="bg-gradient-to-br from-slate-900 to-slate-800 rounded-2xl p-6 text-white shadow-xl relative overflow-hidden">
           <div className="relative z-10 flex flex-col md:flex-row items-center justify-between gap-6">
             <div>
@@ -282,6 +315,8 @@ export default function ArrowCalculator() {
             </div>
           </div>
         </div>
+        </>
+        )}
 
         {/* Technical Explanatory Disclaimer */}
         <div className="flex items-start gap-3 p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600">

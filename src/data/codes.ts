@@ -2,37 +2,62 @@ import type { Code } from '../types';
 
 export const codes: Code[] = [
   {
-    code: 'IMSORRYBANDITS',
-    reward: '1x Bizarre Arrow',
+    code: '300KLIKESWOW',
+    reward: '4x Lucky Arrows, 2,500 Dalas & 30 Minutes of 2x Dalas',
     status: 'Active',
     isNew: true,
     isNewServerOnly: false,
+    addedDate: '2026-12-06',
+    lastCheckedDate: '2026-12-07',
+    evidenceSource: 'Official Developer Trello (Codes List & 06/12/2026 UPDATE 2 Card)',
+    notes: 'Released on December 5, 2026 UTC (Dec 6 CST) alongside UPDATE 2. Note: the Roblox game description still reads "NEXT CODE AT 300K LIKES!" at ~263,036 upvotes live, so the actual 300,000 upvote threshold has not been crossed yet.'
+  },
+  {
+    code: 'WEATHERREPORT',
+    reward: '2x Bizarre Arrows & 30 Minutes of 2x EXP',
+    status: 'Active',
+    isNew: true,
+    isNewServerOnly: false,
+    addedDate: '2026-12-06',
+    lastCheckedDate: '2026-12-07',
+    evidenceSource: 'Official Developer Trello (Codes List & 06/12/2026 UPDATE 2 Card)',
+    notes: 'Released with UPDATE 2 to celebrate the arrival of Pinnacle Part 6 Stand Weather Report and the Level 100 cap (use the 30m 2x EXP buff toward the 300 SP climb).'
+  },
+  {
+    code: 'IMSORRYBANDITS',
+    reward: '1x Bizarre Arrow',
+    status: 'Expired',
+    isNew: false,
+    isNewServerOnly: false,
     addedDate: '2026-11-29',
-    lastCheckedDate: '2026-12-04',
-    evidenceSource: 'Official Developer Trello (Codes List & UPDATE 1.5 Patch Notes)',
-    notes: 'UPDATE 1.5 apology code released Nov 29, 2026 to compensate players after the Bandit Problem quest briefly granted no rewards.'
+    expiryDate: '2026-12-06',
+    lastCheckedDate: '2026-12-07',
+    evidenceSource: 'Official Developer Trello (Moved below Expired Codes on Dec 5/6)',
+    notes: 'UPDATE 1.5 apology code released Nov 29, 2026 to compensate players after the Bandit Problem quest briefly granted no rewards. Moved to Expired Codes when UPDATE 2 launched.'
   },
   {
     code: '300KMEMBERS!',
     reward: '1x Bizarre Arrow, 1x Lucky Arrow, 3,000 Dalas, 30 Minutes of 2x Dalas & 30 Minutes of 2x EXP',
-    status: 'Active',
-    isNew: true,
+    status: 'Expired',
+    isNew: false,
     isNewServerOnly: false,
     addedDate: '2026-11-29',
-    lastCheckedDate: '2026-12-04',
-    evidenceSource: 'Official Developer Trello (Active Codes List)',
-    notes: 'Released Nov 29, 2026 alongside UPDATE 1.5 to celebrate crossing 300,000 community group members. Note the exclamation mark at the end.'
+    expiryDate: '2026-12-06',
+    lastCheckedDate: '2026-12-07',
+    evidenceSource: 'Official Developer Trello (Moved below Expired Codes on Dec 5/6)',
+    notes: 'Released Nov 29, 2026 alongside UPDATE 1.5 to celebrate crossing 300,000 community group members. Retired into Expired Codes upon UPDATE 2 release.'
   },
   {
     code: 'COOLPATCHBRO',
     reward: '10x Mysterious Arrows',
-    status: 'Active',
-    isNew: true,
+    status: 'Expired',
+    isNew: false,
     isNewServerOnly: false,
     addedDate: '2026-11-29',
-    lastCheckedDate: '2026-12-04',
-    evidenceSource: 'Official Developer Trello (Active Codes List)',
-    notes: 'UPDATE 1.5 launch code granting 10 Mysterious Arrows for rolling Six Pistols, White Album, and the reworked Tower of Gray.'
+    expiryDate: '2026-12-06',
+    lastCheckedDate: '2026-12-07',
+    evidenceSource: 'Official Developer Trello (Moved below Expired Codes on Dec 5/6)',
+    notes: 'UPDATE 1.5 launch code granting 10 Mysterious Arrows for rolling Six Pistols, White Album, and the reworked Tower of Gray. Retired into Expired Codes when UPDATE 2 shipped.'
   },
   {
     code: 'SORRYFORSHUTDOWN',

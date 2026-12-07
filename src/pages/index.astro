@@ -15,19 +15,20 @@ import { guides } from '../data/guides';
 import { siteConfig } from '../data/site';
 
 const playableStands = stands.filter((s) => s.status !== 'Historical' && s.status !== 'Rework Pending');
-const featuredPriority = ['white-album', 'six-pistols', 'star-platinum', 'the-world', 'king-crimson', 'crazy-diamond', 'bad-company', 'the-hand'];
+const historicalStands = stands.filter((s) => s.status === 'Historical');
+const featuredPriority = ['weather-report', 'manhattan-transfer', 'white-album', 'six-pistols', 'star-platinum', 'king-crimson', 'crazy-diamond', 'dolly-dagger'];
 const featuredStands = featuredPriority
-  .map((slug) => stands.find((s) => s.slug === slug))
+  .map((slug) => playableStands.find((s) => s.slug === slug))
   .filter((s): s is (typeof stands)[number] => Boolean(s));
 const activeCodes = codes.filter((c) => c.status === 'Active');
 const latestUpdate = updateLogs[0];
 ---
 
 <Layout
-  title="Stand Out Roblox Wiki – Stands, Codes, Tier List & Guides (UPDATE 1.5)"
-  description={`Stand Out Roblox Wiki – Complete database for Roblox STAND OUT UPDATE 1.5. View ${playableStands.length} live playable Stands, Six Pistols, White Album, active codes, Nijimura House Raid, PvP/Raid tier lists, and guides.`}
+  title="Stand Out Roblox Wiki – Stands, Codes, Tier List & Guides (UPDATE 2)"
+  description={`Stand Out Roblox Wiki – Complete database for Roblox STAND OUT UPDATE 2 & Dec 6 hotfixes. View ${playableStands.length} live playable Stands (${stands.length} documented incl. ${historicalStands.length} historical), Weather Report, Manhattan Transfer, ${activeCodes.length} working codes, Level 100 (300 SP) Build Maker & Raids.`}
   canonicalPath=""
-  dateModified="2026-12-04"
+  dateModified="2026-12-07"
 >
   <!-- Hero Section -->
   <section class="relative bg-gradient-to-b from-emerald-950 via-teal-950 to-slate-900 text-white py-12 md:py-20 overflow-hidden border-b border-emerald-900/50">
@@ -39,7 +40,7 @@ const latestUpdate = updateLogs[0];
           <!-- Live status badge -->
           <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs font-bold mb-5 backdrop-blur-md">
             <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-            <span>Updated Dec 4, 2026 • UPDATE 1.5 Live</span>
+            <span>Updated Dec 7, 2026 • UPDATE 2 Live</span>
           </div>
 
           <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight text-white">
@@ -47,7 +48,7 @@ const latestUpdate = updateLogs[0];
           </h1>
 
           <p class="mt-4 text-base sm:text-lg text-slate-300 leading-relaxed font-medium">
-            Comprehensive game database for Studio Umbra's JoJo action RPG updated through <strong>UPDATE 1.5</strong>. Explore <strong>{playableStands.length} live playable Stands</strong> (plus {stands.length} total documented), <strong>Part 4 Focus Arrow</strong> drop math, working promo codes, competitive tier lists, interactive tools, and raid guides.
+            Comprehensive game database for Studio Umbra's JoJo action RPG updated through <strong>UPDATE 2</strong> &amp; Dec 6 hotfixes. Explore <strong>{playableStands.length} live playable Stands</strong> ({stands.length} documented incl. {historicalStands.length} historical kits + Weather Report, Manhattan Transfer &amp; restored Dolly Dagger), <strong>Part 6 Focus Arrow</strong> updates, live codes, Tropic Underworld &amp; Dio's Castle raids, and Level 100 (300 SP) build planners.
           </p>
 
           <!-- Call-to-Action Buttons -->
@@ -87,8 +88,8 @@ const latestUpdate = updateLogs[0];
           <!-- Metric Badges -->
           <div class="mt-8 pt-6 border-t border-slate-800/80 grid grid-cols-2 sm:grid-cols-4 gap-4 text-center sm:text-left">
             <div>
-              <div class="text-2xl font-black font-mono text-emerald-400">{stands.length}</div>
-              <div class="text-xs text-slate-400 font-semibold mt-0.5">Playable Stands</div>
+              <div class="text-2xl font-black font-mono text-emerald-400">{playableStands.length}</div>
+              <div class="text-xs text-slate-400 font-semibold mt-0.5">Playable ({stands.length} Total)</div>
             </div>
             <div>
               <div class="text-2xl font-black font-mono text-amber-400">{activeCodes.length} Active</div>
@@ -99,8 +100,8 @@ const latestUpdate = updateLogs[0];
               <div class="text-xs text-slate-400 font-semibold mt-0.5">Roka Mutations</div>
             </div>
             <div>
-              <div class="text-2xl font-black font-mono text-rose-400">Level 75</div>
-              <div class="text-xs text-slate-400 font-semibold mt-0.5">Max Level (225 SP)</div>
+              <div class="text-2xl font-black font-mono text-rose-400">Level 100</div>
+              <div class="text-xs text-slate-400 font-semibold mt-0.5">Max Level (300 SP)</div>
             </div>
           </div>
         </div>
@@ -142,7 +143,7 @@ const latestUpdate = updateLogs[0];
         <span class="text-xs font-black uppercase tracking-wider text-emerald-700">Wiki Navigation</span>
         <h2 class="text-3xl font-black text-slate-900 mt-1">Core Knowledge Bases &amp; Tools</h2>
         <p class="text-sm text-slate-500 mt-2">
-          Everything you need to master STAND OUT. Filter characters, verify exact gacha math, plan level 75 builds (225 SP), and follow raid strategies.
+          Everything you need to master STAND OUT. Filter characters, verify exact gacha math, plan Level 100 builds (300 SP), and check raid strategies.
         </p>
       </div>
 
@@ -178,7 +179,7 @@ const latestUpdate = updateLogs[0];
           </div>
           <h3 class="text-lg font-black text-slate-900 group-hover:text-amber-800">Arrow Rates &amp; Odds</h3>
           <p class="text-xs text-slate-500 mt-2 leading-relaxed">
-            Mathematical breakdown of Mysterious, Lucky, Bizarre, and Part 3/5 Focus Arrows with the Bernoulli cumulative odds calculator.
+            Mathematical breakdown of Mysterious, Lucky, Bizarre, and Part 3/4/5/6 Focus Arrows with the Bernoulli cumulative odds calculator.
           </p>
           <span class="text-xs font-bold text-amber-700 mt-4 block">Calculate Odds →</span>
         </a>
@@ -214,35 +215,43 @@ const latestUpdate = updateLogs[0];
           </div>
           <h3 class="text-lg font-black text-slate-900 group-hover:text-purple-800">Walkthrough Guides</h3>
           <p class="text-xs text-slate-500 mt-2 leading-relaxed">
-            {guides.length} comprehensive guides: 0.12s parry combat mechanics, Level 1-75 fast EXP loop, 77 Rings raid walkthrough, and Stand skins.
+            {guides.length} comprehensive guides: UPDATE 2 walkthroughs, Level 1-100 fast EXP loop, Tropic Underworld, Dio's Castle &amp; 77 Rings raids.
           </p>
           <span class="text-xs font-bold text-purple-700 mt-4 block">Read Guides →</span>
         </a>
       </div>
 
-      <!-- UPDATE 1.5 December 2026 Incremental Highlights Strip -->
-      <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
-        <a href="/stands/white-album/" class="p-4 bg-emerald-50/70 rounded-xl border border-emerald-200 hover:border-emerald-400 transition-all flex items-center justify-between gap-3">
+      <!-- UPDATE 2 December 2026 Highlights Strip -->
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-4 gap-4">
+        <a href="/stands/weather-report/" class="p-4 bg-emerald-50/70 rounded-xl border border-emerald-200 hover:border-emerald-400 transition-all flex items-center justify-between gap-3">
           <div>
-            <span class="text-[10px] font-black uppercase tracking-wider text-emerald-800">UPDATE 1.5 New Stands</span>
-            <div class="text-sm font-black text-slate-900 mt-0.5">White Album &amp; Six Pistols</div>
-            <p class="text-[11px] text-slate-600 mt-0.5">Plus reworked Tower of Gray (Rare) &amp; Silver Chariot EX moves</p>
+            <span class="text-[10px] font-black uppercase tracking-wider text-emerald-800">UPDATE 2 Pinnacle</span>
+            <div class="text-sm font-black text-slate-900 mt-0.5">Weather Report &amp; Set</div>
+            <p class="text-[11px] text-slate-600 mt-0.5">4 Climates, 3-EX Heavy Weather &amp; World Boss</p>
           </div>
           <span class="text-emerald-700 font-black shrink-0">&rarr;</span>
         </a>
-        <a href="/guides/nijimura-house-raid/" class="p-4 bg-amber-50/70 rounded-xl border border-amber-200 hover:border-amber-400 transition-all flex items-center justify-between gap-3">
+        <a href="/stands/manhattan-transfer/" class="p-4 bg-purple-50/70 rounded-xl border border-purple-200 hover:border-purple-400 transition-all flex items-center justify-between gap-3">
           <div>
-            <span class="text-[10px] font-black uppercase tracking-wider text-amber-800">New 25+ Raid &amp; Arrow</span>
-            <div class="text-sm font-black text-slate-900 mt-0.5">Nijimura House &amp; Part 4 Arrow</div>
-            <p class="text-[11px] text-slate-600 mt-0.5">57-Token Part 4 Arrow, Wandering Trader &amp; Six Eyes Quest</p>
+            <span class="text-[10px] font-black uppercase tracking-wider text-purple-800">Legendary + 2.5x Buff</span>
+            <div class="text-sm font-black text-slate-900 mt-0.5">Manhattan Transfer</div>
+            <p class="text-[11px] text-slate-600 mt-0.5">2.5x Sniper range buff, out-of-combat lock &amp; Cane HA</p>
+          </div>
+          <span class="text-purple-700 font-black shrink-0">&rarr;</span>
+        </a>
+        <a href="/guides/tropic-underworld-raid/" class="p-4 bg-amber-50/70 rounded-xl border border-amber-200 hover:border-amber-400 transition-all flex items-center justify-between gap-3">
+          <div>
+            <span class="text-[10px] font-black uppercase tracking-wider text-amber-800">Two New Raids</span>
+            <div class="text-sm font-black text-slate-900 mt-0.5">Underworld &amp; Dio's Castle</div>
+            <p class="text-[11px] text-slate-600 mt-0.5">Lv 50+ Pure Stand Mode, Lv 65+ Part 1 Dio &amp; drops</p>
           </div>
           <span class="text-amber-700 font-black shrink-0">&rarr;</span>
         </a>
-        <a href="/updates/" class="p-4 bg-slate-900 text-white rounded-xl border border-slate-800 hover:border-slate-600 transition-all flex items-center justify-between gap-3">
+        <a href="/guides/update-2/" class="p-4 bg-slate-900 text-white rounded-xl border border-slate-800 hover:border-slate-600 transition-all flex items-center justify-between gap-3">
           <div>
-            <span class="text-[10px] font-black uppercase tracking-wider text-amber-400">Nov 29 – Dec 3 Changelog</span>
-            <div class="text-sm font-black mt-0.5">UPDATE 1.5 Patch Notes</div>
-            <p class="text-[11px] text-slate-300 mt-0.5">Time Stop &amp; Barrage reworks, 50s Evasive &amp; Ranked return</p>
+            <span class="text-[10px] font-black uppercase tracking-wider text-amber-400">Dec 5 – Dec 6 Changelog</span>
+            <div class="text-sm font-black mt-0.5">UPDATE 2 Patch Notes</div>
+            <p class="text-[11px] text-slate-300 mt-0.5">Level 100 (300 SP), Part 6 Arrow &amp; Dec 6 Hotfixes</p>
           </div>
           <span class="text-amber-400 font-black shrink-0">&rarr;</span>
         </a>
@@ -364,7 +373,7 @@ const latestUpdate = updateLogs[0];
         <div class="p-6 bg-white rounded-2xl border border-slate-200 shadow-sm">
           <h3 class="font-extrabold text-base text-slate-900">What is the current maximum level cap in STAND OUT?</h3>
           <p class="text-xs text-slate-600 mt-2 leading-relaxed">
-            The live maximum character level is <strong>Level 75</strong> (granting 3 Stat Points per level for <strong>225 total Stat Points</strong> across Health, Damage, and Ability, with a 166 single-stat cap for 300 HP or 2.3x Strength per the official Trello Stats card and Nov 16 patch scaling; legacy cards and older UI note Level 50 / 150 SP).
+            The live maximum character level is <strong>Level 100</strong> (granting 3 Stat Points per level for <strong>300 total Stat Points</strong> across Health, Damage, and Ability, raised in UPDATE 2 from the former Level 75 / 225 SP cap). Each stat retains the <strong>166 single-stat cap</strong> curves for up to 3.0x HP or 2.3x Strength per the official Archive and Trello Stats card. Spend points wisely, as there is still no free full stat-reset menu.
           </p>
         </div>
       </div>

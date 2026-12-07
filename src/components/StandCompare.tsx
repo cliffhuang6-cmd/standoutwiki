@@ -309,7 +309,7 @@ export default function StandCompare() {
               <div>
                 <h4 className="font-extrabold text-slate-900 uppercase tracking-wider text-[11px] mb-2 flex items-center gap-1.5">
                   <Sparkles className="w-3.5 h-3.5 text-purple-500" />
-                  Recommended Level 75 Build
+                  Recommended Level 100 Build (300 SP)
                 </h4>
                 <div className="p-3 rounded-xl bg-purple-50/60 border border-purple-100 text-[11px] space-y-1.5">
                   <div className="flex justify-between font-mono font-bold text-purple-900">

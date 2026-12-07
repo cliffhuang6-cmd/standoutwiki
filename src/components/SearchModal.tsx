@@ -91,21 +91,26 @@ export default function SearchModal() {
     const systems = [
       { title: 'Best Stands by Role', url: '/best-stands/', desc: 'Top PvP 1v1, Raids, PvE & Starter recommendations' },
       { title: 'Stand Comparison Tool', url: '/tools/compare/', desc: 'Compare 2-3 Stands side-by-side with movesets' },
-      { title: 'Stats & Ability Scaling', url: '/stats/', desc: 'Max Level 75 scaling, HP/DMG curves & builds' },
+      { title: 'Stats & Ability Scaling', url: '/stats/', desc: 'Max Level 100 (300 SP), 166 stat caps & builds' },
+      { title: 'Tropic Underworld Raid (50+)', url: '/guides/tropic-underworld-raid/', desc: 'Pure Stand Mode, Ihe Spear & Mysterious Doctor Gear' },
+      { title: 'Dio\'s Castle Raid (65+)', url: '/guides/dios-castle-raid/', desc: 'Part 1 Dio, Bruford, Doobie, Eijkman & Dec 6 hotfixes' },
+      { title: 'Part 6 Arrow & Pool', url: '/guides/part-6-arrow/', desc: 'Weather Report, Manhattan Transfer & published rate status' },
+      { title: 'Pure Stand & Stand Proud', url: '/guides/pure-stand-mode/', desc: 'Universal Stand Mode drops & weapon rules' },
+      { title: 'Valentine NPC & Eliminations', url: '/guides/valentine-npc/', desc: '1,000 Dalas cross-slot transfers & 5-ticket Eliminations' },
       { title: 'Catalog Ranks & Rewards', url: '/catalog/', desc: '7 Creator ranks & Heaven\'s Door Prime unlock' },
-      { title: 'Tier List (PvP & Raid)', url: '/tier-list/', desc: 'Complete competitive Stand rankings' },
-      { title: 'Stand Arrows Guide', url: '/stand-arrows/', desc: 'Mysterious, Lucky, Bizarre rates' },
+      { title: 'Tier List (PvP & Raid)', url: '/tier-list/', desc: 'Complete competitive Stand rankings (UPDATE 2)' },
+      { title: 'Stand Arrows Guide', url: '/stand-arrows/', desc: 'Mysterious, Lucky, Bizarre & Part 3/4/5/6 rates' },
       { title: 'Stand Rarity & Chances', url: '/stand-rarity/', desc: 'Bernoulli probability & roll tables' },
-      { title: 'Hamon (The Ripple)', url: '/hamon/', desc: 'Lisa Lisa quest & 3 Hamon paths' },
-      { title: 'Vampire (Stone Mask)', url: '/vampire/', desc: 'Blood mechanics & Shadow Cloak' },
+      { title: 'Hamon (The Ripple)', url: '/hamon/', desc: 'Lisa Lisa quest & Zeppeli Sendo rework' },
+      { title: 'Vampire (Stone Mask)', url: '/vampire/', desc: 'Blood mechanics, Hypnosis 2 EX & Shadow Cloak' },
       { title: 'Rokakaka Fruit Mutations', url: '/rokakaka/', desc: 'Stand reset & 33 mutations' },
       { title: 'Gardening & Crops', url: '/gardening/', desc: 'Seeds, soil, water & greenhouse' },
-      { title: 'Stand Storage & D\'Arby', url: '/stand-storage/', desc: 'Stand chips and slots' },
-      { title: 'Quests & NPC Directory', url: '/quests/', desc: '54 Chapters, 16 side/repeatable quests & 13 bounties' },
-      { title: 'Accessories & Sets', url: '/accessories/', desc: '72 items across 9 gear sets' },
+      { title: 'Stand Storage & D\'Arby', url: '/stand-storage/', desc: 'New storage slots, 2 Stand slots & Stand Chips' },
+      { title: 'Quests & NPC Directory', url: '/quests/', desc: '54 Chapters, Valentine NPC, side quests & bounties' },
+      { title: 'Accessories & Sets', url: '/accessories/', desc: '105 Trello pieces + Back Ointment & 17 gear sets' },
       { title: 'Stand Out Badges (3)', url: '/badges/', desc: 'LEGENDARY Top 10, BETA #3 & DAY ONE official badges' },
-      { title: 'Bad Company Rework Guide', url: '/guides/bad-company-rework/', desc: 'Nov 24 rework: 180-stud Maneuver, Airstrike, Flanking & Landmine' },
-      { title: 'Gang System & Territory', url: '/gang-wars/', desc: '3rd Gang Plot, 25k Dalas baseless raids & base rooms' }
+      { title: 'UPDATE 2 Patch Guide', url: '/guides/update-2/', desc: 'Weather Report, Manhattan Transfer, Level 100 & Dec 6 fixes' },
+      { title: 'Gang System & Territory', url: '/gang-wars/', desc: 'Shotgun Traps, Base Customization, 3rd Plot & wars' }
     ];
     systems.forEach((sys) => {
       list.push({
@@ -184,7 +189,7 @@ export default function SearchModal() {
               {filtered.length === 0 ? (
                 <div className="p-8 text-center text-slate-500">
                   <p className="text-base font-semibold">No results found for "{query}"</p>
-                  <p className="text-sm mt-1 text-slate-400">Try searching for "Six Pistols", "300KMEMBERS!", "Nijimura House", or "White Album".</p>
+                  <p className="text-sm mt-1 text-slate-400">Try searching for "Weather Report", "300KLIKESWOW", "Tropic Underworld", or "Manhattan Transfer".</p>
                 </div>
               ) : (
                 filtered.map((item) => (

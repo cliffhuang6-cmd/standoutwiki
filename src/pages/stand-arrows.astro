@@ -19,8 +19,12 @@ const arrowFaqs = [
     a: 'Use the Workbench at Big Chop’s Garden: combine 3x Arrow Parts + 2x Steel Ingots + 1x Wood for 1x Mysterious Arrow, 3x Mysterious Arrows for 1x Lucky Arrow, and 9x Mysterious Arrows for 1x Bizarre Arrow.',
   },
   {
-    q: 'How do Part 3, Part 4, and Part 5 Focus Arrows (and Part 9 Mysterious Rock) work?',
-    a: 'All three Part Focus Arrows are crafted from 15x Arrow Parts + 2x Steel Ingots + 1x Wood. Part 3 gives Star Platinum & The World 5.0% each and 11.25% across the other 8 Part 3 Arrow Stands (Hermit Purple is excluded). Part 4 (also 57 Tokens at Nijimura Shop & Affordable Bamboozle First Clear) gives Crazy Diamond 5.0% and 11.88% across the other 8 Part 4 Arrow Stands. Part 5 (also 40 Tokens at Train/HS Shops) gives King Crimson 5.0% and 11.88% across the other 8 Part 5 Stands (incl. Six Pistols & White Album). Mysterious Rock (15x Arrow Parts) rolls all 9 Part 9 Stands equally at 11.11%.',
+    q: 'How do Part 3, Part 4, Part 5, and Part 6 Focus Arrows (plus Part 9 Mysterious Rock) work?',
+    a: 'Part 3/4/5 Focus Arrows craft from 15x Arrow Parts + 2x Steel + 1x Wood (5.0% Pinnacle for SP/TW, CD, or KC, and equal split across non-Pinnacle pool). Mysterious Rock (15x Arrow Parts) rolls all 9 Part 9 Stands equally at 11.11%. UPDATE 2 added the Part 6 Arrow alongside Weather Report and Manhattan Transfer—exact Part 6 Arrow crafting recipes and per-Stand/rarity drop probabilities are Not officially published yet.'
+  },
+  {
+    q: 'Can you roll Weather Report and Manhattan Transfer from Mysterious, Lucky, or Bizarre Arrows?',
+    a: 'Yes! On Trello, Weather Report (Pinnacle) and Manhattan Transfer (Legendary) sit inside the live Arrows list: Lucky Arrows roll 34.0% Legendary / 1.5% Pinnacle across those rarity tiers, and Bizarre Arrows roll 57.9% Legendary / 4.4% Pinnacle across those rarity tiers (rarity-tier totals only; individual Stand weights within each tier and Part 6 Arrow odds are Not officially published).'
   },
   {
     q: 'How do you get Arrow Parts (Arrow Shards) and Mysterious Arrows fast?',
@@ -44,12 +48,12 @@ const faqSchema = {
 ---
 
 <Layout
-  title="Stand Out Arrows Guide – Mysterious, Lucky, Bizarre, Part 3/4/5 & Crafting | Stand Out Wiki"
-  description="How to get and craft every Stand Arrow in Roblox STAND OUT (UPDATE 1.5). Compare Mysterious, Lucky (1.5% Pinnacle), Bizarre (4.4% Pinnacle), Part 3/4/5 Focus Arrows, Mysterious Rock, and Shop prices."
+  title="Stand Out Arrows Guide – Mysterious, Lucky, Bizarre, Part 3–6 & Crafting | Stand Out Wiki"
+  description="How to get and craft every Stand Arrow in Roblox STAND OUT (UPDATE 2). Compare Mysterious, Lucky (1.5% Pinnacle), Bizarre (4.4% Pinnacle), Part 3/4/5 Focus Arrows, Part 6 Arrow (Weather Report / Manhattan Transfer), Mysterious Rock, and Shop prices."
   canonicalPath="stand-arrows"
   breadcrumbs={[{ label: 'Stand Arrows' }]}
   schemaType="CollectionPage"
-  dateModified="2026-12-04"
+  dateModified="2026-12-07"
 >
   <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
 
@@ -68,14 +72,15 @@ const faqSchema = {
         </h1>
 
         <p class="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed font-medium">
-          Everything you need to summon stronger Stands in Studio Umbra's <strong>STAND OUT</strong>: compare <strong>Mysterious, Lucky, Bizarre, Part 3, Part 4, and Part 5 Arrows</strong>, check exact Train Shop token costs, craft from <strong>Arrow Parts</strong>, and simulate your pull odds below.
+          Everything you need to summon stronger Stands in Studio Umbra's <strong>STAND OUT</strong>: compare <strong>Mysterious, Lucky, Bizarre, and Part 3, 4, 5 &amp; 6 Arrows</strong>, check updated Raid Token costs, craft from <strong>Arrow Parts</strong>, and simulate verified odds below.
         </p>
 
         <div class="mt-4 flex flex-wrap gap-2 text-xs">
           <a href="#arrow-comparison" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 font-bold text-slate-700 hover:border-emerald-500">Arrow Comparison Table ↓</a>
           <a href="#crafting-recipes" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 font-bold text-slate-700 hover:border-emerald-500">Crafting &amp; Arrow Parts ↓</a>
           <a href="#calculator" class="px-3 py-1.5 rounded-lg bg-emerald-700 text-white font-bold hover:bg-emerald-600">Probability Calculator ↓</a>
-          <a href="/guides/bizarre-arrows/" class="px-3 py-1.5 rounded-lg bg-purple-50 border border-purple-200 font-bold text-purple-900 hover:bg-purple-100">Bizarre Arrow Raid Farming Strategy →</a>
+          <a href="/guides/part-6-arrow/" class="px-3 py-1.5 rounded-lg bg-sky-50 border border-sky-200 font-bold text-sky-900 hover:bg-sky-100">Part 6 Arrow Guide →</a>
+          <a href="/guides/bizarre-arrows/" class="px-3 py-1.5 rounded-lg bg-purple-50 border border-purple-200 font-bold text-purple-900 hover:bg-purple-100">Bizarre Arrow Farming Strategy →</a>
         </div>
 
         <AdTopBanner pageType="longSystemGuide" className="mt-6 mb-0" />
@@ -149,6 +154,13 @@ const faqSchema = {
               <td class="py-3 px-4 font-mono font-bold text-rose-700">5.00% KC</td>
               <td class="py-3 px-4">15x Arrow Parts + 2x Steel + 1x Wood • 40 Train/HS Tokens</td>
               <td class="py-3 px-4">Target farming King Crimson, White Album (11.88%), or Six Pistols (11.88%)</td>
+            </tr>
+            <tr class="hover:bg-slate-50 bg-indigo-50/40">
+              <td class="py-3 px-4 font-bold text-indigo-950">Part 6 Arrow <span class="text-[10px] px-1.5 py-0.5 bg-indigo-200 rounded ml-1">UPD 2</span></td>
+              <td class="py-3 px-4">Part 6 pool (Weather Report, Manhattan Transfer, BDTH, Kiss, Smoke On The Water, Under World, Yo-Yo Ma — exact pool lock/weights unpublished)</td>
+              <td class="py-3 px-4 font-mono font-bold text-amber-800">Not officially published</td>
+              <td class="py-3 px-4">Added in UPDATE 2 (exact recipe/shop price Not officially published)</td>
+              <td class="py-3 px-4">Targeting Part 6 Stands (<a href="/guides/part-6-arrow/" class="underline font-bold text-indigo-800">Read Part 6 Pool Notes →</a>)</td>
             </tr>
           </tbody>
         </table>

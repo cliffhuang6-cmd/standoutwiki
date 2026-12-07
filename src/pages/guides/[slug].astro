@@ -8,6 +8,10 @@ import AdRectangle from '../../components/ads/AdRectangle.astro';
 import AdSidebar from '../../components/ads/AdSidebar.astro';
 import AdNative from '../../components/ads/AdNative.astro';
 import { guides } from '../../data/guides';
+import { stands } from '../../data/stands';
+import { accessories } from '../../data/accessories';
+
+const liveStandsCount = stands.filter((s) => s.status !== 'Historical' && s.status !== 'Rework Pending').length;
 
 export function getStaticPaths() {
   return guides.map((guide) => ({
@@ -86,7 +90,7 @@ const relatedGuides = guides.filter((g) => g.slug !== guide.slug && g.category =
     )}
 
     <!-- Interactive Tool Embed (Contextual) -->
-    {(guide.slug === 'lucky-arrows' || guide.slug === 'bizarre-arrows' || guide.slug === 'part-4-arrow' || guide.slug === 'arrow-rates-explained') && (
+    {(guide.slug === 'lucky-arrows' || guide.slug === 'bizarre-arrows' || guide.slug === 'part-4-arrow' || guide.slug === 'part-6-arrow' || guide.slug === 'arrow-rates-explained') && (
       <div id="calculator" class="scroll-mt-24 mb-12">
         <div class="mb-3">
           <span class="text-xs font-black uppercase tracking-wider text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded-full">
@@ -104,7 +108,7 @@ const relatedGuides = guides.filter((g) => g.slug !== guide.slug && g.category =
           <span class="text-xs font-black uppercase tracking-wider text-purple-800 bg-purple-100 px-2 py-0.5 rounded-full">
             Interactive Stat Calculator
           </span>
-          <h2 class="text-lg font-black text-slate-900 mt-1">Plan Your Character Stat Point Distribution (Level 75 / 225 SP Cap)</h2>
+          <h2 class="text-lg font-black text-slate-900 mt-1">Plan Your Character Stat Point Distribution (Level 100 / 300 SP Cap)</h2>
         </div>
         <BuildMaker client:load />
       </div>
@@ -207,8 +211,8 @@ const relatedGuides = guides.filter((g) => g.slug !== guide.slug && g.category =
       <div class="mt-12 scroll-mt-24" id="build-maker">
         <div class="mb-4">
           <span class="text-xs font-black uppercase tracking-wider text-emerald-700">Interactive Tool</span>
-          <h2 class="text-2xl font-black text-slate-900 mt-1">Level 75 Stat Point Allocator &amp; Build Maker</h2>
-          <p class="text-xs text-slate-500 mt-1">Test attribute allocations up to the 225-point cap (166 single-stat max) and calculate gear synergy bonuses.</p>
+          <h2 class="text-2xl font-black text-slate-900 mt-1">Level 100 Stat Point Allocator &amp; Build Maker</h2>
+          <p class="text-xs text-slate-500 mt-1">Test attribute allocations up to the 300-point cap (check Archive for 166 soft-cap thresholds) and calculate gear synergy bonuses.</p>
         </div>
         <BuildMaker client:load />
       </div>
@@ -225,7 +229,7 @@ const relatedGuides = guides.filter((g) => g.slug !== guide.slug && g.category =
         </div>
         <div class="flex flex-wrap gap-2 shrink-0">
           <a href="/stands/" class="px-4 py-2 rounded-xl bg-emerald-700 text-white text-xs font-bold hover:bg-emerald-600 transition-colors">
-            All 55 Stands &rarr;
+            All {liveStandsCount} Live Stands &rarr;
           </a>
           <a href="/codes/" class="px-4 py-2 rounded-xl bg-white border border-emerald-200 text-emerald-800 text-xs font-bold hover:bg-emerald-100 transition-colors">
             Active Codes (Z Key)
@@ -240,9 +244,9 @@ const relatedGuides = guides.filter((g) => g.slug !== guide.slug && g.category =
     {guide.slug === 'ranked-mode' && (
       <div class="mt-10 p-5 rounded-2xl bg-violet-50 border border-violet-200 flex flex-col sm:flex-row items-center justify-between gap-4">
         <div>
-          <div class="text-xs font-black uppercase tracking-wider text-violet-800">Ranked Reward &amp; Nov 30 Rework Notice</div>
+          <div class="text-xs font-black uppercase tracking-wider text-violet-800">Ranked Reward &amp; UPDATE 2 Restoration</div>
           <p class="text-sm font-bold text-slate-900 mt-0.5">
-            Inspect full moveset frames, Phantasmagoria Burst, and Dolly Dagger's Nov 30 Rework Pending status.
+            Inspect full moveset frames, Phantasmagoria Burst, and Dolly Dagger's live UPDATE 2 Exclusive status.
           </p>
         </div>
         <a href="/stands/dolly-dagger/" class="px-4 py-2 rounded-xl bg-violet-700 text-white text-xs font-bold hover:bg-violet-600 transition-colors shrink-0">
@@ -282,6 +286,162 @@ const relatedGuides = guides.filter((g) => g.slug !== guide.slug && g.category =
       </div>
     )}
 
+    {guide.slug === 'update-2' && (
+      <div class="mt-10 space-y-5">
+        <div class="rounded-2xl overflow-hidden border border-slate-200 bg-white shadow-sm">
+          <img
+            src="/images/guides/update-2-banner.webp"
+            alt="STAND OUT UPDATE 2 official showcase banner"
+            width={860}
+            height={724}
+            loading="lazy"
+            class="w-full h-auto object-cover"
+          />
+        </div>
+        <div class="p-5 rounded-2xl bg-sky-50 border border-sky-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div>
+            <div class="text-xs font-black uppercase tracking-wider text-sky-900">New UPDATE 2 Releases</div>
+            <p class="text-sm font-bold text-slate-900 mt-0.5">
+              Inspect full movesets, Lv100 builds &amp; drop tables for UPDATE 2's flagship Stands and raids.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 shrink-0">
+            <a href="/stands/weather-report/" class="px-3 py-2 rounded-xl bg-sky-700 text-white text-xs font-bold hover:bg-sky-600 transition-colors">Weather Report &rarr;</a>
+            <a href="/stands/manhattan-transfer/" class="px-3 py-2 rounded-xl bg-white border border-sky-200 text-sky-900 text-xs font-bold hover:bg-sky-100 transition-colors">Manhattan Transfer &rarr;</a>
+            <a href="/guides/tropic-underworld-raid/" class="px-3 py-2 rounded-xl bg-white border border-sky-200 text-sky-900 text-xs font-bold hover:bg-sky-100 transition-colors">Tropical Underworld &rarr;</a>
+            <a href="/guides/dios-castle-raid/" class="px-3 py-2 rounded-xl bg-white border border-sky-200 text-sky-900 text-xs font-bold hover:bg-sky-100 transition-colors">Dio's Castle &rarr;</a>
+          </div>
+        </div>
+      </div>
+    )}
+
+    {guide.slug === 'tropic-underworld-raid' && (
+      <div class="mt-10 space-y-5">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <figure class="rounded-2xl overflow-hidden border border-slate-200 bg-white p-3 shadow-sm">
+            <img
+              src="/images/guides/tropic-underworld-raid.webp"
+              alt="Tropical Underworld (Tropic Underworld 50+) Raid official Trello banner"
+              width={376}
+              height={377}
+              loading="lazy"
+              class="w-full h-48 object-contain rounded-xl bg-slate-50"
+            />
+            <figcaption class="text-[11px] text-slate-500 mt-2 font-medium">Official Trello environment preview for Tropical Underworld (50+).</figcaption>
+          </figure>
+          <figure class="rounded-2xl overflow-hidden border border-slate-200 bg-white p-3 shadow-sm flex flex-col justify-between">
+            <img
+              src="/images/guides/tropic-underworld-shop.webp"
+              alt="Tropical Underworld Shop official Trello card header"
+              width={456}
+              height={72}
+              loading="lazy"
+              class="w-full h-48 object-contain rounded-xl bg-slate-50 p-2"
+            />
+            <figcaption class="text-[11px] text-slate-500 mt-2 font-medium">Tropical Underworld Shop banner (stock and prices: Not officially published).</figcaption>
+          </figure>
+        </div>
+        <div class="p-5 rounded-2xl bg-emerald-50 border border-emerald-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div>
+            <div class="text-xs font-black uppercase tracking-wider text-emerald-800">Related Underworld Drops</div>
+            <p class="text-sm font-bold text-slate-900 mt-0.5">
+              Inspect the Strength-scaling Ihe spear, Pure Stand Mode rules, and Mysterious Doctor Gear stats.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 shrink-0">
+            <a href="/items/ihe/" class="px-3.5 py-2 rounded-xl bg-emerald-700 text-white text-xs font-bold hover:bg-emerald-600 transition-colors">Ihe Spear &rarr;</a>
+            <a href="/guides/pure-stand-mode/" class="px-3.5 py-2 rounded-xl bg-white border border-emerald-200 text-emerald-800 text-xs font-bold hover:bg-emerald-100 transition-colors">Pure Stand Mode &rarr;</a>
+            <a href="/accessories/" class="px-3.5 py-2 rounded-xl bg-white border border-emerald-200 text-emerald-800 text-xs font-bold hover:bg-emerald-100 transition-colors">Doctor Gear &rarr;</a>
+          </div>
+        </div>
+      </div>
+    )}
+
+    {guide.slug === 'dios-castle-raid' && (
+      <div class="mt-10 space-y-5">
+        <figure class="rounded-2xl overflow-hidden border border-slate-200 bg-white p-3 shadow-sm">
+          <img
+            src="/images/guides/dios-castle-raid.webp"
+            alt="Dio's Castle (65+) Raid official Trello environment preview"
+            width={860}
+            height={592}
+            loading="lazy"
+            class="w-full h-auto rounded-xl object-cover"
+          />
+          <figcaption class="text-[11px] text-slate-500 mt-2 font-medium">Official Trello castle banner for Dio's Castle (65+).</figcaption>
+        </figure>
+        <div class="p-5 rounded-2xl bg-rose-50 border border-rose-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div>
+            <div class="text-xs font-black uppercase tracking-wider text-rose-800">12 Sourced Accessories &amp; 77 Rings Comparison</div>
+            <p class="text-sm font-bold text-slate-900 mt-0.5">
+              Compare Bruford, Eijkman, Doobie &amp; Part 1 Dio Brando gear—plus 77 Rings' DIO's Diary.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 shrink-0">
+            <a href="/accessories/" class="px-3.5 py-2 rounded-xl bg-rose-700 text-white text-xs font-bold hover:bg-rose-600 transition-colors">All {accessories.length} Accessories &rarr;</a>
+            <a href="/guides/77-rings-raid/" class="px-3.5 py-2 rounded-xl bg-white border border-rose-200 text-rose-800 text-xs font-bold hover:bg-rose-100 transition-colors">77 Rings (DIO's Diary) &rarr;</a>
+          </div>
+        </div>
+      </div>
+    )}
+
+    {guide.slug === 'part-6-arrow' && (
+      <div class="mt-10 p-5 rounded-2xl bg-purple-50 border border-purple-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div>
+          <div class="text-xs font-black uppercase tracking-wider text-purple-800">Stone Ocean Stands &amp; Arrow Item</div>
+          <p class="text-sm font-bold text-slate-900 mt-0.5">
+            Explore Weather Report &amp; Manhattan Transfer movesets or inspect the Part 6 Arrow item entry.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-2 shrink-0">
+          <a href="/stands/weather-report/" class="px-3.5 py-2 rounded-xl bg-purple-700 text-white text-xs font-bold hover:bg-purple-600 transition-colors">Weather Report &rarr;</a>
+          <a href="/stands/manhattan-transfer/" class="px-3.5 py-2 rounded-xl bg-white border border-purple-200 text-purple-800 text-xs font-bold hover:bg-purple-100 transition-colors">Manhattan Transfer &rarr;</a>
+          <a href="/items/part-6-arrow/" class="px-3.5 py-2 rounded-xl bg-white border border-purple-200 text-purple-800 text-xs font-bold hover:bg-purple-100 transition-colors">Part 6 Arrow &rarr;</a>
+        </div>
+      </div>
+    )}
+
+    {guide.slug === 'pure-stand-mode' && (
+      <div class="mt-10 p-5 rounded-2xl bg-indigo-50 border border-indigo-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div>
+          <div class="text-xs font-black uppercase tracking-wider text-indigo-800">Pure Stand Weapon Loadouts</div>
+          <p class="text-sm font-bold text-slate-900 mt-0.5">
+            Pair Stand Proud with UPDATE 2's dedicated Weapon Slot weapons or explore Vampire/Hamon alternatives.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-2 shrink-0">
+          <a href="/items/ihe/" class="px-3.5 py-2 rounded-xl bg-indigo-700 text-white text-xs font-bold hover:bg-indigo-600 transition-colors">Ihe Spear &rarr;</a>
+          <a href="/items/pluck/" class="px-3.5 py-2 rounded-xl bg-white border border-indigo-200 text-indigo-800 text-xs font-bold hover:bg-indigo-100 transition-colors">Pluck Sword &rarr;</a>
+          <a href="/sub-abilities/" class="px-3.5 py-2 rounded-xl bg-white border border-indigo-200 text-indigo-800 text-xs font-bold hover:bg-indigo-100 transition-colors">Sub-Abilities &rarr;</a>
+        </div>
+      </div>
+    )}
+
+    {guide.slug === 'valentine-npc' && (
+      <div class="mt-10 space-y-5">
+        <div class="p-5 rounded-2xl bg-teal-50 border border-teal-200 flex flex-col sm:flex-row items-center gap-5">
+          <img
+            src="/images/guides/valentine-npc.webp"
+            alt="Valentine NPC behind the Docks clocktower in STAND OUT"
+            width={408}
+            height={571}
+            loading="lazy"
+            class="w-28 h-28 rounded-2xl object-cover border border-teal-200 bg-white shrink-0"
+          />
+          <div class="flex-1">
+            <div class="text-xs font-black uppercase tracking-wider text-teal-800">Valentine Cross-Slot Transfers &amp; Storage</div>
+            <p class="text-sm font-bold text-slate-900 mt-0.5">
+              Combine Valentine's 1,000 Dalas Gifts transfers behind The Docks clocktower with UPDATE 2's 2 extra Stand slots &amp; expanded D'Arby storage.
+            </p>
+            <div class="flex flex-wrap gap-2 mt-3">
+              <a href="/stand-storage/" class="px-3.5 py-2 rounded-xl bg-teal-700 text-white text-xs font-bold hover:bg-teal-600 transition-colors">Stand Storage Guide &rarr;</a>
+              <a href="/quests/" class="px-3.5 py-2 rounded-xl bg-white border border-teal-200 text-teal-800 text-xs font-bold hover:bg-teal-100 transition-colors">Quests &amp; NPCs &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    )}
+
     {guide.slug === 'update-1-5' && (
       <div class="mt-10 p-5 rounded-2xl bg-amber-50 border border-amber-200 flex flex-col sm:flex-row items-center justify-between gap-4">
         <div>
@@ -303,11 +463,11 @@ const relatedGuides = guides.filter((g) => g.slug !== guide.slug && g.category =
         <div>
           <div class="text-xs font-black uppercase tracking-wider text-teal-800">Accessory &amp; Quest Directory</div>
           <p class="text-sm font-bold text-slate-900 mt-0.5">
-            Compare Six Eyes, Doom Repeller, Angelo's Eye, and Merchant Set stats across all 72 Accessories.
+            Compare Six Eyes, Doom Repeller, Angelo's Eye, Weather Report Set, and Merchant Set stats across all {accessories.length} Accessories.
           </p>
         </div>
         <div class="flex flex-wrap gap-2 shrink-0">
-          <a href="/accessories/" class="px-3.5 py-2 rounded-xl bg-teal-700 text-white text-xs font-bold hover:bg-teal-600 transition-colors">All 72 Accessories &rarr;</a>
+          <a href="/accessories/" class="px-3.5 py-2 rounded-xl bg-teal-700 text-white text-xs font-bold hover:bg-teal-600 transition-colors">All {accessories.length} Accessories &rarr;</a>
           <a href="/quests/#side-the-honored-one" class="px-3.5 py-2 rounded-xl bg-white border border-teal-200 text-teal-800 text-xs font-bold hover:bg-teal-100 transition-colors">Quests Directory &rarr;</a>
         </div>
       </div>
@@ -337,7 +497,7 @@ const relatedGuides = guides.filter((g) => g.slug !== guide.slug && g.category =
         <div>
           <div class="text-xs font-black uppercase tracking-wider text-purple-800">Full Arrow &amp; Drop Hub</div>
           <p class="text-sm font-bold text-slate-900 mt-0.5">
-            Compare Lucky, Bizarre, Part 3/4/5 Focus Arrows, and Arrow Parts crafting formulas side-by-side.
+            Compare Lucky, Bizarre, Part 3/4/5/6 Focus Arrows, and Arrow Parts crafting formulas side-by-side.
           </p>
         </div>
         <a href="/stand-arrows/" class="px-4 py-2 rounded-xl bg-purple-700 text-white text-xs font-bold hover:bg-purple-600 transition-colors shrink-0">
@@ -406,7 +566,7 @@ const relatedGuides = guides.filter((g) => g.slug !== guide.slug && g.category =
         <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-2.5 text-xs">
           <span class="text-[11px] font-black uppercase tracking-wider text-purple-700 block">Quick Navigation</span>
           <h2 class="text-sm font-black text-slate-900">Essential STAND OUT Hubs</h2>
-          <a href="/stands/" class="block p-2.5 rounded-lg bg-slate-50 hover:bg-emerald-50 font-bold text-slate-800">All 57 Stands Database →</a>
+          <a href="/stands/" class="block p-2.5 rounded-lg bg-slate-50 hover:bg-emerald-50 font-bold text-slate-800">All {stands.length} Stands ({liveStandsCount} Live) →</a>
           <a href="/tier-list/" class="block p-2.5 rounded-lg bg-slate-50 hover:bg-emerald-50 font-bold text-slate-800">PvP &amp; Raid Tier List →</a>
           <a href="/codes/" class="block p-2.5 rounded-lg bg-slate-50 hover:bg-emerald-50 font-bold text-slate-800">Active Working Codes →</a>
           <a href="/stand-arrows/" class="block p-2.5 rounded-lg bg-slate-50 hover:bg-emerald-50 font-bold text-slate-800">Stand Arrows &amp; Drop Odds →</a>

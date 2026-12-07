@@ -5,7 +5,7 @@ import AdNative from '../components/ads/AdNative.astro';
 import { standsBySlug } from '../data/stands';
 
 // Filter stands for key roles
-const pvpTop = ['star-platinum', 'the-world', 'king-crimson', 'white-album', 'mandom', 'kraft-work']
+const pvpTop = ['weather-report', 'star-platinum', 'king-crimson', 'manhattan-transfer', 'white-album', 'dolly-dagger']
   .map(slug => standsBySlug.get(slug))
   .filter(Boolean);
 
@@ -43,7 +43,7 @@ const beginnerTop = ['beach-boy', 'yellow-temperance', 'smooth-operators', '200-
       <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-xs font-black uppercase tracking-wider mb-3 border border-amber-200">
         <span>Meta Strategy &amp; Role Analysis</span>
         <span>•</span>
-        <span>UPDATE 1.5 Balanced (Dec 2026)</span>
+        <span>UPDATE 2 &amp; Dec 6 Hotfix Balanced</span>
       </div>
 
       <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight leading-tight">
@@ -354,14 +354,14 @@ const beginnerTop = ['beach-boy', 'yellow-temperance', 'smooth-operators', '200-
     <div class="p-8 rounded-3xl bg-slate-900 text-white space-y-4">
       <h3 class="text-2xl font-black">Finding Your Personal Main</h3>
       <p class="text-sm text-slate-300 leading-relaxed max-w-3xl">
-        Every Stand in STAND OUT benefits from stat point scaling (up to Level 75 with 225 stat points) and Sub-Ability synergies (Jonathan Hamon for physical overdrive, Caesar Hamon for projectile bubbles, or Vampire for regeneration). Use our interactive tools to test builds and compare abilities:
+        Every Stand in STAND OUT benefits from stat point scaling (up to Level 100 with 300 stat points) and Sub-Ability synergies (Jonathan Hamon for physical overdrive, Caesar Hamon for projectile bubbles, Zeppeli for reworked Sendo, or Vampire for regeneration). Use our interactive tools to test builds and compare abilities:
       </p>
       <div class="flex flex-wrap gap-4 pt-2 text-xs font-bold">
         <a href="/tools/compare/" class="px-4 py-2.5 rounded-xl bg-amber-500 text-slate-950 hover:bg-amber-400 transition-colors">
           Compare Any 2 Stands Side-by-Side &rarr;
         </a>
         <a href="/tools/#build-maker" class="px-4 py-2.5 rounded-xl bg-slate-800 text-white border border-slate-700 hover:bg-slate-700 transition-colors">
-          225-Point Stat Build Simulator &rarr;
+          300-Point Stat Build Simulator &rarr;
         </a>
         <a href="/stand-arrows/" class="px-4 py-2.5 rounded-xl bg-slate-800 text-white border border-slate-700 hover:bg-slate-700 transition-colors">
           Arrow Odds &amp; Pity Math &rarr;

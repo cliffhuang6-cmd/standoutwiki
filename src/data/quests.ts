@@ -498,7 +498,8 @@ export const quests: Quest[] = [
       "dalas": 500,
       "exp": 750,
       "items": [
-        "1x Lucky Arrow"
+        "1x Lucky Arrow",
+        "Joseph's Hat (UPDATE 2 Iced Tea Run reward)"
       ]
     },
     "nextQuest": "Bags' Groove Symptoms"
@@ -1107,7 +1108,7 @@ export const quests: Quest[] = [
     "objectives": [
       "Consult Billy on the hospital lawn while equipped with Jonathan Hamon.",
       "Channel Life-Giving Overdrive into botanical vegetation 15 times (0/15).",
-      "Defeat the spectral manifestation of DIO."
+      "Locate Billy by his quest spot, talk after meeting requirements (note Billy warns first that turning it in replaces your active Stand)."
     ],
     "rewards": {
       "dalas": 2500,
@@ -1175,7 +1176,8 @@ export const quests: Quest[] = [
       "dalas": 1400,
       "exp": 3000,
       "items": [
-        "This Coat is on Fire"
+        "This Coat is on Fire",
+        "Magnus Lighter (also drops from Merchant Manager)"
       ]
     }
   },
@@ -1348,7 +1350,9 @@ export const quests: Quest[] = [
       "exp": 4200,
       "items": [
         "Usagi's Backpack",
-        "Usagi's Pants"
+        "Usagi's Pants",
+        "Pet Treats (UPDATE 2)",
+        "Back Ointment (UPDATE 2)"
       ]
     }
   },
@@ -1498,7 +1502,8 @@ export const quests: Quest[] = [
       "dalas": 1800,
       "exp": 3200,
       "items": [
-        "1x Lucky Arrow"
+        "1x Lucky Arrow",
+        "Joseph's Hat (UPDATE 2 Iced Tea Run reward)"
       ]
     }
   },

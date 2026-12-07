@@ -36,22 +36,27 @@ const questCategories = [
 ];
 
 const update15Npcs = [
+  { name: 'Valentine', role: 'UPDATE 2 Cross-Slot Item Transfer NPC', location: 'Behind Clocktower near The Docks', note: 'Added in UPDATE 2 (Dec 5–6). Transfers items to your separate character slot for 1,000 Dalas per transfer.' },
+  { name: 'Weather Report Boss', role: 'UPDATE 2 World Event Boss', location: 'Overworld World Event Spawn', note: 'Added in UPDATE 2 alongside Part 6 Weather Report. Drops scale with damage dealt: Weather Report\'s Jacket, Pants, and Stand Chip.' },
+  { name: 'Dio Brando (Part 1)', role: '77 Rings Stage 5 & Dio\'s Castle Boss (Vampire)', location: '77 Rings (45+) & Dio\'s Castle (65+)', note: 'Replaced the old 77 Rings Stage 5 shrine boss in UPDATE 2 and leads Dio\'s Castle (with Dec 6 multi-move / combo buffs). Drops Part 1 Dio Brando Jacket/Pants & DIO\'s Diary.' },
+  { name: 'Bruford & Eijkman', role: 'Dio\'s Castle Bosses / Elites', location: 'Dio\'s Castle Raid (65+)', note: 'Trello Enemy cards added Dec 6. Bruford wields Pluck + Vampire and drops Bruford\'s Armor, Leggings, and Diadem; Eijkman wields a Spear + Vampire and drops Eijkman\'s Armor & Leggings.' },
+  { name: 'Donatello & Hawaii Warrior', role: 'Tropical Underworld Enemies / Bosses', location: 'Tropic / Tropical Underworld (50+)', note: 'Donatello commands Under World in Tropical Underworld; Hawaii Warrior wields the new UPDATE 2 Ihe throwing/thrusting spear.' },
   { name: 'Wandering Trader', role: 'World Event NPC & Optional Boss', location: 'The Docks / Random Overworld Spawns', note: 'Trade 10 Mysterious, Lucky, or Bizarre Arrows of the same type for a random reward. Choosing "I WANNA TALK TO THE MANAGER" starts a boss fight dropping Merchant Hat, Pants, and Jacket.' },
   { name: 'Homeless Magician', role: 'Quest Giver (The Honored One)', location: '2nd Construction Zone (near Bobby) — Thunderstorm Only', note: 'Rewards +3,000 Dalas, Crumpled Tinfoil Hat, and Six Eyes after artifact hunts, Docks Go Fish/Arm Wrestling, and fighting Crazy Theorist.' },
   { name: 'Crazy Theorist', role: 'Quest Boss (Stand User: Mandom)', location: 'Clock Tower Crash Site (The Honored One)', note: 'Added Dec 1–3 alongside The Honored One. Uses Mandom in combat during the quest climax.' },
   { name: 'Bricky', role: 'Quest Giver (Number One)', location: 'Beside Big Chop\'s Garden / Volcano Side', note: 'Collects 15 Rokaka fruits and guides you to Angelo\'s Stone; awards +2,500 Dalas, 1 Lucky Arrow, 1 Bizarre Arrow, and Angelo\'s Eye.' },
   { name: 'Distressed Designer', role: 'Quest Giver (Affordable Bamboozle)', location: 'Behind Rohan\'s Villa', note: 'Villa stealth heist paying +2,500 Dalas, +5 Mysterious Arrows, plus First Clear +3 Mysterious Arrows and +1 Mysterious Arrow [Part 4].' },
-  { name: 'Lazy Landscaper', role: 'Quest Giver (Seal The Deal)', location: 'The Shore / Beachfront', note: 'Starts the beachfront seal chain leading to Sealsar Zeppeli and Josef Joseal for +5,000 Dalas and the Joseal Badge.' },
-  { name: 'Sealsar Zeppeli & Josef Joseal', role: 'Seal The Deal Quest Combatant & NPC', location: 'The Shore / Offshore', note: 'Battle Sealsar Zeppeli, then ride Josef Joseal offshore to defeat Clash. Note: Josef Joseal\'s standalone Enemy/Boss Trello card was retired—he now operates strictly as an active NPC in Seal The Deal.' },
+  { name: 'Lazy Landscaper & Beach Seals', role: 'Seal The Deal + UPDATE 2 Seal Petting', location: 'The Shore / Beachfront', note: 'Seal The Deal pays +5,000 Dalas & Joseal Badge; UPDATE 2 also lets each player "pet" a beach seal once for a 1% chance at Sailor Hat or Sailor Scarf.' },
   { name: 'Clash (formerly Bizarre Shark)', role: 'Ocean Hazard / Seal The Deal Target', location: 'Open Sea (Combat-Tag Escape Spawn)', note: 'Renamed from Bizarre Shark to Clash in UPDATE 1.5. Spawns if you try swimming into deep water while combat-tagged, and acts as the offshore target in Seal The Deal.' }
 ];
 
 ---
 
 <Layout
-  title="Stand Out Quests & NPCs – Storyline, Bounties & Rewards | Stand Out Wiki"
-  description={`Complete directory of all ${quests.length} quests, storyline chapters, and NPCs in Roblox STAND OUT. Objectives, locations, prerequisites, and rewards for the full 54-chapter storyline, side quests, Hamon trials, and bounty contracts.`}
+  title="Stand Out Quests, Bounties & NPCs – Storyline, Valentine & Bosses | Stand Out Wiki"
+  description={`Complete directory of all ${quests.length} quests, UPDATE 2 bounty rewards (Joseph's Hat, Pet Treats, Back Ointment, Magnus Lighter), Valentine NPC, and Raid bosses in Roblox STAND OUT.`}
   canonicalPath="quests"
+  dateModified="2026-12-07"
   breadcrumbs={[{ label: 'Quests & NPCs' }]}
   schemaType="CollectionPage"
 >
@@ -217,16 +222,18 @@ const update15Npcs = [
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 mb-6 border-b border-slate-200">
         <div>
           <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[11px] font-extrabold mb-1">
-            UPDATE 1.5 &amp; Dec 1–3 Directory
+            UPDATE 1.5 &amp; UPDATE 2 (Dec 6) Directory
           </span>
           <h2 class="text-2xl font-black text-slate-900 tracking-tight">
             New NPCs, Bosses &amp; Raid Encounters
           </h2>
         </div>
         <div class="flex flex-wrap gap-2 text-xs font-bold">
-          <a href="/guides/nijimura-house-raid/" class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">Nijimura House Raid (25+) →</a>
+          <a href="/guides/tropic-underworld-raid/" class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">Tropical Underworld (50+) →</a>
+          <a href="/guides/dios-castle-raid/" class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">Dio's Castle (65+) →</a>
+          <a href="/guides/valentine-npc/" class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">Valentine NPC →</a>
+          <a href="/guides/nijimura-house-raid/" class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">Nijimura House (25+) →</a>
           <a href="/guides/wandering-trader/" class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">Wandering Trader →</a>
-          <a href="/guides/six-eyes/" class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">The Honored One &amp; Six Eyes →</a>
         </div>
       </div>
 

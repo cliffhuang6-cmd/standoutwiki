@@ -11,9 +11,9 @@ export const items: Item[] = [
     "rarity": "Common",
     "sellPrice": "$500 Dalas",
     "uses": [
-      "Awakens a Stand from the active Arrow rarity pool (Rare through Pinnacle: ~0.50% Pinnacle chance). No Common tier exists.",
-      "Rerolls your currently active Stand unless saved onto a Stand Storage Chip at D'Arby.",
-      "Base ingredient crafted at Big Chop's Workbench for Lucky Arrows (3x Mysterious) and Bizarre Arrows (9x Mysterious). UPDATE 1.5 displays RNG odds to 2 decimal places."
+      "Awakens a Stand from the active Arrow rarity pool (Rare through Pinnacle: ~0.50% Pinnacle chance), including UPDATE 2 Part 6 additions Weather Report and Manhattan Transfer.",
+      "Rerolls your currently active Stand unless saved onto a Stand Storage Chip at D'Arby at The Docks.",
+      "Base ingredient crafted at Big Chop's Workbench for Lucky Arrows (3x Mysterious) and Bizarre Arrows (9x Mysterious). UPDATE 1.5+ displays RNG odds to 2 decimal places."
     ]
   },
   {
@@ -21,7 +21,7 @@ export const items: Item[] = [
     "name": "Lucky Arrow",
     "category": "Arrow",
     "description": "An enriched, polished Stand Arrow that completely filters out Rare Stands. Guarantees Epic rarity or higher, matching the odds of at least one Pinnacle in 3 standard rolls (1.5%).",
-    "obtainMethod": "Crafted at Big Chop's Workbench with 3x Mysterious Arrows, purchased from Train/Highway Star Shops (17 Tokens), Nijimura House Shop (21 Tokens), 77 Rings Shop (40 Tokens), Number One quest, and promo code 300KMEMBERS!.",
+    "obtainMethod": "Crafted at Big Chop's Workbench with 3x Mysterious Arrows, purchased from Train/Highway Star Shops (17 Tokens), Nijimura House Shop (21 Tokens), 77 Rings Shop (40 Tokens), Number One quest, and active promo code 300KLIKESWOW (+4 Lucky Arrows; legacy 300KMEMBERS! expired in UPDATE 2).",
     "image": "/images/arrows/lucky-arrow.webp",
     "rarity": "Legendary",
     "sellPrice": "$25,000 Dalas",
@@ -36,14 +36,14 @@ export const items: Item[] = [
     "name": "Bizarre Arrow",
     "category": "Arrow",
     "description": "The premier summon artifact in STAND OUT. Delivers a 4.4% Pinnacle rate (matching 9 regular arrows) and completely excludes both Rare and Epic pools.",
-    "obtainMethod": "Crafted at Big Chop's Workbench with 9x Mysterious Arrows, purchased from Train/Highway Star Shops (33 Tokens), Nijimura House Shop (63 Tokens), 77 Rings Shop (80 Tokens), Number One quest, and promo codes IMSORRYBANDITS / 300KMEMBERS!.",
+    "obtainMethod": "Crafted at Big Chop's Workbench with 9x Mysterious Arrows, purchased from Train/Highway Star Shops (33 Tokens), Nijimura House Shop (63 Tokens), 77 Rings Shop (80 Tokens), Number One quest, and active promo code WEATHERREPORT (+2 Bizarre Arrows; legacy IMSORRYBANDITS / 300KMEMBERS! expired in UPDATE 2).",
     "image": "/images/arrows/bizarre-arrow.webp",
     "rarity": "Pinnacle",
     "sellPrice": "$75,000 Dalas",
     "uses": [
       "Verified Trello Rates: Legendary (57.9%), Mythical (37.7%), Pinnacle (4.4%).",
       "Excludes all Rare and Epic Stands so every pull hits Legendary tier or higher.",
-      "Optimal summon arrow for hunting Pinnacle Stands (Star Platinum, The World, King Crimson, Crazy Diamond)."
+      "Optimal general-pool arrow for hunting Pinnacle Stands (Star Platinum, The World, King Crimson, Crazy Diamond, Weather Report)."
     ]
   },
   {
@@ -140,15 +140,15 @@ export const items: Item[] = [
     "slug": "stand-chip",
     "name": "D'Arby Stand Storage Chip",
     "category": "Stand Chip",
-    "description": "A metallic casino poker chip imprinted with Daniel J. D'Arby's soul seal. Allows storing an active Stand into safe storage slots at the casino counter.",
-    "obtainMethod": "Purchased from D'Arby in the Downtown Casino for $2,500 Dalas or awarded via Storyline Quest 4.",
+    "description": "A metallic poker chip imprinted with Daniel J. D'Arby's soul seal. Allows storing an active Stand into safe storage slots at D'Arby's counter at The Docks (expanded with new D'Arby storage slots and 2 extra character Stand slots in UPDATE 2).",
+    "obtainMethod": "Purchased from D'Arby at The Docks for $2,500 Dalas (or unlocked via Storyline #34.5 D'Arby's Wager). Specific Stand Chips also drop from World Bosses (Weather Report Stand Chip, Star Platinum from Jotaro, The World from DIO) or Raid Shops (Crazy Diamond in Nijimura House & Highway Star in Highway Star Shop for 200 Tokens).",
     "image": "/images/items/stand-chip.webp",
     "rarity": "Rare",
     "sellPrice": "$1,250 Dalas",
     "uses": [
-      "Deposits your current Stand into one of D'Arby's casino storage slots.",
-      "Allows switching between different Stand builds without having to reroll arrows.",
-      "Protects high-tier or evolved Stands while experimenting with new banner rolls."
+      "Deposits your current Stand into one of D'Arby's storage slots at The Docks so you can keep rare rolls safely.",
+      "Includes World Boss and Raid Stand Chips such as the UPDATE 2 Weather Report Stand Chip (damage-scaled Weather Report World Boss drop).",
+      "Using a pre-loaded Stand Chip equips that stored Stand directly—note that your currently equipped Stand is overwritten unless stored first."
     ]
   },
   {
@@ -396,8 +396,8 @@ export const items: Item[] = [
     "slug": "2x-exp-booster",
     "name": "2x EXP Booster (1 Hour)",
     "category": "Consumable",
-    "description": "Experience booster granting double EXP gains. Note: Standalone 2x boosters were removed from the Robux Shop in UPDATE 1.5 (November 29, 2026) due to Roblox platform rules, though active boosters remain obtainable via codes, Starter Pack, and Rokaka crafting.",
-    "obtainMethod": "Active promo code 300KMEMBERS! (30 minutes 2x EXP), Starter Pack (399 Robux), or Rokaka booster crafting (standalone Robux shop purchase removed Nov 29).",
+    "description": "Experience booster granting double EXP gains to help push toward the UPDATE 2 Level 100 cap (300 SP). Note: Standalone 2x boosters were removed from the Robux Shop in UPDATE 1.5 (November 29, 2026) due to Roblox platform rules, though active boosters remain obtainable via codes, Starter Pack, and Rokakaka crafting.",
+    "obtainMethod": "Active promo code WEATHERREPORT (30 minutes 2x EXP in UPDATE 2), Starter Pack (399 Robux), Ranked Shop, or Rokakaka booster crafting (standalone Robux shop purchase removed Nov 29).",
     "image": "/images/items/2x-exp-booster.webp",
     "rarity": "Epic",
     "sellPrice": "$5,000 Dalas",
@@ -410,8 +410,8 @@ export const items: Item[] = [
     "slug": "2x-coins-booster",
     "name": "2x Dalas Coin Booster (1 Hour)",
     "category": "Consumable",
-    "description": "Dalas coin booster doubling eligible income. Note: Standalone 2x boosters were removed from the Robux Shop in UPDATE 1.5 (November 29, 2026), while code rewards (300KMEMBERS!), Starter Pack, and Roka booster crafting keep the buff active.",
-    "obtainMethod": "Active promo code 300KMEMBERS! (30 minutes 2x Dalas), Starter Pack (399 Robux), or Rokaka booster crafting (standalone Robux shop purchase removed Nov 29).",
+    "description": "Dalas coin booster doubling eligible income. Note: Standalone 2x boosters were removed from the Robux Shop in UPDATE 1.5 (November 29, 2026), while UPDATE 2 promo code rewards (300KLIKESWOW), Starter Pack, and Roka booster crafting keep the buff active.",
+    "obtainMethod": "Active promo code 300KLIKESWOW (30 minutes 2x Dalas in UPDATE 2), Starter Pack (399 Robux), or Rokakaka booster crafting (standalone Robux shop purchase removed Nov 29).",
     "image": "/images/items/2x-coins-booster.webp",
     "rarity": "Epic",
     "sellPrice": "$5,000 Dalas",
@@ -424,15 +424,15 @@ export const items: Item[] = [
     "slug": "pluck",
     "name": "Pluck Sword",
     "category": "Material",
-    "description": "The legendary blade of Luck and Pluck from Part 1. A premier martial weapon style in STAND OUT that combines rapid thrust combos with lethal Hamon conductivity.",
-    "obtainMethod": "Forged by the Ancient Blacksmith using Pluck Blade Fragments dropped by Tarkus and DIO in the 77 Rings Raid.",
+    "description": "The legendary blade of Luck and Pluck from Part 1. A premier martial weapon in STAND OUT that uses UPDATE 2's dedicated Weapon Slot—allowing Pure Stand users to wield it alongside Stand skills.",
+    "obtainMethod": "Forged or unlocked via Pluck progression tied to Part 1 Tarkus / Bruford / 77 Rings Raid content.",
     "image": "/images/items/pluck.webp",
     "rarity": "Legendary",
     "sellPrice": "$50,000 Dalas",
     "uses": [
-      "Equippable martial weapon style featuring rapid multi-hit thrusts and aerial lunges.",
-      "Possesses 100% Hamon conductivity: enhances all Hamon overdrive skills when wielded.",
-      "Unlocks unique EX Awakening sword movesets for Jonathan Hamon users."
+      "Equips in UPDATE 2's dedicated Weapon Slot—can be used alongside Pure Stands (with Stand Proud / Universal Stand Mode) without conflicting with Stand moves.",
+      "Possesses 100% Hamon conductivity, enhancing Hamon overdrive synergy when paired with Jonathan or Zeppeli styles.",
+      "Pairs directly with the UPDATE 2 Bruford Set (Armor + Leggings) for +15% Pluck M1 swing speed and +10% combined blade damage."
     ]
   },
   {
@@ -445,8 +445,8 @@ export const items: Item[] = [
     "rarity": "Pinnacle",
     "sellPrice": "$80,000 Dalas",
     "uses": [
-      "Used on Level 75 Star Platinum to attempt evolution into Star Platinum: The World (SPTW).",
-      "Used on Level 75 The World for a 10% swap chance to evolve into The World: Alternative Universe (TWAU).",
+      "Used on Star Platinum (Level 50+, up to the Level 100 cap) to attempt evolution into Star Platinum: The World (SPTW).",
+      "Used on The World (Level 50+, up to the Level 100 cap) for a 10% swap chance to evolve into The World: Alternative Universe (TWAU).",
       "Provides complete mutation reset without limb petrification penalties."
     ]
   },
@@ -478,6 +478,36 @@ export const items: Item[] = [
       "Equipped in the back/torso accessory slot to shield Vampire players from daylight sun damage.",
       "Sunlight protection remains active until enemies deal 25% of your maximum health in combat.",
       "Cannot be knocked off by opponents for 20 seconds after being re-equipped."
+    ]
+  },
+  {
+    "slug": "part-6-arrow",
+    "name": "Mysterious Arrow [Part 6]",
+    "category": "Arrow",
+    "description": "Introduced in UPDATE 2 (December 5, 2026) alongside the Part 6 Bundle. Focuses summons on Stone Ocean (Part 6) Arrow Stands, though exact individual probabilities, full pool weightings, and crafting formulas are Not officially published.",
+    "obtainMethod": "Part 6 Bundle (replaced the Deluxe Bundle in UPDATE 2) and in-game Part 6 Arrow drops/sources. Non-bundle shop token cost and Big Chop Workbench crafting recipe: Not officially published.",
+    "image": "/images/arrows/mysterious-arrow.webp",
+    "rarity": "Epic",
+    "sellPrice": "Not officially published",
+    "uses": [
+      "Targets the Stone Ocean (Part 6) Arrow pool featuring UPDATE 2 releases Weather Report (Pinnacle) and Manhattan Transfer (Legendary); Kiss remains Part 6 Quest-locked via Ermes, while Whitesnake/C-Moon/Made in Heaven are unreleased Trello concepts.",
+      "Individual Part 6 Arrow drop percentages and crafting costs are Not officially published—never assume Part 3/4/5's 5% Pinnacle weight or equal per-Stand weighting.",
+      "Do not confuse with Lucky Arrow (34.0% Leg / 22.1% Myth / 1.5% Pin) or Bizarre Arrow (57.9% Leg / 37.7% Myth / 4.4% Pin), which filter low tiers across the general Stand pool."
+    ]
+  },
+  {
+    "slug": "ihe",
+    "name": "Ihe",
+    "category": "Material",
+    "description": "A barbed Hawaiian thrusting and throwing spear added in UPDATE 2 and wielded by Hawaii Warriors. Runs in UPDATE 2's dedicated Weapon Slot and scales 100% with Strength.",
+    "obtainMethod": "Obtained from the Tropical Underworld (Tropic Underworld, Level 50+) raid added in UPDATE 2; exact drop chance is Not officially published.",
+    "image": "/images/items/ihe.webp",
+    "rarity": "Legendary",
+    "sellPrice": "Not officially published",
+    "uses": [
+      "Dedicated Weapon Slot spear (usable alongside Pure Stands): Spear Strikes M1 deal 3 / 3 / 4 base damage (7.2 / 7.2 / 9.6 at full Strength), and M2 deals 6 base (14.4 max).",
+      "Ihe Stab (17s CD): Thrusts the spear into a target and wrenches it back out for 6 base damage (14.4 max Strength) with knockback and ragdoll; blockable and parriable.",
+      "Ihe Throw (24s CD): Hurls the spear (4 base -> 9.6 max) to impale the first enemy hit (returns automatically if left, or walk over misses to reclaim); hold Rip-out nearby to yank it free for 5.5 base (13.2 max) ragdoll damage."
     ]
   }
 ];

@@ -5,27 +5,30 @@ import AdTopBanner from '../components/ads/AdTopBanner.astro';
 import AdNative from '../components/ads/AdNative.astro';
 
 const scalingTable = [
-  { stand: 'Star Platinum', scalingType: 'Ability (Heavy)', keyMove: 'Time Stop (5s -> 10s max), Star Finger, Inhale Pull', optimalRatio: '100 Ability / 50 Damage / 75 Health' },
-  { stand: 'The World', scalingType: 'Ability (Heavy)', keyMove: 'Time Stop (5s -> 10s max), Knife Volley Barrage, Road Roller', optimalRatio: '100 Ability / 50 Damage / 75 Health' },
-  { stand: 'King Crimson', scalingType: 'Hybrid (Damage + Ability)', keyMove: 'Epitaph Counter, Time Erase reposition, Donut strike', optimalRatio: '80 Ability / 75 Damage / 70 Health' },
-  { stand: 'November Rain', scalingType: 'Ability (Heavy)', keyMove: 'Heavy Downpour crushing rain, Concrete Pillar Slam', optimalRatio: '100 Ability / 45 Damage / 80 Health' },
-  { stand: 'Highway Star', scalingType: 'Ability (Medium)', keyMove: 'Nutrient Drain siphon ticks, Scent Tracking sprint', optimalRatio: '75 Ability / 60 Damage / 90 Health' },
-  { stand: 'Mandom', scalingType: 'Ability (Threshold)', keyMove: '6-Second Rewind cooldown reduction, Quickdraw pistol', optimalRatio: '75 Ability / 75 Damage / 75 Health' },
-  { stand: 'The Hustle', scalingType: 'Physical Damage (Heavy)', keyMove: 'Muscle Grab, Kinetic Slam, Grapple Body Throw', optimalRatio: '30 Ability / 100 Damage / 95 Health' },
-  { stand: 'Silver Chariot', scalingType: 'Physical Damage (Heavy)', keyMove: 'Rapier Barrage, Armor Off Blitz, Afterimage Rush', optimalRatio: '40 Ability / 100 Damage / 85 Health' },
-  { stand: 'Crazy Diamond', scalingType: 'Hybrid (Damage + Ability)', keyMove: 'Restoration Wall, Blood Dart Tracking, Heavy Dorarara', optimalRatio: '75 Ability / 75 Damage / 75 Health' },
-  { stand: 'The Hand', scalingType: 'Damage + Ability', keyMove: 'Spatial Erasure Guardbreak, Void Pull', optimalRatio: '65 Ability / 85 Damage / 75 Health' },
-  { stand: 'Harvest', scalingType: 'Ability (Special)', keyMove: 'Swarm Foraging Dalas multiplier, Injection needle stun', optimalRatio: '80 Ability / 45 Damage / 100 Health' },
-  { stand: 'Pluck (Sword Weapon)', scalingType: 'Strength + Hamon', keyMove: 'Sword thrust flurry, Hamon conductivity overdrive', optimalRatio: '60 Ability / 90 Damage / 75 Health' }
+  { stand: 'Weather Report', scalingType: 'Ability (60/40 Hit, 100% Reaction)', keyMove: '4 Climates, Reactions, 3-EX Heavy Weather (w/ Set)', optimalRatio: '166 Ability / 50 Damage / 84 Health' },
+  { stand: 'Manhattan Transfer', scalingType: 'Damage + Pilot Range', keyMove: '2.5x Sniper Rifle, Redirect Shots, Boom Headshot', optimalRatio: '140 Damage / 80 Ability / 80 Health' },
+  { stand: 'Star Platinum', scalingType: 'Ability + Physical', keyMove: 'Time Stop (5s -> 10s max), Star Finger, Inhale Pull', optimalRatio: '130 Damage / 80 Ability / 90 Health' },
+  { stand: 'The World', scalingType: 'Ability + Physical', keyMove: 'Time Stop (5s -> 10s max), Knife Volley, Road Roller', optimalRatio: '130 Damage / 80 Ability / 90 Health' },
+  { stand: 'King Crimson', scalingType: 'Hybrid (Damage + Ability)', keyMove: 'Epitaph Counter, Time Erase reposition, Donut strike', optimalRatio: '130 Damage / 80 Ability / 90 Health' },
+  { stand: 'November Rain', scalingType: 'Ability (Heavy)', keyMove: 'Heavy Downpour crushing rain, Concrete Pillar Slam', optimalRatio: '110 Ability / 110 Damage / 80 Health' },
+  { stand: 'Highway Star', scalingType: 'Ability + HP Sustain', keyMove: '2-EX Footprint Storm, Scent Trap, Nutrient Siphon', optimalRatio: '100 Ability / 87 Damage / 113 Health' },
+  { stand: 'Mandom', scalingType: 'Hybrid (80% STR Shovel / Gun)', keyMove: '6-Second Rewind, Watch Set, Ol\' Reliable', optimalRatio: '107 Damage / 86 Ability / 107 Health' },
+  { stand: 'White Album', scalingType: 'Ability (80% ABIL / 20% STR)', keyMove: 'Ice Armor, Sub Zero Shatter, Gently Weeps, Titanic', optimalRatio: '146 Ability / 47 Damage / 107 Health' },
+  { stand: 'The Hustle', scalingType: 'Physical Damage (90% STR)', keyMove: 'Muscle Grab, Kinetic Slam, Brutal Beatdown', optimalRatio: '133 Damage / 54 Ability / 113 Health' },
+  { stand: 'Silver Chariot', scalingType: 'Physical Damage (80% STR)', keyMove: 'Rapier Uppercut, Chariot Barrage, French Rotation', optimalRatio: '127 Damage / 73 Ability / 100 Health' },
+  { stand: 'Crazy Diamond', scalingType: 'Hybrid (Damage + Ability)', keyMove: 'Restoration Wall, Blood Knife/Bearing, Dorarara', optimalRatio: '100 Damage / 67 Ability / 133 Health' },
+  { stand: 'Six Pistols', scalingType: 'Damage (80% STR Revolver)', keyMove: 'Bullet Control, Crossfire, Pistol Whip Grab EX', optimalRatio: '127 Damage / 66 Ability / 107 Health' },
+  { stand: 'Pluck (Sword Weapon)', scalingType: 'Strength (100% M1/M2) + 70/30 Skills', keyMove: 'Pluck Front Slash, Pluck Lunge (2 EX)', optimalRatio: '140 Damage / 80 Ability / 80 Health' }
 ];
 ---
 
 <Layout
-  title="Stand Out Stats Guide – Stat Points, Ability Scaling & Max Level 75 Builds | Stand Out Wiki"
-  description="Master the stats system in Roblox STAND OUT. Understand Health, Damage, and Ability scaling, the 225-point Level 75 cap, accessory stacking, and optimal builds."
+  title="Stand Out Stats Guide – Level 100 Cap (300 SP), 166 Single-Stat Caps & Builds | Stand Out Wiki"
+  description="Master the stats system in Roblox STAND OUT (UPDATE 2). Understand the new Level 100 cap (300 SP), 166 single-stat ceilings (3.0x HP, 2.3x DMG), Archive notes, accessories, and builds."
   canonicalPath="stats"
   breadcrumbs={[{ label: 'Stats & Scaling' }]}
   schemaType="Article"
+  dateModified="2026-12-07"
 >
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-16">
     <!-- Hero Header -->
@@ -33,7 +36,7 @@ const scalingTable = [
       <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-100 text-teal-800 text-xs font-black uppercase tracking-wider mb-3 border border-teal-200">
         <span>Mechanics Guide</span>
         <span>•</span>
-        <span>Max Level 75 (225 Points)</span>
+        <span>Max Level 100 (300 SP • 166 Single Cap)</span>
       </div>
 
       <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight leading-tight">
@@ -41,7 +44,7 @@ const scalingTable = [
       </h1>
 
       <p class="mt-4 text-base sm:text-lg text-slate-600 leading-relaxed font-medium">
-        Allocating your stat points correctly is the difference between dominating ranked duels and losing trades. Every level grants 3 Stat Points up to the current Level 75 cap (225 points total). Here is how Health, Damage, and Ability mathematically scale your character in combat.
+        Allocating your stat points correctly is crucial in UPDATE 2. Every level grants 3 Stat Points up to the new <strong>Level 100 cap (300 total Stat Points)</strong>, while individual attributes retain the <strong>166 single-stat scaling ceiling</strong> (per Nov 16 patch &amp; Dec 6 in-game Archive explanations). Here is how Health, Damage/Strength, and Ability scale in combat.
       </p>
 
       <div class="mt-6 flex flex-wrap gap-3 text-xs font-bold">
@@ -74,24 +77,24 @@ const scalingTable = [
               <span class="px-2.5 py-1 rounded-lg bg-rose-100 text-rose-800 font-black text-xs uppercase tracking-wider">
                 Defensive Core
               </span>
-              <span class="text-xs font-mono font-bold text-slate-500">Max: 100 Pts</span>
+              <span class="text-xs font-mono font-bold text-slate-500">Single Cap: 166 Pts</span>
             </div>
             <h3 class="text-xl font-black text-slate-900 mb-2">Health (HP &amp; Posture)</h3>
             <p class="text-xs text-slate-600 leading-relaxed mb-4">
-              Increases your base health pool and posture bar threshold. Higher Health prevents you from being guardbroken easily by heavy attacks and increases your survivability against true combo burst damage.
+              Increases max HP, Guard posture capacity, and guard regen. At 166 Health (including accessory flats), full Health builds reach 300 HP (3.0x base) alongside +30% Block Posture &amp; regen.
             </p>
             <div class="p-3 bg-slate-50 rounded-xl border border-slate-100 text-xs space-y-1">
               <div class="flex justify-between text-slate-600">
-                <span>Base HP at Lv 1:</span>
+                <span>Base HP:</span>
                 <span class="font-bold text-slate-900">100 HP</span>
               </div>
               <div class="flex justify-between text-slate-600">
-                <span>Per 10 Stat Points:</span>
-                <span class="font-bold text-rose-700">+25 Max HP</span>
+                <span>Guard Pool (Lv 1 -> Cap):</span>
+                <span class="font-bold text-rose-700">35 -> 50 (+30% @ 166)</span>
               </div>
               <div class="flex justify-between text-slate-600">
-                <span>At 100 Health:</span>
-                <span class="font-bold text-rose-700">350 Max HP</span>
+                <span>At 166 Health Ceiling:</span>
+                <span class="font-bold text-rose-700">300 Max HP (3.0x Base)</span>
               </div>
             </div>
           </div>
@@ -107,24 +110,24 @@ const scalingTable = [
               <span class="px-2.5 py-1 rounded-lg bg-amber-100 text-amber-800 font-black text-xs uppercase tracking-wider">
                 Physical Power
               </span>
-              <span class="text-xs font-mono font-bold text-slate-500">Max: 100 Pts</span>
+              <span class="text-xs font-mono font-bold text-slate-500">Single Cap: 166 Pts</span>
             </div>
             <h3 class="text-xl font-black text-slate-900 mb-2">Damage (Physical Strength)</h3>
             <p class="text-xs text-slate-600 leading-relaxed mb-4">
-              Governs your basic physical attack damage, including 4-hit light combos (LMB), heavy guardbreaks (R), sprint dash strikes, and equipped melee weapon styles like the Pluck sword.
+              Scales physical melee M1 combos, M2 heavies, Pluck &amp; Ihe spears, and Strength-weighted Stand skills (like Silver Chariot 80% STR or The Hustle 90% STR) up to 2.3x base damage at 166 Strength.
             </p>
             <div class="p-3 bg-slate-50 rounded-xl border border-slate-100 text-xs space-y-1">
               <div class="flex justify-between text-slate-600">
                 <span>Affects:</span>
-                <span class="font-bold text-slate-900">M1 Combos &amp; M2 Heavies</span>
+                <span class="font-bold text-slate-900">M1s, Weapons &amp; Physical Skills</span>
               </div>
               <div class="flex justify-between text-slate-600">
-                <span>Per 10 Stat Points:</span>
-                <span class="font-bold text-amber-700">+8% Physical Scaling</span>
+                <span>At 166 Strength Ceiling:</span>
+                <span class="font-bold text-amber-700">2.3x Damage (Verified)</span>
               </div>
               <div class="flex justify-between text-slate-600">
                 <span>Synergy:</span>
-                <span class="font-bold text-amber-700">The Hustle, Silver Chariot</span>
+                <span class="font-bold text-amber-700">The Hustle, Silver Chariot, Ihe</span>
               </div>
             </div>
           </div>
@@ -140,24 +143,24 @@ const scalingTable = [
               <span class="px-2.5 py-1 rounded-lg bg-teal-100 text-teal-800 font-black text-xs uppercase tracking-wider">
                 Stand &amp; Sub-Ability
               </span>
-              <span class="text-xs font-mono font-bold text-slate-500">Max: 100 Pts</span>
+              <span class="text-xs font-mono font-bold text-slate-500">Single Cap: 166 Pts</span>
             </div>
             <h3 class="text-xl font-black text-slate-900 mb-2">Ability (Special Scaling)</h3>
             <p class="text-xs text-slate-600 leading-relaxed mb-4">
-              Directly scales active Stand special moves (E, R, T, Y, G, H keys), EX awakening durations, Hamon Overdrive damage, and the maximum length of Time Stop (Star Platinum and The World scale from 5s up to 10s).
+              Scales special Stand skills, elemental reactions (Weather Report 100% ABIL reactions &amp; 5–15s snails), Time Stop duration (100 Ability doubles Time Stop to 10s), Hamon Overdrive, and Vampire blood capacity.
             </p>
             <div class="p-3 bg-slate-50 rounded-xl border border-slate-100 text-xs space-y-1">
               <div class="flex justify-between text-slate-600">
                 <span>Affects:</span>
-                <span class="font-bold text-slate-900">Stand Movesets &amp; Overdrives</span>
+                <span class="font-bold text-slate-900">Reactions, Buffs &amp; Time Stop</span>
               </div>
               <div class="flex justify-between text-slate-600">
                 <span>Time Stop Scaling:</span>
-                <span class="font-bold text-teal-700">+0.5s per 10 Ability points</span>
+                <span class="font-bold text-teal-700">Doubles at 100 Ability (5s -> 10s)</span>
               </div>
               <div class="flex justify-between text-slate-600">
                 <span>Synergy:</span>
-                <span class="font-bold text-teal-700">SP, TW, KC, November Rain</span>
+                <span class="font-bold text-teal-700">Weather Report, White Album, SP/TW</span>
               </div>
             </div>
           </div>
@@ -181,7 +184,7 @@ const scalingTable = [
       </div>
 
       <p class="text-sm text-slate-600 mb-6 leading-relaxed max-w-4xl">
-        Not all Stand abilities scale the same way. The table below details whether each major Stand gains more damage from raw Physical Strength or high Ability investment, along with the optimal 225-point stat distribution:
+        Not all Stand abilities scale the same way (check the updated Dec 6 in-game Archive for exact stat cap notes). The table below details primary scaling and optimal 300-point Level 100 splits (keeping each stat within the 166 single-stat limit):
       </p>
 
       <div class="overflow-x-auto bg-white rounded-2xl border border-slate-200 shadow-sm">
@@ -191,7 +194,7 @@ const scalingTable = [
               <th class="py-3.5 px-4">Stand / Style</th>
               <th class="py-3.5 px-4">Primary Scaling</th>
               <th class="py-3.5 px-4">Moves Most Affected</th>
-              <th class="py-3.5 px-4">Optimal Level 75 Distribution</th>
+              <th class="py-3.5 px-4">Optimal Level 100 Distribution (300 SP)</th>
             </tr>
           </thead>
           <tbody class="divide-y divide-slate-100">
@@ -220,9 +223,9 @@ const scalingTable = [
     <section id="simulator" class="mb-16 scroll-mt-24">
       <div class="mb-8">
         <span class="text-xs font-extrabold uppercase tracking-wider text-amber-700">Interactive Tool</span>
-        <h2 class="text-2xl sm:text-3xl font-black text-slate-900 mt-0.5">225-Point Stat Build Simulator</h2>
+        <h2 class="text-2xl sm:text-3xl font-black text-slate-900 mt-0.5">300-Point Stat Build Simulator</h2>
         <p class="text-sm text-slate-600 mt-1">
-          Adjust Health, Damage, and Ability sliders to simulate your character build at Level 75. Select preset archetypes or customize your own:
+          Use the Level 1–100 slider (up to 300 total Stat Points) and Health, Damage, and Ability controls to plan your UPDATE 2 character build and test accessory sets:
         </p>
       </div>
 
@@ -239,36 +242,36 @@ const scalingTable = [
           <h2 class="text-2xl sm:text-3xl font-black text-slate-900 mt-0.5">How Accessories Add to Stats</h2>
         </div>
         <a href="/accessories/" class="text-xs font-bold text-purple-700 hover:underline">
-          View All 72 Accessories &rarr;
+          View All 106 Accessories &rarr;
         </a>
       </div>
 
       <p class="text-sm text-slate-600 mb-6 leading-relaxed max-w-4xl">
-        Accessories in STAND OUT provide flat additive bonuses that stack directly on top of your 225 raw allocated stat points. This means a player with 100 Ability wearing the complete DIO Set (+15 Jacket, +15 Pants, +20 Set Bonus) effectively reaches an unprecedented <strong>150 Ability</strong>.
+        Accessories in STAND OUT provide flat additive bonuses on top of your 300 allocated stat points. <strong>UPDATE 2 Balance Notice:</strong> Part 3 DIO and Jotaro outfit stats were reduced by 35% (plus broad old-accessory rebalances — check the in-game Archive for updated post-nerf integers), while new endgame pieces like <strong>Weather Report's Jacket &amp; Pants</strong> (+25 Abil total, +10% elemental damage, -1 EX on Heavy Weather) and <strong>Dio Brando (Part 1)</strong> joined the pool.
       </p>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
         <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm">
-          <h3 class="text-lg font-black text-slate-900 mb-2">Maximized Ability Set (DIO's World Set)</h3>
+          <h3 class="text-lg font-black text-slate-900 mb-2">Elemental Ability Set (Weather Report Set)</h3>
           <p class="text-xs text-slate-600 mb-4">
-            Equipping DIO's Jacket (+15 Ability, +10 Damage, +5 HP) and DIO's Pants (+15 Ability, +5 Damage, +5 HP) triggers the +20 Ability set bonus.
+            Equipping Weather Report's Jacket (+15 Ability, +5 Strength, +10 HP, +5% elemental DMG) and Pants (+10 Ability, +5 Strength, +5 HP, +5% elemental DMG) grants +25 Ability, +10% Elemental DMG, and -1 EX Bar on Heavy Weather.
           </p>
           <div class="p-3 bg-teal-50 rounded-xl border border-teal-200 text-xs font-mono font-bold text-teal-900 space-y-1">
-            <div>Base Stat Cap: 100 Ability</div>
-            <div>Equipment Bonus: +50 Flat Ability</div>
-            <div class="text-teal-700 font-extrabold">Total Effective Ability: 150 Points (Max 10s Time Stop)</div>
+            <div>Allocated Level 100 Cap: 166 Ability</div>
+            <div>Equipment Bonus: +25 Flat Ability (+10% Elemental DMG)</div>
+            <div class="text-teal-700 font-extrabold">Set Perk: Heavy Weather drops from 4 EX -> 3 EX Bars</div>
           </div>
         </div>
 
         <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm">
-          <h3 class="text-lg font-black text-slate-900 mb-2">Balanced Combat Set (Stardust Crusader Set)</h3>
+          <h3 class="text-lg font-black text-slate-900 mb-2">Part 3 DIO &amp; Jotaro Outfits (-35% UPDATE 2 Nerf)</h3>
           <p class="text-xs text-slate-600 mb-4">
-            Equipping Jotaro's Jacket (+15 Damage, +5 Ability, +5 HP) and Jotaro's Pants (+15 Damage, +5 Ability, +5 HP) triggers +15 Ability, +10% EX Gain, and +1 second of Time Stop.
+            Pre-UPDATE 2 Trello cards listed DIO's Jacket+Pants (+30 Abil, +15 DMG, +10 HP, +20 Abil Set) and Jotaro's Jacket+Pants (+10 Abil, +30 DMG, +10 HP, +1s TS Set). UPDATE 2 cut their stats by 35%; check the Archive in-game for final rounded numbers alongside new Dio Brando (Part 1) gear.
           </p>
           <div class="p-3 bg-amber-50 rounded-xl border border-amber-200 text-xs font-mono font-bold text-amber-900 space-y-1">
-            <div>Physical Damage Bonus: +30 Flat Damage</div>
-            <div>Equipment Ability Bonus: +25 Flat Ability</div>
-            <div class="text-amber-800 font-extrabold">Bonus Effect: +10% EX Charge Speed + 1s Extra Time Stop</div>
+            <div>UPDATE 2 Balance Pass: -35% on Part 3 DIO &amp; Jotaro sets</div>
+            <div>Alternative End-Game Ability Set: Dio Brando (Part 1) +33 Abil</div>
+            <div class="text-amber-800 font-extrabold">Reminder: Verify single-stat cap tooltips in Archive</div>
           </div>
         </div>
       </div>

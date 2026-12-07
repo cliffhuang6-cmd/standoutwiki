@@ -3,48 +3,105 @@ import { Shield, Zap, Heart, RotateCcw, Save, Share2, Check, Award, Sparkles } f
 import { stands } from '../data/stands';
 import { accessories } from '../data/accessories';
 
-const MAX_LEVEL = 75;
-const MAX_STAT_POINTS = MAX_LEVEL * 3; // 225 points
-const SINGLE_STAT_CAP = 166; // Live single-stat cap verified from Nov 16 patch notes
+const MAX_LEVEL = 100;
+const MIN_LEVEL = 1;
+const POINTS_PER_LEVEL = 3;
+const SINGLE_STAT_CAP = 166; // Live single-stat cap verified from Nov 16 patch & Dec 6 Archive notes
 
 const SUB_ABILITIES = [
-  { id: 'none', name: 'None (Pure Stand)', desc: 'Standard Stand combat without sub-ability moveset (100% pure Stand kit)' },
-  { id: 'hamon-jonathan', name: 'Hamon: Jonathan Path', desc: 'UPDATE 1.5: Half breathing/dash perks with Stand active; ripple no longer applies on Stand M1s' },
-  { id: 'hamon-caesar', name: 'Hamon: Caesar Path', desc: 'Bubble Launcher/Cutter/Barrier; 50% sub-ability damage during Stand barrages (UPDATE 1.5)' },
-  { id: 'hamon-zeppeli', name: 'Hamon: Zeppeli Path', desc: 'Stand users receive Sendo Hamon Overdrive instead of Wave Kick (UPDATE 1.5)' },
-  { id: 'vampire', name: 'Vampire (Stone Mask)', desc: 'UPDATE 1.5: Half dash/reduced regen with Stand; VFT executes low-HP knockbacks' }
+  { id: 'none', name: 'None (Pure Stand / Universal Mode)', desc: 'Unlocks Stand Proud (Lv50+) and UPDATE 2 Universal Stand Mode / Weapon use (no weapon skills)' },
+  { id: 'hamon-jonathan', name: 'Hamon: Jonathan Path', desc: 'Half breathing/dash perks with Stand active; ripple no longer applies on Stand M1s' },
+  { id: 'hamon-caesar', name: 'Hamon: Caesar Path', desc: 'Bubble Launcher/Cutter/Barrier; 50% sub-ability damage during Stand barrages' },
+  { id: 'hamon-zeppeli', name: 'Hamon: Zeppeli Path', desc: 'UPDATE 2 reworked Sendo Hamon Overdrive; Space-jump wall walk & puddle ripple tracking' },
+  { id: 'vampire', name: 'Vampire (Stone Mask)', desc: 'UPDATE 2: 2-EX Hypnosis, 50-Chilled Vaporization, higher PvP blood regen & 50% hybrid dash' }
 ];
 
 export default function BuildMaker() {
-  const [selectedStandSlug, setSelectedStandSlug] = useState('star-platinum');
-  const [selectedSubAbility, setSelectedSubAbility] = useState('hamon-jonathan');
-  const [healthPoints, setHealthPoints] = useState(50);
-  const [damagePoints, setDamagePoints] = useState(55);
-  const [abilityPoints, setAbilityPoints] = useState(45);
-  const [selectedJacket, setSelectedJacket] = useState('jotaros-jacket');
-  const [selectedPants, setSelectedPants] = useState('jotaros-pants');
+  const [characterLevel, setCharacterLevel] = useState(MAX_LEVEL);
+  const [selectedStandSlug, setSelectedStandSlug] = useState('weather-report');
+  const [selectedSubAbility, setSelectedSubAbility] = useState('hamon-caesar');
+  const [healthPoints, setHealthPoints] = useState(84);
+  const [damagePoints, setDamagePoints] = useState(50);
+  const [abilityPoints, setAbilityPoints] = useState(166);
+  const [selectedJacket, setSelectedJacket] = useState('weather-report-s-jacket');
+  const [selectedPants, setSelectedPants] = useState('weather-report-s-pants');
   const [copiedLink, setCopiedLink] = useState(false);
   const [savedLocally, setSavedLocally] = useState(false);
 
-  // Initialize from URL search params if present
+  const clampStatsToCap = (lvl: number, h: number, d: number, a: number) => {
+    const budget = Math.max(MIN_LEVEL, Math.min(MAX_LEVEL, lvl)) * POINTS_PER_LEVEL;
+    let ch = Math.max(0, Math.min(SINGLE_STAT_CAP, h));
+    let cd = Math.max(0, Math.min(SINGLE_STAT_CAP, d));
+    let ca = Math.max(0, Math.min(SINGLE_STAT_CAP, a));
+    let excess = ch + cd + ca - budget;
+    while (excess > 0) {
+      if (ca >= ch && ca >= cd && ca > 0) { const cut = Math.min(excess, ca); ca -= cut; excess -= cut; }
+      else if (cd >= ch && cd > 0) { const cut = Math.min(excess, cd); cd -= cut; excess -= cut; }
+      else if (ch > 0) { const cut = Math.min(excess, ch); ch -= cut; excess -= cut; }
+      else break;
+    }
+    return [ch, cd, ca] as const;
+  };
+
+  // Initialize from URL search params (fallback to saved build if present)
   useEffect(() => {
     if (typeof window === 'undefined') return;
     const params = new URLSearchParams(window.location.search);
-    const stand = params.get('stand');
-    const h = parseInt(params.get('h') || '');
-    const d = parseInt(params.get('d') || '');
-    const a = parseInt(params.get('a') || '');
-    const sub = params.get('sub');
+    const hasParams = params.has('stand') || params.has('h') || params.has('d') || params.has('a') || params.has('l');
+    if (hasParams) {
+      const stand = params.get('stand');
+      const lvlParam = parseInt(params.get('l') || '');
+      const hParam = parseInt(params.get('h') || '');
+      const dParam = parseInt(params.get('d') || '');
+      const aParam = parseInt(params.get('a') || '');
+      const sub = params.get('sub');
+      const jacket = params.get('jacket');
+      const pants = params.get('pants');
 
-    if (stand && stands.some((s) => s.slug === stand)) setSelectedStandSlug(stand);
-    if (!isNaN(h)) setHealthPoints(Math.max(0, Math.min(SINGLE_STAT_CAP, h)));
-    if (!isNaN(d)) setDamagePoints(Math.max(0, Math.min(SINGLE_STAT_CAP, d)));
-    if (!isNaN(a)) setAbilityPoints(Math.max(0, Math.min(SINGLE_STAT_CAP, a)));
-    if (sub && SUB_ABILITIES.some((s) => s.id === sub)) setSelectedSubAbility(sub);
+      const resolvedLevel = !isNaN(lvlParam) ? Math.max(MIN_LEVEL, Math.min(MAX_LEVEL, lvlParam)) : MAX_LEVEL;
+      setCharacterLevel(resolvedLevel);
+      if (stand && stands.some((s) => s.slug === stand)) setSelectedStandSlug(stand);
+      if (sub && SUB_ABILITIES.some((s) => s.id === sub)) setSelectedSubAbility(sub);
+      if (jacket && accessories.some((a) => a.slug === jacket)) setSelectedJacket(jacket);
+      if (pants && accessories.some((a) => a.slug === pants)) setSelectedPants(pants);
+
+      const matchedStand = stands.find((s) => s.slug === stand);
+      const [nh, nd, na] = clampStatsToCap(
+        resolvedLevel,
+        !isNaN(hParam) ? hParam : (matchedStand?.recommendedBuild.points.health ?? 84),
+        !isNaN(dParam) ? dParam : (matchedStand?.recommendedBuild.points.damage ?? 50),
+        !isNaN(aParam) ? aParam : (matchedStand?.recommendedBuild.points.ability ?? 166)
+      );
+      setHealthPoints(nh);
+      setDamagePoints(nd);
+      setAbilityPoints(na);
+    } else {
+      try {
+        const raw = localStorage.getItem('standout_custom_build');
+        if (raw) {
+          const saved = JSON.parse(raw);
+          const lvl = typeof saved.level === 'number' ? Math.max(MIN_LEVEL, Math.min(MAX_LEVEL, saved.level)) : MAX_LEVEL;
+          setCharacterLevel(lvl);
+          if (saved.stand && stands.some((s) => s.slug === saved.stand)) setSelectedStandSlug(saved.stand);
+          if (saved.subAbility && SUB_ABILITIES.some((s) => s.id === saved.subAbility)) setSelectedSubAbility(saved.subAbility);
+          if (saved.jacket && accessories.some((a) => a.slug === saved.jacket)) setSelectedJacket(saved.jacket);
+          if (saved.pants && accessories.some((a) => a.slug === saved.pants)) setSelectedPants(saved.pants);
+          if (typeof saved.health === 'number' && typeof saved.damage === 'number' && typeof saved.ability === 'number') {
+            const [nh, nd, na] = clampStatsToCap(lvl, saved.health, saved.damage, saved.ability);
+            setHealthPoints(nh);
+            setDamagePoints(nd);
+            setAbilityPoints(na);
+          }
+        }
+      } catch {
+        // ignore storage errors
+      }
+    }
   }, []);
 
+  const maxStatPoints = characterLevel * POINTS_PER_LEVEL;
   const totalUsedPoints = healthPoints + damagePoints + abilityPoints;
-  const remainingPoints = MAX_STAT_POINTS - totalUsedPoints;
+  const remainingPoints = maxStatPoints - totalUsedPoints;
 
   const currentStand = useMemo(() => {
     return stands.find((s) => s.slug === selectedStandSlug) || stands[0];
@@ -56,20 +113,50 @@ export default function BuildMaker() {
 
   const activeSetBonus = useMemo(() => {
     if (!jacketItem || !pantsItem) return null;
-    if (jacketItem.slug === 'dios-jacket' && pantsItem.slug === 'dios-pants') {
-      return { name: "DIO's World Set", bonusAbility: 20, desc: '+20 Bonus Ability (Extends Time-Stop duration to maximum)' };
+    if (jacketItem.slug === 'weather-report-s-jacket' && pantsItem.slug === 'weather-report-s-pants') {
+      return { name: 'Weather Report Set', bonusAbility: 0, desc: 'Heavy Weather EX cost -1 Bar (4 -> 3 EX) + 10% Combined Elemental Damage!' };
     }
-    if (jacketItem.slug === 'jotaros-jacket' && pantsItem.slug === 'jotaros-pants') {
-      return { name: 'Stardust Crusader Set', bonusAbility: 15, bonusDamagePct: 10, desc: '+15 Bonus Ability & +10% Physical/Stand Damage' };
+    if (jacketItem.slug === 'dio-brando-s-jacket-part-1' && pantsItem.slug === 'dio-brando-s-pants-part-1') {
+      return { name: 'Dio Brando (Part 1) Set', bonusAbility: 13, desc: '+13 Bonus Ability, Blood Bank +15 & +10% Combined Blood Gain' };
     }
-    if (jacketItem.slug === 'enricos-jacket' && pantsItem.slug === 'enricos-pants') {
-      return { name: 'Gravity & Speed Set', bonusWalkspeedPct: 15, desc: '+15% Base Walkspeed' };
+    if (jacketItem.slug === 'johngalli-a-shirt' && pantsItem.slug === 'johngalli-a-pants') {
+      return { name: 'Johngalli A. Sniper Set', bonusAbility: 0, desc: '+20% Stand Pilot Range +5% Bullet Damage +8% Bullet Resistance' };
+    }
+    if (jacketItem.slug === 'metallica-jacket' && pantsItem.slug === 'metallica-pants') {
+      return { name: 'Risotto / Metallica Set', bonusAbility: 0, desc: '+15% Bleed Damage, +10% Hunter Pay, +1 Invader Token' };
+    }
+    if (jacketItem.slug === 'bruford-s-armor' && pantsItem.slug === 'bruford-s-leggings') {
+      return { name: 'Bruford Pluck Set', bonusAbility: 0, desc: 'Pluck M1 Speed +15% & +10% Combined Blade Damage' };
+    }
+    if (jacketItem.slug === 'doobie-s-jacket' && pantsItem.slug === 'doobie-s-pants') {
+      return { name: 'Doobie Set', bonusAbility: 0, desc: 'Full Set Passive: Snake Bite (+Knockback Resist & -Debuff Duration)' };
+    }
+    if (jacketItem.slug === 'ungalo-shirt' && pantsItem.slug === 'ungalo-pants') {
+      return { name: 'Ungalo Set', bonusAbility: 0, desc: '+3% Status Effect Avoid Chance (+5% Walk Speed & Jump Boost)' };
+    }
+    if (jacketItem.slug === 'dio-s-jacket' && pantsItem.slug === 'dio-s-pants') {
+      return { name: "DIO's World Set (Part 3 — -35% UPDATE 2 Nerf)", bonusAbility: 20, desc: 'Pre-UPDATE 2 card: +20 Ability Set Bonus. Stats reduced 35% in UPDATE 2 (verify in-game Archive).' };
+    }
+    if (jacketItem.slug === 'jotaro-s-jacket' && pantsItem.slug === 'jotaro-s-pants') {
+      return { name: 'Stardust Crusader Set (Part 3 — -35% UPDATE 2 Nerf)', bonusAbility: 15, bonusDamagePct: 10, desc: 'Pre-UPDATE 2 card: +15 Abil, +10% EX Gain & +1s TS. Outfit stats reduced 35% in UPDATE 2 (verify Archive).' };
+    }
+    if (jacketItem.slug === 'rohan-s-jacket' && pantsItem.slug === 'rohan-s-pants') {
+      return { name: 'Mangaka Elite Set', bonusAbility: 10, desc: '+10 Bonus Ability & +5% Money Earned' };
+    }
+    if (jacketItem.slug === 'enrico-s-jacket' && pantsItem.slug === 'enrico-s-pants') {
+      return { name: "Pucci's Disciple Set", bonusWalkspeedPct: 15, desc: '+15% Base Walkspeed' };
     }
     if (jacketItem.slug === 'swat-jacket' && pantsItem.slug === 'swat-pants') {
-      return { name: 'Tactical Armor Set', bonusResistPct: 5, desc: '+5% Damage Resistance' };
+      return { name: 'SWAT Tactical Set', bonusResistPct: 5, desc: '+5% Damage Resistance' };
     }
-    if (jacketItem.slug === 'darbys-jacket' && pantsItem.slug === 'darbys-pants') {
-      return { name: 'Casino High-Roller Set', bonusMoneyPct: 10, desc: '+10% Bonus Dalas Earned' };
+    if (jacketItem.slug === 'd-arby-s-jacket' && pantsItem.slug === 'd-arby-s-pants') {
+      return { name: "D'Arby High-Roller Set", bonusMoneyPct: 10, desc: '+10% Bonus Dalas Earned' };
+    }
+    if (jacketItem.slug === 'shigechi-s-jacket' && pantsItem.slug === 'shigechi-s-pants') {
+      return { name: 'Harvest Greed Set', bonusAbility: 0, desc: '+10% Money & Loot Yield' };
+    }
+    if (jacketItem.slug === 'ningbo-s-jacket' && pantsItem.slug === 'ningbo-s-pants') {
+      return { name: 'Ningbo Fireproof Set', bonusAbility: 0, desc: '+15% Fire Resistance' };
     }
     return null;
   }, [jacketItem, pantsItem]);
@@ -79,28 +166,51 @@ export default function BuildMaker() {
   const finalDamage = damagePoints + (jacketItem?.bonuses.damage || 0) + (pantsItem?.bonuses.damage || 0);
   const finalAbility = abilityPoints + (jacketItem?.bonuses.ability || 0) + (pantsItem?.bonuses.ability || 0) + (activeSetBonus?.bonusAbility || 0);
 
+  const handleLevelChange = (newLevel: number) => {
+    const clampedLevel = Math.max(MIN_LEVEL, Math.min(MAX_LEVEL, newLevel));
+    setCharacterLevel(clampedLevel);
+    const [nh, nd, na] = clampStatsToCap(clampedLevel, healthPoints, damagePoints, abilityPoints);
+    setHealthPoints(nh);
+    setDamagePoints(nd);
+    setAbilityPoints(na);
+  };
+
   const handlePointChange = (setter: (n: number) => void, current: number, delta: number) => {
     const target = current + delta;
     if (target < 0) return;
     if (target > SINGLE_STAT_CAP) return;
-    if (delta > 0 && remainingPoints <= 0) return;
+    if (delta > 0 && remainingPoints < delta) return;
     setter(target);
   };
 
+  const loadRecommendedForStand = () => {
+    const rec = currentStand.recommendedBuild.points;
+    setCharacterLevel(MAX_LEVEL);
+    const [nh, nd, na] = clampStatsToCap(MAX_LEVEL, rec.health, rec.damage, rec.ability);
+    setHealthPoints(nh);
+    setDamagePoints(nd);
+    setAbilityPoints(na);
+  };
+
   const resetBuild = () => {
-    setHealthPoints(75);
-    setDamagePoints(75);
-    setAbilityPoints(75);
+    const each = Math.min(SINGLE_STAT_CAP, Math.floor(maxStatPoints / 3));
+    const rem = maxStatPoints - each * 3;
+    setHealthPoints(each + (rem > 0 ? 1 : 0));
+    setDamagePoints(each + (rem > 1 ? 1 : 0));
+    setAbilityPoints(each);
   };
 
   const copyShareLink = () => {
     if (typeof window === 'undefined') return;
     const url = new URL(window.location.href);
     url.searchParams.set('stand', selectedStandSlug);
+    url.searchParams.set('l', characterLevel.toString());
     url.searchParams.set('h', healthPoints.toString());
     url.searchParams.set('d', damagePoints.toString());
     url.searchParams.set('a', abilityPoints.toString());
     url.searchParams.set('sub', selectedSubAbility);
+    url.searchParams.set('jacket', selectedJacket);
+    url.searchParams.set('pants', selectedPants);
     navigator.clipboard.writeText(url.toString());
     setCopiedLink(true);
     setTimeout(() => setCopiedLink(false), 2000);
@@ -109,6 +219,7 @@ export default function BuildMaker() {
   const saveToLocal = () => {
     if (typeof window === 'undefined') return;
     const buildData = {
+      level: characterLevel,
       stand: selectedStandSlug,
       health: healthPoints,
       damage: damagePoints,
@@ -132,10 +243,17 @@ export default function BuildMaker() {
             Interactive Stat Simulator
           </div>
           <h3 className="text-xl font-black tracking-tight mt-0.5">Stand Out Character Build &amp; Stats Maker</h3>
-          <p className="text-xs text-emerald-200">Level 75 Live Cap • 225 Available Stat Points • 166 Single-Stat Cap (Level 50 / 150 SP legacy support)</p>
+          <p className="text-xs text-emerald-200">Level 100 Live Cap • 300 Max Stat Points (3 SP/Lv) • 166 Single-Stat Cap</p>
         </div>
 
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
+          <button
+            onClick={loadRecommendedForStand}
+            type="button"
+            className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-xs font-bold text-white transition-colors"
+          >
+            Recommended Lv100
+          </button>
           <button
             onClick={resetBuild}
             type="button"
@@ -203,17 +321,39 @@ export default function BuildMaker() {
 
         {/* Step 2: Stat Allocation Sliders */}
         <div className="bg-slate-50 rounded-2xl border border-slate-200 p-6 space-y-6">
-          <div className="flex items-center justify-between">
+          <div className="flex flex-wrap items-center justify-between gap-2">
             <h4 className="font-extrabold text-sm uppercase tracking-wider text-slate-700">
-              Stat Point Allocation
+              Stat Point Allocation (Lv {characterLevel} / {maxStatPoints} SP Budget)
             </h4>
             <div className="flex items-center gap-2">
               <span className="text-xs font-semibold text-slate-500">Remaining Points:</span>
               <span className={`px-2.5 py-1 rounded-full text-xs font-mono font-black ${
                 remainingPoints === 0 ? 'bg-emerald-100 text-emerald-800' : 'bg-amber-100 text-amber-800'
               }`}>
-                {remainingPoints} / {MAX_STAT_POINTS}
+                {remainingPoints} / {maxStatPoints}
               </span>
+            </div>
+          </div>
+
+          {/* Character Level Slider (1 to 100) */}
+          <div className="p-4 rounded-xl bg-white border border-slate-200 space-y-2">
+            <div className="flex items-center justify-between text-xs font-bold">
+              <span className="text-slate-700">Character Level (3 SP per Level • Presets: Lv50 = 150, Lv75 = 225, Lv100 = 300)</span>
+              <span className="font-mono text-sm font-black text-emerald-700">Lv {characterLevel} ({maxStatPoints} SP)</span>
+            </div>
+            <div className="flex flex-wrap items-center gap-3">
+              <button type="button" onClick={() => handleLevelChange(50)} className={`px-2.5 py-1 rounded-lg text-[11px] font-bold border ${characterLevel === 50 ? 'bg-emerald-600 text-white border-emerald-600' : 'bg-slate-50 text-slate-700 border-slate-200'}`}>Lv 50 (150)</button>
+              <button type="button" onClick={() => handleLevelChange(75)} className={`px-2.5 py-1 rounded-lg text-[11px] font-bold border ${characterLevel === 75 ? 'bg-emerald-600 text-white border-emerald-600' : 'bg-slate-50 text-slate-700 border-slate-200'}`}>Lv 75 (225)</button>
+              <button type="button" onClick={() => handleLevelChange(100)} className={`px-2.5 py-1 rounded-lg text-[11px] font-bold border ${characterLevel === 100 ? 'bg-emerald-600 text-white border-emerald-600' : 'bg-slate-50 text-slate-700 border-slate-200'}`}>Lv 100 (300)</button>
+              <input
+                type="range"
+                aria-label="Character Level"
+                min={MIN_LEVEL}
+                max={MAX_LEVEL}
+                value={characterLevel}
+                onChange={(e) => handleLevelChange(parseInt(e.target.value))}
+                className="flex-1 min-w-[140px] accent-emerald-600 h-2 bg-slate-200 rounded-lg cursor-pointer"
+              />
             </div>
           </div>
 
@@ -340,34 +480,52 @@ export default function BuildMaker() {
             <label className="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5">
               3. Torso Gear (Jacket / Vest)
             </label>
-            <select
-              value={selectedJacket}
-              onChange={(e) => setSelectedJacket(e.target.value)}
-              className="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm font-bold text-slate-900 focus:outline-emerald-600"
-            >
-              <option value="jotaros-jacket">Jotaro's Jacket (+15 Dmg, +5 Abil, +5 HP)</option>
-              <option value="dios-jacket">DIO's Jacket (+15 Abil, +10 Dmg, +5 HP)</option>
-              <option value="enricos-jacket">Enrico's Jacket (+10 Dmg, +6 Abil, +7 HP)</option>
-              <option value="swat-jacket">SWAT Heavy Vest (+2 Dmg, +5 HP)</option>
-              <option value="darbys-jacket">D'Arby's Jacket (+3 Abil, +2 Dmg, +3 HP)</option>
-            </select>
-          </div>
+              <select
+                value={selectedJacket}
+                onChange={(e) => setSelectedJacket(e.target.value)}
+                className="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm font-bold text-slate-900 focus:outline-emerald-600"
+              >
+                <option value="weather-report-s-jacket">Weather Report's Jacket (+15 Abil, +5 Dmg, +10 HP, +5% Elem)</option>
+                <option value="dio-brando-s-jacket-part-1">Dio Brando's Jacket (Pt 1) (+10 Abil, +7 Dmg, +3 HP)</option>
+                <option value="eijkman-s-armor">Eijkman's Armor (+8 Abil, +3 Dmg, +12 HP, +23% Thunder DR)</option>
+                <option value="bruford-s-armor">Bruford's Armor (+3 Abil, +10 Dmg, +7 HP, +5% Blade)</option>
+                <option value="metallica-jacket">Metallica Jacket (+5 Abil, +8 Dmg, +4 HP)</option>
+                <option value="doobie-s-jacket">Doobie's Jacket (+4 Abil, +8 Dmg, +6 HP)</option>
+                <option value="johngalli-a-shirt">Johngalli A Shirt (+5 Abil, +5% Bullet DMG)</option>
+                <option value="ungalo-shirt">Ungalo Shirt (+5 Dmg, +5% KB Resist, -3% Debuff)</option>
+                <option value="rohan-s-jacket">Rohan's Jacket (+12 Abil, +8 Dmg, +8 HP)</option>
+                <option value="dio-s-jacket">DIO's Jacket [Pt 3] (UPDATE 2 -35% nerf · check Archive)</option>
+                <option value="jotaro-s-jacket">Jotaro's Jacket [Pt 3] (UPDATE 2 -35% nerf · check Archive)</option>
+                <option value="enrico-s-jacket">Enrico's Jacket (+6 Abil, +10 Dmg, +7 HP)</option>
+                <option value="swat-jacket">SWAT Heavy Vest (+2 Dmg, +5 HP)</option>
+                <option value="d-arby-s-jacket">D'Arby's Jacket (+3 Abil, +2 Dmg, +3 HP)</option>
+              </select>
+            </div>
 
-          <div>
-            <label className="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5">
-              4. Legs Gear (Pants)
-            </label>
-            <select
-              value={selectedPants}
-              onChange={(e) => setSelectedPants(e.target.value)}
-              className="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm font-bold text-slate-900 focus:outline-emerald-600"
-            >
-              <option value="jotaros-pants">Jotaro's Pants (+15 Dmg, +5 Abil, +5 HP)</option>
-              <option value="dios-pants">DIO's Pants (+15 Abil, +5 Dmg, +5 HP)</option>
-              <option value="enricos-pants">Enrico's Pants (+10 Dmg, +6 Abil, +6 HP)</option>
-              <option value="swat-pants">SWAT Combat Pants (+2 Dmg, +5 HP)</option>
-              <option value="darbys-pants">D'Arby's Pants (+2 Abil, +1 Dmg, +3 HP)</option>
-            </select>
+            <div>
+              <label className="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5">
+                4. Legs Gear (Pants / Leggings)
+              </label>
+              <select
+                value={selectedPants}
+                onChange={(e) => setSelectedPants(e.target.value)}
+                className="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm font-bold text-slate-900 focus:outline-emerald-600"
+              >
+                <option value="weather-report-s-pants">Weather Report's Pants (+10 Abil, +5 Dmg, +5 HP, +5% Elem)</option>
+                <option value="dio-brando-s-pants-part-1">Dio Brando's Pants (Pt 1) (+10 Abil, +3 Dmg, +3 HP)</option>
+                <option value="eijkman-s-leggings">Eijkman's Leggings (+3 Abil, +4 Dmg, +6 HP, +3% Blade)</option>
+                <option value="bruford-s-leggings">Bruford's Leggings (+3 Abil, +7 Dmg, +7 HP, +5% Blade)</option>
+                <option value="metallica-pants">Metallica Pants (+3 Abil, +8 Dmg, +2 HP)</option>
+                <option value="doobie-s-pants">Doobie's Pants (+4 Abil, +5 Dmg, +6 HP)</option>
+                <option value="johngalli-a-pants">Johngalli A Pants (+3 Abil, +8% Bullet Resist)</option>
+                <option value="ungalo-pants">Ungalo Pants (+5 Abil, +5% Walk Speed &amp; Jump)</option>
+                <option value="rohan-s-pants">Rohan's Pants (+8 Abil, +6 Dmg, +6 HP)</option>
+                <option value="dio-s-pants">DIO's Pants [Pt 3] (UPDATE 2 -35% nerf · check Archive)</option>
+                <option value="jotaro-s-pants">Jotaro's Pants [Pt 3] (UPDATE 2 -35% nerf · check Archive)</option>
+                <option value="enrico-s-pants">Enrico's Pants (+6 Abil, +10 Dmg, +6 HP)</option>
+                <option value="swat-pants">SWAT Combat Pants (+2 Dmg, +5 HP)</option>
+                <option value="d-arby-s-pants">D'Arby's Pants (+2 Abil, +1 Dmg, +3 HP)</option>
+              </select>
           </div>
         </div>
 

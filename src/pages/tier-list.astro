@@ -8,12 +8,12 @@ import AdNative from '../components/ads/AdNative.astro';
 ---
 
 <Layout
-  title="Stand Out Tier List (UPDATE 1.5) – Best Stands for PvP, Raids & Farming | Stand Out Wiki"
-  description="Roblox STAND OUT tier list for December 2026 (UPDATE 1.5). Ranked tiers after Time Stop & Barrage reworks, 50s Evasive, White Album, Six Pistols & Tower of Gray."
+  title="Stand Out Tier List (UPDATE 2) – Best Stands for PvP, Raids & Farming | Stand Out Wiki"
+  description="Roblox STAND OUT tier list for December 2026 (UPDATE 2). Ranked tiers after Weather Report, Manhattan Transfer, Dec 6 hotfixes, Level 100 (300 SP) cap, and Dolly Dagger's Ranked restoration."
   canonicalPath="tier-list"
   breadcrumbs={[{ label: 'Tier List' }]}
   schemaType="CollectionPage"
-  dateModified="2026-12-04"
+  dateModified="2026-12-07"
 >
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-16">
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-8">
@@ -21,7 +21,7 @@ import AdNative from '../components/ads/AdNative.astro';
         <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-rose-100 text-rose-800 text-xs font-bold mb-3 border border-rose-200">
           <span>Competitive Meta Analysis</span>
           <span>•</span>
-          <span>December 2026 (UPDATE 1.5)</span>
+          <span>December 2026 (UPDATE 2)</span>
         </div>
 
         <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight">
@@ -29,7 +29,7 @@ import AdNative from '../components/ads/AdNative.astro';
         </h1>
 
         <p class="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
-          Welcome to the competitive tier list for Roblox <strong>STAND OUT</strong> updated through <strong>UPDATE 1.5 (December 2026)</strong>. Rankings reflect the Time Stop &amp; Barrage rework, 50s Universal Evasive, White Album, Six Pistols, reworked Tower of Gray, and Dolly Dagger's temporary Rework Pending hold across <strong>1v1 PvP Duels</strong>, <strong>Raids (Nijimura House / Train / 77 Rings)</strong>, and <strong>Dalas Farming</strong>.
+          Welcome to the competitive tier list for Roblox <strong>STAND OUT</strong> updated through <strong>UPDATE 2 &amp; Dec 6 Hotfixes</strong>. Rankings cover <strong>Weather Report</strong> (Pinnacle), <strong>Manhattan Transfer</strong> (2.5x Sniper Buff &amp; Cane Hyperarmor), restored Ranked exclusive <strong>Dolly Dagger</strong>, M2 hit-window hyperarmor, and Level 100 (300 SP) builds across <strong>1v1 PvP Duels</strong>, <strong>Raids (Tropic Underworld / Dio's Castle / 77 Rings / Train)</strong>, and <strong>Dalas Farming</strong>.
         </p>
 
         <AdTopBanner pageType="longSystemGuide" className="mt-6 mb-0" />
@@ -144,7 +144,45 @@ import AdNative from '../components/ads/AdNative.astro';
           </div>
         </div>
 
-        <!-- White Album (UPDATE 1.5 Mythical Surge) -->
+        <!-- Weather Report (UPDATE 2 Pinnacle) -->
+        <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="px-2.5 py-0.5 rounded-md bg-emerald-100 text-emerald-800 text-xs font-black">UPDATE 2 Pinnacle</span>
+            <span class="text-xs font-bold text-slate-400">Rank: Z PvP / S+ Raid</span>
+          </div>
+          <h3 class="text-xl font-black text-slate-900">
+            <a href="/stands/weather-report/" class="hover:text-emerald-700 transition-colors">
+              Weather Report &rarr;
+            </a>
+          </h3>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            UPDATE 2's flagship Part 6 Pinnacle dominates both duels and multi-target raids with Wind, Rain, Storm, and Hail reactions (Freeze, Stun Chains, Brittle +15% DMG, Steam blinds), mid-action Dec 6 element swapping, Dense Air anti-zoner slowdown, and 5–15s <strong>Heavy Weather</strong> snail morphs (reduced from 4 EX to 3 EX with its Jacket+Pants Set).
+          </p>
+          <div class="text-[11px] font-semibold text-emerald-800 bg-emerald-50 p-2.5 rounded-lg border border-emerald-100">
+            <strong>Key Matchup Advantage:</strong> Shuts down rushdown via Dense Air (-30% punch speed / -35% shots) and traps whole teams inside Heavy Weather rainbows.
+          </div>
+        </div>
+
+        <!-- Manhattan Transfer (UPDATE 2 Legendary + Dec 6 Buff) -->
+        <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="px-2.5 py-0.5 rounded-md bg-purple-100 text-purple-800 text-xs font-black">Dec 6 2.5x Buff</span>
+            <span class="text-xs font-bold text-slate-400">Rank: S PvP / A+ Raid</span>
+          </div>
+          <h3 class="text-xl font-black text-slate-900">
+            <a href="/stands/manhattan-transfer/" class="hover:text-purple-700 transition-colors">
+              Manhattan Transfer &rarr;
+            </a>
+          </h3>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            Armed with Dec 6's massive 2.5x sniper range buff, out-of-combat lock-on, and Cane Hook hyperarmor, Johngalli A.'s satellite Stand bounces pistol shots for +25% damage around walls via <em>Experienced Hands</em> (up to 300 studs) and executes turtles with armor-piercing <em>Boom Headshot</em>.
+          </p>
+          <div class="text-[11px] font-semibold text-purple-800 bg-purple-50 p-2.5 rounded-lg border border-purple-100">
+            <strong>Key Matchup Advantage:</strong> Explicitly immune to Weather Report's Heavy Weather snail curse and melts guard turtles in 2 blocked rifle shots.
+          </div>
+        </div>
+
+        <!-- White Album (Mythical Surge) -->
         <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs space-y-3">
           <div class="flex items-center justify-between">
             <span class="px-2.5 py-0.5 rounded-md bg-cyan-100 text-cyan-800 text-xs font-black">UPDATE 1.5 Mythical</span>
@@ -192,10 +230,10 @@ import AdNative from '../components/ads/AdNative.astro';
         <div class="p-4 rounded-xl bg-white border border-slate-200">
           <div class="font-black text-sm text-rose-800 mb-2">Best for 1v1 PvP Duels</div>
           <ul class="space-y-1.5 text-slate-700">
-            <li><strong>1. <a href="/stands/king-crimson/" class="hover:text-rose-700 underline decoration-slate-300">King Crimson</a>:</strong> Supreme defensive i-frames.</li>
-            <li><strong>2. <a href="/stands/star-platinum-the-world/" class="hover:text-rose-700 underline decoration-slate-300">SPTW</a>:</strong> High-damage Time Stop punish.</li>
-            <li><strong>3. <a href="/stands/kraft-work/" class="hover:text-rose-700 underline decoration-slate-300">Kraft Work</a>:</strong> Kinetic lock lockdown.</li>
-            <li><strong>4. <a href="/stands/silver-chariot/" class="hover:text-rose-700 underline decoration-slate-300">Silver Chariot</a>:</strong> Rapid armor-shed thrusts &amp; triple Evasive poke.</li>
+            <li><strong>1. <a href="/stands/weather-report/" class="hover:text-rose-700 underline decoration-slate-300">Weather Report</a>:</strong> 4-element reactions &amp; 3-EX snails.</li>
+            <li><strong>2. <a href="/stands/king-crimson/" class="hover:text-rose-700 underline decoration-slate-300">King Crimson</a>:</strong> Supreme defensive i-frames.</li>
+            <li><strong>3. <a href="/stands/manhattan-transfer/" class="hover:text-rose-700 underline decoration-slate-300">Manhattan Transfer</a>:</strong> 2.5x Dec 6 sniper buff &amp; Heavy Weather immune.</li>
+            <li><strong>4. <a href="/stands/dolly-dagger/" class="hover:text-rose-700 underline decoration-slate-300">Dolly Dagger</a>:</strong> Restored 1,850 ELO 70% damage reflect.</li>
           </ul>
         </div>
 
@@ -235,7 +273,7 @@ import AdNative from '../components/ads/AdNative.astro';
     <section class="bg-white rounded-2xl border border-slate-200 p-8 shadow-xs mb-14 space-y-4">
       <h2 class="text-2xl font-black text-slate-900">Rarity vs. Combat Strength in Stand Out</h2>
       <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-        A common misconception among newer players is that only Pinnacle and Mythical Stands are worth keeping. In STAND OUT, ability synergy, stat point allocation (up to the 225 SP cap at Level 75), and Sub-Ability mastery (Hamon vs. Vampire) matter far more than summoning rarity alone.
+        A common misconception among newer players is that only Pinnacle and Mythical Stands are worth keeping. In STAND OUT, ability synergy, stat point allocation (up to the 300 SP cap at Level 100 with a 166 single-stat cap), and Sub-Ability mastery (Hamon vs. Vampire vs. Pure Stand Mode) matter far more than summoning rarity alone.
       </p>
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2 text-xs text-slate-700">
         <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">

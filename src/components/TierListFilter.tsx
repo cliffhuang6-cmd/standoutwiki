@@ -24,7 +24,7 @@ const MODE_DESCRIPTIONS: Record<TierMode, { title: string; desc: string }> = {
   },
   raid: {
     title: 'Raid & Boss Tier List',
-    desc: 'Ranked by sustained DPS, AOE crowd clear in 77 Rings, and survivability against multi-target bosses.'
+    desc: 'Ranked by sustained DPS, AOE crowd clear in Tropic Underworld, Dio\'s Castle & 77 Rings, and boss survivability.'
   },
   farming: {
     title: 'Farming & Economy Tier List',
@@ -37,7 +37,7 @@ export default function TierListFilter() {
   const [rarityFilter, setRarityFilter] = useState<string>('All');
   const [searchQuery, setSearchQuery] = useState<string>('');
 
-  const rarities = ['All', 'Pinnacle', 'Exclusive', 'Mythical', 'Legendary', 'Epic', 'Rare', 'Evolution', 'Alternative Universe', 'Quest', 'Rework Pending', 'Historical'];
+  const rarities = ['All', 'Pinnacle', 'Exclusive', 'Mythical', 'Legendary', 'Epic', 'Rare', 'Evolution', 'Alternative Universe', 'Quest', 'Historical'];
 
   const filteredStands = useMemo(() => {
     return stands.filter((s) => {

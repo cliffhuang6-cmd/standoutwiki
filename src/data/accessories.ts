@@ -136,7 +136,8 @@ export const accessories: Accessory[] = [
     "bonuses": {
       "health": 5,
       "damage": 10,
-      "ability": 15
+      "ability": 15,
+      "special": "UPDATE 2 Nerf (-35%): Stats above reflect pre-UPDATE 2 Trello values; Part 3 DIO/Jotaro pieces were nerfed by 35% in UPDATE 2 (verify exact in-game Archive numbers)."
     },
     "setBonus": {
       "setName": "DIO's World Set",
@@ -144,7 +145,7 @@ export const accessories: Accessory[] = [
         "DIO's Jacket",
         "DIO's Pants"
       ],
-      "effect": "+20 Ability points (Extends Time-Stop duration to 10s maximum)."
+      "effect": "+20 Ability points (Extends Time-Stop duration) — note Part 3 DIO set stats were reduced 35% in UPDATE 2."
     },
     "dropsFrom": "Drops from DIO",
     "image": "/images/accessories/dio-s-jacket.webp"
@@ -155,7 +156,8 @@ export const accessories: Accessory[] = [
     "bonuses": {
       "health": 5,
       "damage": 5,
-      "ability": 15
+      "ability": 15,
+      "special": "UPDATE 2 Nerf (-35%): Stats above reflect pre-UPDATE 2 Trello values; Part 3 DIO/Jotaro pieces were nerfed by 35% in UPDATE 2 (verify exact in-game Archive numbers)."
     },
     "setBonus": {
       "setName": "DIO's World Set",
@@ -163,7 +165,7 @@ export const accessories: Accessory[] = [
         "DIO's Jacket",
         "DIO's Pants"
       ],
-      "effect": "+20 Ability points (Extends Time-Stop duration to 10s maximum)."
+      "effect": "+20 Ability points (Extends Time-Stop duration) — note Part 3 DIO set stats were reduced 35% in UPDATE 2."
     },
     "dropsFrom": "Drops from DIO",
     "image": "/images/accessories/dio-s-pants.webp"
@@ -340,7 +342,8 @@ export const accessories: Accessory[] = [
     "bonuses": {
       "health": 5,
       "damage": 15,
-      "ability": 5
+      "ability": 5,
+      "special": "UPDATE 2 Nerf (-35%): Stats above reflect pre-UPDATE 2 Trello values; Part 3 Jotaro/DIO pieces were nerfed by 35% in UPDATE 2 (verify exact in-game Archive numbers)."
     },
     "setBonus": {
       "setName": "Stardust Crusader Set",
@@ -348,7 +351,7 @@ export const accessories: Accessory[] = [
         "Jotaro's Jacket",
         "Jotaro's Pants"
       ],
-      "effect": "+15 Ability, +10% EX Charge Rate, and +1 second of Time Stop."
+      "effect": "+15 Ability, +10% EX Charge Rate, and +1 second of Time Stop (note Part 3 Jotaro stats were reduced 35% in UPDATE 2)."
     },
     "dropsFrom": "Drops from Jotaro",
     "image": "/images/accessories/jotaro-s-jacket.webp"
@@ -359,7 +362,8 @@ export const accessories: Accessory[] = [
     "bonuses": {
       "health": 5,
       "damage": 15,
-      "ability": 5
+      "ability": 5,
+      "special": "UPDATE 2 Nerf (-35%): Stats above reflect pre-UPDATE 2 Trello values; Part 3 Jotaro/DIO pieces were nerfed by 35% in UPDATE 2 (verify exact in-game Archive numbers)."
     },
     "setBonus": {
       "setName": "Stardust Crusader Set",
@@ -367,7 +371,7 @@ export const accessories: Accessory[] = [
         "Jotaro's Jacket",
         "Jotaro's Pants"
       ],
-      "effect": "+15 Ability, +10% EX Charge Rate, and +1 second of Time Stop."
+      "effect": "+15 Ability, +10% EX Charge Rate, and +1 second of Time Stop (note Part 3 Jotaro stats were reduced 35% in UPDATE 2)."
     },
     "dropsFrom": "Drops from Jotaro",
     "image": "/images/accessories/jotaro-s-pants.webp"
@@ -967,6 +971,480 @@ export const accessories: Accessory[] = [
     "setBonus": null,
     "dropsFrom": "Side Quest: The Honored One (Homeless Magician / Crazy Theorist)",
     "image": "/images/accessories/six-eyes.webp"
+  },
+  {
+    "slug": "weather-report-s-jacket",
+    "name": "Weather Report's Jacket",
+    "bonuses": {
+      "health": 10,
+      "damage": 5,
+      "ability": 15,
+      "special": "Elemental damage +5% (fire, ice, water, thunder, acid & poison with any Stand)"
+    },
+    "setBonus": {
+      "setName": "Weather Report Set",
+      "requiredPieces": ["Weather Report's Jacket", "Weather Report's Pants"],
+      "effect": "Reduces Heavy Weather EX cost from 4 EX Bars to 3 EX Bars (+10% total Elemental Damage across both pieces)."
+    },
+    "dropsFrom": "Weather Report World Boss (damage-scaled drop)",
+    "image": "/images/accessories/weather-report-s-jacket.webp"
+  },
+  {
+    "slug": "weather-report-s-pants",
+    "name": "Weather Report's Pants",
+    "bonuses": {
+      "health": 5,
+      "damage": 5,
+      "ability": 10,
+      "special": "Elemental damage +5% (fire, ice, water, thunder, acid & poison with any Stand)"
+    },
+    "setBonus": {
+      "setName": "Weather Report Set",
+      "requiredPieces": ["Weather Report's Jacket", "Weather Report's Pants"],
+      "effect": "Reduces Heavy Weather EX cost from 4 EX Bars to 3 EX Bars (+10% total Elemental Damage across both pieces)."
+    },
+    "dropsFrom": "Weather Report World Boss (damage-scaled drop)",
+    "image": "/images/accessories/weather-report-s-pants.webp"
+  },
+  {
+    "slug": "dio-brando-s-jacket-part-1",
+    "name": "Dio Brando's Jacket (Part 1)",
+    "bonuses": {
+      "health": 3,
+      "damage": 7,
+      "ability": 10,
+      "special": "Blood gain +5% (eligible hits and Blood Drain)"
+    },
+    "setBonus": {
+      "setName": "Dio Brando (Part 1) Set",
+      "requiredPieces": ["Dio Brando's Jacket (Part 1)", "Dio Brando's Pants (Part 1)"],
+      "effect": "+13 Ability, Blood Bank +15."
+    },
+    "dropsFrom": "77 Rings Raid (45+) & Dio's Castle Raid (65+)",
+    "image": "/images/accessories/dio-brando-s-jacket-part-1.webp"
+  },
+  {
+    "slug": "dio-brando-s-pants-part-1",
+    "name": "Dio Brando's Pants (Part 1)",
+    "bonuses": {
+      "health": 3,
+      "damage": 3,
+      "ability": 10,
+      "special": "Blood gain +5% (eligible hits and Blood Drain)"
+    },
+    "setBonus": {
+      "setName": "Dio Brando (Part 1) Set",
+      "requiredPieces": ["Dio Brando's Jacket (Part 1)", "Dio Brando's Pants (Part 1)"],
+      "effect": "+13 Ability, Blood Bank +15."
+    },
+    "dropsFrom": "77 Rings Raid (45+) & Dio's Castle Raid (65+)",
+    "image": "/images/accessories/dio-brando-s-pants-part-1.webp"
+  },
+  {
+    "slug": "dio-s-diary",
+    "name": "DIO's Diary",
+    "bonuses": {
+      "health": 2,
+      "damage": 2,
+      "ability": 5,
+      "special": "Menacing Pose +15%: Posing fills EX bar faster and wraps your torso in a menacing aura."
+    },
+    "setBonus": null,
+    "dropsFrom": "77 Rings Raid (45+)",
+    "image": "/images/accessories/dio-s-diary.webp"
+  },
+  {
+    "slug": "bruford-s-armor",
+    "name": "Bruford's Armor",
+    "bonuses": {
+      "health": 7,
+      "damage": 10,
+      "ability": 3,
+      "special": "Blade damage +5% (slashing hits from swords, spears & other blades)"
+    },
+    "setBonus": {
+      "setName": "Bruford Set",
+      "requiredPieces": ["Bruford's Armor", "Bruford's Leggings"],
+      "effect": "Pluck M1 speed +15%."
+    },
+    "dropsFrom": "Dio's Castle Raid (65+)",
+    "image": "/images/accessories/bruford-s-armor.webp"
+  },
+  {
+    "slug": "bruford-s-leggings",
+    "name": "Bruford's Leggings",
+    "bonuses": {
+      "health": 7,
+      "damage": 7,
+      "ability": 3,
+      "special": "Blade damage +5% (slashing hits from swords, spears & other blades)"
+    },
+    "setBonus": {
+      "setName": "Bruford Set",
+      "requiredPieces": ["Bruford's Armor", "Bruford's Leggings"],
+      "effect": "Pluck M1 speed +15%."
+    },
+    "dropsFrom": "Dio's Castle Raid (65+)",
+    "image": "/images/accessories/bruford-s-leggings.webp"
+  },
+  {
+    "slug": "bruford-s-diadem",
+    "name": "Bruford's Diadem",
+    "bonuses": {
+      "health": -2,
+      "damage": 3,
+      "ability": 10,
+      "special": "Champion Swimmer +25% (swim faster)"
+    },
+    "setBonus": null,
+    "dropsFrom": "Dio's Castle Raid (65+)",
+    "image": "/images/accessories/bruford-s-diadem.webp"
+  },
+  {
+    "slug": "eijkman-s-armor",
+    "name": "Eijkman's Armor",
+    "bonuses": {
+      "health": 12,
+      "damage": 3,
+      "ability": 8,
+      "special": "Blade damage +3% · Thunder-Borne Forge +23% (reduces thunder & lightning damage taken)"
+    },
+    "setBonus": null,
+    "dropsFrom": "Dio's Castle Raid (65+)",
+    "image": "/images/accessories/eijkman-s-armor.webp"
+  },
+  {
+    "slug": "eijkman-s-leggings",
+    "name": "Eijkman's Leggings",
+    "bonuses": {
+      "health": 6,
+      "damage": 4,
+      "ability": 3,
+      "special": "Blade damage +3% · Absorbing Leggings +37% (thunder/lightning hits can sink into boots: 68% damage taken, 40% slower, 20% less damage taken for 5s)"
+    },
+    "setBonus": null,
+    "dropsFrom": "Dio's Castle Raid (65+)",
+    "image": "/images/accessories/eijkman-s-leggings.webp"
+  },
+  {
+    "slug": "doobie-s-hat",
+    "name": "Doobie's Hat",
+    "bonuses": {
+      "health": 4,
+      "damage": 2,
+      "ability": 6,
+      "special": "Blood gain +5% (eligible hits and Blood Drain)"
+    },
+    "setBonus": null,
+    "dropsFrom": "Dio's Castle Raid (65+)",
+    "image": "/images/accessories/doobie-s-hat.webp"
+  },
+  {
+    "slug": "doobie-scarf",
+    "name": "Doobie Scarf",
+    "bonuses": {
+      "health": 8,
+      "damage": 1,
+      "ability": 6,
+      "special": "Cold resistance +10%"
+    },
+    "setBonus": null,
+    "dropsFrom": "Dio's Castle Raid (65+)",
+    "image": "/images/accessories/doobie-scarf.webp"
+  },
+  {
+    "slug": "doobie-s-jacket",
+    "name": "Doobie's Jacket",
+    "bonuses": {
+      "health": 6,
+      "damage": 8,
+      "ability": 4,
+      "special": "Knockback resistance +5%"
+    },
+    "setBonus": {
+      "setName": "Doobie Set",
+      "requiredPieces": ["Doobie's Jacket", "Doobie's Pants"],
+      "effect": "Snake Bite (Full Doobie set effect)."
+    },
+    "dropsFrom": "Dio's Castle Raid (65+)",
+    "image": "/images/accessories/doobie-s-jacket.webp"
+  },
+  {
+    "slug": "doobie-s-pants",
+    "name": "Doobie's Pants",
+    "bonuses": {
+      "health": 6,
+      "damage": 5,
+      "ability": 4,
+      "special": "Status effect duration reduction +5%"
+    },
+    "setBonus": {
+      "setName": "Doobie Set",
+      "requiredPieces": ["Doobie's Jacket", "Doobie's Pants"],
+      "effect": "Snake Bite (Full Doobie set effect)."
+    },
+    "dropsFrom": "Dio's Castle Raid (65+)",
+    "image": "/images/accessories/doobie-s-pants.webp"
+  },
+  {
+    "slug": "sinful-hat",
+    "name": "Sinful Hat",
+    "bonuses": {
+      "health": 3,
+      "damage": 5,
+      "ability": 5
+    },
+    "setBonus": null,
+    "dropsFrom": "Dio's Castle Raid (65+)",
+    "image": "/images/accessories/sinful-hat.webp"
+  },
+  {
+    "slug": "flashlight",
+    "name": "Flashlight",
+    "bonuses": {
+      "special": "Clip-on light that illuminates dark zones (such as Dio's Castle); knocked loose when enemies deal 25% of max HP."
+    },
+    "setBonus": null,
+    "dropsFrom": "UPDATE 2 Utility Accessory (exact drop/vendor source: Not officially published on Trello)",
+    "image": "/images/accessories/flashlight.webp"
+  },
+  {
+    "slug": "mysterious-doctor-gear",
+    "name": "Mysterious Doctor Gear",
+    "bonuses": {
+      "health": 14,
+      "damage": -3,
+      "ability": 4,
+      "special": "Bond to Save The Others: +50% incoming healing penalty (less self-healing) · +20% outgoing healing to teammates"
+    },
+    "setBonus": null,
+    "dropsFrom": "Tropical Underworld (Tropic Underworld 50+) Raid",
+    "image": "/images/accessories/mysterious-doctor-gear.webp"
+  },
+  {
+    "slug": "ungalo-hat",
+    "name": "Ungalo Hat",
+    "bonuses": {
+      "special": "No flat stat bonuses (UPDATE 2 accessory piece)"
+    },
+    "setBonus": null,
+    "dropsFrom": "UPDATE 2 Content (exact drop source: Not officially published on Trello)",
+    "image": "/images/accessories/ungalo-hat.webp"
+  },
+  {
+    "slug": "ungalo-shirt",
+    "name": "Ungalo Shirt",
+    "bonuses": {
+      "damage": 5,
+      "special": "Knockback resistance +5% · Status effect duration reduction +3%"
+    },
+    "setBonus": {
+      "setName": "Ungalo Set",
+      "requiredPieces": ["Ungalo Shirt", "Ungalo Pants"],
+      "effect": "Status effect avoid chance +3%."
+    },
+    "dropsFrom": "UPDATE 2 Content (exact drop source: Not officially published on Trello)",
+    "image": "/images/accessories/ungalo-shirt.webp"
+  },
+  {
+    "slug": "ungalo-pants",
+    "name": "Ungalo Pants",
+    "bonuses": {
+      "ability": 5,
+      "special": "Walk speed +5% · Jump boost +5%"
+    },
+    "setBonus": {
+      "setName": "Ungalo Set",
+      "requiredPieces": ["Ungalo Shirt", "Ungalo Pants"],
+      "effect": "Status effect avoid chance +3%."
+    },
+    "dropsFrom": "UPDATE 2 Content (exact drop source: Not officially published on Trello)",
+    "image": "/images/accessories/ungalo-pants.webp"
+  },
+  {
+    "slug": "johngalli-a-shirt",
+    "name": "Johngalli A Shirt",
+    "bonuses": {
+      "ability": 5,
+      "special": "Bullet damage +5% (excludes knives, other projectiles & melee)"
+    },
+    "setBonus": {
+      "setName": "Johngalli A Set",
+      "requiredPieces": ["Johngalli A Shirt", "Johngalli A Pants"],
+      "effect": "Stand pilot range +20%."
+    },
+    "dropsFrom": "Eliminations Mode",
+    "image": "/images/accessories/johngalli-a-shirt.webp"
+  },
+  {
+    "slug": "johngalli-a-pants",
+    "name": "Johngalli A Pants",
+    "bonuses": {
+      "ability": 3,
+      "special": "Bullet resistance +8%"
+    },
+    "setBonus": {
+      "setName": "Johngalli A Set",
+      "requiredPieces": ["Johngalli A Shirt", "Johngalli A Pants"],
+      "effect": "Stand pilot range +20%."
+    },
+    "dropsFrom": "Eliminations Mode",
+    "image": "/images/accessories/johngalli-a-pants.webp"
+  },
+  {
+    "slug": "metallica-hat",
+    "name": "Metallica Hat",
+    "bonuses": {
+      "damage": 4,
+      "ability": 3,
+      "special": "Colony Stand damage +10% (Bad Company, Smooth Operators, Harvest)"
+    },
+    "setBonus": null,
+    "dropsFrom": "Player Eliminations Mode (UPDATE 2)",
+    "image": "/images/accessories/metallica-hat.webp"
+  },
+  {
+    "slug": "metallica-jacket",
+    "name": "Metallica Jacket",
+    "bonuses": {
+      "health": 4,
+      "damage": 8,
+      "ability": 5
+    },
+    "setBonus": {
+      "setName": "Risotto / Metallica Set",
+      "requiredPieces": ["Metallica Jacket", "Metallica Pants"],
+      "effect": "Bleed damage +15%, Hunter's pay +10%, Invader's token +1 token."
+    },
+    "dropsFrom": "Player Eliminations Mode (UPDATE 2)",
+    "image": "/images/accessories/metallica-jacket.webp"
+  },
+  {
+    "slug": "metallica-pants",
+    "name": "Metallica Pants",
+    "bonuses": {
+      "health": 2,
+      "damage": 8,
+      "ability": 3
+    },
+    "setBonus": {
+      "setName": "Risotto / Metallica Set",
+      "requiredPieces": ["Metallica Jacket", "Metallica Pants"],
+      "effect": "Bleed damage +15%, Hunter's pay +10%, Invader's token +1 token."
+    },
+    "dropsFrom": "Player Eliminations Mode (UPDATE 2)",
+    "image": "/images/accessories/metallica-pants.webp"
+  },
+  {
+    "slug": "sailor-hat",
+    "name": "Sailor Hat",
+    "bonuses": {
+      "health": 3,
+      "ability": 5
+    },
+    "setBonus": {
+      "setName": "Sailor Set",
+      "requiredPieces": ["Sailor Hat", "Sailor Scarf"],
+      "effect": "Water attack damage +7%, Soaked duration +15%."
+    },
+    "dropsFrom": "Beach Seal Petting (1% drop chance; 1 pet per player)",
+    "image": "/images/accessories/sailor-hat.webp"
+  },
+  {
+    "slug": "sailor-scarf",
+    "name": "Sailor Scarf",
+    "bonuses": {
+      "health": 3,
+      "ability": 5
+    },
+    "setBonus": {
+      "setName": "Sailor Set",
+      "requiredPieces": ["Sailor Hat", "Sailor Scarf"],
+      "effect": "Water attack damage +7%, Soaked duration +15%."
+    },
+    "dropsFrom": "Beach Seal Petting (1% drop chance; 1 pet per player)",
+    "image": "/images/accessories/sailor-scarf.webp"
+  },
+  {
+    "slug": "ghiaccio-s-glasses",
+    "name": "Ghiaccio's Glasses",
+    "bonuses": {
+      "health": 4,
+      "ability": 3,
+      "special": "Fire resistance +5% (hits, burns & environmental fire) · Chilled buildup +15%"
+    },
+    "setBonus": null,
+    "dropsFrom": "Passione Train Raid (40+) & Train Shop",
+    "image": "/images/accessories/ghiaccio-s-glasses.webp"
+  },
+  {
+    "slug": "prosciutto-s-necklace",
+    "name": "Prosciutto's Necklace",
+    "bonuses": {
+      "damage": 5,
+      "ability": 8,
+      "special": "EX gain +5% (attacks, damage taken, posing & skill rewards; excludes refunds) · Aging mist radius +10%"
+    },
+    "setBonus": null,
+    "dropsFrom": "Passione Train Raid (40+) — Prosciutto Boss",
+    "image": "/images/accessories/prosciutto-s-necklace.webp"
+  },
+  {
+    "slug": "okuyasu-s-money-sign",
+    "name": "Okuyasu's Money Sign",
+    "bonuses": {
+      "health": 2,
+      "ability": 3,
+      "special": "Money earned +2% (rewards & beach finds; excludes crop sales, purchases, refunds & transfers)"
+    },
+    "setBonus": null,
+    "dropsFrom": "Nijimura House Raid (25+)",
+    "image": "/images/accessories/okuyasu-s-money-sign.webp"
+  },
+  {
+    "slug": "joseph-s-hat",
+    "name": "Joseph's Hat",
+    "bonuses": {
+      "ability": 5,
+      "special": "Hamon charge rate +8% (while breathing) · Sling reach +20% (Hermit's Sling out of combat)"
+    },
+    "setBonus": null,
+    "dropsFrom": "Bounty: Iced Tea Run (UPDATE 2)",
+    "image": "/images/accessories/joseph-s-hat.webp"
+  },
+  {
+    "slug": "magnus-lighter",
+    "name": "Magnus Lighter",
+    "bonuses": {
+      "damage": -4,
+      "ability": 6,
+      "special": "Burn damage +6% · Drowsiness buildup +10% · Withered buildup +10%"
+    },
+    "setBonus": null,
+    "dropsFrom": "Bounties: Merchant Manager & Clean Business (UPDATE 2)",
+    "image": "/images/accessories/magnus-lighter.webp"
+  },
+  {
+    "slug": "pet-treats",
+    "name": "Pet Treats",
+    "bonuses": {
+      "health": 2,
+      "damage": 4,
+      "ability": 7,
+      "special": "Animal Stand damage +10% (Stands originally used by animals)"
+    },
+    "setBonus": null,
+    "dropsFrom": "Bounty: Trust Me on This One (Hey Ya, UPDATE 2)",
+    "image": "/images/accessories/pet-treats.webp"
+  },
+  {
+    "slug": "back-ointment",
+    "name": "Back Ointment",
+    "bonuses": {
+      "special": "Listed in UPDATE 2 Changelog ('Trust Me on This One' Hey Ya bounty reward); no Trello card published yet — exact stats Not officially published (check in-game Archive)."
+    },
+    "setBonus": null,
+    "dropsFrom": "Bounty: Trust Me on This One (Hey Ya, UPDATE 2)"
   }
 ];
 
@@ -974,14 +1452,54 @@ export const accessoriesBySlug = new Map(accessories.map((a) => [a.slug, a]));
 
 export const accessorySets = [
   {
+    setName: "Weather Report Set",
+    pieces: ["Weather Report's Jacket", "Weather Report's Pants"],
+    effect: "Reduces Heavy Weather EX cost from 4 EX Bars to 3 EX Bars (+10% total Elemental Damage across both pieces)."
+  },
+  {
+    setName: "Dio Brando (Part 1) Set",
+    pieces: ["Dio Brando's Jacket (Part 1)", "Dio Brando's Pants (Part 1)"],
+    effect: "+13 Ability, Blood Bank +15 (doubles as 77 Rings & Dio's Castle Part 1 drops)."
+  },
+  {
+    setName: "Johngalli A Set",
+    pieces: ["Johngalli A Shirt", "Johngalli A Pants"],
+    effect: "Stand pilot range +20% (pairs naturally with Manhattan Transfer)."
+  },
+  {
+    setName: "Risotto / Metallica Set",
+    pieces: ["Metallica Jacket", "Metallica Pants"],
+    effect: "Bleed damage +15%, Hunter's pay +10%, Invader's token +1 token."
+  },
+  {
+    setName: "Bruford Set",
+    pieces: ["Bruford's Armor", "Bruford's Leggings"],
+    effect: "Pluck M1 swing speed +15% (+10% total Blade Damage across pieces)."
+  },
+  {
+    setName: "Doobie Set",
+    pieces: ["Doobie's Jacket", "Doobie's Pants"],
+    effect: "Snake Bite set bonus (Full Doobie set from Dio's Castle)."
+  },
+  {
+    setName: "Sailor Set",
+    pieces: ["Sailor Hat", "Sailor Scarf"],
+    effect: "Water attack damage +7%, Soaked duration +15% (1% seal-petting drops)."
+  },
+  {
+    setName: "Ungalo Set",
+    pieces: ["Ungalo Shirt", "Ungalo Pants"],
+    effect: "Status effect avoid chance +3%."
+  },
+  {
     setName: "Stardust Crusader Set",
     pieces: ["Jotaro's Jacket", "Jotaro's Pants"],
-    effect: "+15 Ability, +10% EX Charge Rate, and +1 second of Time Stop."
+    effect: "+15 Ability, +10% EX Charge Rate, and +1 second of Time Stop (note Part 3 Jotaro stats nerfed 35% in UPDATE 2)."
   },
   {
     setName: "DIO's World Set",
     pieces: ["DIO's Jacket", "DIO's Pants"],
-    effect: "+20 Ability points (Extends Time-Stop duration to 10s maximum)."
+    effect: "+20 Ability points (Extends Time-Stop duration) — note Part 3 DIO stats nerfed 35% in UPDATE 2."
   },
   {
     setName: "D'Arby Set",

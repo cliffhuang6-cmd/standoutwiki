@@ -41,7 +41,7 @@ const relatedStands = stands
 const pageTitle = stand.seoTitle || `${stand.name} – How to Get, Moveset & Build | Stand Out Wiki`;
 const pageDescription =
   stand.seoDescription ||
-  `Complete guide to ${stand.name} in Roblox STAND OUT. View full moveset, keybinds, cooldowns, Ability scaling, optimal Lv75 (225 SP) builds, and obtainment.`;
+  `Complete guide to ${stand.name} in Roblox STAND OUT (UPDATE 2). View full moveset, keybinds, cooldowns, Ability scaling, optimal Lv100 (300 SP) builds, and obtainment.`;
 
 const faqSchema =
   stand.faqs && stand.faqs.length > 0
@@ -299,12 +299,38 @@ const faqSchema =
       </div>
     )}
 
+    {stand.slug === 'weather-report' && (
+      <div class="mb-10 p-5 rounded-2xl bg-sky-50 border border-sky-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div>
+          <span class="text-xs font-black uppercase tracking-wider text-sky-800 bg-sky-100 px-2 py-0.5 rounded">UPDATE 2 Pinnacle &amp; World Boss</span>
+          <h3 class="text-base font-black text-slate-900 mt-1">Heavy Weather 3-EX Set &amp; Weather Report World Boss</h3>
+          <p class="text-xs text-slate-600 mt-0.5">Equipping both Weather Report's Jacket &amp; Pants (world boss drops scaled by damage) reduces Heavy Weather from 4 EX Bars to 3 EX Bars and adds +10% elemental damage. Dec 6 hotfix allows swapping elements mid-action!</p>
+        </div>
+        <a href="/guides/world-events/" class="px-4 py-2 rounded-xl bg-sky-700 text-white font-bold text-xs hover:bg-sky-600 transition-colors shrink-0">
+          World Boss &amp; Drops →
+        </a>
+      </div>
+    )}
+
+    {stand.slug === 'manhattan-transfer' && (
+      <div class="mb-10 p-5 rounded-2xl bg-purple-50 border border-purple-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div>
+          <span class="text-xs font-black uppercase tracking-wider text-purple-800 bg-purple-100 px-2 py-0.5 rounded">Dec 6 Hotfix • 2.5x Sniper Buff</span>
+          <h3 class="text-base font-black text-slate-900 mt-1">2.5x Sniper Range, Out-of-Combat Lock &amp; Cane Hyperarmor</h3>
+          <p class="text-xs text-slate-600 mt-0.5">On Dec 6, Manhattan Transfer's sniper range increased 2.5x, aiming/targeting now works on players outside combat, and Cane Hook gained Hyperarmor. Pair with Johngalli A's Set (+20% Pilot Range) and Part 6 Arrows.</p>
+        </div>
+        <a href="/guides/part-6-arrow/" class="px-4 py-2 rounded-xl bg-purple-700 text-white font-bold text-xs hover:bg-purple-600 transition-colors shrink-0">
+          Part 6 Arrow &amp; Pool →
+        </a>
+      </div>
+    )}
+
     {stand.slug === 'dolly-dagger' && (
       <div class="mb-10 p-5 rounded-2xl bg-violet-50 border border-violet-200 flex flex-col sm:flex-row items-center justify-between gap-4">
         <div>
-          <span class="text-xs font-black uppercase tracking-wider text-violet-800 bg-violet-100 px-2 py-0.5 rounded">Ranked Rework Active (Nov 30)</span>
-          <h3 class="text-base font-black text-slate-900 mt-1">Dolly Dagger Ranked Unlock &amp; ELO Reset Notice</h3>
-          <p class="text-xs text-slate-600 mt-0.5">Historically claimed at 1,850 ELO in 1v1 Ranked Arena (Level 60+). Following UPDATE 1.5's Ranked ELO wipe and Dolly Dagger's November 30 move into Reworking, verify live Ranked season rewards before grinding.</p>
+          <span class="text-xs font-black uppercase tracking-wider text-violet-800 bg-violet-100 px-2 py-0.5 rounded">UPDATE 2 Restored Exclusive</span>
+          <h3 class="text-base font-black text-slate-900 mt-1">Dolly Dagger Rework Completed &amp; Restored to Ranked</h3>
+          <p class="text-xs text-slate-600 mt-0.5">Following its Nov 30 rework period, Dolly Dagger returned to Exclusive Stands in UPDATE 2 (Dec 5/6) with Xbox attack fixes and sharks properly killing tethered targets. Ranked matchmaking now uses a 300 ELO range with +40% gain / 2x EXP.</p>
         </div>
         <a href="/guides/ranked-mode/" class="px-4 py-2 rounded-xl bg-violet-700 text-white font-bold text-xs hover:bg-violet-600 transition-colors shrink-0">
           1v1 Ranked ELO Guide →
@@ -614,8 +640,8 @@ const faqSchema =
         <!-- Recommended Build Card -->
         <div class="bg-slate-900 text-white rounded-2xl p-6 shadow-xl">
           <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Competitive Recommendation</span>
-          <h2 class="text-lg font-black mt-1">Best Lv75 Stat Build (225 SP)</h2>
-          <p class="text-xs text-slate-400 mt-1">Recommended distribution for current Level 75 / 225 SP cap (166 single-stat max):</p>
+          <h2 class="text-lg font-black mt-1">Best Lv100 Stat Build (300 SP)</h2>
+          <p class="text-xs text-slate-400 mt-1">Recommended distribution for current Level 100 / 300 SP cap (166 single-stat max):</p>
 
           <div class="mt-5 space-y-3">
             <div class="flex items-center justify-between p-2.5 bg-slate-800 rounded-lg text-xs">

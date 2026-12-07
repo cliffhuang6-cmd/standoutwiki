@@ -15,13 +15,13 @@ const badges = [
     status: 'Enabled (Ultra-Rare)',
     statusColor: 'bg-amber-100 text-amber-900 border-amber-300',
     cardAccent: 'border-amber-300 bg-gradient-to-br from-amber-50/60 to-white',
-    awardedTotal: '37',
-    awardedPastDay: '1',
+    awardedTotal: '72',
+    awardedPastDay: '29',
     winRate: '0.0%',
     howToUnlock:
       'Place inside the Top 10 on the official STAND OUT leaderboard. Added on November 25, 2026 alongside Ranked Mode ELO multiplier adjustments and the Fortune Leaderboard update.',
     notes:
-      'Currently the rarest official badge in STAND OUT with 37 total earners. Because Ranked Mode awards ELO ratings per 1v1 match (with UPDATE 1.5 wiping and resetting old ELO on Nov 29), breaking Top 10 requires consistent Ranked wins or leaderboard placements.',
+      'Currently the rarest official badge in STAND OUT with 72 total earners (29 past-day unlocks). UPDATE 2 widened Ranked queue ELO range to 300, boosted ELO gains by ~40%, and converted the Heavy Hitters board into a Ranked Leaderboard.',
   },
   {
     name: 'BETA #3',
@@ -33,13 +33,13 @@ const badges = [
     status: 'Enabled (Active Trigger)',
     statusColor: 'bg-indigo-100 text-indigo-900 border-indigo-200',
     cardAccent: 'border-slate-200 bg-white',
-    awardedTotal: '3,030,132',
-    awardedPastDay: '45,553',
-    winRate: '0.095%',
+    awardedTotal: '3,247,387',
+    awardedPastDay: '80,085',
+    winRate: '0.062%',
     howToUnlock:
       'Play STAND OUT while the BETA #3 participation check is active. Originally introduced for the third Beta test phase and recreated/enabled on November 3, 2026.',
     notes:
-      'Still actively triggering with over 3.03M total awards (45,553 daily / 0.095% rate). Per official patch notes, badge rewards apply across your entire account rather than being locked to a single save slot.',
+      'Still actively triggering with over 3.24M total awards (80,085 past-day awards). Per official patch notes, badge rewards apply across your entire account rather than being locked to a single save slot.',
   },
   {
     name: 'DAY ONE',
@@ -51,13 +51,13 @@ const badges = [
     status: 'Enabled (Limited / Low Rate)',
     statusColor: 'bg-emerald-100 text-emerald-900 border-emerald-200',
     cardAccent: 'border-slate-200 bg-white',
-    awardedTotal: '530,036',
-    awardedPastDay: '464',
+    awardedTotal: '532,495',
+    awardedPastDay: '1,001',
     winRate: '0.001%',
     howToUnlock:
       'Join STAND OUT during the Day One release window / qualifying early player verification.',
     notes:
-      'Noticeably rarer than BETA #3 with just over 523K total owners and a 0.002% daily award rate. If you missed the initial Day One window, eligibility depends on whether the developer keeps legacy claim triggers open.',
+      'Noticeably rarer than BETA #3 with 532,495 total owners and a 0.001% daily award rate. Eligibility depends on whether the developer keeps legacy claim triggers active.',
   },
 ];
 
@@ -76,7 +76,7 @@ const faqs = [
   },
   {
     q: 'Why do badge totals and daily award counts sometimes lag on Roblox?',
-    a: 'Roblox caches badge totals and past-day award counters on separate refresh intervals, so active achievements like LEGENDARY (37 owners) and BETA #3 (3.03M+ owners) sync cumulative and 24-hour API metrics asynchronously.',
+    a: 'Roblox caches badge totals and past-day award counters on separate refresh intervals, so active achievements like LEGENDARY (72 owners) and BETA #3 (3.24M+ owners) sync cumulative and 24-hour API metrics asynchronously.',
   },
 ];
 ---
@@ -87,7 +87,7 @@ const faqs = [
   canonicalPath="badges"
   breadcrumbs={[{ label: 'Badges' }]}
   schemaType="CollectionPage"
-  dateModified="2026-12-04"
+  dateModified="2026-12-07"
 >
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-16">
     <!-- Hero Header + Above-The-Fold MPU -->
@@ -96,7 +96,7 @@ const faqs = [
         <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-xs font-black uppercase tracking-wider mb-3 border border-amber-200">
           <span>Official Roblox Badge Tracker</span>
           <span>•</span>
-          <span>Updated Dec 4, 2026</span>
+          <span>Updated Dec 7, 2026</span>
         </div>
 
         <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight leading-tight">
@@ -126,12 +126,12 @@ const faqs = [
       <div class="p-5 rounded-2xl bg-amber-50 border border-amber-200 shadow-xs">
         <div class="text-xs font-bold uppercase tracking-wider text-amber-800">Rarest Badge</div>
         <div class="text-2xl sm:text-3xl font-black text-amber-950 mt-1">LEGENDARY</div>
-        <div class="text-xs text-amber-800 mt-1">37 total earners (Added Nov 25)</div>
+        <div class="text-xs text-amber-800 mt-1">72 total earners (Added Nov 25)</div>
       </div>
 
       <div class="p-5 rounded-2xl bg-indigo-50 border border-indigo-200 shadow-xs">
         <div class="text-xs font-bold uppercase tracking-wider text-indigo-800">Most Awarded</div>
-        <div class="text-2xl sm:text-3xl font-black text-indigo-950 mt-1">3.03M+</div>
+        <div class="text-2xl sm:text-3xl font-black text-indigo-950 mt-1">3.24M+</div>
         <div class="text-xs text-indigo-800 mt-1">BETA #3 active testers</div>
       </div>
 

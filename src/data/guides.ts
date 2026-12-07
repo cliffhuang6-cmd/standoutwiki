@@ -52,7 +52,7 @@ export const guides: Guide[] = [
         "content": "Equip the Mysterious Arrow to your hotbar and click to initiate the Stand awakening ritual. In STAND OUT, every arrow roll pulls from the standard drop pool: Common/Rare (82%), Epic (13.5%), Legendary (4%), Mythical (~0.50%), and Pinnacle (~0.50% tier chance). If you roll an early Rare like Yellow Temperance or Beach Boy, keep it! These Stands have exceptional early-game survivability and clear speed.",
         "tips": [
           "Never reset a Stand immediately if it has high farming utility (like Yellow Temperance or Harvest).",
-          "Visit D'Arby's casino parlor downtown to purchase Stand Storage Chips before rolling arrows with high pity."
+          "Visit D'Arby at The Docks to store excess Stands on Stand Storage Chips before burning rare arrows."
         ],
         "warning": "Consuming a standard Rokakaka fruit completely resets your Stand, skill points, and combat masteries. Never eat one while holding valuable chips."
       },
@@ -235,7 +235,7 @@ export const guides: Guide[] = [
       {
         "id": "level-cap",
         "title": "Level Cap & Stat Point Breakdown",
-        "content": "Per the updated official Trello Stats card, the current live maximum level in STAND OUT is Level 75 (awarding 3 Stat Points per level for 225 total Stat Points, with a 166 single-stat cap verified in the Nov 16 combat update; legacy cards previously listed Level 50 / 150 points). Health scales maximum HP pool (up to 300 HP at 166 Health) and natural regeneration; Damage increases baseline M1 light combos and physical heavy strikes (up to 2.3x at 166 Strength); Ability boosts cooldown recovery speed, signature skill scaling, and Time Stop duration (doubled at 100 Ability).",
+        "content": "Per the official Trello Stats card (updated Dec 6, 2026), the current live maximum level in STAND OUT is Level 100 (awarding 3 Stat Points per level for 300 total Stat Points; raised from the Nov–early Dec Level 75 / 225 SP cap). Health scales maximum HP and regen; Strength scales physical/M1/weapon damage; Ability scales cooldowns, signature skills, and EX scaling. Single-stat allocation soft caps remain centered around 166 Stat Points per tree—check the updated in-game Archive for granular diminishing thresholds.",
         "table": {
           "headers": [
             "Level Range",
@@ -252,27 +252,27 @@ export const guides: Guide[] = [
             ],
             [
               "Levels 16 - 30",
-              "Story Quests 5 - 8 & Billy Bounties",
-              "28,000 EXP/hr",
-              "Sub-Ability Trial (Hamon / Vampire)"
+              "Nijimura House Raid (25+) & Bounties",
+              "32,000 EXP/hr",
+              "Sub-Ability Trial & Part 4 Shop"
             ],
             [
-              "Levels 31 - 40",
-              "Downtown Thug Mob Loops",
-              "52,000 EXP/hr",
-              "Tier 2 Accessories & Crafting Bench"
+              "Levels 31 - 49",
+              "Passione Train Raid (40+) & 77 Rings (45+)",
+              "75,000 EXP/hr",
+              "All Raids Normal +15% / Hard +5% EXP"
             ],
             [
-              "Levels 41 - 55",
-              "Passione Train Raid & Highway Star",
-              "95,000 EXP/hr",
-              "Stand Evolution & Tier 3 Gear"
+              "Levels 50 - 64",
+              "Tropical Underworld (50+), Stand Evolutions & Ranked",
+              "115,000 EXP/hr",
+              "Stand Proud Pure EX, Evolutions & Ihe"
             ],
             [
-              "Levels 56 - 75",
-              "77 Rings Raid & DIO Shrine Boss",
-              "145,000 EXP/hr",
-              "Level 75 Cap & 166 Stat Cap Builds"
+              "Levels 65 - 100",
+              "Dio's Castle Raid (65+) & Weather Report Boss",
+              "165,000 EXP/hr",
+              "Level 100 Cap (300 SP Builds)"
             ]
           ]
         }
@@ -305,7 +305,7 @@ export const guides: Guide[] = [
       {
         "id": "boosters",
         "title": "EXP Boosters & Server Multipliers",
-        "content": "EXP Boosters stack multiplicatively with weekend server events. A 2x EXP token combined with a 1.5x community weekend event yields 3x total experience gain. Save your promo code boosters specifically for the Level 35 to 50 final stretch to minimize grinding time.",
+        "content": "EXP Boosters stack multiplicatively with weekend server events. Redeem active UPDATE 2 code WEATHERREPORT for 30 minutes of 2x EXP (and farm Raids benefiting from UPDATE 2's +15% Normal / +5% Hard EXP buffs, or 2x Ranked Win EXP) to accelerate the climb to Level 100.",
         "tips": [
           "Joining a recognized Gang provides an additional standing 10% guild EXP buff on all mob eliminations."
         ]
@@ -496,7 +496,7 @@ export const guides: Guide[] = [
           "Train Raid Shop & Highway Star Shop: Purchase 1x Lucky Arrow for 17 Raid Tokens.",
           "Nijimura House Shop (25+): Purchase 1x Lucky Arrow for 21 Tokens.",
           "77 Rings Shop (45+): Purchase 1x Lucky Arrow for 40 Tokens.",
-          "Free Quests & Codes: Claim +1 Lucky Arrow from Side Quest 'Number One' (Bricky) and active promo code 300KMEMBERS!."
+          "Free Quests & Codes: Claim +1 Lucky Arrow from Side Quest 'Number One' (Bricky) and +4 Lucky Arrows from active UPDATE 2 code 300KLIKESWOW (legacy 300KMEMBERS! expired)."
         ]
       },
       {
@@ -568,7 +568,7 @@ export const guides: Guide[] = [
             [
               "Pinnacle",
               "4.40%",
-              "Star Platinum, The World, King Crimson, Crazy Diamond",
+              "Star Platinum, The World, King Crimson, Crazy Diamond, Weather Report",
               "Matches 9 Mysterious Arrows"
             ],
             [
@@ -595,7 +595,7 @@ export const guides: Guide[] = [
       {
         "id": "raid-obtainment",
         "title": "Raid Shops, Quests & Active Codes",
-        "content": "Bizarre Arrows drop across all major Raid token vendors (Level 25+ Nijimura House through Level 45+ 77 Rings) and side quests. You can currently claim free Bizarre Arrows directly via promo codes IMSORRYBANDITS (+1) and 300KMEMBERS! (+1).",
+        "content": "Bizarre Arrows drop across major Raid token vendors (Level 25+ Nijimura House through Level 45+ 77 Rings) and side quests. You can currently claim +2 free Bizarre Arrows directly via active UPDATE 2 promo code WEATHERREPORT (legacy IMSORRYBANDITS and 300KMEMBERS! expired in UPDATE 2).",
         "steps": [
           "Passione Train Raid (40+) & Highway Star Shop: Purchase for 33 Raid Tokens (cheapest shop price).",
           "Nijimura House Raid Shop (25+): Purchase for 63 Tokens while farming Part 4 materials.",
@@ -1002,19 +1002,19 @@ export const guides: Guide[] = [
       {
         "id": "sp-to-sptw",
         "title": "How to Get SPTW: Star Platinum Awakening Ritual",
-        "content": "To get SPTW (Star Platinum: The World) in STAND OUT: 1. Reach character Level 50; 2. Summon Star Platinum (press Q); 3. Hold an Opal Rokakaka in your active hotbar slot; 4. Click to eat the Opal Rokakaka. You will enter a 10-second awakening cutscene during which your Stand permanently transforms into SPTW. SPTW gains Bane of Rats (catching/redirecting frozen projectiles), Platinum Parry (countering physical rushes), and an extended 5-second Time Stop dimension with devastating Beatdown strings.",
+        "content": "To get SPTW (Star Platinum: The World) in STAND OUT: 1. Reach at least character Level 50 (up to the current Level 100 cap); 2. Summon Star Platinum (press Q); 3. Hold an Opal Rokakaka in your active hotbar slot; 4. Click to eat the Opal Rokakaka. You will enter a 10-second awakening cutscene during which your Stand permanently transforms into SPTW.",
         "steps": [
-          "Ensure your character has reached the Level 50 maximum cap before starting.",
+          "Ensure your character has reached at least Level 50 (Level 100 cap gives 300 SP).",
           "Press Q to summon your base Star Platinum Stand.",
           "Select the Opal Rokakaka (Opal Roka) from your hotbar inventory.",
           "Click LMB to consume the fruit; your character will freeze in a 10-second stone petrification cutscene.",
-          "Verify your new SPTW moveset in the ability menu and allocate your 150 skill points."
+          "Verify your new SPTW moveset in the ability menu and allocate your skill points (up to 300 SP at Level 100)."
         ]
       },
       {
         "id": "tw-to-twau",
         "title": "How to Get TWAU: Diego Brando Transition",
-        "content": "To get TWAU (The World: Alternative Universe): 1. Reach Level 50; 2. Summon The World; 3. Consume an Opal Rokakaka. Consuming an Opal Roka with base The World transforms the Stand into Diego Brando's Alternative Universe variant (TWAU). TWAU trades base The World's pure physical brawl for superior mid-range agility, revolving firearm shots, razor wire explosive traps, and a fast 3.5s Time Stop with rapid cooldown rotation.",
+        "content": "To get TWAU (The World: Alternative Universe): 1. Reach at least Level 50 (up to Level 100 cap); 2. Summon The World; 3. Consume an Opal Rokakaka for a chance to morph into Diego Brando's Alternative Universe variant (TWAU).",
         "tips": [
           "TWAU excels at mid-range zoning and kiting, making it significantly stronger than base The World in open-world Gang Wars and territorial skirmishes."
         ]
@@ -1022,13 +1022,13 @@ export const guides: Guide[] = [
       {
         "id": "opal-roka",
         "title": "Finding and Consuming Opal Rokakaka (Opal Roka)",
-        "content": "Opal Rokakaka (Opal Roka) is a mythical agricultural mutation fruit. It has a base 3.5% mutation chance when harvesting standard Rokakaka seeds planted in a greenhouse pot with High-Grade Mineral Fertilizer. It can also drop from Endgame Raid MVP chests (Passione Train or 77 Rings) on Nightmare difficulty, or purchased from the underground midnight dealer for $50,000 Dalas.",
-        "warning": "Do not eat an Opal Roka below Level 50 or while holding an ineligible Stand (like Beach Boy or Cinderella); eating it on an ineligible Stand will reset your Stand without evolving!"
+        "content": "Opal Rokakaka (Opal Roka) is a mythical agricultural mutation fruit. It has a base 3.0%–3.5% mutation chance when harvesting standard Rokakaka seeds planted in a greenhouse pot with High-Grade Mineral Fertilizer, and drops from endgame raids.",
+        "warning": "Do not eat an Opal Roka below Level 50 or while holding an ineligible Stand (like Beach Boy or Cinderella)."
       },
       {
         "id": "stat-preservation",
         "title": "Retaining Skill Mastery & Sub-Abilities",
-        "content": "Unlike standard Rokakakas which reset your Sub-Ability and player level, Stand Evolution preserves your Hamon or Vampire mastery completely intact. Your 150 allocated stat points remain assigned, allowing immediate competitive deployment in PvP Colosseum or high-tier raids.",
+        "content": "Unlike standard Rokakakas which reset your Stand or Sub-Ability, Stand Evolution preserves your Hamon or Vampire mastery and allocated stat points (up to 300 SP at Level 100) completely intact.",
         "tips": [
           "Visit the cosmetic boutique in downtown Honolulu to refine your facial enhancements after evolution to optimize your secondary passive stats."
         ]
@@ -1252,15 +1252,15 @@ export const guides: Guide[] = [
   },
   {
     "slug": "raids",
-    "title": "Stand Out Raids Guide: Nijimura House (25+), Passione Train (40+) & 77 Rings (45+)",
+    "title": "Stand Out Raids Guide: All 6 Raids, Shops, Drops & EXP Buffs (UPDATE 2)",
     "category": "Endgame & Raids",
-    "description": "Master all 3 Raids in UPDATE 1.5: new Level 25+ Nijimura House Raid & Token Shop, Level 40+ buffed Passione Train Raid (+25% rewards), and 77 Rings Tarkus/DIO raid.",
-    "readingTime": "8 min read",
-    "updatedDate": "2026-12-04",
+    "description": "Master all 6 Raids in STAND OUT (UPDATE 2): Nijimura House (25+), Highway Star (35+), Passione Train (40+), 77 Rings (45+ w/ Part 1 Dio), Tropical Underworld (50+), and Dio's Castle (65+).",
+    "readingTime": "10 min read",
+    "updatedDate": "2026-12-07",
     "tableOfContents": [
       {
         "id": "raid-entry",
-        "title": "Passione Train & 77 Rings Requirements"
+        "title": "All 6 Raids Compared (Entry Levels & Shops)"
       },
       {
         "id": "party-composition",
@@ -1268,47 +1268,65 @@ export const guides: Guide[] = [
       },
       {
         "id": "boss-phases",
-        "title": "Encounter Mechanics & Telegraph Dodgers"
+        "title": "Train & New UPDATE 2 Raid Mechanics"
       },
       {
         "id": "exclusive-drops",
-        "title": "Bizarre Arrows, DIO's Diary & Stand Chips"
+        "title": "DIO's Diary, Ihe Spear, Pure Mode & Stand Chips"
       },
       {
         "id": "wipe-prevention",
-        "title": "Revive Stations & Squad Positioning"
+        "title": "Revives, Invasions & EXP Multiplier Buffs"
       }
     ],
     "sections": [
       {
         "id": "raid-entry",
-        "title": "All 3 Raids: Nijimura House (25+), Train (40+) & 77 Rings (45+)",
-        "content": "TALK to Donatello near the Museum of Oahu park to queue Bizarre Adventure Raids. UPDATE 1.5 introduced the lower-level Nijimura House Raid (Recommended Level 25+), pushed the Passione Train Raid up from Level 25 to 40+ with +25% more EXP/Dalas and +20% NPC HP (+10% NPC damage excluding Pesci), added a visible raid timer for invaders, shortened Coco Jumbo defense with denser enemy waves, and fixed vault-interruption softlocks (benefiting both Train and 77 Rings).",
+        "title": "All 6 Raids: Nijimura House (25+) Through Dio's Castle (65+)",
+        "content": "Speak with Donatello near the Museum of Oahu park to queue Bizarre Adventure Raids. UPDATE 2 (Dec 5–6, 2026) added two endgame raids—Tropical Underworld / Tropic Underworld (50+) and Dio's Castle (65+)—boosted ALL raids' Normal mode EXP by +15% and Hard mode EXP by +5%, replaced 77 Rings Stage 5's boss with Part 1 Dio (+ DIO's Diary), and added new raid drops including Ghiaccio's Glasses, Prosciutto's Necklace, and Okuyasu's Money Sign. Remember Normal raids carry a 25m cooldown and Hard raids 20m (losses never trigger cooldowns).",
         "table": {
           "headers": [
             "Raid Name",
             "Rec. Level",
-            "Boss Encounters",
-            "Notable Shop & Drops"
+            "Notable Bosses / Content",
+            "Confirmed Drops & Shop Highlights"
           ],
           "rows": [
             [
               "Nijimura House Raid",
               "Level 25+",
               "Okuyasu (Exterior) & Keicho Nijimura (Attic)",
-              "Part 4 Arrow (57 Tokens), Keicho's Bow & Earrings (100), Crazy Diamond Chip (200)"
+              "Okuyasu's Money Sign (UPDATE 2), Part 4 Arrow (57T), Keicho's Bow/Earrings (100T), CD Chip (200T)"
+            ],
+            [
+              "Highway Star Raid",
+              "Level 35+",
+              "Yuya Fungami / Highway Star + Nurse NPCs",
+              "Part 5 Arrow (40T), Lucky (17T), Bizarre (33T), Highway Star Chip (200T)"
             ],
             [
               "Passione Train Raid",
-              "Level 40+ (was 25)",
-              "Prosciutto (Grateful Dead) & Pesci",
-              "+25% EXP/Dalas buff, Part 5 Arrow (40), Pesci's Jacket (25), King Crimson Chip (200)"
+              "Level 40+",
+              "Prosciutto (The Grateful Dead) & Pesci",
+              "Prosciutto's Necklace & Ghiaccio's Glasses (UPDATE 2), Pesci's Jacket (25T), KC Chip (200T)"
             ],
             [
               "77 Rings Raid",
               "Level 45+",
-              "Tarkus & Dio Brando (Shrine)",
-              "Pluck Sword parts, Tarkus's Helmet (+12% DR), Stone Mask (10 Tokens), Bizarre Arrow (80)"
+              "Tarkus (Stage 3) & Part 1 Dio (Stage 5 Shrine)",
+              "DIO's Diary & Part 1 Dio Brando Jacket/Pants (UPDATE 2), Tarkus's Helmet (+12% DR), Shadow Cloak, Stone Mask"
+            ],
+            [
+              "Tropical Underworld (Tropic Underworld)",
+              "Level 50+",
+              "UPDATE 2 50+ Raid (Donatello queue)",
+              "Pure Stand Mode drops, Ihe spear weapon, Mysterious Doctor Gear (Shop stock/rates: Not officially published)"
+            ],
+            [
+              "Dio's Castle",
+              "Level 65+",
+              "Part 1 Castle Gauntlet (Dec 6: fewer waves, knife/vamp NPCs, buffed Dio / nerfed solo)",
+              "12 Accessories incl. Bruford Set, Eijkman Pieces, Doobie Pieces, Part 1 Dio Jacket/Pants & Sinful Hat (Shop: Not officially published)"
             ]
           ]
         }
@@ -1316,26 +1334,26 @@ export const guides: Guide[] = [
       {
         "id": "party-composition",
         "title": "Ideal Team Roles (Tank, DPS, Support)",
-        "content": "Attempting raids with 4 pure DPS characters frequently leads to wipes. The optimal team composition consists of: 1 Tank (Yellow Temperance with Living Armor or Notorious B.I.G), 2 Burst DPS (Star Platinum / The World for barrage pressure), and 1 Support (Cinderella for face healing and stat buffs, or Harvest for item retrieval).",
+        "content": "Attempting Lv50–65+ raids with 4 glassy DPS builds leads to fast wipes. Ideal squads balance frontline mitigation, burst damage, and sustain: 1 Tank (White Album or Yellow Temperance), 2 DPS (Weather Report, Star Platinum, The World, or King Crimson), and 1 Support (Crazy Diamond or Mysterious Doctor Gear healer).",
         "tips": [
-          "Yellow Temperance tanks can absorb up to 65% of incoming boss damage while holding aggro in the center of the car."
+          "For Deep Dive Walkthroughs, read our dedicated Tropic / Tropical Underworld (50+) and Dio's Castle (65+) raid guides."
         ]
       },
       {
         "id": "boss-phases",
-        "title": "Encounter Mechanics & Telegraph Dodgers",
-        "content": "Boss encounters feature 3 distinct phases. When Prosciutto casts Withering Mist, red visual rings appear on the floor. Players must immediately climb to the upper luggage racks or consume Ice Water buckets to lower their body temperature. In Phase 3, Pesci casts Beach Boy Hook from across the train, requiring players to hide behind metal bulkheads.",
+        "title": "Train & New UPDATE 2 Raid Mechanics",
+        "content": "In Passione Train, climb luggage racks during Prosciutto's Withering Mist and hide behind bulkheads during Pesci's hook. In Dio's Castle (65+), December 6 hotfixes streamlined some encounters into fewer waves (mixing in knife and vampire NPCs), gave the Dio boss more multi-hit combos while lowering solo difficulty so solo clears stay viable, and fixed Invader wins.",
         "steps": [
-          "Phase 1 (100% - 70% HP): Focus Prosciutto while tank pulls Pesci away.",
-          "Phase 2 (70% - 30% HP): Douse teammates with Ice Water to cleanse Withering Mist aging.",
-          "Phase 3 (30% - 0% HP): Execute combined Time Stop and Barrage burst rotations to melt Pesci before he executes hooked allies."
+          "Train Phase: Douse teammates with Ice Water buckets during Withering Mist and grab Ghiaccio's Glasses / Prosciutto's Necklace.",
+          "77 Rings Phase: Beware Stage 5 Part 1 Dio's vampiric pressure; bring Jonathan/Zeppeli Hamon for bonus undead damage (Tarkus floor bug fixed Dec 6).",
+          "Dio's Castle Phase: Bring Flashlight for dark rooms, watch thunder/blade threats from Eijkman & Bruford sets, and respect buffed Dio combos."
         ]
       },
       {
         "id": "exclusive-drops",
-        "title": "Bizarre Arrows, DIO's Diary & Stand Chips",
-        "content": "Clearing raids on Nightmare difficulty provides guaranteed high-tier rewards. The conductor's vault drops Bizarre Arrows (4.4% Pinnacle summon item), DIO's Diary (required for Heaven ascension storylines), and Tier 4 Stand Storage Chips.",
-        "warning": "Players who die and run out of team lives before the boss dies will receive only 20% of the final raid chest rewards. Stay alive and prioritize dodging over DPS."
+        "title": "DIO's Diary, Ihe Spear, Pure Mode & Stand Chips",
+        "content": "UPDATE 2 dramatically expanded raid chase rewards: 77 Rings gained DIO's Diary (+5 Ability, +2 Strength, +2 Health, Menacing Pose +15%) plus separate Part 1 Dio Brando Jacket/Pants drops and shop entries; Tropical Underworld drops Pure Stand Mode, the Strength-scaling Ihe spear, and Mysterious Doctor Gear; and Dio's Castle drops 12 documented accessories. Exact drop percentages for UPDATE 2 items and Tropical Underworld / Dio's Castle Shop prices remain Not officially published.",
+        "warning": "Players who lose all lives before the boss falls forfeit full clear payout—play carefully and use Universal Evasive defensively."
       },
       {
         "id": "wipe-prevention",
@@ -1349,15 +1367,15 @@ export const guides: Guide[] = [
   },
   {
     "slug": "bosses",
-    "title": "Stand Out Bosses Guide: World Spawn Timers, Movesets & Drops",
+    "title": "Stand Out Bosses Guide: Weather Report, Part 1 Dio, Bruford & Drops",
     "category": "Progression",
-    "description": "Defeat every Boss in Stand Out (UPDATE 1.5): Wandering Trader boss (Merchant Set), Okuyasu & Keicho, Crazy Theorist (Mandom), Clash, Prosciutto, Tarkus & DIO.",
-    "readingTime": "7 min read",
-    "updatedDate": "2026-12-04",
+    "description": "Defeat every Boss in Stand Out (UPDATE 2): Weather Report World Boss, Part 1 Dio Brando, Bruford, Eijkman, Donatello, Hawaii Warrior, Wandering Trader, Jotaro & DIO.",
+    "readingTime": "8 min read",
+    "updatedDate": "2026-12-07",
     "tableOfContents": [
       {
         "id": "world-boss-timers",
-        "title": "World Boss Spawn Timers & Locations"
+        "title": "Boss Roster, World Bosses & UPDATE 2 Foes"
       },
       {
         "id": "telegraph-counters",
@@ -1379,16 +1397,40 @@ export const guides: Guide[] = [
     "sections": [
       {
         "id": "world-boss-timers",
-        "title": "Boss Roster, Event Bosses & Quest Fights (UPDATE 1.5)",
-        "content": "Beyond regular overworld spawns (Jotaro [Day, 800 HP, SP Chip] and DIO [Night, 1000 HP, Stone Mask / TW Chip]), UPDATE 1.5 added several notable Boss encounters and adjusted Universal Evasive—every NPC and Boss now uses the 50-second Universal Evasive to break long combos! Note that Josef Joseal's standalone Enemy/Boss card was retired on Trello as he now operates purely as an interactive NPC in Seal The Deal, while Bizarre Shark was officially renamed Clash.",
+        "title": "Boss Roster, Event Bosses & UPDATE 2 Additions",
+        "content": "UPDATE 2 added the overworld Weather Report World Boss alongside five new Trello Enemy/Boss cards tied to 77 Rings and the new raids: Dio Brando (Part 1 Vampire), Bruford (Pluck + Vampire), Eijkman (Spear + Vampire), Donatello (Under World), and Hawaii Warrior (Ihe spear). Like Jotaro (Day, 800 HP) and DIO (Night, 1000 HP), Weather Report World Boss drops scale directly with the damage you deal (spawn chance/cooldowns remain Not officially published).",
         "table": {
           "headers": [
             "Boss / Encounter",
             "Trigger / Location",
             "Recommended Lv",
-            "Signature Drops / Purpose"
+            "Confirmed Drops / Purpose"
           ],
           "rows": [
+            [
+              "Weather Report (World Boss)",
+              "World Event Spawn (timer/condition: Not officially published; Dec 6 personal rainbow FPS fix)",
+              "Level 50+",
+              "Damage-scaled: Weather Report's Jacket, Pants & Stand Chip"
+            ],
+            [
+              "Dio Brando (Part 1 Vampire)",
+              "77 Rings Stage 5 Shrine (replaces old shrine boss) & Dio's Castle (65+)",
+              "Level 45–65+",
+              "Dio Brando's Jacket/Pants (Part 1) & DIO's Diary (77 Rings)"
+            ],
+            [
+              "Bruford & Eijkman",
+              "Dio's Castle Raid (Bruford: Pluck + Vamp; Eijkman: Spear + Vamp)",
+              "Level 65+",
+              "Bruford Set & Diadem; Eijkman's Armor & Leggings"
+            ],
+            [
+              "Donatello & Hawaii Warrior",
+              "Tropical Underworld (50+) — Under World & Ihe Spear",
+              "Level 50+",
+              "Pure Stand Mode, Ihe weapon spear & Mysterious Doctor Gear"
+            ],
             [
               "Wandering Trader",
               "Docks World Event ('I WANNA TALK TO THE MANAGER')",
@@ -1399,7 +1441,7 @@ export const guides: Guide[] = [
               "Okuyasu & Keicho Nijimura",
               "Nijimura House Raid (Donatello Queue)",
               "Level 25+",
-              "Raid Tokens for Part 4 Arrow (57) & Keicho's Bow/Earrings (100)"
+              "Okuyasu's Money Sign + Raid Tokens for Part 4 Arrow (57) & Keicho Set"
             ],
             [
               "Crazy Theorist (Mandom)",
@@ -1408,28 +1450,16 @@ export const guides: Guide[] = [
               "Progression fight unlocking Docks dumpster -> Six Eyes & Tinfoil Hat"
             ],
             [
-              "Sealsar Zeppeli & Clash",
-              "Seal The Deal Side Quest / Deep Sea Combat-Escape",
-              "Level 25+",
-              "Clash (formerly Bizarre Shark) must be defeated with basic attacks offshore"
-            ],
-            [
               "Jotaro (800 HP) / DIO (1000 HP)",
-              "Day / Night World Spawns",
+              "Day (Jotaro) / Night (DIO) World Spawns (timers: Not officially published)",
               "Level 40+",
-              "Jotaro Set / SP Chip · DIO Set / Stone Mask / TW Chip"
+              "Damage-scaled: Jotaro Set / SP Chip · DIO Set / Stone Mask / TW Chip"
             ],
             [
-              "Tarkus & Dio Brando",
-              "77 Rings Raid Stages 3 & 5",
-              "Level 45+",
-              "Tarkus's Helmet (+12% DR), Pluck Sword parts & Bizarre Tokens"
-            ],
-            [
-              "Prosciutto & Highway Star",
-              "Passione Train Raid (40+) / HS Raid (35+)",
-              "Level 35–40+",
-              "Part 5 Tokens, Pesci's Jacket, HS Stand Chip & KC Chip (Headshot Bearing Toss ragdolls HS!)"
+              "Tarkus & Prosciutto",
+              "77 Rings Stage 3 / Passione Train Raid (40+)",
+              "Level 40–45+",
+              "Tarkus's Helmet (+12% DR), Pluck parts · Prosciutto's Necklace & Ghiaccio's Glasses"
             ]
           ]
         }
@@ -1976,11 +2006,11 @@ export const guides: Guide[] = [
   },
   {
     "slug": "combat-mechanics",
-    "title": "Stand Out Combat Mechanics Guide: Perfect Block, Posture & Combos",
+    "title": "Stand Out Combat Mechanics Guide: Perfect Block, Posture & UPDATE 2 Rules",
     "category": "Combat & Moves",
-    "description": "Master UPDATE 1.5 combat mechanics in STAND OUT: Time Stop non-combo-start rework, Barrage finisher ragdoll, 50% sub-ability barrage scaling, Tandem hold-GB, 50s Universal Evasive & EX gain on hit.",
-    "readingTime": "9 min read",
-    "updatedDate": "2026-12-04",
+    "description": "Master UPDATE 2 combat mechanics in STAND OUT: M2 brief hyperarmor punishable on whiff, anti-backpedaling sprint slow, Pure Stand Weapon Slot, Parry rewards, and 40s Universal Evasive.",
+    "readingTime": "10 min read",
+    "updatedDate": "2026-12-07",
     "tableOfContents": [
       {
         "id": "perfect-block",
@@ -2102,12 +2132,12 @@ export const guides: Guide[] = [
       },
       {
         "id": "dash-m1-links",
-        "title": "Dash Cooldown (1.2s) & M1 Combo Chains",
-        "content": "Mobility and basic attacks received substantial overhauls in mid-November. Dash cooldown is now standardized at 1.20 seconds for all characters (reduced from ~1.7s previously), calculated the moment you initiate the dash. Stand M1 hitboxes are 5% wider and reach slightly behind the Stand to prevent close-range whiffs. The recovery endlag after the final M1 in a string is 0.85s on miss/block and 0.70s on hit, with every M1 link stunning the target 0.16s past the next blow.",
+        "title": "Dash Cooldown (1.2s), M2 Hyperarmor & Anti-Run Rules (UPDATE 2)",
+        "content": "Mobility and neutral rules received major UPDATE 2 upgrades on December 5–6: M2 heavy attacks now only carry brief hyperarmor tightly timed around the active impact (ending immediately on miss so opponents can cleanly punish whiffed M2s), parrying rewards sharper counter windows across many skills/M2s, an Anti-Run mechanic slows players sprinting backwards away from engagements, and Rage Finishers gained extra end i-frames. Additionally, weapons (Pluck, Ihe) now occupy a dedicated Weapon Slot and work alongside Pure Stands (plus Lv50+ Stand Proud).",
         "steps": [
-          "M2 Recovery De-linked: You can now execute a heavy M2 attack immediately following an M1 combo without cooldown delay.",
-          "Dash Cancelling: Initiating a normal dash near the conclusion of a light attack preserves the next punch in the string.",
-          "Mobile Blocking Toggle: Mobile players can enable toggle blocking in settings, allowing single-tap guard and fluid camera swiping."
+          "Punish Whiffed M2s: Because UPDATE 2 removes lingering hyperarmor on missed M2s, spacing a whiff gives a reliable punish opening.",
+          "Anti-Run Backward Slow: Backpedaling while sprinting slows your retreat speed—angle side dashes or block/parry instead of blindly running backwards.",
+          "Weapon Slot + Pure Stand Mode: Equip Pluck or Ihe independently of Vampire/Hamon; see our Pure Stand Mode guide for Lv50+ Stand Proud."
         ]
       },
       {
@@ -2123,15 +2153,15 @@ export const guides: Guide[] = [
       },
       {
         "id": "universal-evasive",
-        "title": "Universal Evasive (50s Cooldown) & Damage-Taken EX Gain",
-        "content": "In UPDATE 1.5 (November 29, 2026), Universal Evasive (default X key / D-Pad Left) received major pacing adjustments: taking damage now builds your EX gauge (so you cannot easily get 100-0 combo'd before earning 1 EX Bar), while EX gain from hitting enemies was tuned down slightly to compensate. Universal Evasive cooldown increased to 50 seconds globally—and NPCs/Bosses now actively use Universal Evasive too!",
+        "title": "Universal Evasive (40s Live Cooldown) & Damage-Taken EX Gain",
+        "content": "Universal Evasive (default X key / D-Pad Left) spends 1 EX Bar to break hitstun or ragdoll. Initially raised to 50s in UPDATE 1.5, a same-night follow-up lowered it to 40 seconds while keeping EX generation on incoming damage (and Dec 1 standardized parry endlag to 0.25s). NPCs and Bosses actively trigger Universal Evasive too, and UPDATE 2 cleaned up duplicate mobile Evasive buttons.",
         "steps": [
           "Keybind & Cost: Press X (D-Pad Left on Console) while in hitstun, ragdoll, or neutral to spend 1 EX Bar and knock attackers away.",
-          "UPDATE 1.5 Cooldown: Standardized 50.0 seconds across open world, Ranked, and NPCs.",
+          "Current Cooldown: 40 seconds globally across open world, Ranked, and NPCs (following UPDATE 1.5 follow-up tuning).",
           "EX Economy Rebalance: Getting comboed fills EX gradually toward your 1-Bar Evasive threshold, shifting neutral toward baiting and punishing opponent Evasive windows."
         ],
         "tips": [
-          "Wait out an opponent's 50-second Evasive cooldown—and watch NPC bosses carefully so your heavy combo doesn't get burst mid-string!"
+          "Wait out an opponent's Evasive cooldown—and watch NPC bosses carefully so your heavy combo doesn't get burst mid-string!"
         ]
       }
     ]
@@ -2154,7 +2184,7 @@ export const guides: Guide[] = [
       },
       {
         "id": "optimal-build",
-        "title": "Best Playstyle & Level 75 Stat Build (225 SP)"
+        "title": "Best Playstyle & Level 100 Stat Build (300 SP)"
       },
       {
         "id": "combos-micro",
@@ -2318,12 +2348,12 @@ export const guides: Guide[] = [
       },
       {
         "id": "optimal-build",
-        "title": "Best Playstyle & Level 75 Stat Build (225 SP)",
-        "content": "Because Focus Fire, Landmine, Airstrike, and Atomic Strike all scale 100% with Ability—while your fragile 5–15 HP squads force you to stay alive manually—the optimal Level 75 (225 SP) allocation balances maximum Ability with durable Health.",
+        "title": "Best Playstyle & Level 100 Stat Build (300 SP)",
+        "content": "Because Focus Fire, Landmine, Airstrike, and Atomic Strike all scale with Ability—while your fragile 5–15 HP squads force you to stay alive manually—the updated Level 100 (300 SP) allocation maximizes Ability alongside deep Health.",
         "steps": [
-          "Recommended Stats (225 SP): 100 Ability / 85 Health / 40 Damage (or 100 Ability / 100 Health / 25 Damage for Ranked 1v1 survival).",
-          "Best Sub-Ability: Caesar Hamon — Bubble Launcher and Bubble Barrier lock melee rushers away from your body while your army pelts them from range. Avoid Vampire if you rely on long-range daylight zoning without Shadow Cloak.",
-          "Key Accessories: Equip Jotaro's Set (+15 Ability, +10% DMG) or Mangaka Elite Set (+10 Ability) to push Ability past 115–120 for boosted Landmine and Airstrike bursts."
+          "Recommended Level 100 Stats (300 SP): 134 Ability / 120 Health / 46 Damage (or 140 Ability / 120 Health / 40 Damage for Ranked 1v1 survival, staying within the 166 single-stat cap).",
+          "Best Sub-Ability: Caesar Hamon — Bubble Launcher and Bubble Barrier lock melee rushers away from your body while your army pelts them from range.",
+          "Key Accessories: Equip Keicho's Bow + Earrings, Metallica Hat (+10% Colony Stand DMG), or Weather Report pieces to amplify ranged burst."
         ]
       },
       {
@@ -2389,11 +2419,11 @@ export const guides: Guide[] = [
   },
   {
     "slug": "77-rings-raid",
-    "title": "77 Rings Raid Guide: Stages, Tarkus & DIO Boss Strategy",
+    "title": "77 Rings Raid Guide: Stages, Tarkus & Part 1 Dio Strategy (UPDATE 2)",
     "category": "Endgame & Raids",
-    "description": "Complete dungeon guide for the 77 Rings Bizarre Adventure raid in Roblox STAND OUT. Wave-by-wave walkthrough covering Donatello entry, graveyard undead waves, broken bridge parkour, hypothermia campfires, Tarkus & DIO boss strategies, and Raid Shop token rewards.",
+    "description": "Complete dungeon guide for the 77 Rings Raid (45+) in UPDATE 2: Part 1 Dio Brando Shrine Boss, DIO's Diary, Part 1 Dio Jacket/Pants, Tarkus encounter, and Shop prices.",
     "readingTime": "11 min read",
-    "updatedDate": "2026-11-22",
+    "updatedDate": "2026-12-07",
     "tableOfContents": [
       {
         "id": "entry-reqs",
@@ -2417,11 +2447,11 @@ export const guides: Guide[] = [
       },
       {
         "id": "stage-5",
-        "title": "Stage 5: Shrine of DIO Boss Battle"
+        "title": "Stage 5: Shrine of Part 1 Dio Boss Battle"
       },
       {
         "id": "rewards-shop",
-        "title": "77 Rings Drops, Token Shop & Leaderboard Chips"
+        "title": "77 Rings Drops, DIO's Diary & Token Shop"
       }
     ],
     "sections": [
@@ -2431,7 +2461,7 @@ export const guides: Guide[] = [
         "content": "The 77 Rings Bizarre Adventure is an endgame dungeon challenge set in an ancient, brutal knights' training ground. Players enter the raid by speaking to Donatello in the Honolulu underground. While solo runs are viable for high-damage Pinnacle Stand builds, running in a coordinated party of 2 to 4 players is strongly recommended for consistent clears.",
         "steps": [
           "Location: Speak to Donatello in the Honolulu sewer catacombs.",
-          "Recommended Level: Level 35 to 75 (max stat allocation recommended for survivability).",
+          "Recommended Level: Level 45+ (up to Level 100 / 300 SP cap for comfortable Hard clears; UPDATE 2 buffed Normal EXP +15% & Hard +5%).",
           "Team Size: 1 to 4 players (scaling mob health based on party headcount).",
           "No Cooldown Penalty: Failing or dying inside the raid no longer triggers a cooldown timer.",
           "Boss Kill Full Heal: Defeating any raid boss instantly heals your character to 100% HP."
@@ -2476,7 +2506,7 @@ export const guides: Guide[] = [
           "Dodge Tarkus's Chain Crush: Tarkus winds up an enormous chain that deals devastating guardbreak damage in a 30-stud cone.",
           "Parry his Heavy Stomp: The stomp has a distinct 0.5s telegraph that matches the 0.12s Perfect Block window.",
           "Avoid the Vampiric Slam: When Tarkus roars and leaps into the ceiling, dash away to avoid the AoE ground impact.",
-          "After Tarkus falls, navigate the miniature escape labyrinth to emerge onto the upper frozen ridge."
+          "After Tarkus falls (Dec 6 fixed his room floor geometry), navigate the miniature escape labyrinth to emerge onto the upper frozen ridge."
         ],
         "tips": [
           "Tarkus has high physical armor but takes 30% increased damage from Hamon Overdrive strikes.",
@@ -2496,23 +2526,22 @@ export const guides: Guide[] = [
       },
       {
         "id": "stage-5",
-        "title": "Stage 5: Shrine of DIO Boss Battle",
-        "content": "The climax of the 77 Rings Raid pits your party against an empowered boss incarnation of DIO. DIO possesses enhanced Vampiric abilities, rapid teleportation dashes, Space Ripper Stingy Eyes eye lasers, and the ability to summon elite zombie knights.",
+        "title": "Stage 5: Shrine of Part 1 Dio Boss Battle (UPDATE 2)",
+        "content": "In UPDATE 2 (Dec 5, 2026), the 77 Rings Stage 5 shrine boss was officially changed to Part 1 Dio Brando (replacing the previous shrine encounter). Expect aggressive Phantom Blood Vampire pressure—Space Ripper Stingy Eyes beams, Vaporization Freezing contact chills (50 Chilled stacks), and blood siphon sustain.",
         "steps": [
-          "Watch for Space Ripper Stingy Eyes: DIO raises both hands to his brow; dodge horizontally or parry.",
-          "Clear Knight Summons: When DIO channels his summon at 66% and 33% HP, focus down the 3 minion knights immediately.",
-          "Beware Contact Freeze: If DIO's hands glow cyan, do not engage in close M1 trades or your Stand will be frozen.",
-          "Slay DIO to complete the raid: Defeating DIO triggers an instant 100% full heal and spawns the reward chest."
+          "Watch for Space Ripper Stingy Eyes: Part 1 Dio raises his hands toward his eyes; dash sideways or guardbreak counter cleanly.",
+          "Clear Undead / Knight backup quickly before he chains freeze touches into team wipes.",
+          "Respect Freezing Touch / VFT: Keep distance with projectiles or Hamon super armor during his freeze startup.",
+          "Slay Part 1 Dio to complete the raid, trigger your 100% full heal, and roll for DIO's Diary & Part 1 Dio Jacket/Pants."
         ],
         "tips": [
-          "Hamon users can nullify DIO's contact freeze using Sunlight Yellow Overdrive super armor.",
-          "Time Stop stands can freeze DIO during his minion summoning phase to interrupt the cast."
+          "Hamon paths deal strong pressure against Part 1 Vampire bosses; White Album also shrugs off extreme chill buildup."
         ]
       },
       {
         "id": "rewards-shop",
-        "title": "77 Rings Drops, Token Shop & Leaderboard Chips",
-        "content": "Completing the 77 Rings Raid rewards Raid Tokens, Dalas cash, EXP, and rolls for rare crafting materials including Pluck sword parts and Stone Masks. Tokens can be redeemed at the 77 Rings Shop NPC outside the entrance.",
+        "title": "77 Rings Drops, DIO's Diary & Token Shop",
+        "content": "UPDATE 2 added DIO's Diary (+5 Ability, +2 Strength, +2 Health, Menacing Pose +15%) plus separate Dio Brando's Jacket (Part 1) and Dio Brando's Pants (Part 1) as 77 Rings drops and shop rewards alongside Shadow Cloak, Tarkus's Helmet (+12% DR), and Pluck forging components:",
         "table": {
           "headers": [
             "Shop Item",
@@ -2697,11 +2726,11 @@ export const guides: Guide[] = [
   },
   {
     "slug": "ranked-mode",
-    "title": "Stand Out 1v1 Ranked Mode Guide: ELO Rules, Combat & Rewards",
+    "title": "Stand Out 1v1 Ranked Mode Guide: UPDATE 2 ELO, Shop & Dolly Dagger",
     "category": "Endgame & Raids",
-    "description": "Competitive 1v1 Ranked Mode in UPDATE 1.5: ELO reset & region selector, fixed maps, 50s Universal Evasive, CTR rain cycle, Time Stop rework, and Dolly Dagger's Nov 30 Rework Pending status.",
+    "description": "Competitive 1v1 Ranked Mode in UPDATE 2: 300 ELO matchmaking range, +40% ELO gain, -50% ELO loss, 2x Ranked Win EXP, Rokakakas in Ranked Shop, and restored Dolly Dagger.",
     "readingTime": "8 min read",
-    "updatedDate": "2026-12-04",
+    "updatedDate": "2026-12-07",
     "tableOfContents": [
       {
         "id": "entry-requirements",
@@ -2740,19 +2769,19 @@ export const guides: Guide[] = [
           "Match Clock: 3 minutes per round. If the timer expires, the duelist with higher remaining HP percentage wins the round."
         ],
         "tips": [
-          "Reach max Level 75 and allocate all 225 stat points before entering Ranked, as raw HP and Power stats directly affect combo survival.",
+          "Reach max Level 100 (300 Stat Points) before grinding high ELO, as HP and Power scaling directly affect combo survival.",
           "Warm up parry timings in free-for-all public servers first to calibrate your 0.12s reaction window."
         ]
       },
       {
         "id": "competitive-rules",
-        "title": "Competitive Rules & Arena Mechanics",
-        "content": "Ranked Mode officially returned in UPDATE 1.5 (November 29, 2026) with wiped prior ELO, tuned ELO adjustments, new Region Selection before queuing, and fixed Ranked arena geometry. Inside the ring: health packs remain removed, Catch The Rainbow no longer enjoys permanent rain (cycles 30–60s dry -> 60s rain), Rolling Stones cannot one-tap execute, and Universal Evasive sits on a 50-second cooldown.",
+        "title": "UPDATE 2 Matchmaking, ELO Scaling & Ranked Shop",
+        "content": "UPDATE 2 (Dec 5, 2026) overhauled Ranked queues and rewards: matchmaking ELO range expanded from 200 to 300 ELO for faster games, ELO gain jumped ~40% while ELO loss was halved (-50%), Ranked wins now award double EXP and +25% Dalas, Heavy Hitters leaderboard was replaced by the Ranked Leaderboard, and the Ranked Shop added Rokakakas with lower Arrow prices.",
         "steps": [
-          "Region Selection & Adjusted ELO (Nov 29): All historical Ranked ELO was wiped on UPDATE 1.5 launch alongside adjusted gain tuning and preferred server region selection.",
-          "CTR Ranked Rain Cycle: Every Ranked match begins dry for 30–60 seconds before transitioning into 60 seconds of active rain on a repeating loop (buffed 3-EX Ocarina is vital for Catch The Rainbow players).",
-          "No Health Packs & Mode Safeguards: Rolling Stones cannot one-tap in Ranked/Gang Wars, and 5-second respawns retain persistent combat tags.",
-          "UPDATE 1.5 Combat Rules: 50s Universal Evasive, EX gain when getting hit, Time Stop non-combo-start protection, and Barrage finisher ragdolls."
+          "UPDATE 2 ELO Tuning: 300-point ELO queue spread (up from 200), ~40% higher ELO gains, 50% lower ELO losses, 2x Ranked Win EXP, and +25% Dalas.",
+          "Ranked Shop Buff: Rokakakas were added directly to the Ranked Shop and Arrow costs were reduced.",
+          "CTR Ranked Rain Cycle & Mode Safeguards: Every Ranked match cycles 30–60s dry into 60s active rain (buffed 3-EX Ocarina helps CTR), health packs remain disabled, and Rolling Stones cannot one-tap.",
+          "UPDATE 2 Combat Meta: Brief M2 hyperarmor (punishable on whiff), anti-backpedal run slow, 40s Universal Evasive, and Time Stop non-combo-start protection."
         ],
         "warning": "Disabling player shadows or using uncapped FPS external injectors that tamper with physics ticks is monitored and subject to competitive matchmaking bans."
       },
@@ -2815,8 +2844,8 @@ export const guides: Guide[] = [
       },
       {
         "id": "dolly-dagger-unlock",
-        "title": "1,850 ELO History & Dolly Dagger Rework Status (Nov 30)",
-        "content": "Historically, reaching 1,850 ELO in Ranked Arena unlocked Dolly Dagger. However, following Ranked Mode's ELO wipe on November 29, Dolly Dagger's official Trello card was moved into 'Unfinished / In Testing / Reworking' on November 30, 2026 (introducing Phantasmagoria Burst on Steadier Than Hands). Check the live in-game Ranked rewards panel before grinding solely for a Dolly Dagger unlock chip while its rework finishes.",
+        "title": "Unlocking Dolly Dagger (Restored Live in UPDATE 2)",
+        "content": "After temporarily testing its Phantasmagoria Burst rework (Nov 30), Dolly Dagger was restored back into Exclusive Stands on December 5, 2026 ('Obtainable by getting elo in ranked'). Climb Ranked ELO to unlock Dolly Dagger—and use Phantasmagoria Burst to force self-damage reflection onto burst duelists.",
         "steps": [
           "Reach 1,850 ELO in standard 1v1 Ranked ladder.",
           "Collect your Dolly Dagger Chip directly from the ranked rewards tab in your Phone.",
@@ -2829,13 +2858,13 @@ export const guides: Guide[] = [
       {
         "id": "top-meta-picks",
         "title": "Ranked Meta Stand Tier Picks & Matchups",
-        "content": "Following UPDATE 1.5's Time Stop non-combo-start protection and Barrage ragdoll finisher rework, projectile counterplay, sustained trades, and Evasive baits dominate high-ELO queues.",
+        "content": "Following UPDATE 2 (Level 100 / 300 SP), Weather Report, Manhattan Transfer, Highway Star's 2-EX Footprint Storm, and updated Six Pistols join established tournament threats.",
         "steps": [
-          "White Album (S+ Tier): Ice Armor's +10% DR / +15% dash / +20% guard + 1-EX Gently Weeps shuts down Emperor, Six Pistols, and knife zoners cold.",
-          "King Crimson & SPTW (Z / S+ Tier): Time Erase evades traps while SPTW adapts with bearing confirms and 50% sub-ability barrage trades.",
-          "Six Pistols (A+ Tier): A Little Salami (1 EX) + Crossfire rings curve ricochets behind opponent guards with 105-stud final kick lock-on.",
-          "Catch The Rainbow (A+ Adjusted): Must survive 30–60s dry phases and pop the buffed 3-EX Ocarina after dagger M1 nerfs.",
-          "Silver Chariot (S Tier Dec 2): Armor-off 2-EX Chariot Barrage & 1-EX Rapier Uppercut give sharp frame traps off guard breaks."
+          "Weather Report (Z / Pinnacle): 4-element stance swapping mid-action (Dec 6), 3-EX Heavy Weather with full set, and lightning stun pressure.",
+          "White Album (S+ Tier): Buffed barrage damage (Dec 5) + Ice Armor's +10% DR + 1-EX Gently Weeps still walls projectile zoners.",
+          "Manhattan Transfer (A+ Tier, Buffed Dec 6): 2.5x longer sniper lock-on range (including out-of-combat targets) forces constant cover respect.",
+          "King Crimson, SPTW & Highway Star: Time Erase & 2-EX Footprint Storm dominate neutral when paired with anti-run punishers.",
+          "Six Pistols & Silver Chariot: Six Pistols gains M1 damage, M2 hyperarmor/cue, aim-assist redirects, healing Salami, and a Pistol Whip EX grab."
         ]
       },
       {
@@ -3330,7 +3359,7 @@ export const guides: Guide[] = [
               "09:36",
               "None",
               "Warehouse Vents",
-              "Usagi's Backpack & Pants"
+              "Usagi Set + Pet Treats & Back Ointment (UPDATE 2)"
             ],
             [
               "Your Personal Helper Friend",
@@ -3382,11 +3411,18 @@ export const guides: Guide[] = [
               "Usagi's Accessories"
             ],
             [
-              "Four Iced Teas",
+              "Four Iced Teas / Iced Tea Run",
               "10:00",
               "None",
               "Seaside Drink Stand",
-              "Lucky Arrow"
+              "Lucky Arrow + Joseph's Hat (UPDATE 2)"
+            ],
+            [
+              "Merchant Manager & Clean Business",
+              "Varies",
+              "None",
+              "Docks / Cargo Run",
+              "This Coat is on Fire + Magnus Lighter (UPDATE 2)"
             ],
             [
               "D'Arby's Rematch",
@@ -3411,7 +3447,7 @@ export const guides: Guide[] = [
       {
         "id": "loot-pools",
         "title": "Exclusive Outfit & Stand Chip Drops",
-        "content": "Bounty rewards roll from specific loot pools upon completion. Standard contracts award 1,500 to 3,500 Dalas and 1x Mysterious Arrow. Elite bounties (like D'Arby's Rematch) offer rare Stand Storage Chips and the complete D'Arby Outfit Set (+10% permanent Dalas boost)."
+        "content": "Bounty rewards now double as your key farm for Elimination Tickets (cap 5) alongside UPDATE 2 accessory drops: Joseph's Hat (+8% Hamon charge, from Iced Tea Run), Pet Treats (+10% Animal Stand dmg) & Back Ointment (from Hey Ya's Trust Me on This One), and Magnus Lighter (+6% Burn DMG, from Merchant Manager & Clean Business). Standard contracts also pay 1,500–3,500 Dalas and arrows, while Dec 6 fixed bounty tracking so Elimination Tickets no longer count as blocking items and Petyr's board stops snapping to top."
       }
     ]
   },
@@ -3451,7 +3487,7 @@ export const guides: Guide[] = [
         "content": "While most Stands in STAND OUT can be rolled from Mysterious Arrows, several elite Stands are completely excluded from the arrow table. These secret Stands require specialized evolution items, high-tier competitive rankings, or extensive multi-step questlines to unlock.",
         "tips": [
           "Do not waste Lucky or Bizarre Arrows trying to roll SPTW, TWAU, or Jojosapiens; their probability on arrows is strictly 0.00%.",
-          "Ensure your character is at least Level 60-75 before attempting secret Stand evolutions."
+          "Ensure your character reaches Level 50+ (up to the Level 100 cap / 300 SP) before attempting secret Stand evolutions."
         ]
       },
       {
@@ -3462,7 +3498,7 @@ export const guides: Guide[] = [
           "Index 45+ Stands using arrows and storage chips.",
           "Speak with Major Tom beneath the Museum staircase to accept Space Oddity.",
           "Search Oahu for all 16 academic field survey scrolls.",
-          "Bring the survey papers to Daniel J. D'Arby in the Royal Palm Casino cellar.",
+          "Bring the survey papers to Daniel J. D'Arby at The Docks.",
           "Craft 1 Bizarre Arrow at a Master Workbench (9 Mysterious Arrows or 3 Lucky Arrows + Shard).",
           "Deliver the Bizarre Arrow to Major Tom to receive the permanent Jojosapiens Stand Chip."
         ]
@@ -3470,20 +3506,20 @@ export const guides: Guide[] = [
       {
         "id": "sptw-evolution",
         "title": "Star Platinum: The World (SPTW)",
-        "content": "Star Platinum: The World is the premier direct combat evolution in the game. To evolve your base Star Platinum into SPTW, your character must reach Level 75 with maxed 100 Ability points. Consuming an Opal Rokakaka while holding Star Platinum triggers the evolution sequence.",
+        "content": "Star Platinum: The World is the premier direct combat evolution in the game. To evolve base Star Platinum into SPTW, reach at least Level 50 (up to Level 100 / 300 SP cap) and consume an Opal Rokakaka while holding Star Platinum.",
         "steps": [
           "Obtain Star Platinum from Mysterious Arrows (~0.50%) or Part 3 Focus Arrows (5.0%).",
-          "Level up your character to Level 75 (max level cap) and allocate at least 100 points into Ability.",
-          "Acquire an Opal Rokakaka via gardening mutation (3.0% base) or 77 Rings raid drop.",
+          "Level up to at least Level 50 (Level 100 max cap = 300 SP).",
+          "Acquire an Opal Rokakaka via gardening mutation (3.0% base) or raid drop.",
           "Equip Star Platinum, consume the Opal Rokakaka, and confirm the evolution prompt."
         ]
       },
       {
         "id": "twau-swap",
         "title": "The World: Alternative Universe (TWAU)",
-        "content": "The World: Alternative Universe is an alternate universe variant armed with revolvers, wire tripmines, and compact Time Stop. Using an Opal Rokakaka on a Level 75 The World provides a documented 10% swap chance to morph the Stand into TWAU.",
+        "content": "The World: Alternative Universe is an alternate universe variant armed with revolvers, wire tripmines, and compact Time Stop. Using an Opal Rokakaka on a Level 50+ The World provides a documented 10% swap chance to morph the Stand into TWAU.",
         "steps": [
-          "Reach Level 75 with The World equipped.",
+          "Reach Level 50+ (up to Level 100) with The World equipped.",
           "Obtain an Opal Rokakaka.",
           "Consume the Opal Roka. If the 10% swap triggers, The World transforms permanently into TWAU.",
           "If the swap fails, the Opal Roka functions as a safe stat clean without petrification."
@@ -3491,8 +3527,8 @@ export const guides: Guide[] = [
       },
       {
         "id": "exclusive-ranked",
-        "title": "Ranked & Supporter Stands (Dolly Dagger & HP Prime)",
-        "content": "Two Stands hold the Exclusive tier: Dolly Dagger (unlock at 1,850 ELO in Ranked Mode Beta) and Heaven's Door Prime (unlock via 8,000 Catalog sales/supporters at Rank 7 or Top 3 weekly resets on Raid, Bounty Hunters, Raid Champions, or Fortune leaderboards). As of November 23, players who have already unlocked Heaven's Door Prime can re-obtain it from regular arrows."
+        "title": "Ranked & Supporter Stands (Dolly Dagger Restored + HP Prime)",
+        "content": "Two Stands hold the Exclusive tier: Dolly Dagger (restored back to live Exclusive Stands in UPDATE 2 after its Nov 30 Phantasmagoria Burst rework: obtained by earning ELO in Ranked) and Heaven's Door Prime (8,000 Catalog sales / Rank 7 or Top 3 weekly leaderboards). Players who unlock Heaven's Door Prime can re-roll it from regular arrows."
       }
     ]
   },
@@ -3533,8 +3569,8 @@ export const guides: Guide[] = [
       },
       {
         "id": "merchants-trainers",
-        "title": "Key Merchants & Ability Trainers",
-        "content": "Notable NPCs, Trainers, and UPDATE 1.5 Quest Givers across the map (note: Josef Joseal's standalone Enemy/Boss card was archived as he now appears exclusively during the Seal The Deal NPC quest sequence):",
+        "title": "Key Merchants, Valentine NPC & Ability Trainers",
+        "content": "Notable NPCs, Trainers, UPDATE 2 Valentine transfers, and Quest Givers across Oahu:",
         "table": {
           "headers": [
             "NPC Name",
@@ -3544,16 +3580,22 @@ export const guides: Guide[] = [
           ],
           "rows": [
             [
+              "Valentine (NEW UPDATE 2)",
+              "Cross-Slot Item Transfers",
+              "Behind Clocktower near The Docks",
+              "Sends items to another character slot's Gifts tab (1,000 Dalas)"
+            ],
+            [
               "Meryl Mei Qi & D'Arby",
-              "Storyline & Stand Chip Vault",
-              "Downtown / Royal Palm Casino",
-              "Smartphone (Z) & Stand Storage"
+              "Storyline & Stand Storage Chips",
+              "Downtown / The Docks",
+              "Smartphone (Z) & expanded D'Arby Stand Storage Slots"
             ],
             [
               "Donatello",
-              "Raid Queue NPC",
+              "Bizarre Adventure Raid Queue",
               "Park near Museum of Oahu",
-              "Nijimura House (25+), Train (40+), 77 Rings (45+)"
+              "Nijimura (25+), HS (35+), Train (40+), 77 Rings (45+), Underworld (50+), Dio's Castle (65+)"
             ],
             [
               "Wandering Trader",
@@ -3608,7 +3650,7 @@ export const guides: Guide[] = [
       {
         "id": "raid-portals",
         "title": "Raid Entrances & Dungeon Waypoints",
-        "content": "Speak with Donatello in the park near the Museum of Oahu to launch any Raid (Nijimura House 25+, Highway Star 35+, Passione Train 40+, or 77 Rings 45+). Each Raid carries its own dedicated Token Shop vendor featuring exclusive Arrows, Accessories, and Pinnacle Stand Chips."
+        "content": "Speak with Donatello in the park near the Museum of Oahu to launch all 6 Bizarre Adventure Raids: Nijimura House (25+), Highway Star (35+), Passione Train (40+), 77 Rings (45+), Tropical Underworld (50+), and Dio's Castle (65+)."
       }
     ]
   },
@@ -3693,51 +3735,51 @@ export const guides: Guide[] = [
       },
       {
         "id": "world-bosses",
-        "title": "World Bosses & Special Drop Pools",
-        "content": "World Bosses spawn on fixed timers across Honolulu. Defeating them grants massive server-wide bounties and exclusive gear:",
+        "title": "World Bosses & UPDATE 2 Raid Elites",
+        "content": "Official Trello World Boss cards (DIO, Jotaro, and the UPDATE 2 Weather Report World Boss) specify damage-scaled drops—spawn timers and exact % drop rates are Not officially published. UPDATE 2 also added Enemy/Boss cards for Part 1 Dio Brando, Bruford, Eijkman, Donatello, and Hawaii Warrior:",
         "table": {
           "headers": [
             "Boss Name",
-            "Spawn Timer",
-            "Health (HP)",
+            "Spawn Condition",
+            "Health / Kit",
             "Location",
-            "Exclusive Drops"
+            "Official Drops"
           ],
           "rows": [
             [
-              "Rohan Kishibe",
-              "30 Minutes",
-              "350 HP",
-              "Rohan's Villa Study",
-              "Heaven's Door Hat / G-Pen"
+              "Weather Report (UPDATE 2)",
+              "Not officially published",
+              "Weather Report (4 Elements)",
+              "World Event",
+              "Damage-scaled: Weather Report's Jacket, Pants & Stand Chip"
             ],
             [
-              "Ningbo (200 Balloons)",
-              "45 Minutes",
-              "280 HP",
-              "Shopping Promenade",
-              "Ningbo's Hat & Pants"
+              "Jotaro",
+              "Spawns during the day (timer Not published)",
+              "800 HP · Star Platinum",
+              "World Event",
+              "Damage-scaled: Mysterious Arrow, Jotaro Set & SP Chip"
             ],
             [
-              "Charming Man",
-              "45 Minutes",
-              "225 HP",
-              "Harbor Pier 4",
-              "Charming Man's Outfit"
+              "DIO",
+              "Spawns during the night (timer Not published)",
+              "1,000 HP · The World + Vamp",
+              "World Event",
+              "Damage-scaled: Stone Mask, Mysterious Arrow, DIO Set & TW Chip"
             ],
             [
-              "Hubert (The World)",
-              "60 Minutes",
-              "550 HP",
-              "Construction Top",
-              "1x Lucky Arrow / The World Chip"
+              "Dio Brando (Part 1), Bruford & Eijkman",
+              "Raid Encounters",
+              "Vampire / Pluck / Spear",
+              "77 Rings (45+) & Dio's Castle (65+)",
+              "Part 1 Dio Set, DIO's Diary (77 Rings), Bruford/Eijkman/Doobie gear"
             ],
             [
-              "DIO Phantom",
-              "90 Minutes",
-              "1,200 HP",
-              "Ancient Shrine Crypt",
-              "Stone Mask / DIO's Set"
+              "Donatello & Hawaii Warrior",
+              "Raid Encounters",
+              "Under World & Ihe Spear",
+              "Tropical Underworld (50+)",
+              "Ihe spear weapon, Mysterious Doctor Gear & Pure Stand Mode"
             ]
           ]
         }
@@ -3751,11 +3793,11 @@ export const guides: Guide[] = [
   },
   {
     "slug": "world-events",
-    "title": "Stand Out World Events Guide: Wandering Trader, Money Transport & Weather",
+    "title": "Stand Out World Events Guide: Weather Report Boss, Trader, Money Van & Weather",
     "category": "Progression",
-    "description": "Complete World Events guide for UPDATE 1.5: Docks Wandering Trader trades & boss drops, Money Transport ($10k + 6 Arrow Parts), Turkey Tendency wrap-up, Meteors, and Thunderstorms.",
-    "readingTime": "9 min read",
-    "updatedDate": "2026-12-04",
+    "description": "Complete World Events guide for UPDATE 2: new Weather Report World Boss (Jacket, Pants & Stand Chip), DIO (Night), Jotaro (Day), Wandering Trader, Money Transport & beach seal petting.",
+    "readingTime": "10 min read",
+    "updatedDate": "2026-12-07",
     "tableOfContents": [
       {
         "id": "event-types",
@@ -3796,9 +3838,9 @@ export const guides: Guide[] = [
       },
       {
         "id": "supply-airdrops",
-        "title": "Wandering Trader (Docks) & Money Transport SWAT Van",
-        "content": "UPDATE 1.5 replaced static event downtime with the Docks Wandering Trader while Money Transport continues patrolling city roads. Hitting the Money Transport SWAT van detonates it, ejects 4 Cop NPCs, and drops 6 Arrow Parts plus 10,000 Coins. Meanwhile, the Wandering Trader spawns near The Docks carrying a randomized item pool—exchange 10 Mysterious, Lucky, or Bizarre Arrows of the same type for a random reward, or wait a few minutes for 'I WANNA TALK TO THE MANAGER' to trigger his Stand-user Boss fight for the Merchant Set (Hat, Pants, Jacket).",
-        "warning": "Combat-tagged players fleeing into open ocean trigger Clash (formerly Bizarre Shark), who leaps from the water if it smells blood."
+        "title": "Weather Report World Boss, DIO, Jotaro, Trader & Money Van",
+        "content": "UPDATE 2 added the overworld Weather Report World Boss alongside classic World Bosses DIO (Night, 1,000 HP) and Jotaro (Day, 800 HP). All three use damage-scaled drop rolls—contributing high damage counts even without landing the final hit (Dec 6 hotfix also renders only your own rainbow on Weather Report Boss to save FPS). Weather Report can drop Weather Report's Jacket, Weather Report's Pants (-1 Heavy Weather EX as a set + 10% Elemental DMG), and a Weather Report Stand Chip. Note: official Trello cards list neither exact spawn timers nor % drop rates (Not officially published). Meanwhile, hitting the Money Transport SWAT van spawns 4 Cops and drops 6 Arrow Parts + 10,000 Coins, and the Docks Wandering Trader lets you trade 10 identical arrows or fight 'I WANNA TALK TO THE MANAGER' for the Merchant Set.",
+        "warning": "Combat-tagged players fleeing into open ocean trigger Clash (formerly Bizarre Shark). Do not mistake beach seals for hostile targets in UPDATE 2: each player can 'pet' a living beach seal once for a 1% chance at Sailor Hat or Sailor Scarf!"
       },
       {
         "id": "weather-cycles",
@@ -3903,11 +3945,11 @@ export const guides: Guide[] = [
   },
   {
     "slug": "eliminations-and-parties",
-    "title": "Stand Out Eliminations & Parties Guide: Squad Combat & Bounty XP",
+    "title": "Stand Out Eliminations & Parties Guide: UPDATE 2 Tickets, Risotto Drops & Squads",
     "category": "Combat & Moves",
-    "description": "Master squad dynamics and player eliminations in STAND OUT. Group EXP sharing, party buffs, bounty hunting, and PvP combat rewards.",
+    "description": "Master Ticket Eliminations & Squad Parties in UPDATE 2: 5-ticket cap, level-scaled EXP, 200 Dalas wins, entrance fee refunds, Risotto (Metallica) & Johngalli A outfit drops.",
     "readingTime": "9 min read",
-    "updatedDate": "2026-11-23",
+    "updatedDate": "2026-12-07",
     "tableOfContents": [
       {
         "id": "party-system",
@@ -3948,14 +3990,14 @@ export const guides: Guide[] = [
       },
       {
         "id": "eliminations",
-        "title": "Player Eliminations & Bounty Points",
-        "content": "Registering player eliminations in open PvP zones or the 1v1 Ranked Arena grants Bounty Points. High bounty players appear on the public board with red name tags; hunting them down awards up to $10,000 Dalas per takedown.",
-        "warning": "Killing passive civilian players repeatedly flags you as a Notorious Outlaw, allowing anyone to attack you without reputation loss."
+        "title": "UPDATE 2 Ticket Eliminations, 200 Dalas Wins & Risotto Drops",
+        "content": "UPDATE 2 (Dec 5, 2026) reworked Player Eliminations around a new Ticket System: every player starts with 5 Elimination Tickets (max capacity 5) and earns additional tickets simply by playing (completing bounties, winning invasions, etc.—Dec 6 hotfix stopped tickets from blocking item-count bounties). Elimination EXP now scales directly with your character level, wins pay 200 Dalas plus refund your entrance fee, and player eliminations can drop the Risotto (Metallica Hat, Jacket, Pants) and Johngalli A outfits!",
+        "warning": "Passione faction gangs still enjoy +20% Coins & EXP on Eliminations and Invasions; pair that with Metallica Jacket/Pants for +15% Bleed DMG, +10% Hunter's Pay & +1 Invader's Token."
       },
       {
         "id": "synergies",
         "title": "Ideal Squad Compositions",
-        "content": "For 77 Rings raids and gang wars, the optimal party composition consists of: 1 Main Tank / Disrupter (The Hustle or White Snake), 1 Time Stop Burst DPS (Star Platinum or The World), 1 Long-Range Zoner (November Rain or Emperor), and 1 Support Healer (Crazy Diamond or Cinderella)."
+        "content": "For high-tier Lv50–65+ raids and gang wars, optimal 4-player squads pair 1 Tank (White Album or Yellow Temperance), 2 Burst/Elemental DPS (Weather Report, Star Platinum, or King Crimson), and 1 Zoner/Support (Manhattan Transfer, Crazy Diamond, or Mysterious Doctor Gear healer)."
       }
     ]
   },
@@ -4042,7 +4084,7 @@ export const guides: Guide[] = [
       {
         "id": "avatar-clothing",
         "title": "Equipping Accessories & Outfits",
-        "content": "Unlike standard Roblox avatar customization, accessories in STAND OUT (like DIO's Jacket or Blackmore's Mask) attach directly over your character model and confer active gameplay stat buffs alongside their visual design."
+        "content": "Unlike standard Roblox avatar customization, accessories in STAND OUT attach directly over your character model and confer active stat buffs. Note that UPDATE 2 enforces Builder ownership for publishing custom outfits (only players with Accessory Builder unlocked can publish outfits)."
       },
       {
         "id": "pose-animations",
@@ -4262,7 +4304,7 @@ export const guides: Guide[] = [
       {
         "id": "boss-strats",
         "title": "Beating Okuyasu (The Hand) & Keicho (Bad Company)",
-        "content": "Remember that UPDATE 1.5 enabled NPCs to trigger the 50-second Universal Evasive—do not burn your entire cooldown burst blindly when Okuyasu or Keicho still have Evasive ready. Lure Okuyasu smoothly onto the front lawn where his Erasure leaps have room to dodge, then watch visual flash warnings in the cramped attic when Keicho fires Tank shells and Helicopter missiles.",
+        "content": "Remember that NPCs actively trigger Universal Evasive—do not burn your entire cooldown burst blindly when Okuyasu or Keicho still have Evasive ready. UPDATE 2 also added Okuyasu's Money Sign (+3 Ability, +2 Health, +2% Money earned) to Nijimura House plus +15% Normal / +5% Hard raid EXP!",
         "tips": [
           "White Album (+10% Suit DR), Six Pistols (Crossfire corners), and Crazy Diamond co-op heals make farming Nijimura House effortless from Level 25 onward."
         ]
@@ -4631,13 +4673,502 @@ export const guides: Guide[] = [
       {
         "id": "player-checklist",
         "title": "Day-One Action Checklist & Working Codes",
-        "content": "Follow this quick checklist to capture every UPDATE 1.5 & December 1–3 upgrade immediately:",
+        "content": "Historical Note: UPDATE 1.5 launched Nov 29 (now superseded by Dec 5–6 UPDATE 2, though Time Stop, Barrage & Hybrid foundations still apply). Follow this reference checklist while noting that UPDATE 1.5 codes listed below expired in UPDATE 2:",
         "steps": [
-          "Redeem all 3 live Codes (Z key Phone -> Gifts): IMSORRYBANDITS (1 Bizarre Arrow), 300KMEMBERS! (1 Bizarre, 1 Lucky, 3,000 Dalas, 30m 2x Dalas & 2x EXP), and COOLPATCHBRO (10 Mysterious Arrows).",
+          "[EXPIRED IN UPDATE 2] Historical Nov 29 Codes were IMSORRYBANDITS, 300KMEMBERS!, and COOLPATCHBRO — redeem current UPDATE 2 codes 300KLIKESWOW and WEATHERREPORT instead.",
           "Clear 'Affordable Bamboozle' (behind Rohan's Villa) for +8 First Clear Mysterious Arrows + 1 free Part 4 Focus Arrow, and 'Number One' (Bricky) for Angelo's Eye + Lucky & Bizarre Arrows.",
           "Wait for a Thunderstorm to complete 'The Honored One' near Bobby for Six Eyes + Crumpled Tinfoil Hat (and craft Doom Repeller), and clear 'Seal The Deal' at The Shore for Joseal Badge.",
           "Farm Nijimura House Raid (25+) tokens for Part 4 Focus Arrows, or spend Tarkus's Helmet (+12% DR buff!) in 77 Rings Raid (45+)."
         ]
+      }
+    ]
+  },
+  {
+    "slug": "update-2",
+    "title": "Stand Out UPDATE 2 Patch Guide (Dec 5–6): Weather Report, Level 100 & Raids",
+    "category": "Combat & Moves",
+    "description": "Everything released in Roblox STAND OUT UPDATE 2 (Dec 5) and December 6 hotfixes: Weather Report, Manhattan Transfer, Level 100 (300 SP), Tropical Underworld, Dio's Castle, Part 6 Arrow & Codes.",
+    "readingTime": "10 min read",
+    "updatedDate": "2026-12-07",
+    "tableOfContents": [
+      {
+        "id": "headline-content",
+        "title": "Weather Report, Manhattan Transfer, Level 100 & Part 6 Arrow"
+      },
+      {
+        "id": "raids-and-world-boss",
+        "title": "Two New Raids (50+/65+), 77 Rings Part 1 Dio & Weather Report Boss"
+      },
+      {
+        "id": "dec-6-hotfixes",
+        "title": "December 6 Hotfixes & Balance Adjustments"
+      },
+      {
+        "id": "update-2-checklist",
+        "title": "Day-One UPDATE 2 Checklist & Active Codes"
+      }
+    ],
+    "sections": [
+      {
+        "id": "headline-content",
+        "title": "Weather Report, Manhattan Transfer, Level 100 & Part 6 Arrow",
+        "content": "UPDATE 2 launched on December 5, 2026 (23:26 UTC / Dec 6 CST) and pushed STAND OUT's maximum level cap from 75 to Level 100 (300 Stat Points at 3 SP/level), added Pinnacle Stand Weather Report (4 elements) and Legendary Stand Manhattan Transfer alongside Mysterious Arrow [Part 6], restored Dolly Dagger back into Exclusive Stands, separated weapons (Pluck + new Ihe spear) into a dedicated Weapon Slot, and introduced Pure Stand Mode (Universal Stand Mode + Lv50+ Stand Proud).",
+        "steps": [
+          "Level 100 Cap (300 SP): Official Stats card now confirms Level 100 max (300 points; keep checking Archive for soft caps centered around 166 per stat).",
+          "Weather Report (Pinnacle, Part 6): 4 elemental stances (Wind, Rain, Storm, Hail), elemental reactions, 4-EX Heavy Weather (3 EX with full Weather Report Set), and Dec 6 mid-action stance swapping.",
+          "Manhattan Transfer (Legendary, Part 6): Long-range wind sniper Stand with Pilot Mode, Drift/Assemble/Boom Headshot, Dec 6 2.5x sniper lock-on buff + out-of-combat lock, and Cane hyperarmor.",
+          "Dolly Dagger Restored: Returned to live Exclusive Stands after its Nov 30 Phantasmagoria Burst rework; unlocked via Ranked ELO."
+        ]
+      },
+      {
+        "id": "raids-and-world-boss",
+        "title": "Two New Raids (50+/65+), 77 Rings Part 1 Dio & Weather Report Boss",
+        "content": "PvE endgame expanded dramatically alongside Ranked and Eliminations reworks:",
+        "steps": [
+          "Tropical Underworld / Tropic Underworld (50+): Drops Pure Stand Mode, Strength-scaling Ihe spear, and Mysterious Doctor Gear.",
+          "Dio's Castle (65+): Drops 12 accessories (Bruford, Eijkman, Doobie, Part 1 Dio Brando & Sinful Hat); Dec 6 added knife/vamp waves, buffed Dio combos, nerfed solo Dio, and enabled invader wins.",
+          "77 Rings & World Events: Stage 5 shrine boss became Part 1 Dio (+ DIO's Diary & Part 1 Dio Set); Weather Report World Boss drops damage-scaled Jacket, Pants & Stand Chip; ALL raids give +15% Normal / +5% Hard EXP.",
+          "Systems & QoL: Valentine NPC transfers items across slots for 1,000 Dalas; 2 new Stand slots (Dalas + Robux) & D'Arby slots; 5-Ticket Eliminations (Risotto drops); 300-ELO Ranked (+40% gain / -50% loss / 2x EXP / Rokakakas in Shop); Passione Shotgun Traps; 1% Sailor Hat/Scarf from petting beach seals once."
+        ]
+      },
+      {
+        "id": "dec-6-hotfixes",
+        "title": "December 6 Hotfixes & Balance Adjustments",
+        "content": "Follow-up patches on December 6 refined multiple UPDATE 2 systems (new servers only):",
+        "steps": [
+          "Weather Report can swap elements mid-action; Weather Report Boss displays only your personal rainbow for FPS.",
+          "Manhattan Transfer sniper range increased 2.5x and can lock onto out-of-combat targets; Cane skills gained hyperarmor.",
+          "Dio's Castle encounters tuned with fewer waves + knife/vamp NPCs, buffed Dio moveset / nerfed solo difficulty, and working invasions/invader wins.",
+          "In-game Archive updated with deeper stat-cap details (developers confirmed Mandom shovel was NOT nerfed), BDTH gained 3 total trap slots, Valentine gained clarifying Gifts dialogue, and Tarkus room floor bugs / Under World Hawaii Warrior / Donatello softlock were fixed."
+        ]
+      },
+      {
+        "id": "update-2-checklist",
+        "title": "Day-One UPDATE 2 Checklist & Active Codes",
+        "content": "Complete these priority actions first in any fresh UPDATE 2 server:",
+        "steps": [
+          "Redeem the 2 active UPDATE 2 codes in Phone -> Gifts: 300KLIKESWOW (4 Lucky Arrows, 2,500 Dalas, 30m 2x Dalas) and WEATHERREPORT (2 Bizarre Arrows, 30m 2x EXP). Legacy IMSORRYBANDITS, 300KMEMBERS!, and COOLPATCHBRO are now expired.",
+          "Push past Level 75 toward Level 100 using Weather Report's 2x EXP timer + buffed Raids (+15% Normal / +5% Hard) or 2x Ranked Win EXP.",
+          "Farm Tropical Underworld (50+) for Pure Stand Mode & Ihe spear, challenge Dio's Castle (65+) with a squad or solo, and hunt Weather Report World Boss for your 3-EX Heavy Weather set.",
+          "Visit beach seals once to test your 1% Sailor Hat / Sailor Scarf roll, and visit Valentine behind the Docks clocktower to shuttle loot between slots for 1,000 Dalas."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "tropic-underworld-raid",
+    "title": "Tropic Underworld (Tropical Underworld) Raid Guide (50+): Ihe, Pure Mode & Gear",
+    "category": "Endgame & Raids",
+    "description": "Complete guide to STAND OUT's Level 50+ Tropic Underworld / Tropical Underworld Raid added in UPDATE 2: Donatello entry, Pure Stand Mode drops, Ihe spear, Mysterious Doctor Gear & transparency notes.",
+    "readingTime": "7 min read",
+    "updatedDate": "2026-12-07",
+    "tableOfContents": [
+      {
+        "id": "entry-naming",
+        "title": "Official Naming, Level 50+ Gate & Donatello Queue"
+      },
+      {
+        "id": "stages-and-foes",
+        "title": "Known Enemies (Donatello, Hawaii Warrior) & Unpublished Stage Info"
+      },
+      {
+        "id": "drops-and-shop",
+        "title": "Confirmed Drops (Ihe, Doctor Gear, Pure Mode) & Shop Notice"
+      },
+      {
+        "id": "builds-and-tips",
+        "title": "Recommended Level 50–100 Strategy & Normal/Hard EXP"
+      }
+    ],
+    "sections": [
+      {
+        "id": "entry-naming",
+        "title": "Official Naming, Level 50+ Gate & Donatello Queue",
+        "content": "Added in UPDATE 2 (December 5, 2026), the 50+ raid goes by two official Studio Umbra spellings: the changelog calls it Tropic Underworld while the official Trello Bizarre Adventures card titles it Tropical Underworld (50+). Like every raid in STAND OUT, you queue by speaking to Donatello in the park near the Museum of Oahu (requires Level 50+ recommended).",
+        "steps": [
+          "Official Gate: Level 50+ (no separate ticket cost or storyline prerequisite is published on Trello).",
+          "Queue NPC: Speak with Donatello near the Museum of Oahu; both Normal (+15% UPDATE 2 EXP) and Hard (+5% EXP) raid modes follow standard 25m/20m win cooldowns (losses incur no cooldown).",
+          "Dec 6 Stability Fixes: December 6 hotfixes enabled PvP invasions on the new UPDATE 2 raids and resolved a Donatello raid softlock."
+        ]
+      },
+      {
+        "id": "stages-and-foes",
+        "title": "Known Enemies (Donatello, Hawaii Warrior) & Unpublished Stage Info",
+        "content": "Unlike the older Train and 77 Rings cards, the Tropical Underworld (50+) Trello card currently publishes only the 50+ level tag and an environment screenshot—exact wave order, room names, and boss HP values remain Not officially published. However, December 6 Enemy cards and patch notes link two key combatants directly to this content: Donatello (commanding Under World) and the Hawaii Warrior (wielding the new Ihe spear; Dec 6 also fixed Under World summoning the updated Hawaiian volcano warrior).",
+        "warning": "Because Trello does not publish an official stage-by-stage checklist or exact wave timer for Tropic / Tropical Underworld yet, we list wave structure and shop prices as Not officially published rather than guessing from the banner screenshot."
+      },
+      {
+        "id": "drops-and-shop",
+        "title": "Confirmed Drops (Ihe, Doctor Gear, Pure Mode) & Shop Notice",
+        "content": "Official Trello cards and UPDATE 2 patch notes confirm three marquee rewards tied to Tropical Underworld (exact drop % rates and Tropical Underworld Shop item lists/prices remain Not officially published):",
+        "table": {
+          "headers": [
+            "Reward / Item",
+            "Category",
+            "Verified Stats & Mechanics",
+            "Drop Rate / Cost"
+          ],
+          "rows": [
+            [
+              "Pure Stand Mode",
+              "System / Mode Drop",
+              "Changelog confirms 'Pure stand mode drops from underworld raid' (pairs with Stand Proud Lv50+ EX & Universal Stand Mode)",
+              "Not officially published"
+            ],
+            [
+              "Ihe",
+              "Weapon Slot Spear",
+              "100% Strength scaling: M1s 3/3/4 (7.2/7.2/9.6 max), M2 6 (14.4), Ihe Stab 6 (14.4, 17s CD), Ihe Throw 4 + Rip-out 5.5 (9.6 + 13.2, 24s CD); usable on Pure Stands",
+              "Not officially published"
+            ],
+            [
+              "Mysterious Doctor Gear",
+              "Accessory",
+              "+4 Ability, -3 Strength, +14 Health · Bond to Save The Others: +50% incoming healing penalty (less self-heal), +20% outgoing healing to teammates",
+              "Not officially published"
+            ],
+            [
+              "Tropical Underworld Shop",
+              "Raid Vendor",
+              "Trello card shows banner attachment only — stock list, prices, and currency are not posted yet",
+              "Not officially published"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "builds-and-tips",
+        "title": "Recommended Level 50–100 Strategy & Normal/Hard EXP",
+        "content": "Approach Tropical Underworld at Level 50+ with at least 60–80 Health invested (working toward Level 100 / 300 SP caps). Use Normal mode first (+15% UPDATE 2 EXP buff, 25m cooldown on clear) to learn Hawaii Warrior spear timings before tackling Hard mode (+5% EXP buff) or bracing for UPDATE 2's active PvP invasions.",
+        "tips": [
+          "Block or Parry Ihe thrusts carefully—both Ihe Stab and Ihe Throw can be blocked or parried, though an impaled spear can be ripped out for heavy ragdoll damage.",
+          "Bring Crazy Diamond, Weather Report, or White Album to stabilize volcanic attrition and keep fragile DPS alive."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "dios-castle-raid",
+    "title": "Dio's Castle Raid Guide (65+): Dec 6 Fixes, 12 Accessory Drops & Strategy",
+    "category": "Endgame & Raids",
+    "description": "Complete guide to STAND OUT's highest-level Level 65+ Dio's Castle Raid added in UPDATE 2: Dec 6 wave/solo/invader fixes, Bruford/Eijkman/Doobie/Part 1 Dio drops & transparency notes.",
+    "readingTime": "9 min read",
+    "updatedDate": "2026-12-07",
+    "tableOfContents": [
+      {
+        "id": "castle-entry",
+        "title": "Level 65+ Requirement, Donatello Entry & Dec 6 Hotfixes"
+      },
+      {
+        "id": "castle-bosses",
+        "title": "Enemy Roster (Part 1 Dio, Bruford, Eijkman) & Dark Rooms"
+      },
+      {
+        "id": "castle-drops",
+        "title": "All 12 Sourced Dio's Castle Accessories (And DIO's Diary Note)"
+      },
+      {
+        "id": "castle-strategy",
+        "title": "Solo vs. Squad Tactics, Invasions & Shop Notice"
+      }
+    ],
+    "sections": [
+      {
+        "id": "castle-entry",
+        "title": "Level 65+ Requirement, Donatello Entry & Dec 6 Hotfixes",
+        "content": "Dio's Castle (65+) is STAND OUT's premier endgame raid added in UPDATE 2 (December 5, 2026) to leverage the new Level 100 cap (300 SP). Queue through Donatello near the Museum of Oahu park. While Trello's Dio's Castle (65+) card publishes only the level tag and castle banner, December 6 Discord patch notes documented several critical live gameplay updates.",
+        "steps": [
+          "Dec 6 Wave Streamlining: Some encounters now feature fewer overall waves, with selected waves replaced by knife-wielding and Vampire NPCs.",
+          "Dec 6 Dio Boss & Solo Balance: The Dio boss received expanded moves and combos overall, while receiving a dedicated solo-mode nerf so solo clears remain achievable.",
+          "Dec 6 Invasions Enabled & Fixed: Invasions now function properly inside Dio's Castle and invaders can legitimately claim raid wins.",
+          "Normal vs. Hard EXP: Benefits from UPDATE 2's global raid EXP boost (+15% Normal / +5% Hard)."
+        ]
+      },
+      {
+        "id": "castle-bosses",
+        "title": "Enemy Roster (Part 1 Dio, Bruford, Eijkman) & Dark Rooms",
+        "content": "Although exact wave order and room-by-room objectives remain Not officially published on Trello, official Dec 6 Enemy cards and all 12 linked Accessory cards revolve around Part 1 Phantom Blood antagonists:",
+        "steps": [
+          "Dio Brando (Part 1 — Vampire): High-threat vampire boss with expanded Dec 6 combos; drops Part 1 Dio Brando Jacket/Pants (remember DIO's Diary is sourced from 77 Rings Raid, NOT Dio's Castle!).",
+          "Bruford (Pluck + Vampire): Sword-wielding dark knight whose set boosts Blade Damage and Pluck M1 swing speed (+15%).",
+          "Eijkman (Spear + Vampire): Thunder-resilient spear fighter tied to Eijkman's Armor/Leggings lightning-mitigation pieces.",
+          "Lighting Utility: Consider packing UPDATE 2's Flashlight accessory if navigating dark interior corridors (detaches if enemies deal 25% max HP)."
+        ]
+      },
+      {
+        "id": "castle-drops",
+        "title": "All 12 Sourced Dio's Castle Accessories (And DIO's Diary Note)",
+        "content": "Every Accessory below links directly to Dio's Castle (65+) on Trello (individual % drop rates and Dio's Castle Shop items/prices remain Not officially published):",
+        "table": {
+          "headers": [
+            "Accessory",
+            "Flat Stat Bonuses",
+            "Passives & Set Bonus"
+          ],
+          "rows": [
+            [
+              "Bruford's Armor / Leggings",
+              "Armor: +3 Abil, +10 Str, +7 HP · Leggings: +3 Abil, +7 Str, +7 HP",
+              "+5% Blade DMG each · 2-Piece Set: +15% Pluck M1 speed"
+            ],
+            [
+              "Bruford's Diadem",
+              "+10 Abil, +3 Str, -2 HP",
+              "Champion Swimmer +25%"
+            ],
+            [
+              "Dio Brando's Jacket / Pants (Part 1)",
+              "Jacket: +10 Abil, +7 Str, +3 HP · Pants: +10 Abil, +3 Str, +3 HP",
+              "+5% Blood gain each · 2-Piece Set: +13 Abil, Blood Bank +15 (also 77 Rings)"
+            ],
+            [
+              "Eijkman's Armor / Leggings",
+              "Armor: +8 Abil, +3 Str, +12 HP · Leggings: +3 Abil, +4 Str, +6 HP",
+              "+3% Blade DMG each · +23% Thunder DR · 37% Absorbing Leggings proc"
+            ],
+            [
+              "Doobie's Jacket / Pants",
+              "Jacket: +4 Abil, +8 Str, +6 HP · Pants: +4 Abil, +5 Str, +6 HP",
+              "+5% Knockback Res / -5% Status Duration · 2-Piece Set: Snake Bite"
+            ],
+            [
+              "Doobie's Hat / Doobie Scarf",
+              "Hat: +6 Abil, +2 Str, +4 HP · Scarf: +6 Abil, +1 Str, +8 HP",
+              "+5% Blood gain (Hat) · +10% Cold resistance (Scarf)"
+            ],
+            [
+              "Sinful Hat",
+              "+5 Abil, +5 Str, +3 HP",
+              "Standalone high-stat headwear"
+            ]
+          ]
+        },
+        "warning": "Important Clarification: DIO's Diary (+5 Abil, +2 Str, +2 HP, +15% Menacing Pose) officially drops from the 77 Rings Raid (45+), NOT Dio's Castle—and Dio's Castle Shop stock/currency/prices remain Not officially published on Trello."
+      },
+      {
+        "id": "castle-strategy",
+        "title": "Solo vs. Squad Tactics, Invasions & Shop Notice",
+        "content": "Before stepping into Dio's Castle (65+), finish pushing toward Level 80–100 (240–300 SP) so you have 100–130+ Health alongside your offensive stat cap. Thanks to December 6's solo Dio difficulty nerf, optimized Hamon (especially Jonathan/Zeppeli) or sustained high-burst stands (Weather Report, Star Platinum, King Crimson, SPTW) can attempt solo runs, while 2–4 player squads benefit massively from bringing a healer running Mysterious Doctor Gear.",
+        "tips": [
+          "Remember Dio's Castle Shop stock, token cost, and drop percentages are Not officially published—avoid rumors claiming fixed 1% or 100-Token costs until confirmed in-game or on Trello.",
+          "Watch out for active PvP invaders now that December 6 enabled full invasions and invader victory credit in Dio's Castle."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "part-6-arrow",
+    "title": "Mysterious Arrow [Part 6] Guide: Stone Ocean Pool, Bundle & Drop Odds Notice",
+    "category": "Progression",
+    "description": "Everything verified about UPDATE 2's Mysterious Arrow [Part 6]: how to obtain it (Part 6 Bundle & drops), Stone Ocean Stands inside Part 6 (Weather Report & Manhattan Transfer), and transparent Not officially published rate disclaimers.",
+    "readingTime": "6 min read",
+    "updatedDate": "2026-12-07",
+    "tableOfContents": [
+      {
+        "id": "part6-overview",
+        "title": "How to Get Mysterious Arrow [Part 6] & Bundle Changes"
+      },
+      {
+        "id": "part6-pool",
+        "title": "Stone Ocean (Part 6) Stand Pool Compatibility"
+      },
+      {
+        "id": "part6-rates",
+        "title": "Drop Rates & Crafting Status (Not Officially Published)"
+      },
+      {
+        "id": "lucky-bizarre-vs-part6",
+        "title": "Part 6 Arrow vs. Lucky & Bizarre Arrows"
+      }
+    ],
+    "sections": [
+      {
+        "id": "part6-overview",
+        "title": "How to Get Mysterious Arrow [Part 6] & Bundle Changes",
+        "content": "UPDATE 2 (December 5, 2026) introduced the Part 6 Arrow (Mysterious Arrow [Part 6]) alongside the new Part 6 Bundle in the Robux store—which replaced the legacy Deluxe Bundle (Dec 5–6 hotfixes ensured the Part 6 pack is purchasable in supported regions, alongside non-gambling regional alternative bundles).",
+        "steps": [
+          "Part 6 Bundle: Direct purchase source verified in the UPDATE 2 shop changelog replacing the Deluxe Bundle.",
+          "In-Game Drops / Token Shops: Official Trello Item and new Raid Shop cards (Tropical Underworld & Dio's Castle) do not yet list a Part 6 Arrow crafting formula or fixed token price."
+        ]
+      },
+      {
+        "id": "part6-pool",
+        "title": "Stone Ocean (Part 6) Stand Pool Compatibility",
+        "content": "Mysterious Arrow [Part 6] restricts summons strictly to JoJo Part 6: Stone Ocean Arrow Stands, excluding Part 3, 4, 5, 7, 8, and 9 rolls. Note which Part 6 Stands are actually live in the Arrow pool versus unreleased dev cards:",
+        "table": {
+          "headers": [
+            "Part 6 Stand",
+            "Rarity & Type",
+            "Status in Arrow Pool",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Weather Report",
+              "Pinnacle (Physical / Element)",
+              "Released in UPDATE 2",
+              "4-element stance switcher; also drops as Stand Chip from Weather Report World Boss"
+            ],
+            [
+              "Manhattan Transfer",
+              "Legendary",
+              "Released in UPDATE 2",
+              "Sniper pilot Stand (2.5x Dec 6 range buff + Cane hyperarmor)"
+            ],
+            [
+              "Burning Down The House",
+              "Legendary (Space)",
+              "Live Part 6 (Storyline-locked check)",
+              "Check Storyline Ch. 10 unlock prerequisite"
+            ],
+            [
+              "Under World & Smoke On The Water",
+              "Epic",
+              "Live Part 6",
+              "Under World spawns Donatello/Hawaiian warrior; Smoke zones w/ mist"
+            ],
+            [
+              "Yo-Yo Ma",
+              "Rare",
+              "Live Part 6",
+              "Acidic saliva trap bruiser (avoid quest lock mistakes)"
+            ],
+            [
+              "Kiss (Kizz)",
+              "Legendary (Physical)",
+              "Live Part 6 (Check Quest Lock)",
+              "Check Ermes/story requirements if excluded from standard Part rolls"
+            ],
+            [
+              "Whitesnake / C-Moon / Made in Heaven",
+              "Part 6 Unfinished",
+              "NOT LIVE / Unreleased",
+              "Trello Unfinished / In Testing list only ('MIH NOT GETTING ADDED ANYTIME SOON')"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "part6-rates",
+        "title": "Drop Rates & Crafting Status (Not Officially Published)",
+        "content": "CRITICAL TRANSPARENCY NOTICE: Unlike Part 3, Part 4, and Part 5 Arrows (whose Trello cards explicitly document a 5.0% Pinnacle weight and 15x Arrow Parts + 2x Steel Ingots + 1x Wood crafting recipes), Studio Umbra has NOT yet published a dedicated Part 6 Arrow card, Workbench crafting recipe, exact rarity percentages, or individual Stand drop weights.",
+        "warning": "Never copy Part 3/4/5's 5% Pinnacle weight onto Mysterious Arrow [Part 6] or assume equal probabilities across Part 6 stands—all individual Part 6 Arrow rates and crafting formulas remain Not officially published."
+      },
+      {
+        "id": "lucky-bizarre-vs-part6",
+        "title": "Part 6 Arrow vs. Lucky & Bizarre Arrows",
+        "content": "Both Weather Report (Pinnacle) and Manhattan Transfer (Legendary) also live inside the standard general Arrow pool—meaning Mysterious Arrows, Lucky Arrows (34.0% Legendary / 22.1% Mythical / 1.5% Pinnacle across the full pool), and Bizarre Arrows (57.9% Legendary / 37.7% Mythical / 4.4% Pinnacle—such as +2 free from active code WEATHERREPORT!) can roll them too. Remember that Arrow tables distinguish disclosed rarity-tier totals (1.5% / 4.4% Pinnacle) from individual Stand odds.",
+        "tips": [
+          "Test expected multi-roll odds cleanly inside our Arrow Odds Calculator (includes a Part 6 transparency panel!)."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "pure-stand-mode",
+    "title": "Pure Stand Mode Guide: Universal Stand Mode, Stand Proud (50+) & Weapon Slot",
+    "category": "Combat & Moves",
+    "description": "Everything about Pure Stand combat in STAND OUT UPDATE 2: Universal Stand Mode, Level 50+ Stand Proud EX move, Tropical Underworld (50+) drops, and wielding Pluck or Ihe without a Sub-Ability.",
+    "readingTime": "6 min read",
+    "updatedDate": "2026-12-07",
+    "tableOfContents": [
+      {
+        "id": "pure-mode-basics",
+        "title": "What Is Pure Stand Mode (Universal Stand Mode)?"
+      },
+      {
+        "id": "stand-proud",
+        "title": "Stand Proud EX Move (Level 50+ Requirement)"
+      },
+      {
+        "id": "weapon-slot",
+        "title": "UPDATE 2 Weapon Slot: Using Pluck & Ihe on Pure Stands"
+      },
+      {
+        "id": "pure-vs-hybrid",
+        "title": "Pure Stand vs. Hamon/Vampire Hybrids (Lv100 Builds)"
+      }
+    ],
+    "sections": [
+      {
+        "id": "pure-mode-basics",
+        "title": "What Is Pure Stand Mode (Universal Stand Mode)?",
+        "content": "Introduced in UPDATE 2 (December 5, 2026), Pure Stand Mode rewards players who commit to a Pure Stand build (holding NO Hamon or Vampire sub-ability). Per official UPDATE 2 patch notes: 'Universal stand mode added to pure stand' and 'Pure stand mode drops from underworld raid' (Tropical Underworld / Tropic Underworld 50+). To purge an unwanted Sub-Ability safely without touching your Stand, eat a mature Apple or consume a Sapphire Rokakaka.",
+        "tips": [
+          "Remember UPDATE 2 expanded Tropical Underworld (50+) as the confirmed drop source for Pure Stand Mode—check out our Tropical Underworld Raid guide for details."
+        ]
+      },
+      {
+        "id": "stand-proud",
+        "title": "Stand Proud EX Move (Level 50+ Requirement)",
+        "content": "Per the new December 6 official Trello card under Game Mechanics, Stand Proud is an exclusive EX skill unlocked automatically inside an open EX slot for Pure Stand users once they reach character Level 50 or higher.",
+        "steps": [
+          "Clear any active Sub-Ability (eat a grown Apple or Sapphire Roka) so your character is Pure Stand.",
+          "Reach Level 50 or higher (up to the live Level 100 / 300 SP cap).",
+          "Check your Stand moveset for an open EX slot—Stand Proud appears there automatically for Pure Stand builds."
+        ]
+      },
+      {
+        "id": "weapon-slot",
+        "title": "UPDATE 2 Weapon Slot: Using Pluck & Ihe on Pure Stands",
+        "content": "Before UPDATE 2, wielding swords locked you into Martial/Hamon/Vampire sub-ability frameworks. UPDATE 2 converted weapons to a dedicated 'Weapon' slot—officially letting Pure Stand users equip Pluck Sword or the new Strength-scaling Ihe spear directly alongside their Pure Stand (using core weapon attacks without needing Hamon or Vampire skills!).",
+        "steps": [
+          "Pluck Sword (77 Rings + Blacksmith): Pairs with Pure Stands and spikes even higher with Dio's Castle's Bruford Set (+15% Pluck M1 speed & +10% Blade DMG).",
+          "Ihe Spear (Tropical Underworld 50+): Pure Strength weapon (3/3/4 base M1s -> 7.2/7.2/9.6 max; Ihe Stab & Throw + Rip-out) built cleanly for melee Pure Stand Strength hybrids."
+        ]
+      },
+      {
+        "id": "pure-vs-hybrid",
+        "title": "Pure Stand vs. Hamon/Vampire Hybrids (Lv100 Builds)",
+        "content": "Since UPDATE 1.5 cut Hamon and Vampire breathing/dash perks in half (50%) whenever paired with a Stand—and halved sub-ability damage fired during barrages—running Pure Stand Mode lets you dodge hybrid penalties, capture Stand Proud's EX utility + Universal Stand Mode, equip Ihe or Pluck in your Weapon Slot, and pour all 300 Stat Points cleanly into HP, Ability, and Damage."
+      }
+    ]
+  },
+  {
+    "slug": "valentine-npc",
+    "title": "Valentine NPC Guide: Cross-Slot Item Transfers (1,000 Dalas) & Gifts Tab",
+    "category": "Economy",
+    "description": "Where to find the UPDATE 2 Valentine NPC (behind the clocktower near The Docks), how cross-slot item transfers work for 1,000 Dalas, and where transferred items appear (Gifts tab).",
+    "readingTime": "4 min read",
+    "updatedDate": "2026-12-07",
+    "tableOfContents": [
+      {
+        "id": "valentine-location",
+        "title": "Exact Valentine NPC Location (The Docks Clocktower)"
+      },
+      {
+        "id": "transfer-steps",
+        "title": "How Cross-Slot Item Transfers Work (1,000 Dalas -> Gifts Tab)"
+      },
+      {
+        "id": "slot-synergy",
+        "title": "Combining Valentine with UPDATE 2's 2 New Stand Slots"
+      }
+    ],
+    "sections": [
+      {
+        "id": "valentine-location",
+        "title": "Exact Valentine NPC Location (The Docks Clocktower)",
+        "content": "Added in UPDATE 2 (December 5, 2026), the Valentine NPC stands directly behind the clocktower near The Docks (confirmed by the official Trello NPCs card). Developers also added extra explanatory dialogue on December 6 because early players mistook Valentine for an Arrow shop!"
+      },
+      {
+        "id": "transfer-steps",
+        "title": "How Cross-Slot Item Transfers Work (1,000 Dalas -> Gifts Tab)",
+        "content": "Valentine lets you transfer eligible inventory items from your current character slot to another character slot on your account:",
+        "steps": [
+          "Prepare 1,000 Dalas per transfer on the sending character slot.",
+          "Travel to The Docks and walk behind the tall clocktower to speak with Valentine.",
+          "Select the item and target character slot—per December 6 developer clarification, sent items arrive directly in the recipient slot's Smartphone Gifts tab.",
+          "Switch character slots from the main menu, open your Phone -> Gifts tab, and claim your transferred item."
+        ],
+        "tips": [
+          "Ideal for moving Lucky Arrows, Bizarre Arrows, Opal Rokakakas, or duplicate raid Accessories mined on your main Lv100 farmer over to a secondary slot!"
+        ]
+      },
+      {
+        "id": "slot-synergy",
+        "title": "Combining Valentine with UPDATE 2's 2 New Stand Slots",
+        "content": "Alongside Valentine, UPDATE 2 added 2 new Stand slots (1 purchasable with Dalas and 1 with Robux—fixed to be purchasable on Dec 5) plus new D'Arby Stand Storage slots (and slot gifting support). Check our Stand Storage Guide to map D'Arby at The Docks alongside multi-slot progression."
       }
     ]
   }
