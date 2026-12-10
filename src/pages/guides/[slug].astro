@@ -27,13 +27,13 @@ const relatedGuides = guides.filter((g) => g.slug !== guide.slug && g.category =
 ---
 
 <Layout
-  title={`${guide.title} | Stand Out Wiki`}
+  title={guide.seoTitle || `${guide.title} | Stand Out Wiki`}
   description={guide.description}
   canonicalPath={`guides/${guide.slug}`}
   ogType="article"
   breadcrumbs={[
     { label: 'Guides', href: '/guides/' },
-    { label: guide.title }
+    { label: guide.h1 || guide.title }
   ]}
   schemaType="Article"
   dateModified={guide.updatedDate}
@@ -54,7 +54,7 @@ const relatedGuides = guides.filter((g) => g.slug !== guide.slug && g.category =
       </div>
 
       <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight leading-tight">
-        {guide.title}
+        {guide.h1 || guide.title}
       </h1>
 
       <p class="mt-4 text-base text-slate-600 leading-relaxed font-medium">
@@ -64,6 +64,19 @@ const relatedGuides = guides.filter((g) => g.slug !== guide.slug && g.category =
 
     <!-- Above-The-Fold Banner (468x60 Desktop main column / 320x50 Mobile) -->
     <AdTopBanner narrow={true} pageType="guideDetail" className="my-6" />
+
+    {guide.image && (
+      <figure class="mb-8 rounded-2xl overflow-hidden border border-slate-200 bg-slate-900 shadow-sm">
+        <img
+          src={guide.image}
+          alt={guide.imageAlt || guide.h1 || guide.title}
+          class="w-full max-h-[420px] object-cover object-center"
+        />
+        <figcaption class="px-4 py-2.5 text-xs text-slate-300 bg-slate-900 border-t border-slate-800">
+          {guide.imageAlt || guide.h1 || guide.title}
+        </figcaption>
+      </figure>
+    )}
 
     <!-- Table of Contents -->
     <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm mb-10">
@@ -526,6 +539,42 @@ const relatedGuides = guides.filter((g) => g.slug !== guide.slug && g.category =
       </div>
     )}
 
+    {/* Contextual Quick Links for To Become A Fashionista & Ghost Research */}
+    {guide.slug === 'to-become-a-fashionista' && (
+      <div class="mt-10 p-5 rounded-2xl bg-rose-50 border border-rose-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div>
+          <div class="text-xs font-black uppercase tracking-wider text-rose-800">Fashionista &amp; Builder Progression</div>
+          <p class="text-sm font-bold text-slate-900 mt-0.5">
+            Explore outfit publishing rules, Rohan's Catalog ranks, all {accessories.length} accessories, and Meryl's other quests.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-2 shrink-0">
+          <a href="/guides/customizer/" class="px-3.5 py-2 rounded-xl bg-rose-700 text-white text-xs font-bold hover:bg-rose-600 transition-colors">Customizer Guide &rarr;</a>
+          <a href="/catalog/" class="px-3.5 py-2 rounded-xl bg-white border border-rose-200 text-rose-800 text-xs font-bold hover:bg-rose-100 transition-colors">Catalog &amp; Builder</a>
+          <a href="/accessories/" class="px-3.5 py-2 rounded-xl bg-white border border-rose-200 text-rose-800 text-xs font-bold hover:bg-rose-100 transition-colors">All Accessories</a>
+          <a href="/quests/#side-to-become-a-fashionista" class="px-3.5 py-2 rounded-xl bg-white border border-rose-200 text-rose-800 text-xs font-bold hover:bg-rose-100 transition-colors">Quests Entry</a>
+        </div>
+      </div>
+    )}
+
+    {guide.slug === 'ghost-research' && (
+      <div class="mt-10 p-5 rounded-2xl bg-sky-50 border border-sky-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div>
+          <div class="text-xs font-black uppercase tracking-wider text-sky-900">Ghost Research &amp; Newly Added Targets</div>
+          <p class="text-sm font-bold text-slate-900 mt-0.5">
+            Inspect Burning Down The House, the Researched status effect (+10% DMG dealt / -10% taken), Doom Repeller, and the 3 Dec 8–10 additions.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-2 shrink-0">
+          <a href="/stands/burning-down-the-house/" class="px-3.5 py-2 rounded-xl bg-sky-700 text-white text-xs font-bold hover:bg-sky-600 transition-colors">BDTH Moveset &rarr;</a>
+          <a href="/status-effects/#researched" class="px-3.5 py-2 rounded-xl bg-white border border-sky-200 text-sky-900 text-xs font-bold hover:bg-sky-100 transition-colors">Researched Buff</a>
+          <a href="/stands/yellow-temperance/" class="px-3.5 py-2 rounded-xl bg-white border border-sky-200 text-sky-900 text-xs font-bold hover:bg-sky-100 transition-colors">Yellow Temperance</a>
+          <a href="/stands/tubular-bells/" class="px-3.5 py-2 rounded-xl bg-white border border-sky-200 text-sky-900 text-xs font-bold hover:bg-sky-100 transition-colors">Tubular Bells</a>
+          <a href="/stands/smoke-on-the-water/" class="px-3.5 py-2 rounded-xl bg-white border border-sky-200 text-sky-900 text-xs font-bold hover:bg-sky-100 transition-colors">Smoke on the Water</a>
+        </div>
+      </div>
+    )}
+
     {/* Contextual Embedded Tool: Arrow Calculator for arrow guides */}
     {(guide.slug === 'bizarre-arrows' || guide.slug === 'lucky-arrows') && (
       <div class="mt-12 scroll-mt-24" id="calculator">
@@ -567,9 +616,11 @@ const relatedGuides = guides.filter((g) => g.slug !== guide.slug && g.category =
           <span class="text-[11px] font-black uppercase tracking-wider text-purple-700 block">Quick Navigation</span>
           <h2 class="text-sm font-black text-slate-900">Essential STAND OUT Hubs</h2>
           <a href="/stands/" class="block p-2.5 rounded-lg bg-slate-50 hover:bg-emerald-50 font-bold text-slate-800">All {stands.length} Stands ({liveStandsCount} Live) →</a>
+          <a href="/status-effects/" class="block p-2.5 rounded-lg bg-slate-50 hover:bg-emerald-50 font-bold text-slate-800">81 Status Effects Wiki →</a>
           <a href="/tier-list/" class="block p-2.5 rounded-lg bg-slate-50 hover:bg-emerald-50 font-bold text-slate-800">PvP &amp; Raid Tier List →</a>
           <a href="/codes/" class="block p-2.5 rounded-lg bg-slate-50 hover:bg-emerald-50 font-bold text-slate-800">Active Working Codes →</a>
           <a href="/stand-arrows/" class="block p-2.5 rounded-lg bg-slate-50 hover:bg-emerald-50 font-bold text-slate-800">Stand Arrows &amp; Drop Odds →</a>
+          <a href="/guides/to-become-a-fashionista/" class="block p-2.5 rounded-lg bg-slate-50 hover:bg-emerald-50 font-bold text-slate-800">Fashionista Quest Guide →</a>
           <a href="/guides/" class="block p-2.5 rounded-lg bg-slate-50 hover:bg-emerald-50 font-bold text-slate-800">All Walkthrough Guides →</a>
         </div>
 

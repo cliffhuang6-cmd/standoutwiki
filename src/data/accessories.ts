@@ -9,7 +9,14 @@ export const accessories: Accessory[] = [
       "damage": 2,
       "ability": 2
     },
-    "setBonus": null,
+    "setBonus": {
+      "setName": "Blackmore Set",
+      "requiredPieces": [
+        "Blackmore's Jacket",
+        "Blackmore's Pants"
+      ],
+      "effect": "+10% Stand water damage & +5% Soaked duration on you."
+    },
     "dropsFrom": "Not published",
     "image": "/images/accessories/blackmore-s-jacket.webp"
   },
@@ -17,10 +24,10 @@ export const accessories: Accessory[] = [
     "slug": "blackmore-s-mask",
     "name": "Blackmore's Mask",
     "bonuses": {
-      "special": "No bonuses"
+      "special": "Archived on Trello (Dec 9, 2026) — No active bonuses"
     },
     "setBonus": null,
-    "dropsFrom": "Not published",
+    "dropsFrom": "Archived / Removed from active Trello Rewards (Dec 9, 2026)",
     "image": "/images/accessories/blackmore-s-mask.webp"
   },
   {
@@ -31,7 +38,14 @@ export const accessories: Accessory[] = [
       "damage": 2,
       "ability": 1
     },
-    "setBonus": null,
+    "setBonus": {
+      "setName": "Blackmore Set",
+      "requiredPieces": [
+        "Blackmore's Jacket",
+        "Blackmore's Pants"
+      ],
+      "effect": "+10% Stand water damage & +5% Soaked duration on you."
+    },
     "dropsFrom": "Not published",
     "image": "/images/accessories/blackmore-s-pants.webp"
   },
@@ -41,7 +55,7 @@ export const accessories: Accessory[] = [
     "bonuses": {
       "damage": 2,
       "ability": 2,
-      "special": "+5% Bullet Damage"
+      "special": "+15% Bullet Damage"
     },
     "setBonus": null,
     "dropsFrom": "Drops from Bounties",
@@ -55,7 +69,14 @@ export const accessories: Accessory[] = [
       "damage": 2,
       "ability": 2
     },
-    "setBonus": null,
+    "setBonus": {
+      "setName": "Charming Man Set",
+      "requiredPieces": [
+        "Charming Man's Jacket",
+        "Charming Man's Pants"
+      ],
+      "effect": "Parry window +8%, Blade damage +10%, Ability attack speed +2%."
+    },
     "dropsFrom": "Drops from Bounties",
     "image": "/images/accessories/charming-man-s-jacket.webp"
   },
@@ -67,7 +88,14 @@ export const accessories: Accessory[] = [
       "damage": 2,
       "ability": 2
     },
-    "setBonus": null,
+    "setBonus": {
+      "setName": "Charming Man Set",
+      "requiredPieces": [
+        "Charming Man's Jacket",
+        "Charming Man's Pants"
+      ],
+      "effect": "Parry window +8%, Blade damage +10%, Ability attack speed +2%."
+    },
     "dropsFrom": "Drops from Bounties",
     "image": "/images/accessories/charming-man-s-pants.webp"
   },
@@ -86,7 +114,8 @@ export const accessories: Accessory[] = [
     "name": "Coat of a Dedicated Bodyguard",
     "bonuses": {
       "health": 5,
-      "special": "+10 Strength · +5% Guard"
+      "damage": 10,
+      "special": "+10 Strength · +5% Guard · -5% Walk speed · +5% Damage resistance"
     },
     "setBonus": null,
     "dropsFrom": "Yo-Yo, What the hell, Ma?! (Exclusive to the fifth clear)",
@@ -106,7 +135,7 @@ export const accessories: Accessory[] = [
         "D'Arby's Jacket",
         "D'Arby's Pants"
       ],
-      "effect": "+10% Money earned"
+      "effect": "+5% Money earned & Purchase discount +5%."
     },
     "dropsFrom": "Obtained from D'arby's Rematch",
     "image": "/images/accessories/d-arby-s-jacket.webp"
@@ -125,7 +154,7 @@ export const accessories: Accessory[] = [
         "D'Arby's Jacket",
         "D'Arby's Pants"
       ],
-      "effect": "+10% Money earned"
+      "effect": "+5% Money earned & Purchase discount +5%."
     },
     "dropsFrom": "Obtained from D'arby's Rematch",
     "image": "/images/accessories/d-arby-s-pants.webp"
@@ -134,10 +163,9 @@ export const accessories: Accessory[] = [
     "slug": "dio-s-jacket",
     "name": "DIO's Jacket",
     "bonuses": {
-      "health": 5,
-      "damage": 10,
-      "ability": 15,
-      "special": "UPDATE 2 Nerf (-35%): Stats above reflect pre-UPDATE 2 Trello values; Part 3 DIO/Jotaro pieces were nerfed by 35% in UPDATE 2 (verify exact in-game Archive numbers)."
+      "health": 3,
+      "damage": 7,
+      "ability": 10
     },
     "setBonus": {
       "setName": "DIO's World Set",
@@ -145,7 +173,7 @@ export const accessories: Accessory[] = [
         "DIO's Jacket",
         "DIO's Pants"
       ],
-      "effect": "+20 Ability points (Extends Time-Stop duration) — note Part 3 DIO set stats were reduced 35% in UPDATE 2."
+      "effect": "+13 Ability, +2 seconds on full Time Stop duration & +25% Vampire Regen."
     },
     "dropsFrom": "Drops from DIO",
     "image": "/images/accessories/dio-s-jacket.webp"
@@ -154,10 +182,9 @@ export const accessories: Accessory[] = [
     "slug": "dio-s-pants",
     "name": "DIO's Pants",
     "bonuses": {
-      "health": 5,
-      "damage": 5,
-      "ability": 15,
-      "special": "UPDATE 2 Nerf (-35%): Stats above reflect pre-UPDATE 2 Trello values; Part 3 DIO/Jotaro pieces were nerfed by 35% in UPDATE 2 (verify exact in-game Archive numbers)."
+      "health": 3,
+      "damage": 3,
+      "ability": 10
     },
     "setBonus": {
       "setName": "DIO's World Set",
@@ -165,7 +192,7 @@ export const accessories: Accessory[] = [
         "DIO's Jacket",
         "DIO's Pants"
       ],
-      "effect": "+20 Ability points (Extends Time-Stop duration) — note Part 3 DIO set stats were reduced 35% in UPDATE 2."
+      "effect": "+13 Ability, +2 seconds on full Time Stop duration & +25% Vampire Regen."
     },
     "dropsFrom": "Drops from DIO",
     "image": "/images/accessories/dio-s-pants.webp"
@@ -178,7 +205,14 @@ export const accessories: Accessory[] = [
       "damage": 3,
       "ability": 2
     },
-    "setBonus": null,
+    "setBonus": {
+      "setName": "Dragona Set",
+      "requiredPieces": [
+        "Dragona's Jacket",
+        "Dragona's Pants"
+      ],
+      "effect": "Colony cooldown reduction +10% & Experience gain +5%."
+    },
     "dropsFrom": "Drops from Bounties",
     "image": "/images/accessories/dragona-s-jacket.webp"
   },
@@ -190,7 +224,14 @@ export const accessories: Accessory[] = [
       "damage": 2,
       "ability": 1
     },
-    "setBonus": null,
+    "setBonus": {
+      "setName": "Dragona Set",
+      "requiredPieces": [
+        "Dragona's Jacket",
+        "Dragona's Pants"
+      ],
+      "effect": "Colony cooldown reduction +10% & Experience gain +5%."
+    },
     "dropsFrom": "Drops from Bounties",
     "image": "/images/accessories/dragona-s-pants.webp"
   },
@@ -248,8 +289,9 @@ export const accessories: Accessory[] = [
     "name": "Hand Of Fate",
     "bonuses": {
       "health": 3,
+      "damage": 7,
       "ability": 3,
-      "special": "+7 Strength ·"
+      "special": "+7 Strength · Time Skip Reach +25% · Fate's Spared (Rolling Stones picks you half as often) · Stone Haste +15% (faster Rolling Stones CDs) · Fate's Fury (after 10 hits taken, deal more damage for 10s)"
     },
     "setBonus": null,
     "dropsFrom": "The Statue of Sorrow (if Rolling Stones lured)",
@@ -261,7 +303,8 @@ export const accessories: Accessory[] = [
     "bonuses": {
       "health": 1,
       "damage": 4,
-      "ability": 1
+      "ability": 1,
+      "special": "Guard +2% · Perfect block fury +10% (deal more damage for 5s after a perfect block)"
     },
     "setBonus": null,
     "dropsFrom": "Drops from Bubble Practice",
@@ -287,7 +330,14 @@ export const accessories: Accessory[] = [
       "damage": 3,
       "ability": 3
     },
-    "setBonus": null,
+    "setBonus": {
+      "setName": "Howler Set",
+      "requiredPieces": [
+        "Howler's Jacket",
+        "Howler's Pants"
+      ],
+      "effect": "Fog damage +10%."
+    },
     "dropsFrom": "Obtainable from HOWLER Crates",
     "image": "/images/accessories/howler-s-jacket.webp"
   },
@@ -299,7 +349,14 @@ export const accessories: Accessory[] = [
       "damage": 3,
       "ability": 2
     },
-    "setBonus": null,
+    "setBonus": {
+      "setName": "Howler Set",
+      "requiredPieces": [
+        "Howler's Jacket",
+        "Howler's Pants"
+      ],
+      "effect": "Fog damage +10%."
+    },
     "dropsFrom": "Obtainable from HOWLER Crates",
     "image": "/images/accessories/howler-s-pants.webp"
   },
@@ -308,7 +365,8 @@ export const accessories: Accessory[] = [
     "name": "Jodio's Earrings",
     "bonuses": {
       "health": 3,
-      "ability": 3
+      "ability": 3,
+      "special": "Water projectile damage +5% (your water projectiles deal more damage)"
     },
     "setBonus": null,
     "dropsFrom": "Drops from Bounties",
@@ -340,10 +398,9 @@ export const accessories: Accessory[] = [
     "slug": "jotaro-s-jacket",
     "name": "Jotaro's Jacket",
     "bonuses": {
-      "health": 5,
-      "damage": 15,
-      "ability": 5,
-      "special": "UPDATE 2 Nerf (-35%): Stats above reflect pre-UPDATE 2 Trello values; Part 3 Jotaro/DIO pieces were nerfed by 35% in UPDATE 2 (verify exact in-game Archive numbers)."
+      "health": 3,
+      "damage": 10,
+      "ability": 3
     },
     "setBonus": {
       "setName": "Stardust Crusader Set",
@@ -351,7 +408,7 @@ export const accessories: Accessory[] = [
         "Jotaro's Jacket",
         "Jotaro's Pants"
       ],
-      "effect": "+15 Ability, +10% EX Charge Rate, and +1 second of Time Stop (note Part 3 Jotaro stats were reduced 35% in UPDATE 2)."
+      "effect": "+10 Ability, +10% Rage Finish damage, +15% EX Gain & +1 second Time Stop duration."
     },
     "dropsFrom": "Drops from Jotaro",
     "image": "/images/accessories/jotaro-s-jacket.webp"
@@ -360,10 +417,9 @@ export const accessories: Accessory[] = [
     "slug": "jotaro-s-pants",
     "name": "Jotaro's Pants",
     "bonuses": {
-      "health": 5,
-      "damage": 15,
-      "ability": 5,
-      "special": "UPDATE 2 Nerf (-35%): Stats above reflect pre-UPDATE 2 Trello values; Part 3 Jotaro/DIO pieces were nerfed by 35% in UPDATE 2 (verify exact in-game Archive numbers)."
+      "health": 3,
+      "damage": 10,
+      "ability": 3
     },
     "setBonus": {
       "setName": "Stardust Crusader Set",
@@ -371,7 +427,7 @@ export const accessories: Accessory[] = [
         "Jotaro's Jacket",
         "Jotaro's Pants"
       ],
-      "effect": "+15 Ability, +10% EX Charge Rate, and +1 second of Time Stop (note Part 3 Jotaro stats were reduced 35% in UPDATE 2)."
+      "effect": "+10 Ability, +10% Rage Finish damage, +15% EX Gain & +1 second Time Stop duration."
     },
     "dropsFrom": "Drops from Jotaro",
     "image": "/images/accessories/jotaro-s-pants.webp"
@@ -419,7 +475,14 @@ export const accessories: Accessory[] = [
       "damage": 1,
       "ability": 4
     },
-    "setBonus": null,
+    "setBonus": {
+      "setName": "Laem Chabang Set",
+      "requiredPieces": [
+        "Laem Chabang's Jacket",
+        "Laem Chabang's Pants"
+      ],
+      "effect": "Projectile speed +10%."
+    },
     "dropsFrom": "Drops from Ocean Crates and Sand (Metal Detecting)",
     "image": "/images/accessories/laem-chabang-s-jacket.webp"
   },
@@ -431,7 +494,14 @@ export const accessories: Accessory[] = [
       "damage": 2,
       "ability": 2
     },
-    "setBonus": null,
+    "setBonus": {
+      "setName": "Laem Chabang Set",
+      "requiredPieces": [
+        "Laem Chabang's Jacket",
+        "Laem Chabang's Pants"
+      ],
+      "effect": "Projectile speed +10%."
+    },
     "dropsFrom": "Drops from Ocean Crates and Sand (Metal Detecting)",
     "image": "/images/accessories/laem-chabang-s-pants.webp"
   },
@@ -442,7 +512,14 @@ export const accessories: Accessory[] = [
       "health": 2,
       "damage": 1
     },
-    "setBonus": null,
+    "setBonus": {
+      "setName": "Meryl Mei Qi Set",
+      "requiredPieces": [
+        "Meryl Mei Qi's Jacket",
+        "Meryl Mei Qi's Pants"
+      ],
+      "effect": "Gang job reputation +10%."
+    },
     "dropsFrom": "Drops from Bounties",
     "image": "/images/accessories/meryl-mei-qi-s-jacket.webp"
   },
@@ -463,7 +540,14 @@ export const accessories: Accessory[] = [
       "health": 1,
       "damage": 3
     },
-    "setBonus": null,
+    "setBonus": {
+      "setName": "Meryl Mei Qi Set",
+      "requiredPieces": [
+        "Meryl Mei Qi's Jacket",
+        "Meryl Mei Qi's Pants"
+      ],
+      "effect": "Gang job reputation +10%."
+    },
     "dropsFrom": "Drops from Bounties",
     "image": "/images/accessories/meryl-mei-qi-s-pants.webp"
   },
@@ -503,7 +587,7 @@ export const accessories: Accessory[] = [
         "Ningbo's Jacket",
         "Ningbo's Pants"
       ],
-      "effect": "+15% Fire and thermal burn resistance."
+      "effect": "+15% Fire resistance & +10% Damage Resistance."
     },
     "dropsFrom": "Drops from Bounties",
     "image": "/images/accessories/ningbo-s-jacket.webp"
@@ -522,7 +606,7 @@ export const accessories: Accessory[] = [
         "Ningbo's Jacket",
         "Ningbo's Pants"
       ],
-      "effect": "+15% Fire and thermal burn resistance."
+      "effect": "+15% Fire resistance & +10% Damage Resistance."
     },
     "dropsFrom": "Not published",
     "image": "/images/accessories/ningbo-s-pants.webp"
@@ -531,7 +615,9 @@ export const accessories: Accessory[] = [
     "slug": "paco-s-hat",
     "name": "Paco's Hat",
     "bonuses": {
-      "special": "No bonuses"
+      "health": 2,
+      "damage": 2,
+      "special": "+2 Strength · Parry damage +10% (deal more damage for 2s after a perfect block)"
     },
     "setBonus": null,
     "dropsFrom": "Drops from Bounties",
@@ -544,7 +630,14 @@ export const accessories: Accessory[] = [
       "health": 6,
       "damage": 4
     },
-    "setBonus": null,
+    "setBonus": {
+      "setName": "Paco Set",
+      "requiredPieces": [
+        "Paco's Jacket",
+        "Paco's Pants"
+      ],
+      "effect": "EX gain +5%, Parry window +25%, Fist damage +8%, Hustle drain reduction +5%."
+    },
     "dropsFrom": "Drops from Bounties",
     "image": "/images/accessories/paco-s-jacket.webp"
   },
@@ -556,7 +649,14 @@ export const accessories: Accessory[] = [
       "damage": 4,
       "ability": 1
     },
-    "setBonus": null,
+    "setBonus": {
+      "setName": "Paco Set",
+      "requiredPieces": [
+        "Paco's Jacket",
+        "Paco's Pants"
+      ],
+      "effect": "EX gain +5%, Parry window +25%, Fist damage +8%, Hustle drain reduction +5%."
+    },
     "dropsFrom": "Drops from Bounties",
     "image": "/images/accessories/paco-s-pants.webp"
   },
@@ -567,7 +667,7 @@ export const accessories: Accessory[] = [
       "health": 8,
       "damage": 8,
       "ability": 6,
-      "special": "+5% Water Stand Damage"
+      "special": "+10% Water Stand Damage"
     },
     "setBonus": null,
     "dropsFrom": "Train Raid or Train Shop",
@@ -579,7 +679,7 @@ export const accessories: Accessory[] = [
     "bonuses": {
       "health": 1,
       "ability": 13,
-      "special": "Jodio , -5 Strength, , +15% Trail Speed · Big Chop , -2 Strength, , +15% Trail Speed · Lettuce Trader , -5 Strength, , +25% Trail Speed · Meryl Mei Qi , +5 Strength, , +15% Trail Speed. All four carry Keeper's Instinct"
+      "special": "Jodio (-5 Strength, +15% Trail Speed) · Big Chop (-2 Abil, -2 Strength, +9 HP, +15% Trail Speed) · Lettuce Trader (+7 Abil, -5 Strength, +6 HP, +25% Trail Speed) · Meryl Mei Qi (+5 Abil, +5 Strength, +3 HP, +15% Trail Speed). All 4 carry Keeper's Instinct (crouch to see last 20s footsteps; stand out of combat for +25% first-hit DMG within 2s)"
     },
     "setBonus": null,
     "dropsFrom": "Museum Errands",
@@ -589,7 +689,8 @@ export const accessories: Accessory[] = [
     "slug": "ripple-training-mask",
     "name": "Ripple Training Mask",
     "bonuses": {
-      "ability": 3
+      "ability": 3,
+      "special": "+5% Ripple breathing"
     },
     "setBonus": null,
     "dropsFrom": "Bought from Lisa Lisa",
@@ -623,6 +724,7 @@ export const accessories: Accessory[] = [
     "name": "Rohan's Jacket",
     "bonuses": {
       "health": 8,
+      "damage": 8,
       "ability": 12,
       "special": "+8 Strength · +8% Recovery"
     },
@@ -632,7 +734,7 @@ export const accessories: Accessory[] = [
         "Rohan's Jacket",
         "Rohan's Pants"
       ],
-      "effect": "+10 Ability and +5% Dalas earned."
+      "effect": "+10 Ability, +12% Recovery, +5% Money earned & Daga Kotowaru +10%."
     },
     "dropsFrom": "Obtained by reaching BESTSELLER in the Catalog tab",
     "image": "/images/accessories/rohan-s-jacket.webp"
@@ -642,6 +744,7 @@ export const accessories: Accessory[] = [
     "name": "Rohan's Pants",
     "bonuses": {
       "health": 6,
+      "damage": 6,
       "ability": 8,
       "special": "+6 Strength · +5% Walkspeed"
     },
@@ -651,7 +754,7 @@ export const accessories: Accessory[] = [
         "Rohan's Jacket",
         "Rohan's Pants"
       ],
-      "effect": "+10 Ability and +5% Dalas earned."
+      "effect": "+10 Ability, +12% Recovery, +5% Money earned & Daga Kotowaru +10%."
     },
     "dropsFrom": "Obtained by reaching SERIALIZED in the Catalog tab",
     "image": "/images/accessories/rohan-s-pants.webp"
@@ -695,8 +798,9 @@ export const accessories: Accessory[] = [
     "name": "Slave Of Fate",
     "bonuses": {
       "health": 5,
+      "damage": 3,
       "ability": 5,
-      "special": "+3 Strength ·"
+      "special": "+3 Strength · Fate's Chosen (Rolling Stones targets you more often and chases faster) · Crimson's Mark +20% (10s vulnerability vs King Crimson after Time Skip/Erase/Epitaph) · Fate's Guard +10% (every 10 hits taken grants DR for 20s; refreshed per 10 hits)"
     },
     "setBonus": null,
     "dropsFrom": "The Statue of Sorrow (if caught by Rolling Stones)",
@@ -746,7 +850,7 @@ export const accessories: Accessory[] = [
     "slug": "swat-pants",
     "name": "SWAT Pants",
     "bonuses": {
-      "health": 5,
+      "health": 3,
       "damage": 2
     },
     "setBonus": {
@@ -799,7 +903,7 @@ export const accessories: Accessory[] = [
     "bonuses": {
       "health": -5,
       "ability": -6,
-      "special": "-15 Strength · +15% Crop sale price · +2% Delivery pay per gardening level · +5% Seed discount"
+      "special": "-15 Strength · -5% Walk speed · +15% Crop sale price · +5% Seed discount · Marked (increases appearance frequency in Eliminations)"
     },
     "setBonus": null,
     "dropsFrom": "Yo-Yo, What the hell, Ma?! (Exclusive to the tenth clear)",
@@ -831,9 +935,9 @@ export const accessories: Accessory[] = [
     "slug": "angelo-s-eye",
     "name": "Angelo's Eye",
     "bonuses": {
-      "damage": 5,
       "ability": 10,
-      "special": "+3% Damage Resistance · Angelo's Mark (heavy/10th-projectile stone eye marks enemy up to 3 stacks / petrifies limb or executes <10% HP; Gun Stands deal +5% vs marked)"
+      "damage": 5,
+      "special": "+3% Damage resistance · Angelo's Mark (Heavy hits mark 1 enemy +1 stack; every 10th skill projectile adds 1 stack [1s per-target CD, 10s duration]; 5 active stacks petrify a random arm/leg and clear stacks; Gun Stands deal +5% damage to marked targets instead)"
     },
     "setBonus": null,
     "dropsFrom": "Side Quest: Number One (Bricky — Volcano / Big Chop's Garden)",
@@ -983,7 +1087,10 @@ export const accessories: Accessory[] = [
     },
     "setBonus": {
       "setName": "Weather Report Set",
-      "requiredPieces": ["Weather Report's Jacket", "Weather Report's Pants"],
+      "requiredPieces": [
+        "Weather Report's Jacket",
+        "Weather Report's Pants"
+      ],
       "effect": "Reduces Heavy Weather EX cost from 4 EX Bars to 3 EX Bars (+10% total Elemental Damage across both pieces)."
     },
     "dropsFrom": "Weather Report World Boss (damage-scaled drop)",
@@ -1000,7 +1107,10 @@ export const accessories: Accessory[] = [
     },
     "setBonus": {
       "setName": "Weather Report Set",
-      "requiredPieces": ["Weather Report's Jacket", "Weather Report's Pants"],
+      "requiredPieces": [
+        "Weather Report's Jacket",
+        "Weather Report's Pants"
+      ],
       "effect": "Reduces Heavy Weather EX cost from 4 EX Bars to 3 EX Bars (+10% total Elemental Damage across both pieces)."
     },
     "dropsFrom": "Weather Report World Boss (damage-scaled drop)",
@@ -1017,7 +1127,10 @@ export const accessories: Accessory[] = [
     },
     "setBonus": {
       "setName": "Dio Brando (Part 1) Set",
-      "requiredPieces": ["Dio Brando's Jacket (Part 1)", "Dio Brando's Pants (Part 1)"],
+      "requiredPieces": [
+        "Dio Brando's Jacket (Part 1)",
+        "Dio Brando's Pants (Part 1)"
+      ],
       "effect": "+13 Ability, Blood Bank +15."
     },
     "dropsFrom": "77 Rings Raid (45+) & Dio's Castle Raid (65+)",
@@ -1034,7 +1147,10 @@ export const accessories: Accessory[] = [
     },
     "setBonus": {
       "setName": "Dio Brando (Part 1) Set",
-      "requiredPieces": ["Dio Brando's Jacket (Part 1)", "Dio Brando's Pants (Part 1)"],
+      "requiredPieces": [
+        "Dio Brando's Jacket (Part 1)",
+        "Dio Brando's Pants (Part 1)"
+      ],
       "effect": "+13 Ability, Blood Bank +15."
     },
     "dropsFrom": "77 Rings Raid (45+) & Dio's Castle Raid (65+)",
@@ -1064,7 +1180,10 @@ export const accessories: Accessory[] = [
     },
     "setBonus": {
       "setName": "Bruford Set",
-      "requiredPieces": ["Bruford's Armor", "Bruford's Leggings"],
+      "requiredPieces": [
+        "Bruford's Armor",
+        "Bruford's Leggings"
+      ],
       "effect": "Pluck M1 speed +15%."
     },
     "dropsFrom": "Dio's Castle Raid (65+)",
@@ -1081,7 +1200,10 @@ export const accessories: Accessory[] = [
     },
     "setBonus": {
       "setName": "Bruford Set",
-      "requiredPieces": ["Bruford's Armor", "Bruford's Leggings"],
+      "requiredPieces": [
+        "Bruford's Armor",
+        "Bruford's Leggings"
+      ],
       "effect": "Pluck M1 speed +15%."
     },
     "dropsFrom": "Dio's Castle Raid (65+)",
@@ -1163,7 +1285,10 @@ export const accessories: Accessory[] = [
     },
     "setBonus": {
       "setName": "Doobie Set",
-      "requiredPieces": ["Doobie's Jacket", "Doobie's Pants"],
+      "requiredPieces": [
+        "Doobie's Jacket",
+        "Doobie's Pants"
+      ],
       "effect": "Snake Bite (Full Doobie set effect)."
     },
     "dropsFrom": "Dio's Castle Raid (65+)",
@@ -1180,7 +1305,10 @@ export const accessories: Accessory[] = [
     },
     "setBonus": {
       "setName": "Doobie Set",
-      "requiredPieces": ["Doobie's Jacket", "Doobie's Pants"],
+      "requiredPieces": [
+        "Doobie's Jacket",
+        "Doobie's Pants"
+      ],
       "effect": "Snake Bite (Full Doobie set effect)."
     },
     "dropsFrom": "Dio's Castle Raid (65+)",
@@ -1240,7 +1368,10 @@ export const accessories: Accessory[] = [
     },
     "setBonus": {
       "setName": "Ungalo Set",
-      "requiredPieces": ["Ungalo Shirt", "Ungalo Pants"],
+      "requiredPieces": [
+        "Ungalo Shirt",
+        "Ungalo Pants"
+      ],
       "effect": "Status effect avoid chance +3%."
     },
     "dropsFrom": "UPDATE 2 Content (exact drop source: Not officially published on Trello)",
@@ -1255,7 +1386,10 @@ export const accessories: Accessory[] = [
     },
     "setBonus": {
       "setName": "Ungalo Set",
-      "requiredPieces": ["Ungalo Shirt", "Ungalo Pants"],
+      "requiredPieces": [
+        "Ungalo Shirt",
+        "Ungalo Pants"
+      ],
       "effect": "Status effect avoid chance +3%."
     },
     "dropsFrom": "UPDATE 2 Content (exact drop source: Not officially published on Trello)",
@@ -1265,12 +1399,17 @@ export const accessories: Accessory[] = [
     "slug": "johngalli-a-shirt",
     "name": "Johngalli A Shirt",
     "bonuses": {
-      "ability": 5,
-      "special": "Bullet damage +5% (excludes knives, other projectiles & melee)"
+      "health": 4,
+      "damage": 9,
+      "ability": 8,
+      "special": "+9 Strength · Bullet damage +5% (excludes knives, other projectiles & melee)"
     },
     "setBonus": {
       "setName": "Johngalli A Set",
-      "requiredPieces": ["Johngalli A Shirt", "Johngalli A Pants"],
+      "requiredPieces": [
+        "Johngalli A Shirt",
+        "Johngalli A Pants"
+      ],
       "effect": "Stand pilot range +20%."
     },
     "dropsFrom": "Eliminations Mode",
@@ -1280,12 +1419,17 @@ export const accessories: Accessory[] = [
     "slug": "johngalli-a-pants",
     "name": "Johngalli A Pants",
     "bonuses": {
-      "ability": 3,
-      "special": "Bullet resistance +8%"
+      "health": 2,
+      "damage": 9,
+      "ability": 6,
+      "special": "+9 Strength · Bullet resistance +8% · Bullet damage +5%"
     },
     "setBonus": {
       "setName": "Johngalli A Set",
-      "requiredPieces": ["Johngalli A Shirt", "Johngalli A Pants"],
+      "requiredPieces": [
+        "Johngalli A Shirt",
+        "Johngalli A Pants"
+      ],
       "effect": "Stand pilot range +20%."
     },
     "dropsFrom": "Eliminations Mode",
@@ -1313,7 +1457,10 @@ export const accessories: Accessory[] = [
     },
     "setBonus": {
       "setName": "Risotto / Metallica Set",
-      "requiredPieces": ["Metallica Jacket", "Metallica Pants"],
+      "requiredPieces": [
+        "Metallica Jacket",
+        "Metallica Pants"
+      ],
       "effect": "Bleed damage +15%, Hunter's pay +10%, Invader's token +1 token."
     },
     "dropsFrom": "Player Eliminations Mode (UPDATE 2)",
@@ -1329,7 +1476,10 @@ export const accessories: Accessory[] = [
     },
     "setBonus": {
       "setName": "Risotto / Metallica Set",
-      "requiredPieces": ["Metallica Jacket", "Metallica Pants"],
+      "requiredPieces": [
+        "Metallica Jacket",
+        "Metallica Pants"
+      ],
       "effect": "Bleed damage +15%, Hunter's pay +10%, Invader's token +1 token."
     },
     "dropsFrom": "Player Eliminations Mode (UPDATE 2)",
@@ -1344,7 +1494,10 @@ export const accessories: Accessory[] = [
     },
     "setBonus": {
       "setName": "Sailor Set",
-      "requiredPieces": ["Sailor Hat", "Sailor Scarf"],
+      "requiredPieces": [
+        "Sailor Hat",
+        "Sailor Scarf"
+      ],
       "effect": "Water attack damage +7%, Soaked duration +15%."
     },
     "dropsFrom": "Beach Seal Petting (1% drop chance; 1 pet per player)",
@@ -1359,7 +1512,10 @@ export const accessories: Accessory[] = [
     },
     "setBonus": {
       "setName": "Sailor Set",
-      "requiredPieces": ["Sailor Hat", "Sailor Scarf"],
+      "requiredPieces": [
+        "Sailor Hat",
+        "Sailor Scarf"
+      ],
       "effect": "Water attack damage +7%, Soaked duration +15%."
     },
     "dropsFrom": "Beach Seal Petting (1% drop chance; 1 pet per player)",
@@ -1421,7 +1577,7 @@ export const accessories: Accessory[] = [
       "special": "Burn damage +6% · Drowsiness buildup +10% · Withered buildup +10%"
     },
     "setBonus": null,
-    "dropsFrom": "Bounties: Merchant Manager & Clean Business (UPDATE 2)",
+    "dropsFrom": "Side Quest: Clean Business (Sketchy Man, post-explosion) & Merchant Manager bounty",
     "image": "/images/accessories/magnus-lighter.webp"
   },
   {

@@ -135,13 +135,13 @@ export default function BuildMaker() {
       return { name: 'Ungalo Set', bonusAbility: 0, desc: '+3% Status Effect Avoid Chance (+5% Walk Speed & Jump Boost)' };
     }
     if (jacketItem.slug === 'dio-s-jacket' && pantsItem.slug === 'dio-s-pants') {
-      return { name: "DIO's World Set (Part 3 — -35% UPDATE 2 Nerf)", bonusAbility: 20, desc: 'Pre-UPDATE 2 card: +20 Ability Set Bonus. Stats reduced 35% in UPDATE 2 (verify in-game Archive).' };
+      return { name: "DIO's World Set (Part 3)", bonusAbility: 13, desc: '+13 Bonus Ability, +2 Seconds on Full Time Stop Duration & +25% Vampire Regen (Trello Dec 9 synced)' };
     }
     if (jacketItem.slug === 'jotaro-s-jacket' && pantsItem.slug === 'jotaro-s-pants') {
-      return { name: 'Stardust Crusader Set (Part 3 — -35% UPDATE 2 Nerf)', bonusAbility: 15, bonusDamagePct: 10, desc: 'Pre-UPDATE 2 card: +15 Abil, +10% EX Gain & +1s TS. Outfit stats reduced 35% in UPDATE 2 (verify Archive).' };
+      return { name: 'Stardust Crusader Set (Part 3)', bonusAbility: 10, bonusDamagePct: 10, desc: '+10 Bonus Ability, +10% Rage Finish Damage, +15% EX Gain & +1s Time Stop Duration (Trello Dec 9 synced)' };
     }
     if (jacketItem.slug === 'rohan-s-jacket' && pantsItem.slug === 'rohan-s-pants') {
-      return { name: 'Mangaka Elite Set', bonusAbility: 10, desc: '+10 Bonus Ability & +5% Money Earned' };
+      return { name: 'Mangaka Elite Set', bonusAbility: 10, desc: '+10 Bonus Ability, +12% Recovery, +5% Money Earned & +10% Daga Kotowaru' };
     }
     if (jacketItem.slug === 'enrico-s-jacket' && pantsItem.slug === 'enrico-s-pants') {
       return { name: "Pucci's Disciple Set", bonusWalkspeedPct: 15, desc: '+15% Base Walkspeed' };
@@ -150,13 +150,25 @@ export default function BuildMaker() {
       return { name: 'SWAT Tactical Set', bonusResistPct: 5, desc: '+5% Damage Resistance' };
     }
     if (jacketItem.slug === 'd-arby-s-jacket' && pantsItem.slug === 'd-arby-s-pants') {
-      return { name: "D'Arby High-Roller Set", bonusMoneyPct: 10, desc: '+10% Bonus Dalas Earned' };
+      return { name: "D'Arby High-Roller Set", bonusMoneyPct: 5, desc: '+5% Money Earned & +5% Purchase Discount (Trello Dec 9 synced)' };
     }
     if (jacketItem.slug === 'shigechi-s-jacket' && pantsItem.slug === 'shigechi-s-pants') {
       return { name: 'Harvest Greed Set', bonusAbility: 0, desc: '+10% Money & Loot Yield' };
     }
     if (jacketItem.slug === 'ningbo-s-jacket' && pantsItem.slug === 'ningbo-s-pants') {
-      return { name: 'Ningbo Fireproof Set', bonusAbility: 0, desc: '+15% Fire Resistance' };
+      return { name: 'Ningbo Fireproof Set', bonusResistPct: 10, bonusAbility: 0, desc: '+15% Fire Resistance & +10% Damage Resistance (Trello Dec 9 synced)' };
+    }
+    if (jacketItem.slug === 'paco-s-jacket' && pantsItem.slug === 'paco-s-pants') {
+      return { name: 'Paco Set', bonusAbility: 0, desc: '+5% EX Gain, +25% Parry Window, +8% Fist Damage & +5% Hustle Drain Reduction' };
+    }
+    if (jacketItem.slug === 'blackmore-s-jacket' && pantsItem.slug === 'blackmore-s-pants') {
+      return { name: 'Blackmore Set', bonusAbility: 0, desc: '+10% Stand Water Damage & +5% Soaked Duration on You' };
+    }
+    if (jacketItem.slug === 'charming-man-s-jacket' && pantsItem.slug === 'charming-man-s-pants') {
+      return { name: 'Charming Man Set', bonusAbility: 0, desc: '+8% Parry Window, +10% Blade Damage & +2% Ability Attack Speed' };
+    }
+    if (jacketItem.slug === 'howler-s-jacket' && pantsItem.slug === 'howler-s-pants') {
+      return { name: 'Howler Set', bonusAbility: 0, desc: '+10% Fog Damage' };
     }
     return null;
   }, [jacketItem, pantsItem]);
@@ -491,11 +503,13 @@ export default function BuildMaker() {
                 <option value="bruford-s-armor">Bruford's Armor (+3 Abil, +10 Dmg, +7 HP, +5% Blade)</option>
                 <option value="metallica-jacket">Metallica Jacket (+5 Abil, +8 Dmg, +4 HP)</option>
                 <option value="doobie-s-jacket">Doobie's Jacket (+4 Abil, +8 Dmg, +6 HP)</option>
-                <option value="johngalli-a-shirt">Johngalli A Shirt (+5 Abil, +5% Bullet DMG)</option>
+                <option value="johngalli-a-shirt">Johngalli A Shirt (+8 Abil, +9 STR, +4 HP, +5% Bullet DMG)</option>
                 <option value="ungalo-shirt">Ungalo Shirt (+5 Dmg, +5% KB Resist, -3% Debuff)</option>
-                <option value="rohan-s-jacket">Rohan's Jacket (+12 Abil, +8 Dmg, +8 HP)</option>
-                <option value="dio-s-jacket">DIO's Jacket [Pt 3] (UPDATE 2 -35% nerf · check Archive)</option>
-                <option value="jotaro-s-jacket">Jotaro's Jacket [Pt 3] (UPDATE 2 -35% nerf · check Archive)</option>
+                <option value="rohan-s-jacket">Rohan's Jacket (+12 Abil, +8 STR, +8 HP, +8% Recov)</option>
+                <option value="dio-s-jacket">DIO's Jacket [Pt 3] (+10 Abil, +7 Dmg, +3 HP)</option>
+                <option value="jotaro-s-jacket">Jotaro's Jacket [Pt 3] (+3 Abil, +10 Dmg, +3 HP)</option>
+                <option value="ningbo-s-jacket">Ningbo's Jacket (+1 Abil, +6 Dmg, +3 HP)</option>
+                <option value="paco-s-jacket">Paco's Jacket (+4 Dmg, +6 HP)</option>
                 <option value="enrico-s-jacket">Enrico's Jacket (+6 Abil, +10 Dmg, +7 HP)</option>
                 <option value="swat-jacket">SWAT Heavy Vest (+2 Dmg, +5 HP)</option>
                 <option value="d-arby-s-jacket">D'Arby's Jacket (+3 Abil, +2 Dmg, +3 HP)</option>
@@ -517,13 +531,15 @@ export default function BuildMaker() {
                 <option value="bruford-s-leggings">Bruford's Leggings (+3 Abil, +7 Dmg, +7 HP, +5% Blade)</option>
                 <option value="metallica-pants">Metallica Pants (+3 Abil, +8 Dmg, +2 HP)</option>
                 <option value="doobie-s-pants">Doobie's Pants (+4 Abil, +5 Dmg, +6 HP)</option>
-                <option value="johngalli-a-pants">Johngalli A Pants (+3 Abil, +8% Bullet Resist)</option>
+                <option value="johngalli-a-pants">Johngalli A Pants (+6 Abil, +9 STR, +2 HP, +8% Bullet Res, +5% Bullet DMG)</option>
                 <option value="ungalo-pants">Ungalo Pants (+5 Abil, +5% Walk Speed &amp; Jump)</option>
-                <option value="rohan-s-pants">Rohan's Pants (+8 Abil, +6 Dmg, +6 HP)</option>
-                <option value="dio-s-pants">DIO's Pants [Pt 3] (UPDATE 2 -35% nerf · check Archive)</option>
-                <option value="jotaro-s-pants">Jotaro's Pants [Pt 3] (UPDATE 2 -35% nerf · check Archive)</option>
+                <option value="rohan-s-pants">Rohan's Pants (+8 Abil, +6 STR, +6 HP, +5% Speed)</option>
+                <option value="dio-s-pants">DIO's Pants [Pt 3] (+10 Abil, +3 Dmg, +3 HP)</option>
+                <option value="jotaro-s-pants">Jotaro's Pants [Pt 3] (+3 Abil, +10 Dmg, +3 HP)</option>
+                <option value="ningbo-s-pants">Ningbo's Pants (+1 Abil, +3 Dmg, +3 HP)</option>
+                <option value="paco-s-pants">Paco's Pants (+1 Abil, +4 Dmg, +3 HP)</option>
                 <option value="enrico-s-pants">Enrico's Pants (+6 Abil, +10 Dmg, +6 HP)</option>
-                <option value="swat-pants">SWAT Combat Pants (+2 Dmg, +5 HP)</option>
+                <option value="swat-pants">SWAT Combat Pants (+2 Dmg, +3 HP)</option>
                 <option value="d-arby-s-pants">D'Arby's Pants (+2 Abil, +1 Dmg, +3 HP)</option>
               </select>
           </div>

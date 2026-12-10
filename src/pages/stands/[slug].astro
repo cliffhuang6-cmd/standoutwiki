@@ -178,6 +178,28 @@ const faqSchema =
     <AdRectangle pageType="standDetail" device="mobile" className="my-6" />
 
     {/* Contextual Special Banners */}
+    {(stand.slug === 'burning-down-the-house' || stand.slug === 'yellow-temperance' || stand.slug === 'tubular-bells' || stand.slug === 'smoke-on-the-water') && (
+      <div class="mb-10 p-5 rounded-2xl bg-sky-50 border border-sky-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div>
+          <span class="text-xs font-black uppercase tracking-wider text-sky-800 bg-sky-100 px-2 py-0.5 rounded">Dec 8–10 Ghost Research Sync</span>
+          <h3 class="text-base font-black text-slate-900 mt-1">Ghost Research (+10% DMG Dealt / -10% Taken) &amp; Status Effects</h3>
+          <p class="text-xs text-slate-600 mt-0.5">
+            {stand.slug === 'burning-down-the-house'
+              ? 'Dec 8–10 hotfixes added Yellow Temperance, Tubular Bells, and Smoke on the Water as valid Ghost Research targets (+10% DMG / -10% mitigation).'
+              : `${stand.name} was added to Burning Down The House's Ghost Research target list on Dec 8–10 (applying +10% DMG dealt / -10% taken against you).`}
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2 shrink-0">
+          <a href="/guides/ghost-research/" class="px-4 py-2 rounded-xl bg-sky-700 text-white font-bold text-xs hover:bg-sky-800 transition-colors">
+            Ghost Research Guide →
+          </a>
+          <a href="/status-effects/" class="px-4 py-2 rounded-xl bg-white border border-sky-300 text-sky-900 font-bold text-xs hover:bg-sky-100 transition-colors">
+            Status Effects Wiki →
+          </a>
+        </div>
+      </div>
+    )}
+
     {stand.slug === 'star-platinum' && (
       <div class="mb-10 p-5 rounded-2xl bg-purple-50 border border-purple-200 flex flex-col sm:flex-row items-center justify-between gap-4">
         <div>

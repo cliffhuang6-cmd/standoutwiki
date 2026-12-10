@@ -4,12 +4,13 @@ import { stands } from '../data/stands';
 import { items } from '../data/items';
 import { guides } from '../data/guides';
 import { codes } from '../data/codes';
+import { statusEffects } from '../data/statusEffects';
 
 interface SearchResult {
   id: string;
   title: string;
   subtitle: string;
-  category: 'Stand' | 'Item' | 'Guide' | 'Code' | 'System';
+  category: 'Stand' | 'Item' | 'Guide' | 'Code' | 'System' | 'Status';
   url: string;
   badge?: string;
 }
@@ -87,29 +88,44 @@ export default function SearchModal() {
       });
     });
 
+    // Status Effects
+    statusEffects.forEach((se) => {
+      list.push({
+        id: `status-${se.slug}`,
+        title: se.name,
+        subtitle: `${se.category} • ${se.summary}`,
+        category: 'Status',
+        url: `/status-effects/#${se.slug}`,
+        badge: se.category
+      });
+    });
+
     // Key Systems
     const systems = [
+      { title: 'Status Effects Wiki (81 Effects)', url: '/status-effects/', desc: 'Searchable Buffs, Debuffs, Elemental, Crowd Control & Injuries' },
+      { title: 'To Become A Fashionista Quest', url: '/guides/to-become-a-fashionista/', desc: 'Meryl Mei Qi 13-step Builder & original accessory guide' },
+      { title: 'Ghost Research Guide (+10% Buff)', url: '/guides/ghost-research/', desc: 'BDTH targets incl. Yellow Temperance, Tubular Bells & Smoke' },
       { title: 'Best Stands by Role', url: '/best-stands/', desc: 'Top PvP 1v1, Raids, PvE & Starter recommendations' },
       { title: 'Stand Comparison Tool', url: '/tools/compare/', desc: 'Compare 2-3 Stands side-by-side with movesets' },
       { title: 'Stats & Ability Scaling', url: '/stats/', desc: 'Max Level 100 (300 SP), 166 stat caps & builds' },
-      { title: 'Tropic Underworld Raid (50+)', url: '/guides/tropic-underworld-raid/', desc: 'Pure Stand Mode, Ihe Spear & Mysterious Doctor Gear' },
-      { title: 'Dio\'s Castle Raid (65+)', url: '/guides/dios-castle-raid/', desc: 'Part 1 Dio, Bruford, Doobie, Eijkman & Dec 6 hotfixes' },
+      { title: 'Tropic Underworld Raid (50+)', url: '/guides/tropic-underworld-raid/', desc: '7-stage walkthrough, Stand Proud (5%/90), Ihe Spear & Chip (200)' },
+      { title: 'Dio\'s Castle Raid (65+)', url: '/guides/dios-castle-raid/', desc: 'Full Bruford/Tarkus/Doobie/DIO walkthrough & Shop (7–95 Tokens)' },
       { title: 'Part 6 Arrow & Pool', url: '/guides/part-6-arrow/', desc: 'Weather Report, Manhattan Transfer & published rate status' },
-      { title: 'Pure Stand & Stand Proud', url: '/guides/pure-stand-mode/', desc: 'Universal Stand Mode drops & weapon rules' },
+      { title: 'Pure Stand & Stand Proud', url: '/guides/pure-stand-mode/', desc: 'Stand Proud (+20% DMG, +15% DR, 5%/90 Tokens) & Weapon Slot' },
       { title: 'Valentine NPC & Eliminations', url: '/guides/valentine-npc/', desc: '1,000 Dalas cross-slot transfers & 5-ticket Eliminations' },
-      { title: 'Catalog Ranks & Rewards', url: '/catalog/', desc: '7 Creator ranks & Heaven\'s Door Prime unlock' },
-      { title: 'Tier List (PvP & Raid)', url: '/tier-list/', desc: 'Complete competitive Stand rankings (UPDATE 2)' },
+      { title: 'Catalog Ranks & Rewards', url: '/catalog/', desc: '7 Creator ranks, Builder outfit rules & Heaven\'s Door Prime' },
+      { title: 'Tier List (PvP & Raid)', url: '/tier-list/', desc: 'Complete competitive Stand rankings (Dec 8–10 Hotfixes)' },
       { title: 'Stand Arrows Guide', url: '/stand-arrows/', desc: 'Mysterious, Lucky, Bizarre & Part 3/4/5/6 rates' },
       { title: 'Stand Rarity & Chances', url: '/stand-rarity/', desc: 'Bernoulli probability & roll tables' },
-      { title: 'Hamon (The Ripple)', url: '/hamon/', desc: 'Lisa Lisa quest & Zeppeli Sendo rework' },
+      { title: 'Hamon (The Ripple)', url: '/hamon/', desc: 'Lisa Lisa quest & Zeppeli Ctrl wall-climb hotfix' },
       { title: 'Vampire (Stone Mask)', url: '/vampire/', desc: 'Blood mechanics, Hypnosis 2 EX & Shadow Cloak' },
       { title: 'Rokakaka Fruit Mutations', url: '/rokakaka/', desc: 'Stand reset & 33 mutations' },
       { title: 'Gardening & Crops', url: '/gardening/', desc: 'Seeds, soil, water & greenhouse' },
       { title: 'Stand Storage & D\'Arby', url: '/stand-storage/', desc: 'New storage slots, 2 Stand slots & Stand Chips' },
-      { title: 'Quests & NPC Directory', url: '/quests/', desc: '54 Chapters, Valentine NPC, side quests & bounties' },
-      { title: 'Accessories & Sets', url: '/accessories/', desc: '105 Trello pieces + Back Ointment & 17 gear sets' },
+      { title: 'Quests & NPC Directory', url: '/quests/', desc: 'Storyline, Fashionista, Clean Business, Side Quests & Bounties' },
+      { title: 'Accessories & Sets', url: '/accessories/', desc: 'Synced Dec 9 Trello stats & 2-piece set bonuses' },
       { title: 'Stand Out Badges (3)', url: '/badges/', desc: 'LEGENDARY Top 10, BETA #3 & DAY ONE official badges' },
-      { title: 'UPDATE 2 Patch Guide', url: '/guides/update-2/', desc: 'Weather Report, Manhattan Transfer, Level 100 & Dec 6 fixes' },
+      { title: 'UPDATE 2 & Hotfixes Guide', url: '/guides/update-2/', desc: 'Weather Report, Manhattan Transfer, Level 100 & Dec 8–10 fixes' },
       { title: 'Gang System & Territory', url: '/gang-wars/', desc: 'Shotgun Traps, Base Customization, 3rd Plot & wars' }
     ];
     systems.forEach((sys) => {
@@ -205,7 +221,7 @@ export default function SearchModal() {
                         {item.category === 'Item' && <Package className="w-4 h-4" />}
                         {item.category === 'Guide' && <BookOpen className="w-4 h-4" />}
                         {item.category === 'Code' && <Key className="w-4 h-4" />}
-                        {item.category === 'System' && <Sparkles className="w-4 h-4" />}
+                        {(item.category === 'System' || item.category === 'Status') && <Sparkles className="w-4 h-4" />}
                       </div>
                       <div>
                         <div className="flex items-center gap-2">
@@ -232,7 +248,7 @@ export default function SearchModal() {
             {/* Footer Hint */}
             <div className="px-4 py-2.5 bg-slate-50 border-t border-slate-200 flex items-center justify-between text-xs text-slate-500">
               <span>Press <kbd className="font-semibold text-slate-700">ESC</kbd> to close</span>
-              <span>Direct database index: 130+ records</span>
+              <span>Direct database index: 220+ records</span>
             </div>
           </div>
         </div>

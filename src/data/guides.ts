@@ -204,11 +204,11 @@ export const guides: Guide[] = [
   },
   {
     "slug": "level-up-fast",
-    "title": "How to Level Up Fast in Stand Out: 1 to 75 EXP Route",
+    "title": "How to Level Up Fast in Stand Out: Level 1 to 100 EXP Route",
     "category": "Progression",
-    "description": "Fastest verified leveling methods in Stand Out. Optimize storyline progression, mob farming loops, daily bounties, and EXP booster usage.",
+    "description": "Fastest verified leveling methods in STAND OUT through Level 100 (300 SP): storyline rush, Tropical Underworld (50+), Dio's Castle (65+), 2x Ranked Win EXP, and WEATHERREPORT code boosters.",
     "readingTime": "7 min read",
-    "updatedDate": "2026-11-16",
+    "updatedDate": "2026-12-10",
     "tableOfContents": [
       {
         "id": "level-cap",
@@ -224,7 +224,7 @@ export const guides: Guide[] = [
       },
       {
         "id": "endgame-grind",
-        "title": "Levels 36 - 50: SWAT Captain & Train Raids"
+        "title": "Levels 36 - 100: Raids, SWAT Captain & Endgame Push"
       },
       {
         "id": "boosters",
@@ -298,9 +298,9 @@ export const guides: Guide[] = [
       },
       {
         "id": "endgame-grind",
-        "title": "Levels 36 - 50: SWAT Captain & Train Raids",
-        "content": "The fastest endgame route is farming the SWAT Captain world boss in Downtown (spawns every 30 minutes) and joining Passione Train Raid parties. Defeating the SWAT Captain rewards 18,500 EXP and high-tier drops, while a successful 3-phase train raid grants over 45,000 EXP per run.",
-        "warning": "Entering the Passione Train Raid below Level 35 will result in severe incoming damage penalties. Ensure you have at least 45 Health points allocated."
+        "title": "Levels 36 - 100: Raids, SWAT Captain & Endgame Push",
+        "content": "From Level 36 onward, chain SWAT Captain world boss spawns in Downtown (18,500 EXP) and Passione Train Raid parties (40+) before transitioning directly into Tropical Underworld (Level 50+) and Dio's Castle (Level 65+)—all benefiting from UPDATE 2's global Raid EXP buffs (+15% Normal / +5% Hard)—plus Ranked wins awarding 2x EXP and double 2v2 ELO.",
+        "warning": "Entering the Passione Train Raid below Level 35 results in severe incoming damage penalties, and Tropical Underworld (50+) / Dio's Castle (65+) recommend 60–100+ Health investment as you climb toward Level 100 (300 SP)."
       },
       {
         "id": "boosters",
@@ -2010,7 +2010,7 @@ export const guides: Guide[] = [
     "category": "Combat & Moves",
     "description": "Master UPDATE 2 combat mechanics in STAND OUT: M2 brief hyperarmor punishable on whiff, anti-backpedaling sprint slow, Pure Stand Weapon Slot, Parry rewards, and 40s Universal Evasive.",
     "readingTime": "10 min read",
-    "updatedDate": "2026-12-07",
+    "updatedDate": "2026-12-10",
     "tableOfContents": [
       {
         "id": "perfect-block",
@@ -2043,6 +2043,10 @@ export const guides: Guide[] = [
       {
         "id": "universal-evasive",
         "title": "Universal Evasive (Burst Break Mechanic)"
+      },
+      {
+        "id": "dec-8-10-combat-hotfixes",
+        "title": "Dec 8–10 Combat, Weapon Swap, Spawn Protection & Pilot AI Rules"
       }
     ],
     "sections": [
@@ -2162,6 +2166,20 @@ export const guides: Guide[] = [
         ],
         "tips": [
           "Wait out an opponent's Evasive cooldown—and watch NPC bosses carefully so your heavy combo doesn't get burst mid-string!"
+        ]
+      },
+      {
+        "id": "dec-8-10-combat-hotfixes",
+        "title": "Dec 8–10 Combat, Weapon Swap, Spawn Protection & Pilot AI Rules",
+        "content": "Five rapid post-UPDATE 2 hotfix batches (Dec 8–10 CST) refined competitive combat, gun controls, and NPC targeting across Stand Out:",
+        "steps": [
+          "No In-Combat Weapon Swapping: You can no longer swap equipped Weapon Slot weapons (Pluck / Ihe) while tagged in combat—though unequipping your weapon cleanly remains allowed.",
+          "Unreloaded Gun M1 Toggle: A new game setting lets gun Stand users (Six Pistols, Emperor, Manhattan Transfer, Glory Days) choose whether pressing M1 still attacks when the gun is not reloaded.",
+          "Spawn Protection Fix: Respawn protection no longer expires prematurely before you move or attack—being shoved or pushed by nearby hits no longer breaks your protection window early.",
+          "NPC User-Targeting Priority: Enemy NPCs and bosses now track and attack the Stand User directly rather than fruitlessly chasing an overhead piloted Stand (such as Tower of Gray or Tubular Bells)."
+        ],
+        "tips": [
+          "Explore all 81 verified buffs, debuffs, elemental effects, and limb injury thresholds in our new Status Effects Wiki (/status-effects/)."
         ]
       }
     ]
@@ -2730,7 +2748,7 @@ export const guides: Guide[] = [
     "category": "Endgame & Raids",
     "description": "Competitive 1v1 Ranked Mode in UPDATE 2: 300 ELO matchmaking range, +40% ELO gain, -50% ELO loss, 2x Ranked Win EXP, Rokakakas in Ranked Shop, and restored Dolly Dagger.",
     "readingTime": "8 min read",
-    "updatedDate": "2026-12-07",
+    "updatedDate": "2026-12-10",
     "tableOfContents": [
       {
         "id": "entry-requirements",
@@ -2755,6 +2773,10 @@ export const guides: Guide[] = [
       {
         "id": "penalty-system",
         "title": "Combat Tag Leaver Penalties & Anti-Disconnect"
+      },
+      {
+        "id": "ranked-2v2-hotfixes",
+        "title": "Dec 8–10 Ranked 2v2 ELO & Matchmaking Hotfixes"
       }
     ],
     "sections": [
@@ -2875,6 +2897,15 @@ export const guides: Guide[] = [
           "Leaving during an active match counts as an immediate 0-2 match loss.",
           "The leaver loses 40 ELO flat (double normal loss penalty).",
           "Repeated combat disconnects within 24 hours incur an escalating 15-minute to 2-hour queue timeout."
+        ]
+      },
+      {
+        "id": "ranked-2v2-hotfixes",
+        "title": "Dec 8–10 Ranked 2v2 ELO & Matchmaking Hotfixes",
+        "content": "Follow-up hotfixes on December 8–10 adjusted 2v2 team Ranked progression alongside UPDATE 2's 300-ELO solo tuning:",
+        "steps": [
+          "2v2 Double Win ELO: Winning a Ranked 2v2 match now awards double ELO to accelerate duo team climbing.",
+          "2v2 Loss Scaling & Range: Defeats in Ranked 2v2 deduct slightly more ELO than before, while the 2v2 matchmaking ELO spread was widened so high-ranked duos find matches faster."
         ]
       }
     ]
@@ -3174,7 +3205,7 @@ export const guides: Guide[] = [
     "category": "Progression",
     "description": "Complete guide to all 16 Side & Repeatable Quests in UPDATE 1.5: Number One (Angelo's Eye), Affordable Bamboozle (Part 4 Arrow), Seal The Deal (Joseal Badge), The Honored One (Six Eyes), and Bandit Problem fix.",
     "readingTime": "11 min read",
-    "updatedDate": "2026-12-04",
+    "updatedDate": "2026-12-10",
     "tableOfContents": [
       {
         "id": "overview",
@@ -3221,7 +3252,7 @@ export const guides: Guide[] = [
       {
         "id": "school-quests",
         "title": "High School, Morioh & Beachfront Quests (UPDATE 1.5)",
-        "content": "Usagi's Bandit Problem outside McKinley High (defeat 5 bandits) now properly grants turn-in rewards after UPDATE 1.5 (with code IMSORRYBANDITS granting 1 Bizarre Arrow compensation). Elsewhere in town, tackle Bricky's Number One beside Big Chop's Garden (15 Rokakas -> Angelo's Eye + Lucky/Bizarre Arrows), Distressed Designer's Affordable Bamboozle behind Rohan's Villa (villa sketchbook stealth -> +5 Mysterious Arrows + First Clear Part 4 Arrow!), and Lazy Landscaper's Seal The Deal at The Shore (defeat 3 seals, Sealsar Zeppeli, ride Josef Joseal offshore & beat Clash with basic attacks -> $5,000 + Joseal Badge)."
+        "content": "Usagi's Bandit Problem outside McKinley High (defeat 5 bandits) now properly grants turn-in rewards after UPDATE 1.5 (with code IMSORRYBANDITS granting 1 Bizarre Arrow compensation). Elsewhere in town, tackle Bricky's Number One beside Big Chop's Garden (15 Rokakas -> Angelo's Eye + Lucky/Bizarre Arrows), Distressed Designer's Affordable Bamboozle behind Rohan's Villa (villa sketchbook stealth -> +5 Mysterious Arrows + First Clear Part 4 Arrow!), and Lazy Landscaper's Seal The Deal at The Shore (defeat 3 seals, Sealsar Zeppeli, ride Josef Joseal offshore & beat Clash with basic attacks -> $5,000 + Joseal Badge). Downtown at IKO IKO Boutique, Meryl Mei Qi also offers the 13-step To Become A Fashionista Builder/accessory quest (/guides/to-become-a-fashionista/), while Sketchy Man's Clean Business quest awards 4,000 Dalas on completion plus an extra 500 Dalas, This Coat is on Fire, and Magnus Lighter if you speak to Sketchy Man after the explosion. Note Dec 8–10 hotfixes also fixed Seal The Deal's completion GUI and zombie seals."
       },
       {
         "id": "museum-quests",
@@ -3279,6 +3310,12 @@ export const guides: Guide[] = [
               "Lettuce Trader",
               "Trader's Sticky Hat (1st Clear)",
               "+6 Abil, +3 Str, +10% Crouch"
+            ],
+            [
+              "To Become A Fashionista",
+              "Meryl Mei Qi (IKO IKO)",
+              "Original Saved Accessory (Builder Path)",
+              "13 objectives w/ Jodio & Rohan (Dalas/EXP unpublished)"
             ]
           ]
         }
@@ -3291,7 +3328,7 @@ export const guides: Guide[] = [
     "category": "Economy",
     "description": "Complete guide to all 13 daily bounty contracts in Roblox STAND OUT. Contract requirements, fail conditions, death limits, and clothing drop tables.",
     "readingTime": "10 min read",
-    "updatedDate": "2026-11-23",
+    "updatedDate": "2026-12-10",
     "tableOfContents": [
       {
         "id": "bounty-system",
@@ -3387,7 +3424,7 @@ export const guides: Guide[] = [
               "09:00",
               "4 Deaths",
               "Waterfall Basin",
-              "Rokaka Seed"
+              "Rokaka Seed (Dec 8–10 fixed Hubert spawn)"
             ],
             [
               "Paco's Challenge",
@@ -3949,7 +3986,7 @@ export const guides: Guide[] = [
     "category": "Combat & Moves",
     "description": "Master Ticket Eliminations & Squad Parties in UPDATE 2: 5-ticket cap, level-scaled EXP, 200 Dalas wins, entrance fee refunds, Risotto (Metallica) & Johngalli A outfit drops.",
     "readingTime": "9 min read",
-    "updatedDate": "2026-12-07",
+    "updatedDate": "2026-12-10",
     "tableOfContents": [
       {
         "id": "party-system",
@@ -3966,6 +4003,10 @@ export const guides: Guide[] = [
       {
         "id": "synergies",
         "title": "Ideal Squad Compositions"
+      },
+      {
+        "id": "invasion-tickets-and-ai",
+        "title": "Invasion Ticket Guarantee & Pilot AI Hotfix (Dec 8–10)"
       }
     ],
     "sections": [
@@ -3998,6 +4039,15 @@ export const guides: Guide[] = [
         "id": "synergies",
         "title": "Ideal Squad Compositions",
         "content": "For high-tier Lv50–65+ raids and gang wars, optimal 4-player squads pair 1 Tank (White Album or Yellow Temperance), 2 Burst/Elemental DPS (Weather Report, Star Platinum, or King Crimson), and 1 Zoner/Support (Manhattan Transfer, Crazy Diamond, or Mysterious Doctor Gear healer)."
+      },
+      {
+        "id": "invasion-tickets-and-ai",
+        "title": "Invasion Ticket Guarantee & Pilot AI Hotfix (Dec 8–10)",
+        "content": "Dec 8–10 hotfix batches locked in consistent ticket rewards for raid invaders alongside party combat fixes:",
+        "steps": [
+          "Guaranteed 2 Tickets per Invasion Win: Successfully winning a Raid Invasion now always grants 2 Elimination Tickets toward your 5-ticket cap.",
+          "NPC Pilot Aggro Rule: Raid and street NPCs now target the Stand User instead of chasing overhead piloted Stands during group encounters."
+        ]
       }
     ]
   },
@@ -4005,9 +4055,9 @@ export const guides: Guide[] = [
     "slug": "customizer",
     "title": "Stand Out Customizer & Builder Guide: Outfits, Colors & Pose Styles",
     "category": "Starter",
-    "description": "How to customize your Stand and avatar in STAND OUT. Color palettes, Alt 1-3 skins, customizer tools, and builder perks.",
+    "description": "Customize your Stand, outfit, Builder accessories, and Emojis in STAND OUT: Alt 1–3 skins (incl. Pluck), Meryl's To Become A Fashionista quest, Builder publishing rules & 68 Emojis.",
     "readingTime": "8 min read",
-    "updatedDate": "2026-11-23",
+    "updatedDate": "2026-12-10",
     "tableOfContents": [
       {
         "id": "customizer-basics",
@@ -4024,6 +4074,10 @@ export const guides: Guide[] = [
       {
         "id": "pose-animations",
         "title": "Custom Summon Poses & Taunts"
+      },
+      {
+        "id": "fashionista-and-emojis",
+        "title": "Meryl's Fashionista Builder Quest & Dec 8 New Emojis (68 Total)"
       }
     ],
     "sections": [
@@ -4090,6 +4144,16 @@ export const guides: Guide[] = [
         "id": "pose-animations",
         "title": "Custom Summon Poses & Taunts",
         "content": "Pressing B triggers your character's equipped Stand Summon Pose. You can unlock dynamic poses (such as Jotaro's Point, DIO's Wryyy, and Jodio's Finger Rain) through catalog rank achievements or story milestone badges."
+      },
+      {
+        "id": "fashionista-and-emojis",
+        "title": "Meryl's Fashionista Builder Quest & Dec 8 New Emojis (68 Total)",
+        "content": "UPDATE 2 now requires Builder permission to publish custom outfits in the Catalog, directly tying outfit creators to Meryl Mei Qi's To Become A Fashionista quest (/guides/to-become-a-fashionista/) inside IKO IKO Boutique. Separately, official Trello added Pluck Alt 1–3 weapon color schemes and 10 new facial Emojis on December 8 (bringing the non-header Trello Emoji count to 68 across 69 cards).",
+        "steps": [
+          "Fashionista Builder Path: Complete all 13 objectives with Meryl Mei Qi (plus Jodio & Rohan's Pink Dark Boy commission) to name and save your original accessory; Dec 6 added exact color labels to Meryl's Builder quest and Dec 9/10 fixed Builder gifting.",
+          "10 New Dec 8 Emojis: Disapproving, Shushing, Leering, Golden Mask, Gloating, Guffaw, Giggle, Skeptical, Cheesy Grin, and Deadpan joined the Emojis roster (68 non-header Emojis total on Trello).",
+          "Pluck Alt Colors (Dec 8): The newly split Weapons category now displays Alt 1, Alt 2, and Alt 3 Alternative Color Schemes for Pluck alongside 47 Stands."
+        ]
       }
     ]
   },
@@ -4689,7 +4753,7 @@ export const guides: Guide[] = [
     "category": "Combat & Moves",
     "description": "Everything released in Roblox STAND OUT UPDATE 2 (Dec 5) and December 6 hotfixes: Weather Report, Manhattan Transfer, Level 100 (300 SP), Tropical Underworld, Dio's Castle, Part 6 Arrow & Codes.",
     "readingTime": "10 min read",
-    "updatedDate": "2026-12-07",
+    "updatedDate": "2026-12-10",
     "tableOfContents": [
       {
         "id": "headline-content",
@@ -4706,6 +4770,10 @@ export const guides: Guide[] = [
       {
         "id": "update-2-checklist",
         "title": "Day-One UPDATE 2 Checklist & Active Codes"
+      },
+      {
+        "id": "dec-8-10-hotfixes",
+        "title": "Dec 8–10 Post-UPDATE 2 Hotfix Batches (Ongoing Tuning)"
       }
     ],
     "sections": [
@@ -4752,16 +4820,26 @@ export const guides: Guide[] = [
           "Farm Tropical Underworld (50+) for Pure Stand Mode & Ihe spear, challenge Dio's Castle (65+) with a squad or solo, and hunt Weather Report World Boss for your 3-EX Heavy Weather set.",
           "Visit beach seals once to test your 1% Sailor Hat / Sailor Scarf roll, and visit Valentine behind the Docks clocktower to shuttle loot between slots for 1,000 Dalas."
         ]
+      },
+      {
+        "id": "dec-8-10-hotfixes",
+        "title": "Dec 8–10 Post-UPDATE 2 Hotfix Batches (Ongoing Tuning)",
+        "content": "Between December 8 and December 10 CST, Studio Umbra rolled out five additional batches of post-UPDATE 2 hotfixes (these remain ongoing UPDATE 2 hotfixes—NOT UPDATE 2.5 or UPDATE 3):",
+        "steps": [
+          "Weather Report & Cloud Suit: Lowered Frog Rain damage, lengthened Dense Air cooldown slightly, added lightning/water audio cues to Atmospheric Propulsion, extended Heavy Weather Snail duration (+ Evasive allowed while Snail), fixed KC Time Skip canceling Disperse, and fixed Cloud Suit scope/Time Erase/Mandom clothing bugs.",
+          "Ranked 2v2, Invasions & Combat: Ranked 2v2 wins give double ELO (widened range, slightly higher loss penalty); Invasion wins always pay 2 Elimination Tickets; combat locks weapon swapping (unequipping still works); added M1 unreloaded gun setting; fixed early Spawn Protection expiry; NPCs target Stand Users over overhead piloted Stands.",
+          "Ghost Research & Stand Fixes: Added Yellow Temperance, Tubular Bells, and Smoke on the Water to Ghost Research; Zeppeli Hamon wall climb toggles via Ctrl (+50% pose/cam fix); MATTEKUDASAI uses spec moves on netted foes; Kizz stickers work on unlimited targets; applied ~10 Death 13 fixes and resolved Crazy Diamond, Manhattan Transfer, The Hand, Bankey, World quick-TS knives, Six Pistols, Big Mouth, Tower of Gray, Notorious B.I.G, CTR Ocarina, JoJosapiens, Pluck/Ihe, Valentine, and Dio's Castle issues."
+        ]
       }
     ]
   },
   {
     "slug": "tropic-underworld-raid",
-    "title": "Tropic Underworld (Tropical Underworld) Raid Guide (50+): Ihe, Pure Mode & Gear",
+    "title": "Tropic Underworld (Tropical Underworld) Raid Guide (50+): Walkthrough & Shop",
     "category": "Endgame & Raids",
-    "description": "Complete guide to STAND OUT's Level 50+ Tropic Underworld / Tropical Underworld Raid added in UPDATE 2: Donatello entry, Pure Stand Mode drops, Ihe spear, Mysterious Doctor Gear & transparency notes.",
+    "description": "Full Tropical Underworld (50+) walkthrough & Token Shop updated Dec 8–10: Donatello airplane/seat mechanic, lava finale, Stand Proud (5%/10%/90 Tokens), Ihe (75), Weather Report Chip (200) & Doctor Gear (40).",
     "readingTime": "7 min read",
-    "updatedDate": "2026-12-07",
+    "updatedDate": "2026-12-10",
     "tableOfContents": [
       {
         "id": "entry-naming",
@@ -4793,45 +4871,68 @@ export const guides: Guide[] = [
       },
       {
         "id": "stages-and-foes",
-        "title": "Known Enemies (Donatello, Hawaii Warrior) & Unpublished Stage Info",
-        "content": "Unlike the older Train and 77 Rings cards, the Tropical Underworld (50+) Trello card currently publishes only the 50+ level tag and an environment screenshot—exact wave order, room names, and boss HP values remain Not officially published. However, December 6 Enemy cards and patch notes link two key combatants directly to this content: Donatello (commanding Under World) and the Hawaii Warrior (wielding the new Ihe spear; Dec 6 also fixed Under World summoning the updated Hawaiian volcano warrior).",
-        "warning": "Because Trello does not publish an official stage-by-stage checklist or exact wave timer for Tropic / Tropical Underworld yet, we list wave structure and shop prices as Not officially published rather than guessing from the banner screenshot."
+        "title": "Official 7-Stage Walkthrough (Seat Puzzle & Lava Finish)",
+        "content": "The December 8 Trello update published the full room-by-room objective sequence inside Tropical Underworld (50+):",
+        "steps": [
+          "Follow the geysers through the hospital and jump down into the crater hole.",
+          "Bring Donatello down to half health inside the sunken cabin.",
+          "While Flight Attendants attack, search an empty seat cushion for a Kizz sticker.",
+          "Defeat the Flight Attendants and read their newspaper to check which seat is safe (e.g., \"4L\")—NOT sitting in the matching safe seat ends the raid immediately and triggers your raid cooldown!",
+          "Survive 2 waves of warriors rising from the crater.",
+          "Climb the rocky terraces up to the lava lake and defeat Donatello on the central rock.",
+          "Break Donatello's guard at close range, grab him, and throw him directly into the lava to clear the raid."
+        ]
       },
       {
         "id": "drops-and-shop",
-        "title": "Confirmed Drops (Ihe, Doctor Gear, Pure Mode) & Shop Notice",
-        "content": "Official Trello cards and UPDATE 2 patch notes confirm three marquee rewards tied to Tropical Underworld (exact drop % rates and Tropical Underworld Shop item lists/prices remain Not officially published):",
+        "title": "Tropical Underworld Drops & Official Token Shop Prices",
+        "content": "Updated Dec 8 from Tropical Underworld Shop (lUVlY7td) and Stand Proud (ZXRcFQ61) Trello cards:",
         "table": {
           "headers": [
-            "Reward / Item",
-            "Category",
-            "Verified Stats & Mechanics",
-            "Drop Rate / Cost"
+            "Item / Unlock",
+            "Token Cost",
+            "Direct Drop / Stats & Notes"
           ],
           "rows": [
             [
-              "Pure Stand Mode",
-              "System / Mode Drop",
-              "Changelog confirms 'Pure stand mode drops from underworld raid' (pairs with Stand Proud Lv50+ EX & Universal Stand Mode)",
-              "Not officially published"
+              "Mysterious Arrow",
+              "7 Tokens",
+              "Standard Stand summon arrow"
             ],
             [
-              "Ihe",
-              "Weapon Slot Spear",
-              "100% Strength scaling: M1s 3/3/4 (7.2/7.2/9.6 max), M2 6 (14.4), Ihe Stab 6 (14.4, 17s CD), Ihe Throw 4 + Rip-out 5.5 (9.6 + 13.2, 24s CD); usable on Pure Stands",
-              "Not officially published"
+              "4x Arrow Part",
+              "8 Tokens",
+              "Crafting bundle for Arrow synthesis"
+            ],
+            [
+              "Lucky Arrow",
+              "21 Tokens",
+              "Filters out Rare Stands (1.5% Pinnacle)"
             ],
             [
               "Mysterious Doctor Gear",
-              "Accessory",
-              "+4 Ability, -3 Strength, +14 Health · Bond to Save The Others: +50% incoming healing penalty (less self-heal), +20% outgoing healing to teammates",
-              "Not officially published"
+              "40 Tokens",
+              "+4 Abil, -3 STR, +14 HP · +20% outgoing heal / +50% incoming heal penalty"
             ],
             [
-              "Tropical Underworld Shop",
-              "Raid Vendor",
-              "Trello card shows banner attachment only — stock list, prices, and currency are not posted yet",
-              "Not officially published"
+              "Bizarre Arrow",
+              "63 Tokens",
+              "Filters Rare & Epic Stands (4.4% Pinnacle)"
+            ],
+            [
+              "Ihe (Weapon Spear)",
+              "75 Tokens",
+              "Also drops from raid; 100% Strength spear usable on Pure Stands"
+            ],
+            [
+              "Stand Proud (Pure EX)",
+              "90 Tokens",
+              "5% Normal / 10% Hard Mode drop; Pure Stand Lv50+ EX awakening"
+            ],
+            [
+              "Weather Report Stand Chip",
+              "200 Tokens",
+              "Direct unlock chip for UPDATE 2 Pinnacle Weather Report"
             ]
           ]
         }
@@ -4849,11 +4950,11 @@ export const guides: Guide[] = [
   },
   {
     "slug": "dios-castle-raid",
-    "title": "Dio's Castle Raid Guide (65+): Dec 6 Fixes, 12 Accessory Drops & Strategy",
+    "title": "Dio's Castle Raid Guide (65+): Full Walkthrough, Token Shop & 12 Drops",
     "category": "Endgame & Raids",
-    "description": "Complete guide to STAND OUT's highest-level Level 65+ Dio's Castle Raid added in UPDATE 2: Dec 6 wave/solo/invader fixes, Bruford/Eijkman/Doobie/Part 1 Dio drops & transparency notes.",
+    "description": "Full Dio's Castle (65+) raid guide synced Dec 8–10: complete Bruford/Tarkus/Doobie/DIO route, Token Shop prices (7–95 Tokens), Dec 8–10 hole & Tarkus fixes, and all 12 accessories.",
     "readingTime": "9 min read",
-    "updatedDate": "2026-12-07",
+    "updatedDate": "2026-12-10",
     "tableOfContents": [
       {
         "id": "castle-entry",
@@ -4886,13 +4987,14 @@ export const guides: Guide[] = [
       },
       {
         "id": "castle-bosses",
-        "title": "Enemy Roster (Part 1 Dio, Bruford, Eijkman) & Dark Rooms",
-        "content": "Although exact wave order and room-by-room objectives remain Not officially published on Trello, official Dec 6 Enemy cards and all 12 linked Accessory cards revolve around Part 1 Phantom Blood antagonists:",
+        "title": "Full Step-by-Step Castle Route (Bruford, Tarkus, Doobie & DIO)",
+        "content": "The December 8 Trello card published the complete progression sequence inside Dio's Castle (65+), alongside Dec 8–10 hotfixes fixing a map hole and Tarkus pit-spiking twice on grab:",
         "steps": [
-          "Dio Brando (Part 1 — Vampire): High-threat vampire boss with expanded Dec 6 combos; drops Part 1 Dio Brando Jacket/Pants (remember DIO's Diary is sourced from 77 Rings Raid, NOT Dio's Castle!).",
-          "Bruford (Pluck + Vampire): Sword-wielding dark knight whose set boosts Blade Damage and Pluck M1 swing speed (+15%).",
-          "Eijkman (Spear + Vampire): Thunder-resilient spear fighter tied to Eijkman's Armor/Leggings lightning-mitigation pieces.",
-          "Lighting Utility: Consider packing UPDATE 2's Flashlight accessory if navigating dark interior corridors (detaches if enemies deal 25% max HP)."
+          "Cross the graveyard to the castle gate and defeat 2 waves of risen dead.",
+          "Defeat Bruford, then smash through the cracked wall (undead keep rising while breaking it) and pull the lever in the north corridor.",
+          "Clear 3 NPCs in the dungeon hall, dodge the rolling boulder past the cells, loot the Chamber key from a cell, and unlock & defeat Tarkus (Dec 8–10 fixed Tarkus pit-spiking twice on grab).",
+          "Climb the long staircase (watch for rolling barrels), break the plaster panel, fight up 2 terrace waves, clear 3 NPCs on the plateau, loot the Hall key on the side terrace, and unlock the Great Hall to defeat Doobie.",
+          "Grab the Throne key, clear 4 Keep NPCs, climb the tower to unlock the Throne Room, and defeat Part 1 DIO."
         ]
       },
       {
@@ -4948,10 +5050,10 @@ export const guides: Guide[] = [
       {
         "id": "castle-strategy",
         "title": "Solo vs. Squad Tactics, Invasions & Shop Notice",
-        "content": "Before stepping into Dio's Castle (65+), finish pushing toward Level 80–100 (240–300 SP) so you have 100–130+ Health alongside your offensive stat cap. Thanks to December 6's solo Dio difficulty nerf, optimized Hamon (especially Jonathan/Zeppeli) or sustained high-burst stands (Weather Report, Star Platinum, King Crimson, SPTW) can attempt solo runs, while 2–4 player squads benefit massively from bringing a healer running Mysterious Doctor Gear.",
+        "content": "Before stepping into Dio's Castle (65+), push toward Level 80–100 (240–300 SP) and check the verified Dec 8 Dio's Castle Token Shop lineup: Mysterious Arrow (7 Tokens), 4x Arrow Part (8 Tokens), Stone Mask (10 Tokens), Lucky Arrow (21 Tokens), Part 1 Dio Brando Jacket/Pants (75 Tokens each), Eijkman's Armor/Leggings (93 Tokens each), and Bruford's Diadem/Armor/Leggings plus Doobie's Hat/Jacket/Pants (95 Tokens each).",
         "tips": [
-          "Remember Dio's Castle Shop stock, token cost, and drop percentages are Not officially published—avoid rumors claiming fixed 1% or 100-Token costs until confirmed in-game or on Trello.",
-          "Watch out for active PvP invaders now that December 6 enabled full invasions and invader victory credit in Dio's Castle."
+          "Dec 8–10 hotfixes sealed an accidental hole in Dio's Castle and fixed Tarkus pit-spiking twice on grab.",
+          "Shop tokens buy every signature set (75–95 Tokens) directly if RNG boss drops miss your needed slot."
         ]
       }
     ]
@@ -5070,7 +5172,7 @@ export const guides: Guide[] = [
     "category": "Combat & Moves",
     "description": "Everything about Pure Stand combat in STAND OUT UPDATE 2: Universal Stand Mode, Level 50+ Stand Proud EX move, Tropical Underworld (50+) drops, and wielding Pluck or Ihe without a Sub-Ability.",
     "readingTime": "6 min read",
-    "updatedDate": "2026-12-07",
+    "updatedDate": "2026-12-10",
     "tableOfContents": [
       {
         "id": "pure-mode-basics",
@@ -5100,12 +5202,11 @@ export const guides: Guide[] = [
       },
       {
         "id": "stand-proud",
-        "title": "Stand Proud EX Move (Level 50+ Requirement)",
-        "content": "Per the new December 6 official Trello card under Game Mechanics, Stand Proud is an exclusive EX skill unlocked automatically inside an open EX slot for Pure Stand users once they reach character Level 50 or higher.",
+        "title": "Stand Proud EX Move (Stats, 5%/10% Drop & 90 Tokens)",
+        "content": "Per the updated December 8 Trello card, Stand Proud is an EX power-up strictly locked to Pure Stand users (No Sub-Ability). Activating it spends 1 EX Bar for 30 seconds (draining another EX bar every 25 seconds after) and grants: 30 HP Heal, +20% Damage Boost, +15% Damage Resistance, 13% Cooldown Reduction, and +15% Dash Length Boost.",
         "steps": [
-          "Clear any active Sub-Ability (eat a grown Apple or Sapphire Roka) so your character is Pure Stand.",
-          "Reach Level 50 or higher (up to the live Level 100 / 300 SP cap).",
-          "Check your Stand moveset for an open EX slot—Stand Proud appears there automatically for Pure Stand builds."
+          "Unlock Method: Drops from Tropical Underworld (50+) at a 5% chance (10% Hard Mode), or purchase directly from the Tropical Underworld Token Shop for 90 Tokens.",
+          "Requirement: Must have NO Hamon or Vampire sub-ability equipped and reach Level 50+ (Dec 8–10 hotfix also resolved Stand Proud bugs on Notorious B.I.G.)."
         ]
       },
       {
@@ -5130,7 +5231,7 @@ export const guides: Guide[] = [
     "category": "Economy",
     "description": "Where to find the UPDATE 2 Valentine NPC (behind the clocktower near The Docks), how cross-slot item transfers work for 1,000 Dalas, and where transferred items appear (Gifts tab).",
     "readingTime": "4 min read",
-    "updatedDate": "2026-12-07",
+    "updatedDate": "2026-12-10",
     "tableOfContents": [
       {
         "id": "valentine-location",
@@ -5162,13 +5263,249 @@ export const guides: Guide[] = [
           "Switch character slots from the main menu, open your Phone -> Gifts tab, and claim your transferred item."
         ],
         "tips": [
-          "Ideal for moving Lucky Arrows, Bizarre Arrows, Opal Rokakakas, or duplicate raid Accessories mined on your main Lv100 farmer over to a secondary slot!"
+          "Ideal for moving Lucky Arrows, Bizarre Arrows, Opal Rokakakas, duplicate raid Accessories, and unique wearables like Shadow Cloak (fixed in the Dec 8–10 hotfixes) across character slots!"
         ]
       },
       {
         "id": "slot-synergy",
         "title": "Combining Valentine with UPDATE 2's 2 New Stand Slots",
         "content": "Alongside Valentine, UPDATE 2 added 2 new Stand slots (1 purchasable with Dalas and 1 with Robux—fixed to be purchasable on Dec 5) plus new D'Arby Stand Storage slots (and slot gifting support). Check our Stand Storage Guide to map D'Arby at The Docks alongside multi-slot progression."
+      }
+    ]
+  },
+  {
+    "slug": "to-become-a-fashionista",
+    "title": "To Become A Fashionista Quest Guide (Meryl Mei Qi & Builder)",
+    "seoTitle": "Stand Out To Become A Fashionista Quest Guide – Builder & Accessories",
+    "h1": "How to Complete To Become A Fashionista in Stand Out",
+    "image": "/images/guides/to-become-a-fashionista.webp",
+    "imageAlt": "Meryl Mei Qi behind the counter inside IKO IKO Boutique in Downtown Honolulu, STAND OUT",
+    "category": "Progression",
+    "description": "Complete To Become A Fashionista quest walkthrough in Roblox STAND OUT: Meryl Mei Qi location at IKO IKO, all 13 objectives, Jodio & Rohan's Pink Dark Boy commission, Builder outfit rules & FAQ.",
+    "readingTime": "7 min read",
+    "updatedDate": "2026-12-10",
+    "tableOfContents": [
+      {
+        "id": "quest-overview",
+        "title": "Quest Status, NPC Location & Builder Rules"
+      },
+      {
+        "id": "all-13-objectives",
+        "title": "All 13 Official Quest Objectives (Step-by-Step)"
+      },
+      {
+        "id": "pink-dark-boy-commission",
+        "title": "Jodio, Rohan's Pink Dark Boy Commission & Saving Accessories"
+      },
+      {
+        "id": "rewards-and-faq",
+        "title": "Rewards Verification & Frequently Asked Questions"
+      }
+    ],
+    "sections": [
+      {
+        "id": "quest-overview",
+        "title": "Quest Status, NPC Location & Builder Rules",
+        "content": "To Become A Fashionista is Meryl Mei Qi's 13-stage Builder and accessory-crafting quest inside IKO IKO Boutique (Downtown Honolulu). While its formal quest card was posted on official Trello on December 8, 2026 (ILtUeWY9), December 6 UPDATE 2 patch logs explicitly referenced fixing Meryl's Builder quest (\"add exact color labels to Meryl's builder quest\") and December 9–10 hotfixes fixed Builder gifting—confirming Meryl's fashion Builder progression is live in-game.",
+        "steps": [
+          "Quest Status: LIVE in-game (referenced by UPDATE 2 Builder checks & Dec 6 color-label hotfix; Trello quest card added Dec 8).",
+          "Quest Giver & Location: Meryl Mei Qi behind the front counter inside IKO IKO Boutique in Downtown Honolulu (key NPCs also include Jodio at McKinley Highschool and Rohan Kishibe for the commission steps).",
+          "UPDATE 2 Builder Requirement: UPDATE 2 enforces owning Builder permission to publish custom outfits in the Catalog/Customizer, making Meryl's fashion crafting path essential for outfit creators. Exact player level gates, optional Dalas costs, and exact material item quantities are Not officially published on Trello."
+        ],
+        "tips": [
+          "Look closely at the Dec 6 exact color labels inside Meryl's building interface when reconstructing each accessory piece."
+        ]
+      },
+      {
+        "id": "all-13-objectives",
+        "title": "All 13 Official Quest Objectives (Step-by-Step)",
+        "content": "Below are all 13 verified objectives listed verbatim on the official To Become A Fashionista Trello card (all tracked 0/1 in-game):",
+        "table": {
+          "headers": [
+            "Step",
+            "Official Objective",
+            "NPC / Action Focus",
+            "Counter"
+          ],
+          "rows": [
+            [
+              "1",
+              "Rebuild Meryl's two-tone hat",
+              "Construct two-color hat inside Meryl's accessory crafting flow",
+              "0/1"
+            ],
+            [
+              "2",
+              "Fit a pair of glasses",
+              "Fit eyewear geometry / alignment in the builder step",
+              "0/1"
+            ],
+            [
+              "3",
+              "Make a matched pair of earrings",
+              "Assemble symmetric left/right earring accessories",
+              "0/1"
+            ],
+            [
+              "4",
+              "Ask Meryl about the pendant materials",
+              "Speak with Meryl Mei Qi at IKO IKO for the material prompt",
+              "0/1"
+            ],
+            [
+              "5",
+              "Collect the late shipment from Jodio",
+              "Locate Jodio (McKinley Highschool / crew route) for the shipment",
+              "0/1"
+            ],
+            [
+              "6",
+              "Bring Meryl the materials and build the pendant",
+              "Return shipment materials to Meryl and assemble the pendant",
+              "0/1"
+            ],
+            [
+              "7",
+              "Make a chest brooch",
+              "Craft a chest-mounted brooch piece in the accessory station",
+              "0/1"
+            ],
+            [
+              "8",
+              "Build Meryl's back accessory",
+              "Construct the final back-slot showcase piece for Meryl",
+              "0/1"
+            ],
+            [
+              "9",
+              "Ask Meryl about Jodio's surprise",
+              "Check back with Meryl Mei Qi to advance the storyline beat",
+              "0/1"
+            ],
+            [
+              "10",
+              "Talk to Jodio about Rohan's commission",
+              "Speak with Jodio to receive details on Rohan Kishibe's order",
+              "0/1"
+            ],
+            [
+              "11",
+              "Complete Rohan's Pink Dark Boy commission",
+              "Fulfill the Pink Dark Boy manga-themed design request",
+              "0/1"
+            ],
+            [
+              "12",
+              "Tell Meryl how the commission went",
+              "Report completion results back to Meryl at IKO IKO Boutique",
+              "0/1"
+            ],
+            [
+              "13",
+              "Name and save your original accessory with Meryl",
+              "Finalize, name, and save your own custom original accessory",
+              "0/1"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pink-dark-boy-commission",
+        "title": "Jodio, Rohan's Pink Dark Boy Commission & Saving Accessories",
+        "content": "The final third of To Become A Fashionista transitions from replicating Meryl's wardrobe templates into handling client commission work and saving your own original accessory. After Meryl mentions Jodio's surprise (Step 9), follow Jodio's lead on Rohan's Pink Dark Boy commission (Steps 10–11) before returning to Meryl in IKO IKO Boutique to name and save your original accessory (Steps 12–13). Note that exact visual build tolerances, ingredient lists, and dialog branch requirements for Pink Dark Boy are Not officially published on Trello.",
+        "steps": [
+          "Pay attention to exact color labels (updated Dec 6) during both Meryl's studio steps and Rohan's commission.",
+          "Keep a clean name ready for Step 13 when Meryl prompts you to name and save your original accessory.",
+          "If you plan to upload public outfits to Rohan's Catalog later, remember UPDATE 2 requires unlocked Builder access to publish outfits."
+        ]
+      },
+      {
+        "id": "rewards-and-faq",
+        "title": "Rewards Verification & Frequently Asked Questions",
+        "content": "Studio Umbra has not published fixed Dalas or EXP payout numbers on the To Become A Fashionista Trello card—only the verified progression milestone of naming and saving your original accessory alongside Meryl's Builder questline. Here are quick factual answers to common player questions:",
+        "steps": [
+          "FAQ — Is To Become A Fashionista currently live in STAND OUT? Yes. Meryl's Builder quest received exact color-label fixes on Dec 6 before its full 13-objective Trello card was documented on Dec 8, and Builder gifting was patched Dec 9–10.",
+          "FAQ — Does completing it give Builder or publish permissions? UPDATE 2 changelog requires Builder access to publish outfits, and Dec 6 patch notes specifically refer to Meryl's quest as \"Meryl's builder quest\"; check your in-game Customizer/Builder status alongside Catalog ranks.",
+          "FAQ — What are the exact Dalas, EXP, or craft ingredient numbers? Exact Dalas, EXP, level prerequisites, and material drop quantities are Not officially published on Trello—we will never fabricate unverified numbers."
+        ],
+        "warning": "Avoid fake third-party claims quoting arbitrary Dalas/EXP rewards or hidden level 80 prerequisites; neither figure appears in official Trello documentation."
+      }
+    ]
+  },
+  {
+    "slug": "ghost-research",
+    "title": "Ghost Research Guide: Burning Down The House Targets, Researched Buff & Counterplay",
+    "seoTitle": "Stand Out Ghost Research Guide – Targets & +10% Buff | Stand Out Wiki",
+    "h1": "How Ghost Research Works in Stand Out (Targets & Buff)",
+    "category": "Combat & Moves",
+    "description": "Master Ghost Research in STAND OUT: Burning Down The House 3-EX computer buff (+10% DMG dealt / -10% taken), Doom Repeller accessory synergy & Dec 8–10 additions (Yellow Temperance, Tubular Bells, Smoke on the Water).",
+    "readingTime": "5 min read",
+    "updatedDate": "2026-12-10",
+    "tableOfContents": [
+      {
+        "id": "how-ghost-research-works",
+        "title": "Burning Down The House & Researched Status Effect"
+      },
+      {
+        "id": "dec-8-10-new-targets",
+        "title": "Dec 8–10 Newly Added Ghost Research Targets"
+      },
+      {
+        "id": "doom-repeller-synergy",
+        "title": "Doom Repeller Synergy & Ghost Room Tactics"
+      }
+    ],
+    "sections": [
+      {
+        "id": "how-ghost-research-works",
+        "title": "Burning Down The House & Researched Status Effect",
+        "content": "Ghost Research is a 3-EX Awakening move on Emporio Alnino's Stand, Burning Down The House (10s base cooldown). By walking up to the computer inside your persistent Ghost Room and selecting an enemy Stand, you receive the Researched status effect until you die or research a different Stand.",
+        "steps": [
+          "Researched Buff Value: Deal +10% more damage to users of the researched Stand and take 10% less damage from their attacks.",
+          "Persistence & Overwriting: The Researched status stays active even after exiting the Ghost Room and lasts until death or re-casting Ghost Research on another Stand.",
+          "No Multi-Stand Stacking: Only one Stand matchup can be actively researched at a time."
+        ]
+      },
+      {
+        "id": "dec-8-10-new-targets",
+        "title": "Dec 8–10 Newly Added Ghost Research Targets",
+        "content": "In the December 8–10 UPDATE 2 hotfix cycle (Batch 2, Dec 8 EST / Dec 9 CST), Studio Umbra expanded Ghost Research's target roster to include three dangerous utility/zoner Stands:",
+        "table": {
+          "headers": [
+            "Newly Added Stand",
+            "Rarity & Style",
+            "Why Researching It Helps",
+            "Matchup Impact"
+          ],
+          "rows": [
+            [
+              "Yellow Temperance",
+              "Rare · Damage Reduction & Slime DoT",
+              "+10% DMG helps punch through 65% Living Armor tankiness while reducing Assimilation threat",
+              "Strong counter in melee trades"
+            ],
+            [
+              "Tubular Bells",
+              "Epic · Scent-Tracking Balloon Summons",
+              "-10% DMG mitigation softens burst from Inflated metal animals, Swarms & Balloon Beast",
+              "Reduces ambush & Execute burst"
+            ],
+            [
+              "Smoke on the Water",
+              "Epic · Integrated Boiling & Steam DoT",
+              "Mitigates Flash Boil (<15% HP execute) and high-Heat boiling setups in prolonged fights",
+              "Survival buffer vs Steam pressure"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "doom-repeller-synergy",
+        "title": "Doom Repeller Synergy & Ghost Room Tactics",
+        "content": "If you main Burning Down The House in Gang Wars, Eliminations, or open-world bounty defense, combine Ghost Research with Ghost Room's Dec 6 upgrades (3 Passione Shotgun Trap slots + Ghost Refreshments chocolates/orange juice + Grand Piano +30% 60s Inspired damage buff) and the Doom Repeller accessory (+6 Ability, +4 Strength, Aware — directly improves Ghost Research and shortens opponents' answer time on Lyin' Eyes).",
+        "tips": [
+          "Before pushing a Gang War or Raid invasion, sit in your Ghost Room, eat chocolates/juice, finish Giorno's Theme on the Grand Piano (+30% DMG for 60s), and research your rival squad's carry Stand."
+        ]
       }
     ]
   }

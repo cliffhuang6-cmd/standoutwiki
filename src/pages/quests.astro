@@ -36,7 +36,8 @@ const questCategories = [
 ];
 
 const update15Npcs = [
-  { name: 'Valentine', role: 'UPDATE 2 Cross-Slot Item Transfer NPC', location: 'Behind Clocktower near The Docks', note: 'Added in UPDATE 2 (Dec 5–6). Transfers items to your separate character slot for 1,000 Dalas per transfer.' },
+  { name: 'Meryl Mei Qi (Fashionista)', role: 'To Become A Fashionista & Builder Quest', location: 'IKO IKO Boutique (Downtown)', note: 'Offers the 13-objective To Become A Fashionista Builder/accessory quest alongside Jodio & Rohan (Dec 6 fixed exact color labels; Dec 8 Trello card ILtUeWY9). Also receives Main Gang updates during Clean Business.' },
+  { name: 'Valentine', role: 'UPDATE 2 Cross-Slot Item Transfer NPC', location: 'Behind Clocktower near The Docks', note: 'Added in UPDATE 2 (Dec 5–6). Transfers items to your separate character slot for 1,000 Dalas per transfer (Dec 8–10 hotfixes added unique wearables like Shadow Cloak).' },
   { name: 'Weather Report Boss', role: 'UPDATE 2 World Event Boss', location: 'Overworld World Event Spawn', note: 'Added in UPDATE 2 alongside Part 6 Weather Report. Drops scale with damage dealt: Weather Report\'s Jacket, Pants, and Stand Chip.' },
   { name: 'Dio Brando (Part 1)', role: '77 Rings Stage 5 & Dio\'s Castle Boss (Vampire)', location: '77 Rings (45+) & Dio\'s Castle (65+)', note: 'Replaced the old 77 Rings Stage 5 shrine boss in UPDATE 2 and leads Dio\'s Castle (with Dec 6 multi-move / combo buffs). Drops Part 1 Dio Brando Jacket/Pants & DIO\'s Diary.' },
   { name: 'Bruford & Eijkman', role: 'Dio\'s Castle Bosses / Elites', location: 'Dio\'s Castle Raid (65+)', note: 'Trello Enemy cards added Dec 6. Bruford wields Pluck + Vampire and drops Bruford\'s Armor, Leggings, and Diadem; Eijkman wields a Spear + Vampire and drops Eijkman\'s Armor & Leggings.' },
@@ -53,10 +54,10 @@ const update15Npcs = [
 ---
 
 <Layout
-  title="Stand Out Quests, Bounties & NPCs – Storyline, Valentine & Bosses | Stand Out Wiki"
-  description={`Complete directory of all ${quests.length} quests, UPDATE 2 bounty rewards (Joseph's Hat, Pet Treats, Back Ointment, Magnus Lighter), Valentine NPC, and Raid bosses in Roblox STAND OUT.`}
+  title="Stand Out Quests, Bounties & NPCs – Fashionista, Storyline & Bosses | Stand Out Wiki"
+  description={`Complete directory of all ${quests.length} quests: Meryl's To Become A Fashionista (13 objectives), Clean Business rewards, UPDATE 2 bounty drops, Valentine NPC, and Raid bosses.`}
   canonicalPath="quests"
-  dateModified="2026-12-07"
+  dateModified="2026-12-10"
   breadcrumbs={[{ label: 'Quests & NPCs' }]}
   schemaType="CollectionPage"
 >
@@ -80,15 +81,27 @@ const update15Npcs = [
     <AdTopBanner pageType="hub" className="mb-8 mt-0" />
 
     <!-- Walkthrough Cross-Link Banner -->
-    <div class="mb-10 p-5 rounded-2xl bg-blue-50/70 border border-blue-200 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <div>
-        <span class="text-xs font-black uppercase tracking-wider text-blue-800">Campaign Walkthrough</span>
-        <h3 class="text-base font-black text-slate-900 mt-0.5">Need help beating all Storyline Chapters?</h3>
-        <p class="text-xs text-slate-600 mt-0.5">Follow our detailed Storyline Walkthrough for boss tactics, Meryl Mei Qi delivery routes, and story-locked arrow pool unlocks.</p>
+    <div class="mb-10 grid grid-cols-1 md:grid-cols-2 gap-4">
+      <div class="p-5 rounded-2xl bg-blue-50/70 border border-blue-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div>
+          <span class="text-xs font-black uppercase tracking-wider text-blue-800">Campaign Walkthrough</span>
+          <h3 class="text-base font-black text-slate-900 mt-0.5">Need help beating all Storyline Chapters?</h3>
+          <p class="text-xs text-slate-600 mt-0.5">Follow our Storyline Walkthrough for boss tactics &amp; story-locked Stand unlocks.</p>
+        </div>
+        <a href="/guides/storyline/" class="px-4 py-2 rounded-xl bg-blue-700 text-white font-bold text-xs hover:bg-blue-800 transition-colors shrink-0">
+          Storyline Guide &rarr;
+        </a>
       </div>
-      <a href="/guides/storyline/" class="px-4 py-2 rounded-xl bg-blue-700 text-white font-bold text-xs hover:bg-blue-800 transition-colors shrink-0">
-        Read Storyline Guide &rarr;
-      </a>
+      <div class="p-5 rounded-2xl bg-rose-50/80 border border-rose-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div>
+          <span class="text-xs font-black uppercase tracking-wider text-rose-800">Meryl Builder Quest</span>
+          <h3 class="text-base font-black text-slate-900 mt-0.5">To Become A Fashionista (13 Objectives)</h3>
+          <p class="text-xs text-slate-600 mt-0.5">Craft Meryl's wardrobe, run Rohan's Pink Dark Boy commission &amp; save an original accessory.</p>
+        </div>
+        <a href="/guides/to-become-a-fashionista/" class="px-4 py-2 rounded-xl bg-rose-700 text-white font-bold text-xs hover:bg-rose-800 transition-colors shrink-0">
+          Fashionista Guide &rarr;
+        </a>
+      </div>
     </div>
 
     <!-- Category Filter / Quick Jump Pills -->

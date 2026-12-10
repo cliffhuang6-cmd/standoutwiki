@@ -1166,17 +1166,22 @@ export const quests: Quest[] = [
     "title": "Clean Business",
     "npc": "Sketchy Man",
     "category": "Side Quest",
-    "location": "Harbor Cargo Docks",
+    "location": "Alleyway / Harbor Cargo Docks -> Hospital -> Meryl Mei Qi (IKO IKO)",
     "prerequisites": "Level 20+",
     "objectives": [
-      "Meet the Sketchy Man near the harbor shipping containers.",
-      "Deliver the heat-treated cargo package without triggering police scanners."
+      "Follow the arrow and give each person the secret code (0/4).",
+      "Meet the team in the alley (0/1) and walk with the team (0/1).",
+      "Down the team (0/4) and carry the team to the hospital (0/4).",
+      "Explain what happened to Meryl Mei Qi or someone in the Main Gang (0/1).",
+      "Take the briefcase to Sketchy Man (0/1) and walk away from the alley (0/1).",
+      "Post-Explosion Bonus: Speak to Sketchy Man again after the explosion."
     ],
     "rewards": {
-      "dalas": 1400,
+      "dalas": 4500,
       "exp": 3000,
       "items": [
-        "This Coat is on Fire",
+        "4,000 Dalas base completion + 500 Dalas post-explosion",
+        "This Coat is on Fire (talk to Sketchy Man after explosion)",
         "Magnus Lighter (also drops from Merchant Manager)"
       ]
     }
@@ -1417,12 +1422,12 @@ export const quests: Quest[] = [
   {
     "slug": "bounty-missing-frog",
     "title": "Bounty: Missing Frog",
-    "npc": "Petyr / Phone App",
+    "npc": "Petyr / Phone App (with Hubert)",
     "category": "Bounty",
     "location": "Rainforest Waterfall Basin",
     "prerequisites": "Level 25+ (9-minute timer, 4-death limit)",
     "objectives": [
-      "Locate and safely capture the rare poisonous tree frog without sustaining paralyzing contact."
+      "Speak with Hubert (Dec 8–10 hotfix fixed Hubert not spawning) and locate the rare poisonous tree frog in the Rainforest Waterfall Basin without taking paralyzing contact."
     ],
     "rewards": {
       "dalas": 2200,
@@ -1575,11 +1580,11 @@ export const quests: Quest[] = [
     "category": "Side Quest",
     "location": "The Shore / Beachfront",
     "objectives": [
-      "Eliminate 3 wild beach seals along The Shore (0/3).",
+      "Eliminate 3 wild beach seals along The Shore (0/3) (Dec 8–10 hotfix resolved zombie seal issues).",
       "Speak with Sealsar Zeppeli and defeat him in combat (0/1).",
       "Listen to Josef Joseal's deal, follow the seals to the beachfront, and climb onto Josef Joseal.",
-      "Chase Clash (formerly Bizarre Shark) offshore and defeat it using basic attacks only.",
-      "Return to the marked beach and bid farewell to Josef Joseal."
+      "Chase Clash offshore and defeat it using basic attacks only.",
+      "Return to the marked beach and bid farewell to Josef Joseal (completion GUI fixed Dec 8–10)."
     ],
     "rewards": {
       "dalas": 5000,
@@ -1607,6 +1612,34 @@ export const quests: Quest[] = [
       "items": [
         "1x Crumpled Tinfoil Hat",
         "1x Six Eyes"
+      ]
+    }
+  },
+  {
+    "slug": "side-to-become-a-fashionista",
+    "title": "To Become A Fashionista",
+    "npc": "Meryl Mei Qi (with Jodio & Rohan)",
+    "category": "Side Quest",
+    "location": "IKO IKO Boutique (Downtown)",
+    "prerequisites": "Live in-game (referenced in Meryl's Builder quest fixes); exact level gate or Dalas fee Not officially published",
+    "objectives": [
+      "Rebuild Meryl's two-tone hat (0/1).",
+      "Fit a pair of glasses (0/1).",
+      "Make a matched pair of earrings (0/1).",
+      "Ask Meryl about the pendant materials (0/1).",
+      "Collect the late shipment from Jodio (0/1).",
+      "Bring Meryl the materials and build the pendant (0/1).",
+      "Make a chest brooch (0/1).",
+      "Build Meryl's back accessory (0/1).",
+      "Ask Meryl about Jodio's surprise (0/1).",
+      "Talk to Jodio about Rohan's commission (0/1).",
+      "Complete Rohan's Pink Dark Boy commission (0/1).",
+      "Tell Meryl how the commission went (0/1).",
+      "Name and save your original accessory with Meryl (0/1)."
+    ],
+    "rewards": {
+      "items": [
+        "Original Custom Saved Accessory (Builder Unlock Progression; exact Dalas/EXP payout Not officially published on Trello)"
       ]
     }
   }

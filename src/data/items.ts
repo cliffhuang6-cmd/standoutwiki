@@ -424,15 +424,16 @@ export const items: Item[] = [
     "slug": "pluck",
     "name": "Pluck Sword",
     "category": "Material",
-    "description": "The legendary blade of Luck and Pluck from Part 1. A premier martial weapon in STAND OUT that uses UPDATE 2's dedicated Weapon Slot—allowing Pure Stand users to wield it alongside Stand skills.",
-    "obtainMethod": "Forged or unlocked via Pluck progression tied to Part 1 Tarkus / Bruford / 77 Rings Raid content.",
+    "description": "The legendary blade of Luck and Pluck from Part 1. A Strength-scaling sword in STAND OUT's dedicated Weapons list—usable alongside Pure Stands via the Weapon Slot and buffed by Hamon or Vampire Blood.",
+    "obtainMethod": "Crafted at Big Chop's Garden Workbench using Pluck Handle, Pluck Guard, and Pluck Blade (dropped in 77 Rings Raid content).",
     "image": "/images/items/pluck.webp",
     "rarity": "Legendary",
     "sellPrice": "$50,000 Dalas",
     "uses": [
-      "Equips in UPDATE 2's dedicated Weapon Slot—can be used alongside Pure Stands (with Stand Proud / Universal Stand Mode) without conflicting with Stand moves.",
-      "Possesses 100% Hamon conductivity, enhancing Hamon overdrive synergy when paired with Jonathan or Zeppeli styles.",
-      "Pairs directly with the UPDATE 2 Bruford Set (Armor + Leggings) for +15% Pluck M1 swing speed and +10% combined blade damage."
+      "Dedicated Weapon Slot sword (plus Alt 1–3 colorways added Dec 8): M1 deals 3.5 base damage (8.05 max Strength) and M2 deals 8.5 base (19.55 max Strength).",
+      "Metal Silver Overdrive (14–35.9 DMG, 70% STR / 30% ABIL unparryable guardbreak) & Tomorrow's Courage [2 EX] (10–27 DMG skewer lunge).",
+      "Sword Guard passive grants +25% max posture while drawn and deals 3 reflect damage on successful parries (even ranged); Blood Strikes (+0.75 M1 DMG) and Hamon Strikes (+0.75 M1 DMG, +0.375 with Stand) scale with your sub-ability.",
+      "Dec 8–10 hotfixes resolved high-ping Pluck, M1 speed tech, and Pluck/Ihe overlapping with weapon Stands; pairs with the Bruford Set for +15% Pluck M1 speed and +10% blade DMG."
     ]
   },
   {
@@ -507,7 +508,7 @@ export const items: Item[] = [
     "uses": [
       "Dedicated Weapon Slot spear (usable alongside Pure Stands): Spear Strikes M1 deal 3 / 3 / 4 base damage (7.2 / 7.2 / 9.6 at full Strength), and M2 deals 6 base (14.4 max).",
       "Ihe Stab (17s CD): Thrusts the spear into a target and wrenches it back out for 6 base damage (14.4 max Strength) with knockback and ragdoll; blockable and parriable.",
-      "Ihe Throw (24s CD): Hurls the spear (4 base -> 9.6 max) to impale the first enemy hit (returns automatically if left, or walk over misses to reclaim); hold Rip-out nearby to yank it free for 5.5 base (13.2 max) ragdoll damage."
+      "Ihe Throw (24s CD): Hurls the spear (4 base -> 9.6 max) to impale the first enemy hit (returns automatically if left, or walk over misses to reclaim); hold Rip-out nearby to yank it free for 5.5 base (13.2 max) ragdoll damage. Dec 8–10 hotfixes fixed Pluck/Ihe overlap with weapon Stands and blocked swapping weapons while in combat."
     ]
   }
 ];

@@ -2,6 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import AdTopBanner from '../components/ads/AdTopBanner.astro';
 import AdNative from '../components/ads/AdNative.astro';
+import { accessories } from '../data/accessories';
 
 const catalogRanks = [
   {
@@ -98,7 +99,7 @@ const catalogRanks = [
           Heaven's Door Prime Unlock &darr;
         </a>
         <a href="/accessories/" class="px-3.5 py-1.5 rounded-lg bg-slate-900 text-white hover:bg-slate-800 transition-colors">
-          All 62 Accessories &rarr;
+          All {accessories.length} Accessories &rarr;
         </a>
       </div>
     </div>

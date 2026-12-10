@@ -195,6 +195,10 @@ export interface GuideSection {
 export interface Guide {
   slug: string;
   title: string;
+  seoTitle?: string;
+  h1?: string;
+  image?: string;
+  imageAlt?: string;
   category: 'Starter' | 'Combat & Moves' | 'Progression' | 'Endgame & Raids' | 'Economy';
   description: string;
   readingTime: string;

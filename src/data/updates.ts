@@ -2,6 +2,24 @@ import type { UpdateLog } from '../types';
 
 export const updateLogs: UpdateLog[] = [
   {
+    date: '2026-12-10',
+    title: 'Post-UPDATE 2 Hotfixes (Dec 8–10 CST, Batches 1–5) & Trello Sync',
+    summary: 'Five rapid batches of ongoing UPDATE 2 hotfixes (Dec 7–9 EST / Dec 8–10 CST) tuning Weather Report, doubling Ranked 2v2 win ELO, guaranteeing 2 Elimination Tickets per Invasion win, expanding Ghost Research, and resolving combat/Stand/quest bugs.',
+    changes: [
+      '[Weather Report Balance] Lowered Frog Rain damage, added audio cues to Lightning and Water Atmospheric Propulsion, slightly lengthened Dense Air cooldown, increased Heavy Weather snail transformation duration, and enabled Universal Evasive while in Snail form.',
+      '[Ranked 2v2 & Invasions] Ranked 2v2 wins now award double ELO (losses incur slightly higher ELO penalty, and 2v2 matchmaking ELO spread widened). Winning an Invasion now consistently rewards 2 Elimination Tickets.',
+      '[Combat & Controls Rules] Blocked swapping equipped weapons while in combat (unequipping remains allowed). Added a game setting controlling whether M1 punches/shots fire when a gun is not reloaded. Fixed Spawn Protection expiring early before moving or attacking (getting pushed no longer cancels it). NPCs now target the Stand user rather than chasing an overhead piloted Stand.',
+      '[Ghost Research Expansion] Added Yellow Temperance, Tubular Bells, and Smoke on the Water to Burning Down The House’s Ghost Research target list (+10% damage dealt / -10% damage taken after researching).',
+      '[Hamon, Stand & Accessory Sync (Dec 7–9 Trello)] Zeppeli Hamon wall climb toggles with Ctrl while charged (+50% charge camera/pose fixed). The MATTEKUDASAI can use sub-ability spec moves while an opponent is caught in Net. Kizz can apply stickers to unlimited targets and displays all stickers on the HUD bar. Synced 41 Dec 9 Trello Accessory updates (live post-UPDATE 2 DIO & Jotaro stats, 7 missing 2-piece sets, Angelo’s Eye 5-stack petrify, Ningbo +10% DR, Pesci +10% Water Stand DMG, Blackmore’s Mask closed/archived), 81 open Status Effects, To Become A Fashionista (13 objectives), Clean Business rewards, and 10 new Emojis.'
+    ],
+    bugFixes: [
+      'Weather Report & Cloud Suit: Fixed King Crimson Time Skip canceling Disperse, Cloud Suit covering Manhattan Transfer’s sniper scope, Cloud Suit revealing King Crimson users during Time Erase, and Cloud Suit stripping clothing after Mandom rewinds.',
+      'Stand Kit Fixes: Applied ~10 Death 13 bug fixes; fixed Crazy Diamond Healing Mode stunning opponents and Fixed Donut positioning; Manhattan Transfer Boom Headshot now prioritizes marked targets alongside fixed console zoom, satellite grab, and rifle-out block indicator; fixed The World quick-TS knives dealing 0 damage, Six Pistols crit locking at 0 ammo (auto-reload off), Big Mouth Strikes Again permanent invisibility, Tower of Gray drifting in front of users, The Hand Rib Breaker grab placement (plus added first-fall protection and better Erasure Leap hit detection), Bankey (Mr. President) shared dash CD, M2 parry/whiff endlag & room death camera zoom, Notorious B.I.G. Stand Proud, Catch The Rainbow Ocarina after Weather Report rain, JoJosapiens form swaps clearing combat tags, Yellow Temperance Borrowed Face copying distant NPCs, and MATTEKUDASAI Weapon Wish with effects disabled.',
+      'Weapons, Quests & World Fixes: Fixed high-ping Pluck, Pluck M1 speed tech, and Pluck/Ihe overlapping with weapon Stands; fixed Pilot barrage hyperarmor, emote audio, Bubble Cutter locking camera until hit, M1ing on walls keeping you stuck, crouching while picking up items preserving crouch slow, and unreachable gang base cores.',
+      'Quests, Valentine & Dungeons: Fixed Valentine transfers failing with unique wearables like Shadow Cloak, Builder gifting (plus Meryl Builder quest color labels), Seal The Deal completion GUI & zombie seals, Hubert not spawning in Missing Frog, the hole in Dio’s Castle, and Tarkus pit-spiking twice on grab.'
+    ]
+  },
+  {
     date: '2026-12-06',
     title: 'UPDATE 2 Hotfixes: Dio\'s Castle Tuning, 2.5x Manhattan Transfer Buff & Weather Report Swap Fix',
     summary: 'Rapid post-UPDATE 2 hotfix batch (Dec 6 UTC) tuning Dio\'s Castle waves and solo DIO difficulty, multiplying Manhattan Transfer\'s sniper range by 2.5x, adding Cane Hyperarmor, and enabling mid-action elemental swapping on Weather Report.',

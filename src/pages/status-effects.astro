@@ -1,0 +1,145 @@
+---
+import Layout from '../layouts/Layout.astro';
+import StatusEffectsFilter from '../components/StatusEffectsFilter';
+import AdTopBanner from '../components/ads/AdTopBanner.astro';
+import AdRectangle from '../components/ads/AdRectangle.astro';
+import AdNative from '../components/ads/AdNative.astro';
+import { statusEffects } from '../data/statusEffects';
+
+const elementalCount = statusEffects.filter((s) => s.category === 'Elemental').length;
+const buffCount = statusEffects.filter((s) => s.category === 'Buff').length;
+const debuffCount = statusEffects.filter((s) => s.category === 'Debuff').length;
+const ccCount = statusEffects.filter((s) => s.category === 'Crowd Control').length;
+const injuryCount = statusEffects.filter((s) => s.category === 'Combat & Injury').length;
+const consumableCount = statusEffects.filter((s) => s.category === 'Consumable').length;
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'How many Status Effects are documented on the Stand Out Trello?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: `After excluding header/divider cards and archived duplicates (such as the merged Crackling card after Cackling was renamed to Crackling on Dec 9, 2026), there are ${statusEffects.length} verified open Status Effects across Buffs, Debuffs, Elemental reactions, Crowd Control, Injuries, and Consumables.`
+      }
+    },
+    {
+      '@type': 'Question',
+      name: 'How do Elemental Status Effects (Soaked, Cold, Charged, Brittle) interact?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Becoming Soaked extinguishes Burning and washes away Doused gasoline while lowering Aging stacks. Combining Weather Report elements triggers 100% Ability-scaled reactions: Soaked + Storm stuns and arcs to 2 Soaked targets; Soaked + Hail freezes; Storm + Hail inflicts Brittle (+15% Resistance Down for 4s); and Cold/Chilled accelerate Ungraceful Aging decay.'
+      }
+    },
+    {
+      '@type': 'Question',
+      name: 'How do you cure Broken Limb, Paralysis, Blindness, and Removed Limb?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Severed limbs (Removed Limb) regrow automatically after 1 minute, Broken Legs heal after 25 seconds, and doctors, injury-healing Stand moves (such as Crazy Diamond Restoration or Gold/healing effects), or death immediately clear Blindness, Paralysis, and fractures.'
+      }
+    }
+  ]
+};
+---
+
+<Layout
+  title="Stand Out Status Effects Wiki – Buffs, Debuffs & Elemental Effects"
+  description={`Complete searchable database of all ${statusEffects.length} verified Status Effects in Roblox STAND OUT: Buffs (${buffCount}), Debuffs (${debuffCount}), Elemental (${elementalCount}), Crowd Control (${ccCount}), Combat & Injuries (${injuryCount}), and Mixing/Crop effects (${consumableCount}).`}
+  canonicalPath="status-effects"
+  breadcrumbs={[{ label: 'Status Effects' }]}
+  schemaType="CollectionPage"
+  dateModified="2026-12-10"
+>
+  <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-16">
+    <!-- Hero Header + Right MPU -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-10">
+      <div class="lg:col-span-8">
+        <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 text-emerald-900 text-xs font-black uppercase tracking-wider mb-3 border border-emerald-200">
+          <span>Verified Trello Overhaul (Dec 8–9)</span>
+          <span>•</span>
+          <span>{statusEffects.length} Open Status Effects</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight leading-tight">
+          Stand Out Status Effects Guide
+        </h1>
+
+        <p class="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed font-medium">
+          Every verified buff, debuff, elemental reaction, limb injury, and fruit/mixing status effect in Roblox <strong>STAND OUT</strong>—synced with the major December 8–9 official Trello Status Effects update (including the <em>Cackling &rarr; Crackling</em> rename, exact stacking caps, durations, and clear conditions).
+        </p>
+
+        <div class="mt-4 flex flex-wrap gap-2 text-xs font-bold">
+          <a href="/guides/combat-mechanics/" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700 hover:border-emerald-500">
+            Combat &amp; Posture Rules &rarr;
+          </a>
+          <a href="/guides/ghost-research/" class="px-3 py-1.5 rounded-lg bg-sky-50 border border-sky-200 text-sky-900 hover:bg-sky-100">
+            Ghost Research (+10% Buff) &rarr;
+          </a>
+          <a href="/gardening/" class="px-3 py-1.5 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-900 hover:bg-emerald-100">
+            Crop &amp; Mixing Buffs &rarr;
+          </a>
+        </div>
+
+        <AdTopBanner pageType="longSystemGuide" className="mt-6 mb-0" />
+      </div>
+
+      <div class="lg:col-span-4 flex justify-center lg:justify-end">
+        <AdRectangle pageType="longSystemGuide" className="my-0" />
+      </div>
+    </div>
+
+    <!-- Search & Filter Directory -->
+    <div class="mb-14">
+      <StatusEffectsFilter client:load />
+    </div>
+
+    <AdNative pageType="longSystemGuide" className="my-10" />
+
+    <!-- Elemental & Injury Mechanics Summary -->
+    <section class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-14">
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-7 shadow-xs space-y-4">
+        <span class="text-xs font-black uppercase tracking-wider text-sky-700">Elemental Synergies</span>
+        <h2 class="text-xl font-black text-slate-900">Key Elemental &amp; Temperature Counters</h2>
+        <ul class="space-y-2.5 text-xs text-slate-600 leading-relaxed">
+          <li><strong>Soaked vs. Fire &amp; Gasoline:</strong> Becoming <a href="#soaked" class="underline font-bold text-sky-800">Soaked</a> clears active <a href="#burning" class="underline font-bold text-rose-700">Burning</a>, washes away <a href="#doused" class="underline font-bold text-amber-700">Doused</a> gasoline, and accelerates <a href="#ungraceful-aging" class="underline font-bold text-slate-800">Aging</a> decay (-4 stacks every 2s).</li>
+          <li><strong>Weather Report Reactions:</strong> <a href="#charged" class="underline font-bold text-amber-700">Charged</a> (5s, 2.5s blocked) conducts onto Soaked foes, detonates with Wind, or applies Brittle (<strong>15% Resistance Down for 4s</strong>) with Hail.</li>
+          <li><strong>White Album Chilled (0–225):</strong> Ice spreads across limbs every 40 stacks; at 225 stacks you suffer -25% movement speed, -15% attack speed, halved regen, and a 2.65s Freeze (20 shatter DMG on heavy knockback). Heat/Sun/Burning strip Chilled stacks.</li>
+        </ul>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-7 shadow-xs space-y-4">
+        <span class="text-xs font-black uppercase tracking-wider text-amber-700">Combat &amp; Recovery</span>
+        <h2 class="text-xl font-black text-slate-900">Limb Injuries, Sleep &amp; Cleanse Rules</h2>
+        <ul class="space-y-2.5 text-xs text-slate-600 leading-relaxed">
+          <li><strong>Drowsiness &rarr; Slumber (Death 13):</strong> 3 stacks inflict <a href="#tired" class="underline font-bold text-amber-800">Tired</a> (-15% move speed &amp; +15% skill CDs), 8 make you vulnerable to Death 13, and 35 trigger 6–12s <a href="#slumber" class="underline font-bold text-purple-800">Slumber</a>. Hits over 4 damage wake you immediately.</li>
+          <li><strong>Limb Penalties:</strong> <a href="#broken-limb" class="underline font-bold text-rose-800">Broken Limb</a> (-8% body DMG / -45% leg speed for 25s) and <a href="#paralysis" class="underline font-bold text-rose-800">Paralysis</a> / <a href="#removed-limb" class="underline font-bold text-rose-800">Removed Limb</a> (-15% body DMG / -20% speed per limb; 1m regrowth) can be healed by Doctors, healing Stands, or death.</li>
+          <li><strong>Trello Data Hygiene:</strong> Count excludes divider card <em>Status Effects</em> and 5 archived/duplicate cards (notably Dec 9's <em>Cackling &rarr; Crackling</em> rename and duplicate cleanup).</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-xs space-y-5">
+      <h2 class="text-2xl font-black text-slate-900">Status Effects Frequently Asked Questions</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 text-xs text-slate-600 leading-relaxed">
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+          <h3 class="font-black text-slate-900 text-sm mb-1.5">Why are 81 effects listed instead of 87?</h3>
+          <p>The Trello Status Effects list holds 82 open cards (1 is an empty divider header card) and 5 archived cards, including duplicate <em>Crackling</em> archived on Dec 9 when <em>Cackling</em> was renamed to <em>Crackling</em>.</p>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+          <h3 class="font-black text-slate-900 text-sm mb-1.5">Does Researched stack across multiple Stands?</h3>
+          <p>No. <a href="#researched" class="underline font-bold text-emerald-700">Researched</a> applies +10% damage dealt and -10% damage taken for one selected Stand at a time until you die or research a different Stand on Burning Down The House's computer.</p>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+          <h3 class="font-black text-slate-900 text-sm mb-1.5">Does Soaked protect Vampires from sunlight?</h3>
+          <p>No. <a href="#soaked" class="underline font-bold text-sky-800">Soaked</a> puts out fire, washes gasoline, and slows Aging, while Vampires rely on shade, Black Umbrella, or <a href="/items/shadow-cloak/" class="underline font-bold text-purple-800">Shadow Cloak</a> for sunlight immunity.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</Layout>

@@ -8,9 +8,9 @@ export const codes: Code[] = [
     isNew: true,
     isNewServerOnly: false,
     addedDate: '2026-12-06',
-    lastCheckedDate: '2026-12-07',
+    lastCheckedDate: '2026-12-10',
     evidenceSource: 'Official Developer Trello (Codes List & 06/12/2026 UPDATE 2 Card)',
-    notes: 'Released on December 5, 2026 UTC (Dec 6 CST) alongside UPDATE 2. Note: the Roblox game description still reads "NEXT CODE AT 300K LIKES!" at ~263,036 upvotes live, so the actual 300,000 upvote threshold has not been crossed yet.'
+    notes: 'Released on December 5, 2026 UTC (Dec 6 CST) alongside UPDATE 2. Note: as of December 10, 2026, the Roblox game page still reads "NEXT CODE AT 300K LIKES!" at 271,867 upvotes (28,133 short of 300,000), so the actual 300,000-upvote milestone has not been reached yet.'
   },
   {
     code: 'WEATHERREPORT',
@@ -19,7 +19,7 @@ export const codes: Code[] = [
     isNew: true,
     isNewServerOnly: false,
     addedDate: '2026-12-06',
-    lastCheckedDate: '2026-12-07',
+    lastCheckedDate: '2026-12-10',
     evidenceSource: 'Official Developer Trello (Codes List & 06/12/2026 UPDATE 2 Card)',
     notes: 'Released with UPDATE 2 to celebrate the arrival of Pinnacle Part 6 Stand Weather Report and the Level 100 cap (use the 30m 2x EXP buff toward the 300 SP climb).'
   },

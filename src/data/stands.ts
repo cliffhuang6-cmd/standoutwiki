@@ -87,13 +87,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 90,
-
         "damage": 130,
-
         "ability": 80
-
       },
       "subAbility": "Hamon (Jonathan Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -165,7 +161,7 @@ export const stands: Stand[] = [
         "type": "Awakening / EX",
         "cooldown": "25s",
         "damage": "High Impact / EX",
-        "description": "Throw a volley of knives at your cursor’s position. (Useable with unsummoned stand.)"
+        "description": "Throw a volley of knives at your cursor’s position. (Useable with unsummoned stand.) Dec 8–10 hotfix fixed knives dealing zero damage during Quick Time Stop (G)."
       },
       {
         "key": "R",
@@ -214,13 +210,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 90,
-
         "damage": 130,
-
         "ability": 80
-
       },
       "subAbility": "Hamon (Jonathan Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -245,10 +237,9 @@ export const stands: Stand[] = [
         "a": "The World functions primarily as an authentic Offense Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-12-04"
+    "verifiedDate": "2026-12-10"
   },
   {
-
     "slug": "king-crimson",
     "name": "King Crimson",
     "canonicalUser": "Diavolo / Vinegar Doppio",
@@ -272,6 +263,10 @@ export const stands: Stand[] = [
       {
         "name": "Doppio’s stages",
         "description": "Finish calls to unlock King Crimson. Each call gives you one stage. Stage 1: One arm, Pocket Projectiles and Epitaph. The arm helps with heavy attacks and your first and third punches."
+      },
+      {
+        "name": "Dec 8–10 Weather Report & Advised Sync",
+        "description": "Dec 8–10 hotfixes fixed King Crimson Time Skip accidentally canceling Weather Report’s Disperse and fixed Cloud Suit revealing King Crimson users inside Time Erase. Official Status Effects also document Advised (+30% DMG for 20s to Doppio Tuurururu call target) and 1.5s Blood Blind."
       }
     ],
     "moveset": [
@@ -346,13 +341,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 90,
-
         "damage": 130,
-
         "ability": 80
-
       },
       "subAbility": "Hamon (Jonathan Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -377,7 +368,7 @@ export const stands: Stand[] = [
         "a": "King Crimson functions primarily as an authentic Offense Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-12-04"
+    "verifiedDate": "2026-12-10"
   },
   {
     "slug": "weather-report",
@@ -432,16 +423,16 @@ export const stands: Stand[] = [
         "cooldown": "Independent Per-Element Cooldowns",
         "damage": "60% Ability / 40% Strength (-20% Auto-Track Penalty)",
         "specialEffects": "Rain Whip 72/144 studs pull | Wind self-launch/knockback | Hail 7 shards (4 blocked = GB) | Storm 0.4s follow-up dash",
-        "description": "Fires one of four ranged attacks based on active element (each climate runs an independent cooldown): Rain Whip bends & pulls up to 72 studs (144 in rain); Turbulent Winds flings enemies/throwables or launches you in Cloud Form; Hail fires 7 ice shards (4 blocked break guard); Storm blasts unguarded targets away and electrifies connected water. Aiming within 50 studs of stunned/marked enemies auto-tracks for 20% less damage; outside pilot, pressing again flies toward hit foes (up to 1.85s) for a 0.4s downslam stun."
+        "description": "Fires one of four ranged attacks based on active element (each climate runs an independent cooldown): Rain Whip bends & pulls up to 72 studs (144 in rain); Turbulent Winds flings enemies/throwables or launches you in Cloud Form; Hail fires 7 ice shards (4 blocked break guard); Storm blasts unguarded targets away and electrifies connected water. Aiming within 50 studs of stunned/marked enemies auto-tracks for 20% less damage; outside pilot, pressing again flies toward hit foes (up to 1.85s) for a 0.4s downslam stun. Dec 8–10 hotfixes added distinct lightning and water audio cues to help opponents and users read incoming casts."
       },
       {
         "key": "T",
         "name": "Dense Air",
         "type": "Utility",
-        "cooldown": "5s Base Field (Scales w/ Ability)",
+        "cooldown": "5s Base Field (CD slightly lengthened Dec 8–10; Duration scales w/ Ability)",
         "damage": "Zone Control / Debuff Aura",
         "specialEffects": "Slows projectiles + 30% slower punches | -35% Physical Shot DMG | Pushes aerial dashes",
-        "description": "Thicken air around you for 5 seconds (extended by Ability): incoming projectiles decelerate sharply near you, physical ranged shots lose up to 35% direct impact damage, enemies inside throw light and heavy punches 30% slower, and dashes entering mid-air are repelled."
+        "description": "Thicken air around you for 5 seconds (extended by Ability): incoming projectiles decelerate sharply near you, physical ranged shots lose up to 35% direct impact damage, enemies inside throw light and heavy punches 30% slower, and dashes entering mid-air are repelled. Dec 8–10 hotfix slightly increased Dense Air cooldown."
       },
       {
         "key": "G",
@@ -458,7 +449,7 @@ export const stands: Stand[] = [
         "exCost": "1 EX Bar",
         "damage": "25+ Base Shield (Scales w/ Ability)",
         "specialEffects": "+40% Jump | -10% Direct DMG | Anti-Grateful Dead / Drowsiness / Chilled | Hold for Allies",
-        "description": "Wraps you (or an ally within 18 studs when held) in protective clouds (+40% jump height, blocks Grateful Dead mist, halves Drowsiness & Chilled buildup, shortens Cold & Soaked, -10% direct attack damage) until 25+ Ability-scaled shield HP breaks. Dec 6 hotfix fixed Cloud Suit hiding head accessories."
+        "description": "Wraps you (or an ally within 18 studs when held) in protective clouds (+40% jump height, blocks Grateful Dead mist, halves Drowsiness & Chilled buildup, shortens Cold & Soaked, -10% direct attack damage) until 25+ Ability-scaled shield HP breaks. Dec 6 hotfix fixed Cloud Suit hiding head accessories. Dec 8–10 hotfixes resolved Cloud Suit covering Manhattan Transfer’s sniper scope, revealing King Crimson users inside Time Erase, and removing clothes after Mandom rewinds."
       },
       {
         "key": "H",
@@ -466,9 +457,9 @@ export const stands: Stand[] = [
         "type": "Awakening / EX",
         "exCost": "2 EX Bars",
         "cooldown": "6s Rain over 110-Stud Square",
-        "damage": "Poison DoT + 4-Stack Stun Throws",
+        "damage": "Poison DoT + 4-Stack Stun Throws (Damage reduced Dec 8–10)",
         "specialEffects": "Bypasses Block & Still Guard | Traps Doppio Phone | Weather Report Immune",
-        "description": "Summon four clouds raining poison dart frogs across a 110-stud square for 6s, dealing damage and Poison even to blocking foes while leaving teal puddles. Pick up surviving frogs to throw for stuns + 4 Poison stacks (and Doppio mistakes frogs for phones!)."
+        "description": "Summon four clouds raining poison dart frogs across a 110-stud square for 6s, dealing damage and Poison even to blocking foes while leaving teal puddles. Pick up surviving frogs to throw for stuns + 4 Poison stacks (and Doppio mistakes frogs for phones!). Dec 8–10 hotfix lowered Frog Rain damage."
       },
       {
         "key": "B",
@@ -477,16 +468,16 @@ export const stands: Stand[] = [
         "exCost": "3 EX Bars",
         "cooldown": "90s Map Weather Duration",
         "damage": "Map-Wide Climate Control",
-        "description": "Send Weather Report skyward to shift server weather for 90 seconds (Wind=Clear, Hail=Fog, Storm=Thunderstorm, Rain=Downpour). Higher Ability overrides competing casts (ties favor the earlier caster)."
+        "description": "Send Weather Report skyward to shift server weather for 90 seconds (Wind=Clear, Hail=Fog, Storm=Thunderstorm, Rain=Downpour). Higher Ability overrides competing casts (ties favor the earlier caster). Dec 8–10 hotfix fixed King Crimson Time Skip unintentionally canceling an active Disperse."
       },
       {
         "key": "N",
         "name": "Heavy Weather [4 Bars / 3 Bars w/ Full Set]",
         "type": "Awakening / EX",
         "exCost": "4 EX Bars (3 EX Bars with Full Weather Report Set)",
-        "damage": "5–15s Snail Transformation (Ability-Scaled)",
-        "specialEffects": "Disables Stand Skills | Dec 6 Self-Rainbow FPS Optimization | Immune: Blind / Manhattan Transfer / Sludge BIG",
-        "description": "After a 0.7s windup, open three widening rainbow lanes for 3 seconds (Dec 6 hotfix hides non-user boss rainbows to preserve FPS). Any enemy touching a rainbow turns into a sluggish snail for 5–15s (scaling with Ability), disabling Stand skills and shrinking eligible Stands into snails alongside users."
+        "damage": "Extended Snail Transformation (Longer Snail duration + Evasive enabled Dec 8–10)",
+        "specialEffects": "Disables Stand Skills | Evasive Allowed While Snail (Dec 8–10) | Dec 6 Self-Rainbow FPS Optimization",
+        "description": "After a 0.7s windup, open three widening rainbow lanes for 3 seconds (Dec 6 hotfix hides non-user boss rainbows to preserve FPS). Any enemy touching a rainbow turns into a sluggish snail for 5–15s (scaling with Ability), disabling Stand skills and shrinking eligible Stands into snails alongside users. Dec 8–10 hotfix increased Snail transformation duration and allowed Universal Evasive while transformed into a snail."
       }
     ],
     "abilityScaling": [
@@ -525,11 +516,11 @@ export const stands: Stand[] = [
         "a": "Equipping both pieces of the Weather Report Set—Weather Report's Jacket (+15 Abil, +5 STR, +10 HP) and Weather Report's Pants (+10 Abil, +5 STR, +5 HP)—activates the 2-piece set bonus reducing Heavy Weather from 4 EX Bars to 3 EX Bars while granting +10% total Elemental Damage."
       },
       {
-        "q": "What did the December 6 hotfix change for Weather Report?",
-        "a": "On Dec 6, Weather Report gained mid-action element swapping with Climate Change, Cloud Suit no longer hides head accessories, and the Weather Report World Boss only renders your own Heavy Weather rainbow to fix FPS drops."
+        "q": "What did the December 6–10 UPDATE 2 hotfixes change on Weather Report?",
+        "a": "Dec 6 enabled mid-action Climate Change swapping and FPS-safe personal rainbows. Subsequent Dec 8–10 hotfix batches lowered Frog Rain damage, slightly lengthened Dense Air cooldown, added lightning and water audio cues to Atmospheric Propulsion, extended Heavy Weather Snail duration while allowing Evasive in Snail form, and fixed Disperse vs. King Crimson Time Skip plus Cloud Suit scope/Time Erase/Mandom clothing bugs."
       }
     ],
-    "verifiedDate": "2026-12-07",
+    "verifiedDate": "2026-12-10",
     "seoTitle": "Weather Report Stand Out – Pinnacle Part 6 Moveset, Reactions & 3-EX Build",
     "seoDescription": "Complete Weather Report (Pinnacle Part 6) guide for Roblox STAND OUT UPDATE 2: 4 climates & reactions, Dec 6 mid-action swap hotfix, 3-EX Heavy Weather Jacket/Pants set, World Boss drops & Lv100 (300 SP) Ability build.",
     "showcaseImages": [
@@ -588,6 +579,10 @@ export const stands: Stand[] = [
       {
         "name": "Knocked Down Vulnerability (20 DMG in 8s)",
         "description": "Dealing 20 direct damage to the floating Manhattan Transfer satellite within 8 seconds knocks it down for 4 seconds, canceling pilot and halting bullet redirection until it rises."
+      },
+      {
+        "name": "Dec 8–10 Sniper, Scope & Satellite Fixes",
+        "description": "Dec 8–10 hotfixes fixed console zoom controls, satellite grab interactions, Boom Headshot target prioritization toward marked foes, the block indicator while holding the rifle, and Weather Report Cloud Suit covering the sniper scope."
       }
     ],
     "moveset": [
@@ -641,7 +636,7 @@ export const stands: Stand[] = [
         "cooldown": "40s",
         "damage": "Extreme Armor-Piercing Sniper Blast",
         "specialEffects": "Tears Through Walls & Props | Redirects via Satellite | Headshot Decapitation",
-        "description": "With your rifle chambered, kneel and charge a 2-second sniper shot at your target—or aim straight at parked Manhattan Transfer to bounce the lethal beam at its nearest outlined foe. Breaks blocking guards with chip damage, pierces walls/cover cleanly, destroys heads on lethal headshots, and knocks you down 1s from recoil (heavy hits interrupt charge)."
+        "description": "With your rifle chambered, kneel and charge a 2-second sniper shot at your target—or aim straight at parked Manhattan Transfer to bounce the lethal beam at its nearest outlined foe. Breaks blocking guards with chip damage, pierces walls/cover cleanly, destroys heads on lethal headshots, and knocks you down 1s from recoil (heavy hits interrupt charge). Dec 8–10 hotfixes improved Boom Headshot targeting to prioritize marked players and resolved sniper/satellite targeting issues."
       }
     ],
     "abilityScaling": [
@@ -682,7 +677,7 @@ export const stands: Stand[] = [
         "a": "Yes! Friendly and self-fired bullets passing within 7 studs of parked/Drifted Manhattan Transfer bounce cleanly at outlined foes for +25% turned pistol damage, and Manhattan Transfer users are explicitly immune to Weather Report's Heavy Weather snail curse."
       }
     ],
-    "verifiedDate": "2026-12-07",
+    "verifiedDate": "2026-12-10",
     "seoTitle": "Manhattan Transfer Stand Out – 2.5x Sniper Buff, Moveset & Lv100 Build",
     "seoDescription": "Complete Manhattan Transfer (Legendary Part 6) guide in Roblox STAND OUT UPDATE 2: Dec 6 2.5x sniper range buff, Cane Hook hyperarmor, Drift bullet redirection, Johngalli A set & Lv100 (300 SP) build.",
     "showcaseImages": [
@@ -808,13 +803,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 90,
-
         "damage": 130,
-
         "ability": 80
-
       },
       "subAbility": "Hamon (Jonathan Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -842,7 +833,6 @@ export const stands: Stand[] = [
     "verifiedDate": "2026-12-04"
   },
   {
-
     "slug": "the-world-alternative-universe",
     "name": "The World: Alternative Universe",
     "canonicalUser": "Diego Brando (AU)",
@@ -944,13 +934,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 80,
-
         "damage": 110,
-
         "ability": 110
-
       },
       "subAbility": "Hamon (Caesar Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -978,7 +964,6 @@ export const stands: Stand[] = [
     "verifiedDate": "2026-12-04"
   },
   {
-
     "slug": "jojosapiens",
     "name": "Jojosapiens",
     "canonicalUser": "Rohan / Jojo Historian",
@@ -1002,6 +987,10 @@ export const stands: Stand[] = [
       {
         "name": "Doubled Data & 14 Survey Upgrades",
         "description": "Earn 4 Data per correct Questionnaire answer or 2 Data per full combo every 8s (doubled in Update 1). Every 3 Data grants 1 of 14 Survey Upgrades (up to 14 total; repeated picks upgrade Tiers I→III): Clean Copy, Second Draft, Open Book I-III, Bizarre Strength I-III, Land Survey I-III, Trick Question I-III, Flanking I-III, Cardboard Surveys I-III, Sticky Notes I-III, Rush Order, Blackout I-III, Paper Cut I-III, Carbon Paper I-III, and Paper Planes I-III."
+      },
+      {
+        "name": "Dec 8–10 Form Swap Combat Tag Fix",
+        "description": "Dec 8–10 hotfix prevented transforming between Unformed, Imperfect JoJo, and Ultimate JoJo from clearing active PvP combat tags."
       }
     ],
     "moveset": [
@@ -1063,13 +1052,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 100,
-
         "damage": 100,
-
         "ability": 100
-
       },
       "subAbility": "Hamon (Caesar Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -1094,7 +1079,7 @@ export const stands: Stand[] = [
         "a": "Jojosapiens functions primarily as an authentic Support Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-11-26"
+    "verifiedDate": "2026-12-10"
   },
   {
     "slug": "november-rain",
@@ -1194,13 +1179,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 80,
-
         "damage": 110,
-
         "ability": 110
-
       },
       "subAbility": "Hamon (Caesar Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -1336,13 +1317,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 113,
-
         "damage": 87,
-
         "ability": 100
-
       },
       "subAbility": "Hamon (Caesar Path) or Vampire",
       "synergyNotes": "113 Health maximizes percentage healing from Nutrient Siphon executes (30% Max HP) and I'm so Handsome (18% Max HP), while 87 Damage / 100 Ability capitalizes on combo-extending Barrage, boosted Scent Trap damage, and 2-EX Footprint Storm (UPDATE 2)."
@@ -1549,13 +1526,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 106,
-
         "damage": 107,
-
         "ability": 87
-
       },
       "subAbility": "Hamon (Caesar Path) or Vampire",
       "synergyNotes": "Because Update 1's Point Blank and Shovel Slam scale 80% with Strength and 20% with Ability, split stats across 80 Health, 80 Damage, and 65 Ability. High Health maximizes how much HP Rewind recovers after eating an enemy's 5-EX ultimate!"
@@ -1763,13 +1736,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 107,
-
         "damage": 47,
-
         "ability": 146
-
       },
       "subAbility": "Vampire (or Caesar / Zeppeli Hamon)",
       "synergyNotes": "Because Shattering Cold, Arabesque Chill, Sub Zero, Ice Skating ramps, and Titanic all scale 80% Ability / 20% Strength, push Ability to 100–115 at Level 100 (300 SP) while letting Ice Armor's passive +15% M1 / +10% DR / +20% Guard anchor your close-range brawls."
@@ -1965,13 +1934,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 90,
-
         "damage": 90,
-
         "ability": 120
-
       },
       "subAbility": "Hamon (Caesar Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -2047,7 +2012,7 @@ export const stands: Stand[] = [
         "type": "Attack",
         "cooldown": "20s",
         "damage": "Combative Strike",
-        "description": "Hide for up to six seconds. Attacking reveals you and gives your next hit 50% more damage. Taking damage or pressing again also ends it. Enemies can still hit you and hear your footsteps."
+        "description": "Hide for up to six seconds. Attacking reveals you and gives your next hit 50% more damage. Taking damage or pressing again also ends it. Enemies can still hit you and hear your footsteps. Dec 8–10 hotfix resolved a bug causing permanent invisibility."
       },
       {
         "key": "T",
@@ -2096,13 +2061,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 90,
-
         "damage": 90,
-
         "ability": 120
-
       },
       "subAbility": "Hamon (Caesar Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -2127,7 +2088,7 @@ export const stands: Stand[] = [
         "a": "Big Mouth Strikes Again functions primarily as an authentic Disruption Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-11-16"
+    "verifiedDate": "2026-12-10"
   },
   {
     "slug": "kraft-work",
@@ -2231,13 +2192,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 90,
-
         "damage": 90,
-
         "ability": 120
-
       },
       "subAbility": "Hamon (Caesar Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -2265,7 +2222,6 @@ export const stands: Stand[] = [
     "verifiedDate": "2026-12-04"
   },
   {
-
     "slug": "six-pistols",
     "name": "Six Pistols",
     "canonicalUser": "Guido Mista",
@@ -2290,6 +2246,10 @@ export const stands: Stand[] = [
       {
         "name": "Exposed Floating Vulnerability & Reload Recall",
         "description": "Floating Pistols remain positioned after standard Revolver Shots and Rapid Fire. However, if an enemy melee-strikes an unfed floating Pistol, it snaps back to you, causing a brief self-flinch and chip self-damage. Hold Reload to immediately call all placed Pistols back—even on a full cylinder."
+      },
+      {
+        "name": "Dec 8–10 Ammo Crit Lock Fix",
+        "description": "Dec 8–10 hotfix fixed Six Pistols critical attacks getting locked out at 0 ammo when the auto-reload-on-empty setting is toggled off (plus Dec 8–10 new setting for M1s with an unreloaded gun)."
       }
     ],
     "moveset": [
@@ -2382,13 +2342,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 107,
-
         "damage": 126,
-
         "ability": 67
-
       },
       "subAbility": "Spin (or Vampire / Pluck Hybrid)",
       "synergyNotes": "At Level 100 (300 SP), Six Pistols leans primarily on Strength (80% scaling on Revolver Shot/ricochets, 70% on Rapid Fire, 100% on Pistol Whip) with 50 Ability to empower ricochet chips and Bullet Ride mobility. Spend 1 EX early on Salami before setting Crossfire rings."
@@ -2418,7 +2374,7 @@ export const stands: Stand[] = [
         "a": "Strength is the primary offensive stat: Revolver Shot (and kicked ricochets) scale 80% Strength / 20% Ability, Rapid Fire scales 70% Strength / 30% Ability, and Pistol Whip is 100% Strength. Bullet Ride is the only skill weighted toward Ability (65% Ability / 35% Strength)."
       }
     ],
-    "verifiedDate": "2026-12-04",
+    "verifiedDate": "2026-12-10",
     "seoTitle": "Six Pistols Stand Out – Epic Part 5 Moveset, 6-Kick Ricochet Odds & Build",
     "seoDescription": "Complete Six Pistols guide for Roblox STAND OUT UPDATE 1.5: Bullet Control (0.16s CD), Crossfire Formation, Bullet Ride, A Little Salami (1 EX), 11.88% Part 5 Arrow odds & 300 SP build.",
     "showcaseImages": [
@@ -2601,13 +2557,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 113,
-
         "damage": 134,
-
         "ability": 53
-
       },
       "subAbility": "Hamon (Jonathan Path)",
       "synergyNotes": "Maximize Damage (100+) and Health (85+) since Brutal Beatdown scales 90% with Strength and close-range M1 brawling relies on trading with DO the HUSTLE. Pair with Meryl Mei Qi or DIO Strength pieces and Jonathan Hamon for brutal melee bursts."
@@ -2752,6 +2704,10 @@ export const stands: Stand[] = [
       {
         "name": "UPDATE 1.5 Utility Buff",
         "description": "Notorious B.I.G. can now lockpick locked doors (useful around raid objectives), and can be focus-rolled via Mysterious Arrow [Part 5] at ~11.88%."
+      },
+      {
+        "name": "Dec 8–10 Stand Proud Interaction Fix",
+        "description": "Dec 8–10 hotfix resolved compatibility issues when activating Lv50+ Pure Stand Mode EX (Stand Proud) alongside Notorious B.I.G."
       }
     ],
     "moveset": [
@@ -2826,13 +2782,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 130,
-
         "damage": 90,
-
         "ability": 80
-
       },
       "subAbility": "Hamon (Jonathan Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -2857,10 +2809,9 @@ export const stands: Stand[] = [
         "a": "Notorious B.I.G functions primarily as an authentic Tank Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-12-04"
+    "verifiedDate": "2026-12-10"
   },
   {
-
     "slug": "rolling-stones",
     "name": "Rolling Stones",
     "canonicalUser": "Scolippi",
@@ -2970,13 +2921,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 90,
-
         "damage": 90,
-
         "ability": 120
-
       },
       "subAbility": "Hamon (Caesar Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -3004,7 +2951,6 @@ export const stands: Stand[] = [
     "verifiedDate": "2026-12-04"
   },
   {
-
     "slug": "harvest",
     "name": "Harvest",
     "canonicalUser": "Shigekiyo Yangu",
@@ -3100,13 +3046,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 107,
-
         "damage": 73,
-
         "ability": 120
-
       },
       "subAbility": "Hamon (Caesar Path)",
       "synergyNotes": "Z-Tier Utility & Farming build: 90 Ability & 80 Health keeps Search Party scouters and Poison Ambush traps oppressive while Caesar Hamon traps punish anyone diving inside Harvest Tornado."
@@ -3229,6 +3171,10 @@ export const stands: Stand[] = [
       {
         "name": "Balloon Control",
         "description": "Tap Ctrl to cycle through your balloon animals and back to your body. Move toward your camera; aim up or down to change height. Hold Ctrl to return immediately."
+      },
+      {
+        "name": "Ghost Research Target & Pilot AI Rule (Dec 8–10)",
+        "description": "Added to Burning Down The House’s Ghost Research database on Dec 8–10 (+10% DMG dealt / -10% taken vs Tubular Bells users). NPCs now also target Stand Users directly instead of chasing overhead piloted balloons."
       }
     ],
     "moveset": [
@@ -3303,13 +3249,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 80,
-
         "damage": 110,
-
         "ability": 110
-
       },
       "subAbility": "Hamon (Caesar Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -3334,7 +3276,7 @@ export const stands: Stand[] = [
         "a": "Tubular Bells functions primarily as an authentic Zoner Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-11-16"
+    "verifiedDate": "2026-12-10"
   },
   {
     "slug": "super-fly",
@@ -3418,13 +3360,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 130,
-
         "damage": 90,
-
         "ability": 80
-
       },
       "subAbility": "Hamon (Jonathan Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -3452,7 +3390,6 @@ export const stands: Stand[] = [
     "verifiedDate": "2026-12-04"
   },
   {
-
     "slug": "under-world",
     "name": "Under World",
     "canonicalUser": "Donatello Versus",
@@ -3526,13 +3463,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 80,
-
         "damage": 110,
-
         "ability": 110
-
       },
       "subAbility": "Hamon (Caesar Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -3633,13 +3566,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 90,
-
         "damage": 130,
-
         "ability": 80
-
       },
       "subAbility": "Hamon (Jonathan Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -3732,13 +3661,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 80,
-
         "damage": 110,
-
         "ability": 110
-
       },
       "subAbility": "Hamon (Caesar Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -3789,6 +3714,10 @@ export const stands: Stand[] = [
       {
         "name": "Heat",
         "description": "Heat rises while the Stand is active and when you use its boiling attacks. Above 70 Heat, you lose health each second. The hotter you get, the more health you lose. Hold Let Off Steam to cool down. Cold or dismissing the stand Stand also lowers He..."
+      },
+      {
+        "name": "Ghost Research Target & Elemental Interaction (Dec 8–10)",
+        "description": "Added to Burning Down The House’s Ghost Research target list on Dec 8–10 (+10% DMG dealt / -10% taken against Smoke On The Water users). Inflicts Soaked & Burning reactions tracked in our Status Effects database."
       }
     ],
     "moveset": [
@@ -3863,13 +3792,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 90,
-
         "damage": 90,
-
         "ability": 120
-
       },
       "subAbility": "Hamon (Caesar Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -3894,7 +3819,7 @@ export const stands: Stand[] = [
         "a": "Smoke On The Water functions primarily as an authentic Disruption Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-11-16"
+    "verifiedDate": "2026-12-10"
   },
   {
     "slug": "the-grateful-dead",
@@ -3974,13 +3899,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 90,
-
         "damage": 90,
-
         "ability": 120
-
       },
       "subAbility": "Hamon (Caesar Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -4008,7 +3929,6 @@ export const stands: Stand[] = [
     "verifiedDate": "2026-12-04"
   },
   {
-
     "slug": "mr-president",
     "name": "Mr. President",
     "canonicalUser": "Coco Jumbo",
@@ -4036,6 +3956,10 @@ export const stands: Stand[] = [
       {
         "name": "UPDATE 2 Customization & Pocket Dimension",
         "description": "Coco Jumbo's key room gained interior Gang/Pocket Dimension customization in UPDATE 2 alongside expanded BANKEY Strength-scaling EX finishers (Lockbreaker & Through The Keyhole)."
+      },
+      {
+        "name": "Bankey Dash, M2 Parry & Room Fixes (Dec 8–10)",
+        "description": "Dec 8–10 hotfixes unified normal and empowered Bankey dash cooldowns, added proper M2 parry timing and whiff endlag, and fixed the Coco Jumbo room camera zoom bug when dying inside."
       }
     ],
     "moveset": [
@@ -4085,7 +4009,7 @@ export const stands: Stand[] = [
         "type": "Movement",
         "cooldown": "15s",
         "damage": "Special Forward Dash",
-        "description": "Activate BANKEY, then press Q forward for the Key's special dash. Side and backward dashes behave normally without requiring Shift Lock."
+        "description": "Activate BANKEY, then press Q forward for the Key's special dash. Side and backward dashes behave normally without requiring Shift Lock. Per the Dec 8–10 hotfix batch, Bankey’s normal and empowered dashes now share a single cooldown."
       },
       {
         "key": "C",
@@ -4136,13 +4060,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 100,
-
         "damage": 100,
-
         "ability": 100
-
       },
       "subAbility": "Hamon (Caesar Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -4167,10 +4087,9 @@ export const stands: Stand[] = [
         "a": "Mr. President functions primarily as an authentic Support Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-12-04"
+    "verifiedDate": "2026-12-10"
   },
   {
-
     "slug": "emperor",
     "name": "Emperor",
     "canonicalUser": "Hol Horse",
@@ -4236,13 +4155,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 80,
-
         "damage": 110,
-
         "ability": 110
-
       },
       "subAbility": "Hamon (Caesar Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -4270,7 +4185,6 @@ export const stands: Stand[] = [
     "verifiedDate": "2026-12-04"
   },
   {
-
     "slug": "burning-down-the-house",
     "name": "Burning Down The House",
     "canonicalUser": "Emporio Alniño",
@@ -4294,6 +4208,10 @@ export const stands: Stand[] = [
       {
         "name": "Ghost Room Sanctuary",
         "description": "Can enter an invisible ghost room hidden between walls, becoming completely untargetable."
+      },
+      {
+        "name": "Dec 6 & Dec 8–10 Room / Ghost Research Updates",
+        "description": "Dec 6 enabled up to 3 Passione Shotgun Traps per Ghost Room, while Dec 8–10 hotfixes expanded Ghost Research with Yellow Temperance, Tubular Bells, and Smoke on the Water (and fixed unreachable gang base cores)."
       }
     ],
     "moveset": [
@@ -4360,6 +4278,16 @@ export const stands: Stand[] = [
         "cooldown": "6s",
         "damage": "Combative Strike",
         "description": "Place a wooden pallet to climb on or cross a gap. Keep up to 3 at once. Each lasts 12 seconds and can be broken."
+      },
+      {
+        "key": "J",
+        "name": "Ghost Research [3 Bars]",
+        "type": "Awakening / EX",
+        "exCost": "3 EX Bars",
+        "cooldown": "10s Base CD",
+        "damage": "+10% DMG Dealt / -10% DMG Taken (Researched)",
+        "specialEffects": "Applies Researched Until Death or Re-Cast | Dec 8–10 Added Yellow Temperance, Tubular Bells & Smoke on the Water",
+        "description": "Interact with the computer inside your Ghost Room to look up a target Stand. Grants the Researched status effect (+10% damage dealt against users of that Stand and 10% damage reduction against their attacks) until you die or research a new Stand (further enhanced by Doom Repeller). Dec 8–10 hotfixes added Yellow Temperance, Tubular Bells, and Smoke on the Water to the Ghost Research database."
       }
     ],
     "abilityScaling": [
@@ -4368,13 +4296,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 90,
-
         "damage": 90,
-
         "ability": 120
-
       },
       "subAbility": "Hamon (Caesar Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -4397,9 +4321,13 @@ export const stands: Stand[] = [
       {
         "q": "What combat role does Burning Down The House fulfill?",
         "a": "Burning Down The House functions primarily as an authentic Utility Stand with dedicated tools for competitive battles."
+      },
+      {
+        "q": "Which Stands were added to Ghost Research in December 2026?",
+        "a": "The Dec 8–10 UPDATE 2 hotfixes added Yellow Temperance, Tubular Bells, and Smoke on the Water to Ghost Research (+10% damage dealt / -10% damage taken until death or re-researching)."
       }
     ],
-    "verifiedDate": "2026-11-16"
+    "verifiedDate": "2026-12-10"
   },
   {
     "slug": "beyond-the-sea",
@@ -4503,13 +4431,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 90,
-
         "damage": 90,
-
         "ability": 120
-
       },
       "subAbility": "Hamon (Caesar Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -4537,7 +4461,6 @@ export const stands: Stand[] = [
     "verifiedDate": "2026-12-04"
   },
   {
-
     "slug": "magicians-red",
     "name": "Magician's Red",
     "canonicalUser": "Muhammad Avdol",
@@ -4619,13 +4542,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 80,
-
         "damage": 110,
-
         "ability": 110
-
       },
       "subAbility": "Hamon (Caesar Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -4653,7 +4572,6 @@ export const stands: Stand[] = [
     "verifiedDate": "2026-12-04"
   },
   {
-
     "slug": "death-13",
     "name": "Death 13",
     "canonicalUser": "Mannish Boy",
@@ -4681,6 +4599,10 @@ export const stands: Stand[] = [
       {
         "name": "UPDATE 1.5 Sleep Realm & Scythe Buffs",
         "description": "Scythe M1 attacks were slightly sped up, Pan Smack now links smoothly into fist M1s, Sleep Realm damage increased across the board, and several Universal Evasive (50s CD) bugs against Death 13 moves were resolved."
+      },
+      {
+        "name": "Dec 8–10 Stability Overhaul (~10 Dream & Scythe Fixes)",
+        "description": "Dec 8–10 hotfixes delivered roughly ten targeted bug fixes across Death 13’s Nightmare realm, Drowsiness buildup (3 Tired / 8 Vulnerable / 35 Slumber stacks), and dream exit states."
       }
     ],
     "moveset": [
@@ -4755,13 +4677,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 90,
-
         "damage": 90,
-
         "ability": 120
-
       },
       "subAbility": "Hamon (Caesar Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -4786,10 +4704,9 @@ export const stands: Stand[] = [
         "a": "Death 13 functions primarily as an authentic Disruption Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-12-04"
+    "verifiedDate": "2026-12-10"
   },
   {
-
     "slug": "catch-the-rainbow",
     "name": "Catch The Rainbow",
     "canonicalUser": "Blackmore",
@@ -4888,7 +4805,7 @@ export const stands: Stand[] = [
         "exCost": "3 Bars",
         "cooldown": "90s",
         "damage": "30s Summoned Rain",
-        "description": "UPDATE 1.5 Buff: Spend 3 EX Bars (down from 5 EX Bars) to summon artificial rain around the battlefield for an extended duration (90s base cooldown), letting Blackmore trigger Motionless Rain and Weapons of Rain without waiting for server weather or Ranked rain phases."
+        "description": "UPDATE 1.5 Buff: Spend 3 EX Bars (down from 5 EX Bars) to summon artificial rain around the battlefield for an extended duration (90s base cooldown), letting Blackmore trigger Motionless Rain and Weapons of Rain without waiting for server weather or Ranked rain phases. Dec 8–10 hotfix fixed Generic Unbranded Ocarina triggering improperly right after Weather Report’s rain ended."
       }
     ],
     "abilityScaling": [
@@ -4897,13 +4814,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 107,
-
         "damage": 93,
-
         "ability": 100
-
       },
       "subAbility": "Hamon (Caesar Path)",
       "synergyNotes": "Caesar Hamon bubbles complement Catch The Rainbow ranged zoning, while 93 Damage boosts Frozen Rain dagger M1s and 100 Ability adds defensive Motionless Rain droplets (+2 per arm at 100 Abil)."
@@ -4933,7 +4846,7 @@ export const stands: Stand[] = [
         "a": "Catch The Rainbow is a Legendary Stand wielded by Blackmore from JoJo Part 7: Steel Ball Run."
       }
     ],
-    "verifiedDate": "2026-12-04",
+    "verifiedDate": "2026-12-10",
     "seoTitle": "Catch The Rainbow Stand Out – Story Unlock, Rain Ocarina & Moveset",
     "seoDescription": "How to get Catch The Rainbow (Legendary) in Roblox STAND OUT: requires beating Storyline Chapter 10 first to unlock in Stand Arrows (Blackmore quest gives outfit/arrow). Includes Update 1 Rain Ocarina (5 EX), Rain Walk & Lv100 build.",
     "showcaseImages": [
@@ -5103,13 +5016,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 100,
-
         "damage": 127,
-
         "ability": 73
-
       },
       "subAbility": "Hamon (Caesar Path) or Vampire",
       "synergyNotes": "Invest heavily into Damage (127) and Health (100) with 73 Ability since French Rotation and core rapier thrusts scale overwhelmingly off Strength. Dec 6 hotfixes also fixed Silver Chariot turning invisible; Caesar Hamon adds bubble pressure into Rapier Uppercut."
@@ -5275,13 +5184,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 130,
-
         "damage": 90,
-
         "ability": 80
-
       },
       "subAbility": "Hamon (Jonathan Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -5309,7 +5214,6 @@ export const stands: Stand[] = [
     "verifiedDate": "2026-12-04"
   },
   {
-
     "slug": "yellow-temperance",
     "name": "Yellow Temperance",
     "canonicalUser": "Rubber Soul",
@@ -5345,6 +5249,10 @@ export const stands: Stand[] = [
       {
         "name": "UPDATE 1.5 Resistance Nerf & Fixes",
         "description": "Living Armor resistance values were nerfed alongside global stat buff/debuff stacking falloff. Fixed ability timing bugs, pose lockouts, and jump-stuck states after interrupted casts."
+      },
+      {
+        "name": "Ghost Research Target (Dec 8–10)",
+        "description": "Added to Burning Down The House’s Ghost Research computer on Dec 8–10—Emporio users can research Yellow Temperance for +10% damage dealt and 10% damage reduction against you."
       }
     ],
     "moveset": [
@@ -5362,7 +5270,7 @@ export const stands: Stand[] = [
         "type": "Utility",
         "cooldown": "16s",
         "damage": "Disguise / Stealth",
-        "description": "Aim near a player, NPC, wild Beach Seal, Turkey, or world Prop within 300 studs to copy their appearance (Seal, Turkey & Prop disguises added in UPDATE 2). Usable behind cover; tap again to revert."
+        "description": "Aim near a player, NPC, wild Beach Seal, Turkey, or world Prop within 300 studs to copy their appearance (Seal, Turkey & Prop disguises added in UPDATE 2). Usable behind cover; tap again to revert. Dec 8–10 hotfix resolved Borrowed Face incorrectly copying distant NPCs beyond its intended range."
       },
       {
         "key": "R",
@@ -5411,13 +5319,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 130,
-
         "damage": 90,
-
         "ability": 80
-
       },
       "subAbility": "Hamon (Jonathan Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -5442,10 +5346,9 @@ export const stands: Stand[] = [
         "a": "Yellow Temperance functions primarily as an authentic Tank Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-12-04"
+    "verifiedDate": "2026-12-10"
   },
   {
-
     "slug": "yo-yo-ma",
     "name": "Yo-Yo Ma",
     "canonicalUser": "D an G",
@@ -5543,13 +5446,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 90,
-
         "damage": 90,
-
         "ability": 120
-
       },
       "subAbility": "Hamon (Caesar Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -5678,13 +5577,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 100,
-
         "damage": 100,
-
         "ability": 100
-
       },
       "subAbility": "Hamon (Caesar Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -5712,7 +5607,6 @@ export const stands: Stand[] = [
     "verifiedDate": "2026-12-04"
   },
   {
-
     "slug": "smooth-operators",
     "name": "Smooth Operators",
     "canonicalUser": "Dragona Joestar",
@@ -5814,13 +5708,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 90,
-
         "damage": 90,
-
         "ability": 120
-
       },
       "subAbility": "Hamon (Caesar Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -5848,7 +5738,6 @@ export const stands: Stand[] = [
     "verifiedDate": "2026-12-04"
   },
   {
-
     "slug": "beach-boy",
     "name": "Beach Boy",
     "canonicalUser": "Pesci",
@@ -5946,13 +5835,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 80,
-
         "damage": 110,
-
         "ability": 110
-
       },
       "subAbility": "Hamon (Caesar Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -5980,7 +5865,6 @@ export const stands: Stand[] = [
     "verifiedDate": "2026-12-04"
   },
   {
-
     "slug": "hey-ya",
     "name": "Hey Ya!",
     "canonicalUser": "Pocoloco",
@@ -6046,13 +5930,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 100,
-
         "damage": 100,
-
         "ability": 100
-
       },
       "subAbility": "Hamon (Caesar Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -6157,13 +6037,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 90,
-
         "damage": 90,
-
         "ability": 120
-
       },
       "subAbility": "Hamon (Caesar Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -6272,13 +6148,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 80,
-
         "damage": 110,
-
         "ability": 110
-
       },
       "subAbility": "Hamon (Caesar Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -6306,7 +6178,6 @@ export const stands: Stand[] = [
     "verifiedDate": "2026-12-04"
   },
   {
-
     "slug": "lyin-eyes",
     "name": "Lyin' Eyes",
     "canonicalUser": "Laem Chabang",
@@ -6388,13 +6259,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 90,
-
         "damage": 90,
-
         "ability": 120
-
       },
       "subAbility": "Hamon (Caesar Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -6422,7 +6289,6 @@ export const stands: Stand[] = [
     "verifiedDate": "2026-12-04"
   },
   {
-
     "slug": "the-mattekudasai",
     "name": "The MATTEKUDASAI",
     "canonicalUser": "Usagi Alohaoe",
@@ -6479,7 +6345,7 @@ export const stands: Stand[] = [
         "type": "Attack",
         "cooldown": "14s",
         "damage": "Combative Strike",
-        "description": "Throw the stand as a net to slam and pin an enemy. Close catches hold them longer. Hold to stretch it into a wire fence that knocks enemies back. Both bypass blocking, can be parried, and can be broken."
+        "description": "Throw the stand as a net to slam and pin an enemy. Close catches hold them longer. Hold to stretch it into a wire fence that knocks enemies back. Both bypass blocking, can be parried, and can be broken. Dec 8–10 hotfix allows MATTEKUDASAI users to follow up with Sub-Ability (spec) moves while an opponent is trapped inside the Net."
       },
       {
         "key": "Y",
@@ -6495,7 +6361,7 @@ export const stands: Stand[] = [
         "type": "Utility",
         "cooldown": "25s",
         "damage": "Summons MAC-10 / Revolvers / Pluck / Knife / Scythe",
-        "description": "Call Meryl for help and pick 1 of 6 weapons from the reworked menu (MAC-10, Glory Days pistol, Ringo's revolver, Pluck, Big Mouth's knife, or Death 13's scythe). Weapons last 40s with original scaling/cooldowns. Tap again to recall or hold to turn the wished weapon against an enemy holder."
+        "description": "Call Meryl for help and pick 1 of 6 weapons from the reworked menu (MAC-10, Glory Days pistol, Ringo's revolver, Pluck, Big Mouth's knife, or Death 13's scythe). Weapons last 40s with original scaling/cooldowns. Tap again to recall or hold to turn the wished weapon against an enemy holder. Dec 8–10 hotfix resolved Weapon Wish failing when visual effects were toggled off."
       },
       {
         "key": "G",
@@ -6520,13 +6386,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 90,
-
         "damage": 90,
-
         "ability": 120
-
       },
       "subAbility": "Hamon (Caesar Path)",
       "synergyNotes": "Pair with DIO or Jotaro gear sets for maximum damage scaling and ability cooldown reduction."
@@ -6551,7 +6413,7 @@ export const stands: Stand[] = [
         "a": "The MATTEKUDASAI functions primarily as an authentic Utility Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-11-16"
+    "verifiedDate": "2026-12-10"
   },
   {
     "slug": "hermit-purple",
@@ -6637,13 +6499,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 100,
-
         "damage": 100,
-
         "ability": 100
-
       },
       "subAbility": "Jonathan Hamon (Required for Unlock & Synergy)",
       "synergyNotes": "Because unlocking Hermit Purple already requires Jonathan Hamon at the Volcano, lean into a balanced 100 Health / 100 Damage / 100 Ability hybrid at Level 100 (and equip Joseph's Hat for +20% out-of-combat Sling reach and +8% Hamon charge)."
@@ -6772,7 +6630,7 @@ export const stands: Stand[] = [
         "type": "Utility",
         "cooldown": "4s",
         "damage": "Variable Debuff",
-        "description": "Tap to place a sticker on an enemy or throwable within reach. Hold to throw a sticker up to 120 studs. You can maintain up to six stickers simultaneously. Placing on enemies can be blocked or perfect blocked."
+        "description": "Tap to place a sticker on an enemy or throwable within reach. Hold to throw a sticker up to 120 studs. You can maintain up to six stickers simultaneously. Placing on enemies can be blocked or perfect blocked. Dec 8–10 hotfixes removed the multi-target restriction so Kizz can place stickers on as many enemies as you currently hold, and updated the Kizz sticker bar to show every active sticker."
       },
       {
         "key": "E",
@@ -6840,13 +6698,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 80,
-
         "damage": 73,
-
         "ability": 147
-
       },
       "subAbility": "Hamon (Zeppeli Path)",
       "synergyNotes": "Double Trouble arm duplication stacks with Zeppeli Hamon light attacks for insane DPS, while leg duplication enables untouchable zoning and gap-closing."
@@ -6871,7 +6725,7 @@ export const stands: Stand[] = [
         "a": "Place a sticker on an enemy to rip off a double. Any damage dealt to the double is banked at 50% value. When you press G, the double snaps back into the enemy, instantly delivering all accumulated damage."
       }
     ],
-    "verifiedDate": "2026-11-22"
+    "verifiedDate": "2026-12-10"
   },
   {
     "slug": "heavens-door-prime",
@@ -6954,13 +6808,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 106,
-
         "damage": 28,
-
         "ability": 166
-
       },
       "subAbility": "Vampire (Stone Mask)",
       "synergyNotes": "Maximize Ability to the hard 166 cap for 20-second mind control and max book range, paired with Vampire for passive night regeneration and Space Ripper Stingy Eyes."
@@ -7049,7 +6899,7 @@ export const stands: Stand[] = [
         "type": "Heavy",
         "cooldown": "18s",
         "damage": "Buffed Launcher / 20-30 Heal",
-        "description": "Launch the target with a rising punch (damage buffed in Update 1). In Restoration Mode, becomes Fixed Donut, grabbing targets, healing 20-30 HP (30 at 151 Ability), and clearing harmful effects. In Rage with Restoration off, becomes Fresh Pair Of Underwear: grabs through block, heals on contact, and triggers a delayed barrage 3 seconds later that scales with health restored (beatdown healing fixed Nov 22)."
+        "description": "Launch the target with a rising punch (damage buffed in Update 1). In Restoration Mode, becomes Fixed Donut, grabbing targets, healing 20-30 HP (30 at 151 Ability), and clearing harmful effects. In Rage with Restoration off, becomes Fresh Pair Of Underwear: grabs through block, heals on contact, and triggers a delayed barrage 3 seconds later that scales with health restored (beatdown healing fixed Nov 22). Dec 8–10 hotfix corrected Fixed Donut positioning."
       },
       {
         "key": "T",
@@ -7079,7 +6929,7 @@ export const stands: Stand[] = [
         "name": "Toggle Restoration Mode",
         "type": "Utility",
         "cooldown": "1s",
-        "description": "Toggle between offensive combat mode and Restoration healing mode (swapping Diamond Wall for Bearing Shot and Crazy Uppercut for Fixed Donut)."
+        "description": "Toggle between offensive combat mode and Restoration healing mode (swapping Diamond Wall for Bearing Shot and Crazy Uppercut for Fixed Donut). Dec 8–10 hotfix removed unintended stun from Crazy Diamond Healing Mode hits."
       },
       {
         "key": "T (Hold) + E",
@@ -7123,13 +6973,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 133,
-
         "damage": 100,
-
         "ability": 67
-
       },
       "subAbility": "Zeppeli Hamon",
       "synergyNotes": "133 Health maximizes survival (since Crazy Diamond cannot heal itself), 100 Damage amplifies Dora Barrage, Uppercut, and Shard shots, and 67 Ability boosts Blood Knife/Bearing Shot and healing scaling at Level 100."
@@ -7159,7 +7005,7 @@ export const stands: Stand[] = [
         "a": "Toggle Restoration Mode with G and hit a downed ally who is bleeding out using light attacks or Dora Barrage to bring them back onto their feet."
       }
     ],
-    "verifiedDate": "2026-12-04",
+    "verifiedDate": "2026-12-10",
     "seoTitle": "Crazy Diamond Stand Out – Pinnacle Rarity, Moveset, Rage & 300 SP Build",
     "seoDescription": "Crazy Diamond (Pinnacle Stand) guide in Roblox STAND OUT: 0.5%–4.4% arrow rates, Restoration ally/bleedout healing, Nov 24 Diamond Wall stun fix, Yo Angelo & Rage mode + Lv100 build.",
     "showcaseImages": [
@@ -7288,7 +7134,7 @@ export const stands: Stand[] = [
         "type": "Heavy",
         "cooldown": "20s",
         "damage": "Grab / 10-24 Damage",
-        "description": "Grab an enemy through their guard and drive a knee into their ribs, dealing 10-24 damage and stunning for 1.4 seconds for guaranteed follow-up. UPDATE 1.5 added missing endlag when parried."
+        "description": "Grab an enemy through their guard and drive a knee into their ribs, dealing 10-24 damage and stunning for 1.4 seconds for guaranteed follow-up. UPDATE 1.5 added missing endlag when parried. Dec 8–10 hotfix corrected Rib Breaker grab target placement."
       },
       {
         "key": "Y",
@@ -7296,7 +7142,7 @@ export const stands: Stand[] = [
         "type": "Movement",
         "cooldown": "12s",
         "damage": "10-24 Damage",
-        "description": "Erase space ahead to dash 47 to 141 studs toward your cursor, taking nearby characters along. Strikes for 10-24 damage on arrival."
+        "description": "Erase space ahead to dash 47 to 141 studs toward your cursor, taking nearby characters along. Strikes for 10-24 damage on arrival. Dec 8–10 hotfix improved Erasure Leap hit detection and added first-fall damage protection after aerial traversal."
       },
       {
         "key": "G",
@@ -7340,13 +7186,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 133,
-
         "damage": 87,
-
         "ability": 80
-
       },
       "subAbility": "Vampire",
       "synergyNotes": "Vampire blood drain and dash synergize with The Hand devastating grab stuns and space-erasing pulls."
@@ -7372,7 +7214,7 @@ export const stands: Stand[] = [
         "a": "Erasure, Erasure Leap, Bring to Me, and Rib Breaker each roll a 10% chance to sever an arm and 5% chance to sever a leg."
       }
     ],
-    "verifiedDate": "2026-12-04",
+    "verifiedDate": "2026-12-10",
     "seoTitle": "The Hand (Za Hando) Stand Out – Mythical Rarity, Limb Erase & Build",
     "seoDescription": "Complete The Hand (Za Hando) guide for Roblox STAND OUT (Mythical Stand): 20–42 DMG Erasure + wall destruction, 10% limb erase passive, Bring to Me pull, Za Hando Za Warudo (5 EX) & 300 SP Vampire build.",
     "showcaseImages": [
@@ -7573,13 +7415,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 113,
-
         "damage": 53,
-
         "ability": 134
-
       },
       "subAbility": "Caesar Hamon",
       "synergyNotes": "Prioritize Ability to maximize Focus Fire, Landmine, Airstrike, and Atomic Strike damage while maintaining enough Health (85+) to survive rushes if your fragile post-rework squads are wiped."
@@ -7800,13 +7638,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 160,
-
         "damage": 53,
-
         "ability": 87
-
       },
       "subAbility": "Vampire",
       "synergyNotes": "Vampire survivability and passive regen complement The Lock defensive counter-play and guilt buildup."
@@ -7835,7 +7669,6 @@ export const stands: Stand[] = [
     "verifiedDate": "2026-12-04"
   },
   {
-
     "slug": "cheap-trick",
     "name": "Cheap Trick",
     "canonicalUser": "Masazo Kinoto",
@@ -7919,13 +7752,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 160,
-
         "damage": 33,
-
         "ability": 107
-
       },
       "subAbility": "Jonathan Hamon",
       "synergyNotes": "High Health helps withstand Cheap Trick self-damage while Jonathan Hamon defense mitigates back-stab vulnerabilities."
@@ -7954,7 +7783,6 @@ export const stands: Stand[] = [
     "verifiedDate": "2026-12-04"
   },
   {
-
     "slug": "dolly-dagger",
     "name": "Dolly Dagger",
     "canonicalUser": "Vittorio Cataldi",
@@ -8043,13 +7871,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 160,
-
         "damage": 73,
-
         "ability": 67
-
       },
       "subAbility": "Vampire",
       "synergyNotes": "Vampire night regeneration and blood pool allow Vittorio to survive incoming blows while reflecting 70% of all damage directly back to opponents."
@@ -8208,13 +8032,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 100,
-
         "damage": 67,
-
         "ability": 133
-
       },
       "subAbility": "Jonathan Hamon",
       "synergyNotes": "Utilize string trap setups to guarantee heavy Hamon overdrives on immobilized targets."
@@ -8295,13 +8115,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 80,
-
         "damage": 87,
-
         "ability": 133
-
       },
       "subAbility": "Vampire",
       "synergyNotes": "Aerial flight allows daytime sunlight avoidance when paired with roof and cave navigation."
@@ -8349,6 +8165,10 @@ export const stands: Stand[] = [
       {
         "name": "Remote Beetle Piloting (Ctrl)",
         "description": "Press Ctrl to take direct control of Tower of Gray. While piloting, Gray Blitz slashes from the beetle's current remote position, and M1 beside your own body triggers Devour (0.5s CD) to eat a held tongue for instant +1 EX Bar."
+      },
+      {
+        "name": "Dec 8–10 Pilot Drift & NPC Aggro Rules",
+        "description": "Dec 8–10 hotfixes prevented Tower of Gray from drifting awkwardly in front of the user and updated NPC AI to prioritize the Stand User instead of chasing an overhead piloted Stand."
       }
     ],
     "moveset": [
@@ -8414,13 +8234,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 100,
-
         "damage": 100,
-
         "ability": 100
-
       },
       "subAbility": "Jonathan / Zeppeli Hamon or Pluck",
       "synergyNotes": "Because Tower Needle (80% STR) and MASSACRE (60% STR) lean Strength while Acid Spit (70–100% ABIL) and Gray Blitz (60% ABIL) lean Ability, a balanced 100/100/100 Lv100 spread lets every tongue spend hit cleanly while Hamon/Pluck sub-abilities overlap during Gray Blitz & MASSACRE."
@@ -8450,7 +8266,7 @@ export const stands: Stand[] = [
         "a": "Both Tower Needle stabs and MASSACRE passes inflict Mute on targets while ripping tongues (on Needle), disrupting enemy counterplay while you stack sub-ability or M1 extensions alongside autonomous beetle passes."
       }
     ],
-    "verifiedDate": "2026-12-04",
+    "verifiedDate": "2026-12-10",
     "seoTitle": "Tower of Gray Stand Out – Reworked Moveset, Ripped Tongues & Build",
     "seoDescription": "Complete reworked Tower of Gray guide for Roblox STAND OUT UPDATE 1.5: Ripped Tongues passive, Tower Needle (4x GB), Acid Spit fan, MASSACRE 4-pass finisher, Devour EX & Gray Fly.",
     "showcaseImages": [
@@ -8580,13 +8396,9 @@ export const stands: Stand[] = [
     ],
     "recommendedBuild": {
       "points": {
-
         "health": 93,
-
         "damage": 73,
-
         "ability": 134
-
       },
       "subAbility": "Jonathan Hamon",
       "synergyNotes": "Position gap traps to funnel enemies directly into charged Sunlight Yellow Overdrives."

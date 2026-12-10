@@ -3,6 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import BuildMaker from '../components/BuildMaker';
 import AdTopBanner from '../components/ads/AdTopBanner.astro';
 import AdNative from '../components/ads/AdNative.astro';
+import { accessories } from '../data/accessories';
 
 const scalingTable = [
   { stand: 'Weather Report', scalingType: 'Ability (60/40 Hit, 100% Reaction)', keyMove: '4 Climates, Reactions, 3-EX Heavy Weather (w/ Set)', optimalRatio: '166 Ability / 50 Damage / 84 Health' },
@@ -28,7 +29,7 @@ const scalingTable = [
   canonicalPath="stats"
   breadcrumbs={[{ label: 'Stats & Scaling' }]}
   schemaType="Article"
-  dateModified="2026-12-07"
+  dateModified="2026-12-10"
 >
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-16">
     <!-- Hero Header -->
@@ -242,12 +243,12 @@ const scalingTable = [
           <h2 class="text-2xl sm:text-3xl font-black text-slate-900 mt-0.5">How Accessories Add to Stats</h2>
         </div>
         <a href="/accessories/" class="text-xs font-bold text-purple-700 hover:underline">
-          View All 106 Accessories &rarr;
+          View All {accessories.length} Accessories &rarr;
         </a>
       </div>
 
       <p class="text-sm text-slate-600 mb-6 leading-relaxed max-w-4xl">
-        Accessories in STAND OUT provide flat additive bonuses on top of your 300 allocated stat points. <strong>UPDATE 2 Balance Notice:</strong> Part 3 DIO and Jotaro outfit stats were reduced by 35% (plus broad old-accessory rebalances — check the in-game Archive for updated post-nerf integers), while new endgame pieces like <strong>Weather Report's Jacket &amp; Pants</strong> (+25 Abil total, +10% elemental damage, -1 EX on Heavy Weather) and <strong>Dio Brando (Part 1)</strong> joined the pool.
+        Accessories in STAND OUT provide flat additive bonuses on top of your 300 allocated stat points. <strong>Dec 9–10 Trello Sync:</strong> Official Trello updated 41 Accessory cards with post-UPDATE 2 stats (including Part 3 <strong>DIO</strong> &amp; <strong>Jotaro</strong> exact numbers and 7 newly documented 2-piece sets), while endgame pieces like <strong>Weather Report's Jacket &amp; Pants</strong> (+25 Abil total, +10% elemental damage, -1 EX on Heavy Weather) and <strong>Dio Brando (Part 1)</strong> define Lv100 builds.
       </p>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -264,14 +265,14 @@ const scalingTable = [
         </div>
 
         <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm">
-          <h3 class="text-lg font-black text-slate-900 mb-2">Part 3 DIO &amp; Jotaro Outfits (-35% UPDATE 2 Nerf)</h3>
+          <h3 class="text-lg font-black text-slate-900 mb-2">Part 3 DIO &amp; Jotaro Outfits (Dec 9 Synced Stats)</h3>
           <p class="text-xs text-slate-600 mb-4">
-            Pre-UPDATE 2 Trello cards listed DIO's Jacket+Pants (+30 Abil, +15 DMG, +10 HP, +20 Abil Set) and Jotaro's Jacket+Pants (+10 Abil, +30 DMG, +10 HP, +1s TS Set). UPDATE 2 cut their stats by 35%; check the Archive in-game for final rounded numbers alongside new Dio Brando (Part 1) gear.
+            Synced Dec 9 on Trello: DIO's Jacket (+10 Abil, +7 Dmg, +3 HP) + DIO's Pants (+10 Abil, +3 Dmg, +3 HP) yield <strong>+13 Abil, +2s full Time Stop &amp; +25% Vampire Regen</strong>; Jotaro's Jacket + Pants (+3 Abil, +10 Dmg, +3 HP each) yield <strong>+10 Abil, +10% Rage Finish DMG, +15% EX Gain &amp; +1s TS</strong>.
           </p>
           <div class="p-3 bg-amber-50 rounded-xl border border-amber-200 text-xs font-mono font-bold text-amber-900 space-y-1">
-            <div>UPDATE 2 Balance Pass: -35% on Part 3 DIO &amp; Jotaro sets</div>
-            <div>Alternative End-Game Ability Set: Dio Brando (Part 1) +33 Abil</div>
-            <div class="text-amber-800 font-extrabold">Reminder: Verify single-stat cap tooltips in Archive</div>
+            <div>DIO Set Total: +33 Abil (incl. +13 Set), +10 Dmg, +6 HP</div>
+            <div>Jotaro Set Total: +16 Abil (incl. +10 Set), +20 Dmg, +6 HP</div>
+            <div class="text-amber-800 font-extrabold">Plus Dio Brando (Part 1): +33 Abil &amp; +15 Blood Bank</div>
           </div>
         </div>
       </div>
