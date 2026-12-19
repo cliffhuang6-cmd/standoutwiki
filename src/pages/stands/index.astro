@@ -4,55 +4,23 @@ import StandCard from '../../components/StandCard.astro';
 import AdTopBanner from '../../components/ads/AdTopBanner.astro';
 import AdNative from '../../components/ads/AdNative.astro';
 import { stands } from '../../data/stands';
+import { inDevConcepts, inDevSummary } from '../../data/inDevConcepts';
 
 const playableStands = stands.filter(s => s.status !== 'Historical' && s.status !== 'Rework Pending');
 const reworkPendingStands = stands.filter(s => s.status === 'Rework Pending');
 const historicalStands = stands.filter(s => s.status === 'Historical');
-
-const inDevStands = [
-  {
-    name: 'Hierophant Green',
-    part: 'Part 3 — Stardust Crusaders',
-    status: 'In Testing',
-    tags: 'Trello Dev Watchlist',
-    image: null,
-    note: 'Listed on the official Unfinished / In Testing / Reworking board (Dec 4 card update). Excluded from live Part 3 Arrow pools and playable roster counts.'
-  },
-  {
-    name: 'Steel Block Run',
-    part: 'Part 7 — Steel Ball Run',
-    status: 'In Testing',
-    tags: 'Renamed Dec 7 Watchlist',
-    image: null,
-    note: 'Renamed from Steel Ball Run to Steel Block Run on the official Unfinished / In Testing / Reworking board (Dec 7). No finalized live obtainment method or moveset released yet.'
-  },
-  {
-    name: 'Metallica / Rock Human / Sticky Fingers / Whitesnake',
-    part: 'Part 5 / Part 6 / Part 8 Concepts',
-    status: 'Unreleased Roster',
-    tags: '11 Non-Historical Dev Cards',
-    image: null,
-    note: 'Includes Metallica (new visual card preview uploaded Dec 9 on Testing board), Rock Human, Sticky Fingers, Pearl Jam, Dark Blue Moon, Doggy Style, In a Silent Way, Eclipse Eight, Anubis, Whitesnake, and C-Moon—strictly excluded from live counts and arrow tables until released.'
-  },
-  {
-    name: 'Made in Heaven',
-    part: 'Part 6 — Stone Ocean',
-    status: 'Delayed Concept',
-    tags: 'Not Getting Added Anytime Soon',
-    image: null,
-    note: 'Explicitly labeled "(NOT GETTING ADDED ANYTIME SOON)" alongside C-Moon and Whitesnake on the development board—tracked for transparency only, not in Part 6 Focus Arrow pools.'
-  }
-];
+const featuredInDevCards = inDevConcepts.filter(c => c.addedOrUpdated === '2026-12-14' || c.id === 'steel-block-run' || c.id === 'hierophant-green' || c.id === 'metallica' || c.id === 'made-in-heaven');
+const otherInDevCards = inDevConcepts.filter(c => !featuredInDevCards.some(f => f.id === c.id));
 
 ---
 
 <Layout
   title="All Stands – Stand Out Database & Roster (UPDATE 2) | Stand Out Wiki"
-  description={`Complete Stand database for Roblox STAND OUT (UPDATE 2). Browse ${playableStands.length} live playable Stands (including Weather Report, Manhattan Transfer & restored Dolly Dagger) and ${historicalStands.length} historical vaulted kits (${stands.length} total documented).`}
+  description={`Complete Stand database for Roblox STAND OUT (UPDATE 2). Browse ${playableStands.length} live playable Stands, ${historicalStands.length} historical vaulted kits (${stands.length} documented), and ${inDevSummary.total} unreleased Trello dev cards (${inDevSummary.stands} Stand concepts incl. Tusk & D4C).`}
   canonicalPath="stands"
   breadcrumbs={[{ label: 'Stands' }]}
   schemaType="CollectionPage"
-  dateModified="2026-12-10"
+  dateModified="2026-12-19"
 >
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-16">
     <!-- Header -->
@@ -64,7 +32,7 @@ const inDevStands = [
         <span>•</span>
         <span>{stands.length} Total Documented</span>
         <span>•</span>
-        <span>14 Unreleased Dev Concepts</span>
+        <span>{inDevSummary.total} Unreleased Dev Cards ({inDevSummary.stands} Stands, {inDevSummary.subAbilities} Styles, {inDevSummary.weaponsAndAbilities} Weapon/Ability, {inDevSummary.eventsAndModes} Event)</span>
       </div>
 
       <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight">
@@ -122,51 +90,59 @@ const inDevStands = [
     )}
 
     <!-- Upcoming & In-Development Watchlist -->
-    <div class="mb-14 bg-slate-900 text-white rounded-3xl border border-slate-800 p-6 sm:p-8">
+    <div id="upcoming-dev" class="mb-14 bg-slate-900 text-white rounded-3xl border border-slate-800 p-6 sm:p-8 scroll-mt-24">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 mb-6 border-b border-slate-800">
         <div>
           <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-sky-500/20 text-sky-300 text-xs font-extrabold mb-1 border border-sky-400/30">
-            <span>🔭 Unreleased Dev Tracker</span>
+            <span>🔭 Unreleased Dev Tracker ({inDevSummary.total} Cards)</span>
           </div>
           <h2 class="text-2xl font-black tracking-tight">
-            Upcoming &amp; In-Development Stands
+            Upcoming &amp; In-Development Concepts
           </h2>
         </div>
         <p class="text-xs text-slate-300 max-w-md">
-          Not live in-game and excluded from active summon odds or the {playableStands.length}-Stand playable count. Tracked here as unconfirmed development previews.
+          Not live in-game and excluded from active summon odds, Tier Lists, probability calculators, and the {playableStands.length}-Stand playable count. Auto-counted: <strong>{inDevSummary.stands} Stand concepts</strong>, <strong>{inDevSummary.subAbilities} Sub-Abilities</strong>, <strong>{inDevSummary.weaponsAndAbilities} Weapon/Ability</strong>, and <strong>{inDevSummary.eventsAndModes} Event/Mode</strong>.
         </p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5">
-        {inDevStands.map((item) => (
+        {featuredInDevCards.map((item) => (
           <div class="rounded-2xl bg-slate-800/80 border border-slate-700 overflow-hidden flex flex-col">
-            {item.image && (
-              <div class="aspect-video bg-slate-950 overflow-hidden">
-                <img
-                  src={item.image}
-                  alt={`${item.name} in-development teaser`}
-                  width={640}
-                  height={360}
-                  loading="lazy"
-                  class="w-full h-full object-cover"
-                />
-              </div>
-            )}
             <div class="p-4 space-y-2 flex-1 flex flex-col">
               <div class="flex flex-wrap items-center gap-1.5">
                 <span class="px-2 py-0.5 rounded bg-sky-500/20 text-sky-300 text-[11px] font-bold">
                   {item.status}
                 </span>
                 <span class="px-2 py-0.5 rounded bg-slate-700 text-slate-200 text-[11px] font-semibold">
-                  {item.part}
+                  {item.category}
                 </span>
               </div>
               <h3 class="text-base font-black text-white">{item.name}</h3>
-              <p class="text-[11px] font-bold text-amber-300">{item.tags}</p>
+              <p class="text-[11px] font-bold text-amber-300">{item.tag}</p>
+              <p class="text-[11px] text-slate-400 font-semibold">{item.jojoPart}</p>
               <p class="text-xs text-slate-300 leading-relaxed flex-1">{item.note}</p>
+              {item.href && (
+                <a href={item.href} class="text-xs font-bold text-sky-300 hover:text-sky-200 pt-2 inline-block">
+                  View Preview Section →
+                </a>
+              )}
             </div>
           </div>
         ))}
+      </div>
+
+      <div class="mt-6 pt-5 border-t border-slate-800">
+        <h3 class="text-xs font-black uppercase tracking-wider text-slate-400 mb-3">
+          Additional Unreleased Trello Watchlist ({otherInDevCards.length} Cards)
+        </h3>
+        <div class="flex flex-wrap gap-2">
+          {otherInDevCards.map((item) => (
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-xs text-slate-200">
+              <strong class="text-white">{item.name}</strong>
+              <span class="text-[10px] text-slate-400">• {item.category}</span>
+            </span>
+          ))}
+        </div>
       </div>
     </div>
 

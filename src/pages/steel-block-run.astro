@@ -1,0 +1,437 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { stands } from '../data/stands';
+import { inDevSummary } from '../data/inDevConcepts';
+
+const part7LiveStands = stands.filter((s) => /Part 7/i.test(s.jojoPart));
+
+const faqs = [
+  {
+    q: 'When is the Stand Out Steel Block Run & Christmas Event release date?',
+    a: 'Studio Umbra: Europa currently lists the official Roblox event description as "DATE TBA." While the public Roblox event schedule displays a tentative placeholder window of December 25, 2026 at 00:05 UTC (ending January 1, 2027 at 01:05 UTC), no exact launch hour has been formally locked in yet. Expect the update around Christmas 2026 and check the official Roblox event page for live confirmation.'
+  },
+  {
+    q: 'What is the difference between Steel Block Run and Steel Ball Run?',
+    a: 'STEEL BLOCK RUN is the official Roblox event and Trello card title used by Studio Umbra (renamed on the board on December 7, 2026). It is the Roblox adaptation of JoJo Part 7’s Steel Ball Run theme and mode, serving as the flagship feature of the upcoming holiday update.'
+  },
+  {
+    q: 'Are Tusk and D4C obtainable in Stand Out right now?',
+    a: 'No. As of December 19, 2026, Tusk and Dirty Deeds Done Dirt Cheap (D4C) are only name-only cards on the official Trello "Unfinished / In Testing / Reworking" list (added December 14, 2026). Neither Stand is in live Arrow pools, Raids, or the playable Stand count yet.'
+  },
+  {
+    q: 'What are Spin and Wrecking Ball in Stand Out?',
+    a: 'Both Spin and Wrecking Ball were added alongside Tusk and D4C on December 14, 2026 as name-only Part 7 cards in "Unfinished / In Testing / Reworking." Spin corresponds to Part 7’s rotational discipline (tracked as an upcoming Sub-Ability/style), while Wrecking Ball is tracked as an upcoming Part 7 weapon/ability concept. Movesets and unlock quests have not been released.'
+  },
+  {
+    q: 'Are there any new Stand Out Christmas codes yet?',
+    a: 'No. There are no released Christmas or Steel Block Run promo codes as of December 19, 2026. The two currently verified active codes remain 300KLIKESWOW and WEATHERREPORT from UPDATE 2. Do not trust fabricated holiday codes.'
+  },
+  {
+    q: 'How will I participate in the Stand Out Christmas Event?',
+    a: 'Once the update goes live in fresh Roblox servers, follow the official event launch notice on the STAND OUT game page. Announced holiday features include a snow-covered map, free gifts, community-made accessories, and an objective involving defeating 8 snowmen—exact NPC locations and steps will be documented after release.'
+  },
+  {
+    q: 'Is UPDATE 3 live yet?',
+    a: 'No. The live Roblox game title remains [UPD 2] STAND OUT as of December 19, 2026. Developer notes from December 10–14 describe ongoing UPDATE 2 hotfixes and the upcoming Steel Block Run & Christmas preview without confirming a formal "UPDATE 3" version number.'
+  }
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: f.a
+    }
+  }))
+};
+
+const eventParts = [
+  {
+    id: 'tusk',
+    title: 'Tusk',
+    category: 'Stand • Part 7',
+    status: 'In Development',
+    cardLabel: 'Trello Pinnacle Preview (Added Dec 14, 2026)',
+    summary:
+      'Johnny Joestar’s iconic Part 7 Stand appeared on the official Trello "Unfinished / In Testing / Reworking" list on December 14, 2026 as a name-only card.',
+    details: [
+      'Currently excluded from Mysterious, Lucky, Bizarre, and Focus Arrow drop tables.',
+      'No official Act progression, skill keys, damage values, or unlock quests have been published yet.',
+      'Will remain outside our Tier List, Arrow Probability Calculator, and live playable Stand count until released.'
+    ]
+  },
+  {
+    id: 'd4c',
+    title: 'Dirty Deeds Done Dirt Cheap (D4C)',
+    category: 'Stand • Part 7',
+    status: 'In Development',
+    cardLabel: 'Trello Pinnacle Preview (Added Dec 14, 2026)',
+    summary:
+      'Funny Valentine’s signature dimensional Stand joined the official "Unfinished / In Testing / Reworking" board on December 14, 2026 as a name-only card.',
+    details: [
+      'Not yet obtainable from any live arrow pool, raid drop, or quest line.',
+      'Abilities, cooldowns, EX moves, and whether Love Train appears in-game remain unannounced.',
+      'Wait for official post-launch patch notes before allocating Stat Points or saving specific items.'
+    ]
+  },
+  {
+    id: 'wrecking-ball',
+    title: 'Wrecking Ball',
+    category: 'Weapon / Ability • Part 7',
+    status: 'In Development',
+    cardLabel: 'Trello Part 7 Concept (Added Dec 14, 2026)',
+    summary:
+      'Added as a name-only Part 7 card on December 14, 2026 under "Unfinished / In Testing / Reworking."',
+    details: [
+      'Final in-game classification (dedicated Weapon Slot item, Steel Ball kit, or Spin-linked ability) has not been confirmed.',
+      'No confirmed damage numbers, crafting recipes, drop rates, or NPC sellers are published.',
+      'We will split Wrecking Ball into a standalone wiki entry once official stats ship.'
+    ]
+  },
+  {
+    id: 'spin',
+    title: 'Spin',
+    category: 'Sub-Ability / Style • Part 7',
+    status: 'In Development',
+    cardLabel: 'Trello Part 7 Concept (Added Dec 14, 2026)',
+    summary:
+      'Part 7’s rotational martial art was added on December 14, 2026 to "Unfinished / In Testing / Reworking" as a name-only concept card.',
+    details: [
+      'Expected to sit alongside existing Sub-Abilities (Hamon and Vampire) if implemented as a fighting style, though official mechanics are TBA.',
+      'No confirmed trainer NPC, quest steps, hybrid scaling rules, or Weapon Slot synergies yet.',
+      'Check our live Sub-Abilities Hub for currently playable Hamon and Vampire guides in the meantime.'
+    ]
+  }
+];
+---
+
+<Layout
+  title="Stand Out Steel Block Run & Christmas Event – Release Date, Tusk & D4C"
+  description="Preview the upcoming Roblox STAND OUT Steel Block Run & Christmas Event (expected around Christmas 2026, exact date TBA). Track Part 7 additions including Tusk, D4C, Spin, Wrecking Ball, Cooking, and snow event rewards."
+  canonicalPath="steel-block-run"
+  ogType="article"
+  breadcrumbs={[
+    { label: 'Updates', href: '/updates/' },
+    { label: 'Steel Block Run & Christmas Event' }
+  ]}
+  schemaType="Article"
+  dateModified="2026-12-19"
+>
+  <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+
+  <!-- Hero Banner -->
+  <section class="relative bg-gradient-to-b from-slate-900 via-sky-950 to-slate-900 text-white py-12 md:py-16 border-b border-sky-800/60 overflow-hidden">
+    <div class="absolute inset-0 opacity-15 bg-[radial-gradient(#38bdf8_1px,transparent_1px)] [background-size:28px_28px]"></div>
+    <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-wrap items-center gap-2 mb-4">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sky-500/20 border border-sky-400/40 text-sky-200 text-xs font-black uppercase tracking-wider">
+          <span class="w-2 h-2 rounded-full bg-sky-300 animate-pulse"></span>
+          <span>Upcoming / Preview</span>
+        </span>
+        <span class="px-3 py-1 rounded-full bg-amber-500/20 border border-amber-400/40 text-amber-200 text-xs font-bold">
+          Expected Around Christmas 2026 (Date TBA)
+        </span>
+        <span class="px-3 py-1 rounded-full bg-white/10 border border-white/15 text-slate-200 text-xs font-semibold">
+          Checked Dec 19, 2026
+        </span>
+      </div>
+
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight">
+        Stand Out Steel Block Run &amp; Christmas Event
+      </h1>
+
+      <p class="mt-4 text-sm sm:text-base text-slate-200 leading-relaxed max-w-3xl">
+        Complete preview hub for the next major Roblox <strong>STAND OUT</strong> content drop: Studio Umbra’s <strong>Stand Out Steel Block Run</strong> (inspired by Part 7’s <em>Steel Ball Run</em>) paired with the <strong>Stand Out Christmas Update</strong>. Track confirmed preview details, tentative release timing, the four December 14 Trello cards (<strong>Tusk</strong>, <strong>D4C</strong>, <strong>Wrecking Ball</strong>, and <strong>Spin</strong>), the upcoming <strong>Cooking</strong> system, and the snow-covered holiday event.
+      </p>
+
+      <!-- Important Accuracy Notice -->
+      <div class="mt-6 p-4 rounded-2xl bg-slate-950/60 border border-amber-400/30 text-xs text-amber-100 leading-relaxed">
+        <strong class="text-amber-300">Live Game Status:</strong> As of December 19, 2026, Roblox still runs <strong>[UPD 2] STAND OUT</strong>. None of the Steel Block Run mode features, Christmas event activities, Cooking recipes, or December 14 Part 7 Trello cards are live yet. No official “UPDATE 3” number has been assigned.
+      </div>
+
+      <!-- Quick Anchor Navigation -->
+      <div class="mt-6 flex flex-wrap gap-2 text-xs font-bold">
+        <a href="#release-window" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 transition-colors">Release Window</a>
+        <a href="#steel-ball-run" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 transition-colors">Steel Block vs. Ball Run</a>
+        <a href="#part-7-dev" class="px-3.5 py-2 rounded-xl bg-sky-500/20 hover:bg-sky-500/30 border border-sky-400/30 text-sky-100 transition-colors">Tusk, D4C, Spin &amp; Wrecking Ball</a>
+        <a href="#cooking-preview" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 transition-colors">Cooking Preview</a>
+        <a href="#christmas-event" class="px-3.5 py-2 rounded-xl bg-rose-500/20 hover:bg-rose-500/30 border border-rose-400/30 text-rose-100 transition-colors">Christmas Event</a>
+        <a href="#confirmed-vs-tba" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 transition-colors">Confirmed vs. TBA</a>
+        <a href="#faq" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 transition-colors">FAQ</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-14 space-y-12">
+
+    <!-- 1. Release Window -->
+    <section id="release-window" class="bg-white rounded-3xl border border-slate-200 p-6 md:p-8 shadow-sm scroll-mt-24">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <h2 class="text-2xl font-black text-slate-900">1. Release Window &amp; Official Roblox Event Listing</h2>
+        <span class="px-2.5 py-1 rounded-md bg-amber-100 text-amber-900 text-xs font-black uppercase">Tentative • Date TBA</span>
+      </div>
+
+      <p class="text-sm text-slate-700 leading-relaxed mb-5">
+        If you are searching for the <strong>Stand Out next update</strong> release date, Studio Umbra: Europa published an official Roblox virtual event titled <strong>“STEEL BLOCK RUN”</strong> with the subtitle <strong>“AND CHRISTMAS EVENT!”</strong> (Event ID <code>2333949522580996792</code>, created December 13, 2026 UTC).
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs mb-5">
+        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+          <span class="font-bold uppercase tracking-wider text-slate-500 block">Official Event Title</span>
+          <span class="text-base font-black text-slate-900 mt-1 block">STEEL BLOCK RUN</span>
+          <span class="text-slate-600 mt-0.5 block">Subtitle: “AND CHRISTMAS EVENT!”</span>
+        </div>
+        <div class="p-4 rounded-2xl bg-amber-50 border border-amber-200">
+          <span class="font-bold uppercase tracking-wider text-amber-800 block">Official Description</span>
+          <span class="text-base font-black text-amber-950 mt-1 block">DATE TBA</span>
+          <span class="text-amber-900 mt-0.5 block">Exact launch time not finalized</span>
+        </div>
+        <div class="p-4 rounded-2xl bg-sky-50 border border-sky-200">
+          <span class="font-bold uppercase tracking-wider text-sky-800 block">Tentative Listing Window</span>
+          <span class="text-sm font-black font-mono text-sky-950 mt-1 block">Dec 25, 2026 • 00:05 UTC</span>
+          <span class="text-sky-900 mt-0.5 block">Listed end: Jan 1, 2027 • 01:05 UTC (placeholder)</span>
+        </div>
+      </div>
+
+      <p class="text-xs text-slate-600 leading-relaxed">
+        We intentionally do <strong>not</strong> display a fake exact countdown timer because the official Roblox event description explicitly says <strong>DATE TBA</strong>. The safest phrasing is <strong>expected around Christmas 2026</strong>; the December 25, 2026 00:05 UTC timestamp is taken directly from the public Roblox event schedule as of December 19, 2026 and could move forward or backward when developers lock the final launch.
+      </p>
+
+      <div class="mt-4 flex flex-wrap gap-3 text-xs font-bold">
+        <a
+          href="https://www.roblox.com/events/2333949522580996792"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="px-4 py-2 rounded-xl bg-slate-900 text-white hover:bg-slate-800 transition-colors"
+        >
+          View Official Roblox Event Page ↗
+        </a>
+        <a
+          href="https://www.roblox.com/games/128828638194450/STAND-OUT"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="px-4 py-2 rounded-xl bg-slate-100 text-slate-800 border border-slate-300 hover:bg-slate-200 transition-colors"
+        >
+          Open STAND OUT on Roblox ↗
+        </a>
+      </div>
+    </section>
+
+    <!-- 2. Steel Block Run vs Steel Ball Run -->
+    <section id="steel-ball-run" class="bg-white rounded-3xl border border-slate-200 p-6 md:p-8 shadow-sm scroll-mt-24">
+      <h2 class="text-2xl font-black text-slate-900 mb-3">2. Steel Block Run vs. Steel Ball Run Explained</h2>
+      <p class="text-sm text-slate-700 leading-relaxed mb-4">
+        Players search for both <strong>Stand Out Steel Block Run</strong> and <strong>Stand Out Steel Ball Run</strong> because the developers renamed the upcoming Part 7 mode card on the official Trello board from <em>Steel Ball Run</em> to <strong>Steel Block Run</strong> on December 7, 2026—and used <strong>STEEL BLOCK RUN</strong> as the official Roblox event title.
+      </p>
+      <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-xs text-slate-700 leading-relaxed space-y-2">
+        <p><strong>What it is:</strong> The centerpiece Part 7 race/event mode previewed alongside the late-December holiday update.</p>
+        <p><strong>What is NOT confirmed yet:</strong> Race map length, mount/horse requirements, lobby player caps, ranking rewards, Corpse Part drops, or whether the mode is permanent or seasonal after January 1, 2027.</p>
+        <p><strong>Developer context:</strong> Following the December 10 late hotfixes, lead developer notes indicated balance patches were wrapping up so focus could shift onto building the SBR mode.</p>
+      </div>
+    </section>
+
+    <!-- 3. Part 7 Content Overview -->
+    <section id="part-7-overview" class="bg-white rounded-3xl border border-slate-200 p-6 md:p-8 shadow-sm scroll-mt-24">
+      <h2 class="text-2xl font-black text-slate-900 mb-3">3. Part 7: Steel Ball Run Content Overview</h2>
+      <p class="text-sm text-slate-700 leading-relaxed mb-4">
+        Preview notes describe the Steel Block Run update as bringing multiple new Stands—only a small subset has been revealed as name-only Trello cards so far—plus new Part 7 mechanics. While you wait for the new batch to ship, STAND OUT already includes <strong>{part7LiveStands.length} live Part 7 Stands</strong> in the current UPDATE 2 roster:
+      </p>
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3">
+        {part7LiveStands.map((s) => (
+          <a
+            href={`/stands/${s.slug}/`}
+            class="p-3 rounded-xl bg-slate-50 border border-slate-200 hover:border-emerald-500 hover:bg-emerald-50/40 transition-colors text-center"
+          >
+            <span class="text-xs font-black text-slate-900 block">{s.name}</span>
+            <span class="text-[11px] text-emerald-700 font-semibold mt-0.5 block">{s.rarity} • Live</span>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <!-- 4. Four In-Development Trello Cards -->
+    <section id="part-7-dev" class="bg-slate-900 text-white rounded-3xl border border-slate-800 p-6 md:p-8 shadow-xl scroll-mt-24">
+      <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-slate-800 mb-6">
+        <div>
+          <span class="text-xs font-black uppercase tracking-wider text-sky-400">December 14, 2026 Trello Additions</span>
+          <h2 class="text-2xl font-black mt-0.5">4. In-Development Part 7 Cards: Tusk, D4C, Wrecking Ball &amp; Spin</h2>
+        </div>
+        <span class="px-3 py-1 rounded-full bg-sky-500/20 border border-sky-400/30 text-sky-200 text-xs font-bold">
+          All 4: In Development (Not Live)
+        </span>
+      </div>
+
+      <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-6">
+        On December 14, 2026 (16:04 UTC), four name-only Part 7 cards were added to Studio Umbra’s official <em>Unfinished / In Testing / Reworking</em> Trello list—expanding our tracked unreleased dev watchlist from 14 to <strong>{inDevSummary.total} total cards</strong> ({inDevSummary.stands} Stand concepts, {inDevSummary.subAbilities} Sub-Ability concepts, {inDevSummary.weaponsAndAbilities} Weapon/Ability concept, and {inDevSummary.eventsAndModes} Event/Mode card). None of these four additions are live in-game, and we do <strong>not</strong> fabricate movesets, drop chances, or release dates.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        {eventParts.map((item) => (
+          <article id={item.id} class="rounded-2xl bg-slate-800/90 border border-slate-700 p-5 scroll-mt-24">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded bg-sky-500/20 text-sky-300 text-[11px] font-bold">
+                {item.status}
+              </span>
+              <span class="text-[11px] font-semibold text-slate-400">{item.category}</span>
+            </div>
+            <h3 class="text-lg font-black text-white">{item.title}</h3>
+            <p class="text-[11px] font-bold text-amber-300 mt-0.5">{item.cardLabel}</p>
+            <p class="text-xs text-slate-200 leading-relaxed mt-2.5">{item.summary}</p>
+            <ul class="mt-3 space-y-1.5 text-xs text-slate-300">
+              {item.details.map((d) => (
+                <li class="flex items-start gap-2">
+                  <span class="text-sky-400 font-bold shrink-0">•</span>
+                  <span>{d}</span>
+                </li>
+              ))}
+            </ul>
+          </article>
+        ))}
+      </div>
+
+      <p class="mt-5 text-[11px] text-slate-400">
+        Looking for the full unreleased tracker including Hierophant Green, Metallica, Rock Human, and Made in Heaven? Visit the <a href="/stands/#upcoming-dev" class="text-sky-300 underline font-bold">Upcoming &amp; In-Development Tracker on our Stands Database</a>.
+      </p>
+    </section>
+
+    <!-- 5. Cooking System Preview -->
+    <section id="cooking-preview" class="bg-white rounded-3xl border border-slate-200 p-6 md:p-8 shadow-sm scroll-mt-24">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+        <h2 class="text-2xl font-black text-slate-900">5. Cooking System Preview</h2>
+        <span class="px-2.5 py-1 rounded-md bg-purple-100 text-purple-900 text-xs font-black uppercase">Preview / Upcoming</span>
+      </div>
+      <p class="text-sm text-slate-700 leading-relaxed mb-4">
+        Alongside Steel Block Run and the holiday event, the update preview teases a brand-new <strong>Cooking</strong> feature. Exact crafting stations, ingredient lists, buff strengths, duration timers, and sell prices have not yet been published.
+      </p>
+      <div class="p-4 rounded-2xl bg-purple-50/70 border border-purple-200 text-xs text-purple-950 leading-relaxed">
+        <strong>Prep tip (no speculation):</strong> While Cooking recipes remain unannounced, existing <a href="/gardening/" class="underline font-bold">Gardening &amp; crop systems</a> and <a href="/items/" class="underline font-bold">Items</a> already serve as the game’s resource backbone—avoid over-spending rare currency based on rumors until the official patch notes go live.
+      </div>
+    </section>
+
+    <!-- 6. Christmas Event Preview -->
+    <section id="christmas-event" class="bg-white rounded-3xl border border-slate-200 p-6 md:p-8 shadow-sm scroll-mt-24">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+        <h2 class="text-2xl font-black text-slate-900">6. Stand Out Christmas Event Preview</h2>
+        <span class="px-2.5 py-1 rounded-md bg-rose-100 text-rose-900 text-xs font-black uppercase">Preview / Upcoming</span>
+      </div>
+      <p class="text-sm text-slate-700 leading-relaxed mb-5">
+        Previewed as part of the holiday drop (“AND CHRISTMAS EVENT!”), four seasonal highlights have been surfaced so far:
+      </p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+        <div class="p-4 rounded-2xl bg-sky-50 border border-sky-200">
+          <h3 class="font-black text-sm text-slate-900 mb-1">Snow-Covered Map</h3>
+          <p class="text-slate-700 leading-relaxed">A seasonal winter makeover covering the STAND OUT map in snow for the Christmas Event window.</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200">
+          <h3 class="font-black text-sm text-slate-900 mb-1">Free Holiday Gifts</h3>
+          <p class="text-slate-700 leading-relaxed">Free event gifts are teased for participating players. Exact gift counts, claim NPCs, and contents are still TBA.</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-amber-50 border border-amber-200">
+          <h3 class="font-black text-sm text-slate-900 mb-1">Community-Made Accessories</h3>
+          <p class="text-slate-700 leading-relaxed">Seasonal accessories created by the community are included in the event preview. Stat bonuses and equip slots remain unannounced.</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-rose-50 border border-rose-200">
+          <h3 class="font-black text-sm text-slate-900 mb-1">Defeat 8 Snowmen Objective</h3>
+          <p class="text-slate-700 leading-relaxed">Players can expect a holiday objective centered on defeating <strong>8 snowmen</strong>. Spawn zones, respawn timers, and rewards will be verified after launch.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Confirmed vs Unconfirmed Table -->
+    <section id="confirmed-vs-tba" class="bg-white rounded-3xl border border-slate-200 p-6 md:p-8 shadow-sm scroll-mt-24">
+      <h2 class="text-2xl font-black text-slate-900 mb-4">7. Confirmed Information vs. Still TBA</h2>
+      <div class="overflow-x-auto rounded-2xl border border-slate-200">
+        <table class="w-full text-xs text-left">
+          <thead class="bg-slate-100 text-slate-700 font-black uppercase tracking-wider text-[11px]">
+            <tr>
+              <th class="px-4 py-3">Topic</th>
+              <th class="px-4 py-3">Confirmed / Observed</th>
+              <th class="px-4 py-3">Still TBA / Unconfirmed</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200">
+            <tr>
+              <td class="px-4 py-3 font-bold text-slate-900">Event Name</td>
+              <td class="px-4 py-3 text-slate-700">Official Roblox title: <strong>STEEL BLOCK RUN</strong> — Subtitle: <strong>AND CHRISTMAS EVENT!</strong></td>
+              <td class="px-4 py-3 text-slate-500">Official version number (not confirmed as “UPDATE 3”).</td>
+            </tr>
+            <tr>
+              <td class="px-4 py-3 font-bold text-slate-900">Release Timing</td>
+              <td class="px-4 py-3 text-slate-700">Target window around Christmas 2026. Event listing created Dec 13, 2026 UTC; provisional schedule reads Dec 25, 2026 00:05 UTC – Jan 1, 2027 01:05 UTC.</td>
+              <td class="px-4 py-3 text-slate-500">Exact launch hour/date (official description explicitly reads <strong>DATE TBA</strong>).</td>
+            </tr>
+            <tr>
+              <td class="px-4 py-3 font-bold text-slate-900">Part 7 Trello Cards</td>
+              <td class="px-4 py-3 text-slate-700"><strong>Tusk</strong>, <strong>D4C</strong> (Pinnacle preview), <strong>Wrecking Ball</strong>, and <strong>Spin</strong> added Dec 14, 2026 to Unfinished / In Testing / Reworking.</td>
+              <td class="px-4 py-3 text-slate-500">Movesets, damage numbers, EX costs, drop rates, and whether all 4 launch on day one of the event.</td>
+            </tr>
+            <tr>
+              <td class="px-4 py-3 font-bold text-slate-900">Cooking System</td>
+              <td class="px-4 py-3 text-slate-700">Included in the update preview as an upcoming feature.</td>
+              <td class="px-4 py-3 text-slate-500">Recipes, ingredients, buff effects, and stations.</td>
+            </tr>
+            <tr>
+              <td class="px-4 py-3 font-bold text-slate-900">Christmas Event</td>
+              <td class="px-4 py-3 text-slate-700">Snow-covered map, free gifts, community-made accessories, and defeating 8 snowmen.</td>
+              <td class="px-4 py-3 text-slate-500">Reward quantities, accessory stats, snowman locations, and drop odds.</td>
+            </tr>
+            <tr>
+              <td class="px-4 py-3 font-bold text-slate-900">Promo Codes</td>
+              <td class="px-4 py-3 text-slate-700">Current live codes remain <code>300KLIKESWOW</code> &amp; <code>WEATHERREPORT</code> (Dec 19, 2026).</td>
+              <td class="px-4 py-3 text-slate-500">Any Christmas / Steel Block Run / 300K milestone codes (not released yet).</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 8. FAQ -->
+    <section id="faq" class="bg-white rounded-3xl border border-slate-200 p-6 md:p-8 shadow-sm scroll-mt-24">
+      <h2 class="text-2xl font-black text-slate-900 mb-6">8. Frequently Asked Questions</h2>
+      <div class="space-y-4">
+        {faqs.map((faq) => (
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+            <h3 class="font-extrabold text-sm text-slate-900">{faq.q}</h3>
+            <p class="text-xs text-slate-700 mt-1.5 leading-relaxed">{faq.a}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <!-- 9. Related Links -->
+    <section class="bg-slate-50 rounded-3xl border border-slate-200 p-6 md:p-8">
+      <h2 class="text-xl font-black text-slate-900 mb-4">Related Stand Out Wiki Pages</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-xs">
+        <a href="/stands/" class="p-4 rounded-2xl bg-white border border-slate-200 hover:border-emerald-500 transition-colors">
+          <span class="font-black text-slate-900 block">All Stands Database →</span>
+          <span class="text-slate-600 mt-1 block">56 live playable Stands, 3 historical kits &amp; {inDevSummary.total} unreleased dev cards.</span>
+        </a>
+        <a href="/codes/" class="p-4 rounded-2xl bg-white border border-slate-200 hover:border-amber-500 transition-colors">
+          <span class="font-black text-slate-900 block">Active Codes (Dec 19) →</span>
+          <span class="text-slate-600 mt-1 block">Redeem <code>300KLIKESWOW</code> &amp; <code>WEATHERREPORT</code> + 300K likes tracker.</span>
+        </a>
+        <a href="/updates/" class="p-4 rounded-2xl bg-white border border-slate-200 hover:border-sky-500 transition-colors">
+          <span class="font-black text-slate-900 block">Full Updates Timeline →</span>
+          <span class="text-slate-600 mt-1 block">Dec 14 preview, Dec 11–12 Ranked tests, Yo-Yo Ma &amp; Dec 10 hotfixes.</span>
+        </a>
+        <a href="/guides/ranked-mode/" class="p-4 rounded-2xl bg-white border border-slate-200 hover:border-violet-500 transition-colors">
+          <span class="font-black text-slate-900 block">Ranked Mode &amp; Experiments →</span>
+          <span class="text-slate-600 mt-1 block">EXP-bar Evasive test, 2v2 ELO &amp; Dolly Dagger rules.</span>
+        </a>
+        <a href="/sub-abilities/" class="p-4 rounded-2xl bg-white border border-slate-200 hover:border-indigo-500 transition-colors">
+          <span class="font-black text-slate-900 block">Sub-Abilities Hub →</span>
+          <span class="text-slate-600 mt-1 block">Hamon, Vampire, Pure Stand Mode &amp; upcoming Spin/Rock Human notes.</span>
+        </a>
+        <a href="/release-date/" class="p-4 rounded-2xl bg-white border border-slate-200 hover:border-slate-500 transition-colors">
+          <span class="font-black text-slate-900 block">Release Date &amp; Roadmap →</span>
+          <span class="text-slate-600 mt-1 block">Full Studio Umbra launch history and development milestones.</span>
+        </a>
+      </div>
+    </section>
+  </div>
+</Layout>

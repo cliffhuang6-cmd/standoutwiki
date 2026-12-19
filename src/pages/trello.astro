@@ -3,16 +3,17 @@ import Layout from '../layouts/Layout.astro';
 import AdTopBanner from '../components/ads/AdTopBanner.astro';
 import AdNative from '../components/ads/AdNative.astro';
 import { siteConfig } from '../data/site';
+import { inDevSummary } from '../data/inDevConcepts';
 
 ---
 
 <Layout
   title="Stand Out Trello Guide & Game Directory (UPDATE 2) | Stand Out Wiki"
-  description="Comprehensive breakdown of the Roblox STAND OUT Trello directory (Dec 8–10 UPDATE 2). Explore 59 Stands (56 live), 81 Status Effects, Weapons, Raids, Shops, and Fashionista quest cards."
+  description={`Comprehensive breakdown of the Roblox STAND OUT Trello directory (updated Dec 19, 2026). Explore 59 documented Stands (56 live), ${inDevSummary.total} unreleased dev cards (incl. Tusk, D4C, Wrecking Ball & Spin), 81 Status Effects, Raids, and quest cards.`}
   canonicalPath="trello"
   breadcrumbs={[{ label: 'Trello Guide' }]}
   schemaType="Article"
-  dateModified="2026-12-10"
+  dateModified="2026-12-19"
 >
   <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-16">
     <!-- Header -->
@@ -91,9 +92,9 @@ import { siteConfig } from '../data/site';
           <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
             <h3 class="font-black text-slate-900 text-xs mb-1 uppercase tracking-wider">In Testing / Previews</h3>
             <p class="text-xs text-slate-600">
-              17 Unfinished/Testing cards (3 Historical kits Cat Size/John Rod/West End Girl + 14 unreleased concepts including Hierophant Green, Dec 7 renamed Steel Block Run, Dec 9 updated Metallica &amp; delayed Made in Heaven).
+              {inDevSummary.total + 3} Unfinished/Testing cards tracked ({3} Historical kits Cat Size/John Rod/West End Girl + {inDevSummary.total} unreleased concepts: {inDevSummary.stands} Stands incl. Dec 14 <strong>Tusk</strong> &amp; <strong>D4C</strong>, {inDevSummary.subAbilities} Sub-Abilities incl. <strong>Spin</strong> &amp; <strong>Rock Human</strong>, {inDevSummary.weaponsAndAbilities} Weapon/Ability <strong>Wrecking Ball</strong>, and {inDevSummary.eventsAndModes} Event/Mode <strong>Steel Block Run</strong>).
             </p>
-            <a href="/updates/" class="text-[11px] font-bold text-emerald-700 mt-2 block">Patch Timeline →</a>
+            <a href="/steel-block-run/" class="text-[11px] font-bold text-sky-700 mt-2 block">Steel Block Run Preview →</a>
           </div>
         </div>
       </section>

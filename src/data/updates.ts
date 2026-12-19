@@ -2,6 +2,51 @@ import type { UpdateLog } from '../types';
 
 export const updateLogs: UpdateLog[] = [
   {
+    date: '2026-12-14',
+    title: 'Steel Block Run & Christmas Event Preview (Part 7, Cooking & Snow Event)',
+    summary: 'Preview announcement and Trello update ahead of the holiday release (expected around Christmas 2026; official Roblox event reads DATE TBA with a provisional Dec 25, 2026 00:05 UTC listing). Live game build remains [UPD 2] STAND OUT—this preview is NOT live yet.',
+    changes: [
+      '[Official Roblox Event — Upcoming] "STEEL BLOCK RUN — AND CHRISTMAS EVENT!" published (created Dec 13 UTC) targeting a holiday window around Christmas 2026. The description states DATE TBA, with a tentative schedule window of Dec 25, 2026 00:05 UTC – Jan 1, 2027 01:05 UTC. See our full preview hub at /steel-block-run/.',
+      '[Part 7 Trello Cards — In Development] Added 4 name-only cards to the official Unfinished / In Testing / Reworking list on Dec 14 (16:04 UTC): Tusk (Pinnacle preview), Dirty Deeds Done Dirt Cheap / D4C (Pinnacle preview), Wrecking Ball (Part 7 concept), and Spin (Part 7 style concept). None are playable or rollable yet.',
+      '[Cooking System — Preview] Announced an upcoming Cooking system alongside the Steel Block Run mode preview. Recipes, ingredients, and buffs are not yet published.',
+      '[Christmas Event — Preview] Holiday preview highlights include a snow-covered map, free gifts, community-made accessories, and an objective requiring players to defeat 8 snowmen. Exact rewards and spawn locations remain TBA.',
+      '[No Version Number / No New Codes] Studio Umbra has not assigned an official "UPDATE 3" label yet, and no Christmas promo codes have been released. Current active codes remain 300KLIKESWOW and WEATHERREPORT.'
+    ]
+  },
+  {
+    date: '2026-12-12',
+    title: 'Ranked Experiments & Yo-Yo Ma Changes (Dec 11–12 UTC)',
+    summary: 'Ongoing [UPD 2] STAND OUT tuning introducing a throwable knockout stun on Yo-Yo Ma plus Ranked-only experimental balance adjustments across Barrage pilot tech, Beach Boy, Dolly Dagger, Heaven\'s Door Prime, and Ranked Evasive.',
+    changes: [
+      '[Yo-Yo Ma — Main Game] Yo-Yo Ma can now be stunned / knocked out for 5–15 seconds when hit by throwable items, with stun duration scaling based on the size of the throwable.',
+      '[Ranked Only / Experimental] Barrage pilot tech: in Ranked, if your barrage only hits a single target, your other moves can no longer hit that target during the barrage. Multi-target barrages keep their original behavior.',
+      '[Ranked Only / Experimental] Beach Boy: in Ranked, Beach Boy users can no longer hit their own fishing line.',
+      '[Ranked Only / Experimental] Dolly Dagger: in Ranked, reflection cooldown was increased (exact second count not published in patch notes).',
+      '[Ranked Only / Experimental] Heaven\'s Door Prime: in Ranked, the self-write cooldown now starts after the write finishes instead of when the skill is first pressed.',
+      '[Ranked Only / Experimental] Ranked Evasive (EXP-bar test): fixed Ranked Evasive not resetting on death and ensured it properly consumes the full bar.'
+    ]
+  },
+  {
+    date: '2026-12-10',
+    title: 'UPDATE 2 Late Hotfixes (Dec 10 Late UTC): Balance, Ranked Tests & Bug Fixes',
+    summary: 'Late December 10 UTC follow-up pass deduplicated from our Dec 8–10 hotfix log below. Covers remaining balance tweaks, initial Ranked-only EXP-bar Evasive & Vampire experiments, and late-night bug fixes before shifting dev focus to Steel Block Run.',
+    changes: [
+      '[November Rain Balance] November Rain\'s Tilt (F) can now be blocked.',
+      '[Zeppeli Hamon Balance] Zeppeli\'s Kick now only guard breaks while Hamon is charged.',
+      '[Ranked Only / Experimental] Ranked Evasive began testing an EXP-bar-based mechanic with a slightly increased cooldown (feedback-dependent test).',
+      '[Ranked Only / Experimental] Ranked Vampire: corpses still grant Blood in Ranked, but no longer restore HP.',
+      '[QoL & Emotes] Freecam is now usable during emotes.'
+    ],
+    bugFixes: [
+      'Fixed an infinite forcefield bug in Ranked.',
+      'Fixed Mandom causing Death 13 to become invisible.',
+      'Fixed The MATTEKUDASAI throwable bug.',
+      'Fixed Angelo quest breaking when multiple players run the quest step at the same time.',
+      'Fixed a lingering IHE M2 issue.',
+      'Applied a tentative fix for the mobile Ranked UI.'
+    ]
+  },
+  {
     date: '2026-12-10',
     title: 'Post-UPDATE 2 Hotfixes (Dec 8–10 CST, Batches 1–5) & Trello Sync',
     summary: 'Five rapid batches of ongoing UPDATE 2 hotfixes (Dec 7–9 EST / Dec 8–10 CST) tuning Weather Report, doubling Ranked 2v2 win ELO, guaranteeing 2 Elimination Tickets per Invasion win, expanding Ghost Research, and resolving combat/Stand/quest bugs.',

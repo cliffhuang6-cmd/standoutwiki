@@ -25,10 +25,10 @@ const latestUpdate = updateLogs[0];
 ---
 
 <Layout
-  title="Stand Out Roblox Wiki – Stands, Codes, Tier List & Guides (UPDATE 2)"
-  description={`Stand Out Roblox Wiki – Complete database for Roblox STAND OUT UPDATE 2 & Dec 8–10 hotfixes. View ${playableStands.length} live playable Stands (${stands.length} documented incl. ${historicalStands.length} historical), 81 Status Effects, Fashionista Quest, ${activeCodes.length} working codes, Level 100 Build Maker & Raids.`}
+  title="Stand Out Roblox Wiki – Stands, Codes, Tier List & Steel Block Run Preview (UPDATE 2)"
+  description={`Stand Out Roblox Wiki – Complete database for Roblox STAND OUT UPDATE 2 & Steel Block Run Christmas preview. View ${playableStands.length} live playable Stands (${stands.length} documented), Dec 10–12 hotfixes, Tusk/D4C/Spin/Wrecking Ball dev tracker, ${activeCodes.length} working codes (288K/300K likes), Level 100 Build Maker & Raids.`}
   canonicalPath=""
-  dateModified="2026-12-10"
+  dateModified="2026-12-19"
 >
   <!-- Hero Section -->
   <section class="relative bg-gradient-to-b from-emerald-950 via-teal-950 to-slate-900 text-white py-12 md:py-20 overflow-hidden border-b border-emerald-900/50">
@@ -40,7 +40,7 @@ const latestUpdate = updateLogs[0];
           <!-- Live status badge -->
           <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs font-bold mb-5 backdrop-blur-md">
             <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-            <span>Updated Dec 10, 2026 • UPDATE 2 &amp; Hotfixes Live</span>
+            <span>Updated Dec 19, 2026 • UPDATE 2 Live • Steel Block Run Preview</span>
           </div>
 
           <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight text-white">
@@ -48,11 +48,17 @@ const latestUpdate = updateLogs[0];
           </h1>
 
           <p class="mt-4 text-base sm:text-lg text-slate-300 leading-relaxed font-medium">
-            Comprehensive game database for Studio Umbra's JoJo action RPG updated through <strong>UPDATE 2</strong> &amp; Dec 8–10 hotfix batches. Explore <strong>{playableStands.length} live playable Stands</strong> ({stands.length} documented), <strong>81 Status Effects</strong>, Meryl's <strong>Fashionista Builder quest</strong>, live codes (271.9K/300K likes), Tropic Underworld &amp; Dio's Castle walkthroughs, and Level 100 (300 SP) tools.
+            Comprehensive game database for Studio Umbra's JoJo action RPG—live game remains <strong>UPDATE 2</strong> with Dec 10–12 hotfixes, plus full preview coverage for the upcoming <strong>Steel Block Run &amp; Christmas Event</strong> (Tusk, D4C, Wrecking Ball &amp; Spin in dev). Explore <strong>{playableStands.length} live playable Stands</strong> ({stands.length} documented), <strong>81 Status Effects</strong>, active codes (288K/300K likes), and Level 100 (300 SP) tools.
           </p>
 
           <!-- Call-to-Action Buttons -->
           <div class="mt-7 flex flex-wrap items-center gap-3">
+            <a
+              href="/steel-block-run/"
+              class="px-5 py-3 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-black text-sm shadow-lg shadow-sky-900/30 transition-all"
+            >
+              Steel Block Run &amp; Xmas Preview →
+            </a>
             <a
               href="/stands/"
               class="px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-sm shadow-lg shadow-emerald-900/30 transition-all"
@@ -233,11 +239,27 @@ const latestUpdate = updateLogs[0];
         </a>
       </div>
 
-      <!-- UPDATE 2 December 2026 Highlights Strip -->
-      <div class="mt-6 grid grid-cols-1 md:grid-cols-4 gap-4">
+      <!-- Featured Upcoming Event Banner + UPDATE 2 December 2026 Highlights Strip -->
+      <a href="/steel-block-run/" class="mt-6 p-5 sm:p-6 bg-gradient-to-r from-slate-900 via-sky-950 to-slate-900 text-white rounded-2xl border border-sky-700/60 hover:border-sky-400 transition-all flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-md">
+        <div class="space-y-1">
+          <div class="flex flex-wrap items-center gap-2 text-[10px] font-black uppercase tracking-wider">
+            <span class="px-2 py-0.5 rounded bg-sky-500/20 text-sky-200 border border-sky-400/30">Upcoming Preview • Not Live Yet</span>
+            <span class="text-amber-300">Expected Around Christmas 2026 (Date TBA)</span>
+          </div>
+          <div class="text-lg sm:text-xl font-black tracking-tight">Steel Block Run &amp; Christmas Event Preview</div>
+          <p class="text-xs text-slate-300 leading-relaxed max-w-2xl">
+            Official Part 7 preview hub: <strong>Tusk</strong>, <strong>D4C</strong>, <strong>Wrecking Ball</strong> &amp; <strong>Spin</strong> (Dec 14 Trello cards, <em>In Development</em>), upcoming <strong>Cooking</strong> system, snow-covered map, free gifts, community accessories &amp; 8 snowmen objective.
+          </p>
+        </div>
+        <span class="px-4 py-2.5 rounded-xl bg-sky-500 text-slate-950 font-black text-xs shrink-0 text-center">
+          View Preview Hub &rarr;
+        </span>
+      </a>
+
+      <div class="mt-4 grid grid-cols-1 md:grid-cols-4 gap-4">
         <a href="/guides/to-become-a-fashionista/" class="p-4 bg-rose-50/70 rounded-xl border border-rose-200 hover:border-rose-400 transition-all flex items-center justify-between gap-3">
           <div>
-            <span class="text-[10px] font-black uppercase tracking-wider text-rose-800">New Meryl Quest</span>
+            <span class="text-[10px] font-black uppercase tracking-wider text-rose-800">Meryl Quest (UPDATE 2)</span>
             <div class="text-sm font-black text-slate-900 mt-0.5">To Become A Fashionista</div>
             <p class="text-[11px] text-slate-600 mt-0.5">13 IKO IKO Steps, Builder &amp; Pink Dark Boy</p>
           </div>
@@ -251,19 +273,19 @@ const latestUpdate = updateLogs[0];
           </div>
           <span class="text-sky-700 font-black shrink-0">&rarr;</span>
         </a>
-        <a href="/guides/tropic-underworld-raid/" class="p-4 bg-amber-50/70 rounded-xl border border-amber-200 hover:border-amber-400 transition-all flex items-center justify-between gap-3">
+        <a href="/guides/ranked-mode/" class="p-4 bg-violet-50/70 rounded-xl border border-violet-200 hover:border-violet-400 transition-all flex items-center justify-between gap-3">
           <div>
-            <span class="text-[10px] font-black uppercase tracking-wider text-amber-800">Dec 8 Full Shops</span>
-            <div class="text-sm font-black text-slate-900 mt-0.5">Underworld &amp; Dio's Castle</div>
-            <p class="text-[11px] text-slate-600 mt-0.5">Stand Proud (5%/90 Tokens) &amp; full room steps</p>
+            <span class="text-[10px] font-black uppercase tracking-wider text-violet-800">Dec 10–12 Ranked Tests</span>
+            <div class="text-sm font-black text-slate-900 mt-0.5">Ranked Experiments</div>
+            <p class="text-[11px] text-slate-600 mt-0.5">EXP Evasive, Barrage pilot, Beach Boy &amp; Dolly</p>
           </div>
-          <span class="text-amber-700 font-black shrink-0">&rarr;</span>
+          <span class="text-violet-700 font-black shrink-0">&rarr;</span>
         </a>
         <a href="/updates/" class="p-4 bg-slate-900 text-white rounded-xl border border-slate-800 hover:border-slate-600 transition-all flex items-center justify-between gap-3">
           <div>
-            <span class="text-[10px] font-black uppercase tracking-wider text-amber-400">Dec 8 – Dec 10 Hotfixes</span>
-            <div class="text-sm font-black mt-0.5">5 Hotfix Batches Live</div>
-            <p class="text-[11px] text-slate-300 mt-0.5">WR balance, 2x 2v2 ELO, 2 Tickets &amp; Ghost Research</p>
+            <span class="text-[10px] font-black uppercase tracking-wider text-amber-400">Dec 10–14 Logs</span>
+            <div class="text-sm font-black mt-0.5">Hotfixes &amp; Preview</div>
+            <p class="text-[11px] text-slate-300 mt-0.5">Yo-Yo Ma 5–15s stun, NR Tilt, Zeppeli &amp; SBR</p>
           </div>
           <span class="text-amber-400 font-black shrink-0">&rarr;</span>
         </a>

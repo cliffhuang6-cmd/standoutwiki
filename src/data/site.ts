@@ -52,7 +52,7 @@ export const siteConfig: {
       label: 'Stands',
       href: '/stands/',
       children: [
-        { label: 'All Stands Database', href: '/stands/', desc: 'Complete 59-Stand roster (56 live) with movesets' },
+        { label: 'All Stands Database', href: '/stands/', desc: '59 documented Stands (56 live) + 18 unreleased dev cards' },
         { label: 'Best Stands by Role', href: '/best-stands/', desc: 'Top PvP 1v1, Raids, PvE & Starter recommendations' },
         { label: 'Stand Evolution Guide', href: '/guides/evolve-stands/', desc: 'SPTW & TWAU awakening requirements' },
         { label: 'Arrows & Drop Rates', href: '/stand-arrows/', desc: 'Mysterious, Lucky, Bizarre & Focus rates' },
@@ -103,6 +103,7 @@ export const siteConfig: {
       label: 'Guides',
       href: '/guides/',
       children: [
+        { label: 'Steel Block Run & Xmas', href: '/steel-block-run/', desc: 'Upcoming Part 7 preview: Tusk, D4C, Spin & Wrecking Ball' },
         { label: 'Guides Hub (49)', href: '/guides/', desc: 'All walkthroughs and progression guides' },
         { label: 'Fashionista Quest (Meryl)', href: '/guides/to-become-a-fashionista/', desc: '13-step IKO IKO Builder & Pink Dark Boy guide' },
         { label: 'Ghost Research (+10%)', href: '/guides/ghost-research/', desc: 'Yellow Temperance, Tubular Bells & Smoke targets' },
@@ -168,6 +169,7 @@ export const siteConfig: {
     {
       title: 'Guides & Walkthroughs',
       links: [
+        { label: 'Steel Block Run & Xmas', href: '/steel-block-run/' },
         { label: 'UPDATE 2 Patch Guide', href: '/guides/update-2/' },
         { label: 'To Become A Fashionista', href: '/guides/to-become-a-fashionista/' },
         { label: 'Ghost Research Guide', href: '/guides/ghost-research/' },

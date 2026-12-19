@@ -5,23 +5,23 @@ export const codes: Code[] = [
     code: '300KLIKESWOW',
     reward: '4x Lucky Arrows, 2,500 Dalas & 30 Minutes of 2x Dalas',
     status: 'Active',
-    isNew: true,
+    isNew: false,
     isNewServerOnly: false,
     addedDate: '2026-12-06',
-    lastCheckedDate: '2026-12-10',
+    lastCheckedDate: '2026-12-19',
     evidenceSource: 'Official Developer Trello (Codes List & 06/12/2026 UPDATE 2 Card)',
-    notes: 'Released on December 5, 2026 UTC (Dec 6 CST) alongside UPDATE 2. Note: as of December 10, 2026, the Roblox game page still reads "NEXT CODE AT 300K LIKES!" at 271,867 upvotes (28,133 short of 300,000), so the actual 300,000-upvote milestone has not been reached yet.'
+    notes: 'Existing UPDATE 2 code released December 5, 2026 UTC (not a new Christmas code). Re-verified active on December 19, 2026. The Roblox game page still displays "NEXT CODE AT 300K LIKES!" at 287,960 upvotes (12,040 remaining).'
   },
   {
     code: 'WEATHERREPORT',
     reward: '2x Bizarre Arrows & 30 Minutes of 2x EXP',
     status: 'Active',
-    isNew: true,
+    isNew: false,
     isNewServerOnly: false,
     addedDate: '2026-12-06',
-    lastCheckedDate: '2026-12-10',
+    lastCheckedDate: '2026-12-19',
     evidenceSource: 'Official Developer Trello (Codes List & 06/12/2026 UPDATE 2 Card)',
-    notes: 'Released with UPDATE 2 to celebrate the arrival of Pinnacle Part 6 Stand Weather Report and the Level 100 cap (use the 30m 2x EXP buff toward the 300 SP climb).'
+    notes: 'Existing UPDATE 2 code released December 5, 2026 UTC (not a new Christmas code). Re-verified active on December 19, 2026—grants 2 Bizarre Arrows and 30m 2x EXP toward the Level 100 / 300 SP cap.'
   },
   {
     code: 'IMSORRYBANDITS',

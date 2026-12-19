@@ -1154,7 +1154,8 @@ export const stands: Stand[] = [
         "type": "Attack",
         "cooldown": "12s",
         "damage": "Combative Strike",
-        "description": "Only the stand tilts and fires a stream of rain; aiming does not turn the user’s body. Hold the skill to keep firing. The direction of the drops is aimable. Each drop briefly stuns, pushes enemies back, applies Soaked and builds Pressure. Rain that hits a flat ceiling leaves a puddle there for one m"
+        "description": "Only the stand tilts and fires a stream of rain; aiming does not turn the user’s body. Hold the skill to keep firing. The direction of the drops is aimable. Each drop briefly stuns, pushes enemies back, applies Soaked and builds Pressure. Rain that hits a flat ceiling leaves a puddle there for one minute. [Dec 10 Late Hotfix] Tilt can now be blocked.",
+        "blockable": true
       },
       {
         "key": "G",
@@ -1192,6 +1193,7 @@ export const stands: Stand[] = [
       "Reliable guardbreak options and combo starters"
     ],
     "cons": [
+      "Tilt (F) can now be blocked following the Dec 10 late hotfix, reducing free pressure against blocking opponents",
       "Requires strict Ability point investment to optimize scaling",
       "Punishable recovery frames on whiffed heavy finishers",
       "Dependent on situational spacing and cooldown pacing"
@@ -1202,11 +1204,15 @@ export const stands: Stand[] = [
         "a": "Can be awakened using Mysterious Arrows, Lucky Arrows, or Bizarre Arrows. Focus rollable via Part 9 focus items."
       },
       {
+        "q": "Can November Rain's Tilt be blocked?",
+        "a": "Yes. Per the December 10 late UPDATE 2 hotfix, November Rain's Tilt (F) is now blockable."
+      },
+      {
         "q": "What combat role does November Rain fulfill?",
         "a": "November Rain functions primarily as an authentic Zoner Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-11-16"
+    "verifiedDate": "2026-12-19"
   },
   {
     "slug": "highway-star",
@@ -5370,8 +5376,8 @@ export const stands: Stand[] = [
         "description": "Intrinsically manifests user Stand power, scaling combat effectiveness with Ability stat points."
       },
       {
-        "name": "Combat Resilience",
-        "description": "Mastery over Stand manifestation grants increased resistance to stun and knockback."
+        "name": "Throwable Knockout Vulnerability (Dec 11–12)",
+        "description": "Yo-Yo Ma takes no direct damage while active, but per the December 11–12 UPDATE 2 update it can be stunned / knocked out for 5–15 seconds when hit by throwable items—duration scales with the size of the throwable."
       }
     ],
     "moveset": [
@@ -5389,7 +5395,7 @@ export const stands: Stand[] = [
         "type": "Attack",
         "cooldown": "16s",
         "damage": "Combative Strike",
-        "description": "Yo-Yo Ma takes no damage, but can be stunned or knocked away. Close hits splash saliva onto the attacker and makes them Stinky. Sending it flying splashes nearby enemies too."
+        "description": "Yo-Yo Ma takes no damage, but can be stunned or knocked away—including a 5–15 second knockout stun from throwable items depending on the throwable size (Dec 11–12 update). Close hits splash saliva onto the attacker and makes them Stinky. Sending it flying splashes nearby enemies too."
       },
       {
         "key": "R",
@@ -5459,6 +5465,7 @@ export const stands: Stand[] = [
       "Reliable guardbreak options and combo starters"
     ],
     "cons": [
+      "Vulnerable to throwable items: hitting Yo-Yo Ma with a throwable stuns/knocks it out for 5–15 seconds depending on the throwable size (Dec 11–12 update)",
       "Requires strict Ability point investment to optimize scaling",
       "Punishable recovery frames on whiffed heavy finishers",
       "Dependent on situational spacing and cooldown pacing"
@@ -5469,11 +5476,40 @@ export const stands: Stand[] = [
         "a": "Can be awakened using Mysterious Arrows, Lucky Arrows, or Bizarre Arrows. Focus rollable via Part 6 focus items."
       },
       {
+        "q": "How do you stun or counter Yo-Yo Ma with throwables?",
+        "a": "Added in the December 11–12 UPDATE 2 update, hitting Yo-Yo Ma with a throwable item knocks it out/stuns it for 5–15 seconds depending on the throwable size—larger throwables produce longer stuns."
+      },
+      {
         "q": "What combat role does Yo-Yo Ma fulfill?",
         "a": "Yo-Yo Ma functions primarily as an authentic Disruption Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-11-16"
+    "verifiedDate": "2026-12-19",
+    "combatGuide": {
+      "quickSummary": "Yo-Yo Ma pressures targets automatically with Acidic Saliva, Mute, and utility crafting—but must watch out for throwable items that stun it for 5–15 seconds.",
+      "bestCombos": [
+        {
+          "name": "Acidic Saliva Pressure",
+          "sequence": "Hold E (Mark Target) → G (Drooling Menace) → H (Treacherous Hoarder)",
+          "notes": "Keep pressure on targets from behind while denying cover and contaminating nearby water."
+        }
+      ],
+      "pvpStrategy": "Reposition constantly when piloting or marking players, and watch whether opponents are carrying throwables—large thrown props will knock Yo-Yo Ma out for up to 15 seconds.",
+      "pveStrategy": "Use An Expert Craftsman and Treacherous Hoarder to support party members and ferry loot safely outside direct boss aggro.",
+      "howToCounter": [
+        "Hit Yo-Yo Ma with throwable items to stun/knock it out for 5–15 seconds (larger throwables inflict longer stuns, added Dec 11–12).",
+        "Keep Yo-Yo Ma in your line of sight so its automatic follow pauses.",
+        "Attack the Stand user directly while they pilot to trigger Crybaby stun."
+      ],
+      "recommendedItems": [
+        "Ability-boosting Accessories (expands Drooling Menace saliva pool up to 30%)",
+        "Throwable awareness (keep spacing from loose map props in PvP)"
+      ],
+      "commonMistakes": [
+        "Leaving Yo-Yo Ma parked near large loose throwables where enemies can easily stun it for up to 15 seconds.",
+        "Tunneling in pilot mode without watching for ambushers triggering Crybaby."
+      ]
+    }
   },
   {
     "slug": "cinderella",
@@ -5778,7 +5814,7 @@ export const stands: Stand[] = [
         "type": "Attack",
         "cooldown": "1s",
         "damage": "Combative Strike",
-        "description": "Steer your hook through walls and floors to catch someone. Use again to stop steering, then again to resume. Heavy attacks reels it back. [The Line Carries: You and your allies can hit the line to damage whoever is hooked. Hamon also travels through it.]"
+        "description": "Steer your hook through walls and floors to catch someone. Use again to stop steering, then again to resume. Heavy attacks reels it back. [The Line Carries: In open-world modes, you and your allies can hit the line to damage whoever is hooked. Hamon also travels through it. Ranked Only / Experimental (Dec 11–12): Beach Boy users can no longer hit their own line in Ranked Mode.]"
       },
       {
         "key": "R",
@@ -5848,6 +5884,7 @@ export const stands: Stand[] = [
       "Reliable guardbreak options and combo starters"
     ],
     "cons": [
+      "[Ranked Only / Experimental] Cannot hit your own fishing line in Ranked Mode (Dec 11–12 test), limiting solo self-line damage pressure",
       "Requires strict Ability point investment to optimize scaling",
       "Punishable recovery frames on whiffed heavy finishers",
       "Dependent on situational spacing and cooldown pacing"
@@ -5858,11 +5895,15 @@ export const stands: Stand[] = [
         "a": "Can be awakened using Mysterious Arrows, Lucky Arrows, or Bizarre Arrows. Focus rollable via Part 5 focus items."
       },
       {
+        "q": "Can Beach Boy hit its own fishing line in Ranked?",
+        "a": "No—under the December 11–12 Ranked Only / Experimental test, Beach Boy users cannot hit their own line inside Ranked Mode. Open-world/main-game behavior remains unchanged unless promoted globally later."
+      },
+      {
         "q": "What combat role does Beach Boy fulfill?",
         "a": "Beach Boy functions primarily as an authentic Zoner Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-12-04"
+    "verifiedDate": "2026-12-19"
   },
   {
     "slug": "hey-ya",
@@ -6409,11 +6450,15 @@ export const stands: Stand[] = [
         "a": "Can be awakened using Mysterious Arrows, Lucky Arrows, or Bizarre Arrows. Focus rollable via Part 9 focus items."
       },
       {
+        "q": "Was The MATTEKUDASAI throwable bug fixed?",
+        "a": "Yes. The December 10 late UPDATE 2 hotfix resolved The MATTEKUDASAI throwable issue (alongside earlier Dec 8–10 fixes for Weapon Wish with effects disabled and Net spec follow-ups)."
+      },
+      {
         "q": "What combat role does The MATTEKUDASAI fulfill?",
         "a": "The MATTEKUDASAI functions primarily as an authentic Utility Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-12-10"
+    "verifiedDate": "2026-12-19"
   },
   {
     "slug": "hermit-purple",
@@ -6772,7 +6817,7 @@ export const stands: Stand[] = [
         "type": "Utility",
         "cooldown": "15s",
         "damage": "Multi-Command Effect",
-        "description": "Write on a book target, or hold to write on yourself. Commands: Burn (2.5s fire), Blind (5s vision blur), Reveal Cooldowns (12s insight), Restore 30 Health, or Grant Unstoppable (5s super armor). At 166 Ability, command durations, healing, and damage rise by 50%."
+        "description": "Write on a book target, or hold to write on yourself. Commands: Burn (2.5s fire), Blind (5s vision blur), Reveal Cooldowns (12s insight), Restore 30 Health, or Grant Unstoppable (5s super armor). At 166 Ability, command durations, healing, and damage rise by 50%. [Ranked Only / Experimental — Dec 11–12]: Self-write cooldown now starts after the write finishes rather than on initial skill press."
       },
       {
         "key": "G",
@@ -6823,6 +6868,7 @@ export const stands: Stand[] = [
     "cons": [
       "Extreme obtainment difficulty: requires Top 3 weekly raid/bounty leaderboards or 8,000 Catalog supporters",
       "High cooldowns on major skills (Book Rush 25s, Manga 45s, Become My Character 120s)",
+      "[Ranked Only / Experimental] Self-write cooldown starts only after the write completes (Dec 11–12 Ranked test)",
       "Book Transmutation closes immediately if Rohan takes incoming damage"
     ],
     "faqs": [
@@ -6835,11 +6881,15 @@ export const stands: Stand[] = [
         "a": "Not initially—it is locked behind Exclusive milestones. However, as of the November 23 patch, players who have already unlocked Heaven's Door Prime can re-obtain it from regular arrows."
       },
       {
+        "q": "How did Heaven's Door Prime's self-write cooldown change in Ranked?",
+        "a": "Under the December 11–12 Ranked Only / Experimental test, Heaven's Door Prime's self-write cooldown starts when the write finishes instead of when the skill is first pressed."
+      },
+      {
         "q": "What is the difference between Heaven's Door and Heaven's Door Prime?",
         "a": "Heaven's Door Prime features faster Book Transmutation travel, unblockable Book Rush (G), higher Ability scaling up to 166 SP, and Become My Character (4 EX) to mind-control enemies."
       }
     ],
-    "verifiedDate": "2026-11-26"
+    "verifiedDate": "2026-12-19"
   },
   {
     "slug": "crazy-diamond",
@@ -7845,7 +7895,7 @@ export const stands: Stand[] = [
         "name": "Steadier Than Hands",
         "type": "Utility",
         "cooldown": "22s",
-        "description": "Drive Dolly Dagger into the ground below your right arm. While within 12 studs, incoming attack damage is returned to whoever dealt it (leaving attackers at least 1 HP). Press again within 45 studs to trigger Phantasmagoria Burst: a bright flash strikes and briefly blinds nearby enemies while the returning dagger slices everyone in its path. Enemies can kick the planted dagger loose before the flash.",
+        "description": "Drive Dolly Dagger into the ground below your right arm. While within 12 studs, incoming attack damage is returned to whoever dealt it (leaving attackers at least 1 HP). Press again within 45 studs to trigger Phantasmagoria Burst: a bright flash strikes and briefly blinds nearby enemies while the returning dagger slices everyone in its path. Enemies can kick the planted dagger loose before the flash. [Ranked Only / Experimental — Dec 11–12]: Reflection cooldown is increased in Ranked Mode (exact new second count not published).",
         "specialEffects": "12-stud melee reflect + Phantasmagoria Burst reactivation (45-stud blind & slash)"
       },
       {
@@ -7862,7 +7912,7 @@ export const stands: Stand[] = [
         "exCost": "2 Bars",
         "cooldown": "20s",
         "damage": "70% Damage Reflection",
-        "description": "Capture a face first, then spend 2 EX bars. For 12 seconds, the reflected enemy suffers 70% of each combat hit meant for Vittorio."
+        "description": "Capture a face first, then spend 2 EX bars. For 12 seconds, the reflected enemy suffers 70% of each combat hit meant for Vittorio. [Ranked Only / Experimental — Dec 11–12]: Reflection cooldown is increased in Ranked Mode (exact new second count not published)."
       }
     ],
     "abilityScaling": [
@@ -7886,6 +7936,7 @@ export const stands: Stand[] = [
     ],
     "cons": [
       "Requires reaching 1850 ELO in Ranked Mode Beta to unlock",
+      "[Ranked Only / Experimental] Reflection cooldown increased inside Ranked Mode (Dec 11–12 test; exact seconds unpublished)",
       "Fighting unarmed while dagger is planted or embedded removes dagger skills",
       "Reflected damage cannot directly deliver the final finishing blow"
     ],
@@ -7893,6 +7944,10 @@ export const stands: Stand[] = [
       {
         "q": "Can you unlock Dolly Dagger in 1v1 Ranked in UPDATE 2?",
         "a": "Yes! After briefly entering the Rework queue on Nov 30, Dolly Dagger completed its rework and returned to the Exclusive Stands list in UPDATE 2 (Dec 5/6), which also expanded Ranked queue ELO range to 300, boosted ELO gains by ~40%, and halved ELO losses."
+      },
+      {
+        "q": "Did Dolly Dagger's reflection cooldown change in Ranked?",
+        "a": "Yes. Under the December 11–12 Ranked Only / Experimental patch, Dolly Dagger's reflection cooldown was increased in Ranked Mode. Official patch notes do not specify an exact second count yet."
       },
       {
         "q": "What is Phantasmagoria Burst on Dolly Dagger?",
@@ -7903,7 +7958,7 @@ export const stands: Stand[] = [
         "a": "No—both Steadier Than Hands and Shed the Blame pass 70% of incoming combat hits to the captured target (leaving at least 1 HP), so you still need to land a dagger poke or Swift Stabs bleed to finish them off."
       }
     ],
-    "verifiedDate": "2026-12-04",
+    "verifiedDate": "2026-12-19",
     "seoTitle": "Dolly Dagger Stand Out – 1,850 ELO Unlock, 70% Reflection & Build",
     "seoDescription": "Complete Dolly Dagger (Exclusive Stand) guide for Roblox STAND OUT: unlock at 1,850 ELO in 1v1 Ranked, Shed the Blame 70% damage reflection mechanics, Steadier Than Hands, combos & 300 SP Vampire build.",
     "showcaseImages": [
@@ -7959,7 +8014,7 @@ export const stands: Stand[] = [
           "notes": "Recalls the planted blade from up to 45 studs away for a blind flash and slicing return hitbox."
         }
       ],
-      "pvpStrategy": "Dolly Dagger is tailor-made for high-ELO Ranked. Always manage your knife state carefully: when your dagger is stuck inside an opponent (Sinking Suspicion / Disregard), your knife-based specials lock out until Pull Free or automatic return—use Vampire mobility/sub-skills during unarmed gaps and aim Disregard at head height for extra headshot damage.",
+      "pvpStrategy": "Dolly Dagger is tailor-made for high-ELO Ranked. Always manage your knife state carefully: when your dagger is stuck inside an opponent (Sinking Suspicion / Disregard), your knife-based specials lock out until Pull Free or automatic return—use Vampire mobility/sub-skills during unarmed gaps and aim Disregard at head height for extra headshot damage. Note [Ranked Only / Experimental — Dec 11–12]: reflection cooldown is longer in Ranked, so avoid wasting Steadier Than Hands / Shed the Blame carelessly.",
       "pveStrategy": "Because reflection leaves opponents at a minimum of 1 HP (cannot execute strictly through transferred ticks), finish Raid bosses and tough NPCs directly with Swift Stabs bleed and 5th-M1 slashes.",
       "howToCounter": [
         "Break line of sight or step outside 30 studs during the 1.5-second Capture Reflection gaze beam.",

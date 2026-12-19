@@ -1541,7 +1541,7 @@ export const quests: Quest[] = [
     "objectives": [
       "Bring Bricky 15 standard Rokaka fruits (0/15).",
       "Speak with Bricky after handing over the fruit.",
-      "Locate The Rock (Angelo stone landmark).",
+      "Locate The Rock (Angelo stone landmark). [Dec 10 late hotfix fixed multiplayer Angelo quest conflicts when running simultaneously.]",
       "Return to Bricky and interact with the pile of rocks to finish."
     ],
     "rewards": {

@@ -102,6 +102,11 @@ export default function SearchModal() {
 
     // Key Systems
     const systems = [
+      { title: 'Steel Block Run & Christmas Event (Preview)', url: '/steel-block-run/', desc: 'Upcoming Steel Ball Run update, Christmas Event, Cooking, snowmen & release window' },
+      { title: 'Tusk (In Development — Part 7)', url: '/steel-block-run/#tusk', desc: 'Dec 14 Trello Unfinished/Testing Pinnacle preview card (not live yet)' },
+      { title: 'Dirty Deeds Done Dirt Cheap / D4C (In Development)', url: '/steel-block-run/#d4c', desc: 'Dec 14 Trello Unfinished/Testing Pinnacle preview card (not live yet)' },
+      { title: 'Wrecking Ball (In Development — Part 7)', url: '/steel-block-run/#wrecking-ball', desc: 'Dec 14 Trello Unfinished/Testing Part 7 weapon/ability concept' },
+      { title: 'Spin (In Development — Part 7 Style)', url: '/steel-block-run/#spin', desc: 'Dec 14 Trello Unfinished/Testing Part 7 rotational style concept' },
       { title: 'Status Effects Wiki (81 Effects)', url: '/status-effects/', desc: 'Searchable Buffs, Debuffs, Elemental, Crowd Control & Injuries' },
       { title: 'To Become A Fashionista Quest', url: '/guides/to-become-a-fashionista/', desc: 'Meryl Mei Qi 13-step Builder & original accessory guide' },
       { title: 'Ghost Research Guide (+10% Buff)', url: '/guides/ghost-research/', desc: 'BDTH targets incl. Yellow Temperance, Tubular Bells & Smoke' },
@@ -205,7 +210,7 @@ export default function SearchModal() {
               {filtered.length === 0 ? (
                 <div className="p-8 text-center text-slate-500">
                   <p className="text-base font-semibold">No results found for "{query}"</p>
-                  <p className="text-sm mt-1 text-slate-400">Try searching for "Weather Report", "300KLIKESWOW", "Tropic Underworld", or "Manhattan Transfer".</p>
+                  <p className="text-sm mt-1 text-slate-400">Try searching for "Steel Block Run", "Tusk", "D4C", "Weather Report", or "300KLIKESWOW".</p>
                 </div>
               ) : (
                 filtered.map((item) => (
@@ -248,7 +253,7 @@ export default function SearchModal() {
             {/* Footer Hint */}
             <div className="px-4 py-2.5 bg-slate-50 border-t border-slate-200 flex items-center justify-between text-xs text-slate-500">
               <span>Press <kbd className="font-semibold text-slate-700">ESC</kbd> to close</span>
-              <span>Direct database index: 220+ records</span>
+              <span>Direct database index: {allEntries.length} records</span>
             </div>
           </div>
         </div>

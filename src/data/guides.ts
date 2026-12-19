@@ -1041,7 +1041,7 @@ export const guides: Guide[] = [
     "category": "Progression",
     "description": "Master Hamon in UPDATE 1.5: Lisa Lisa's 300-breath trial, new +10% breathing DR, 50% hybrid Stand scaling, Zeppeli Sendo Hamon Overdrive swap & Pluck synergy.",
     "readingTime": "6 min read",
-    "updatedDate": "2026-12-04",
+    "updatedDate": "2026-12-19",
     "tableOfContents": [
       {
         "id": "hamon-obtainment",
@@ -1113,7 +1113,7 @@ export const guides: Guide[] = [
       {
         "id": "path-branches",
         "title": "Jonathan vs Caesar vs Zeppeli Specializations",
-        "content": "Choose Jonathan (raw overdrive burst), Caesar (bubbles & lenses), or Zeppeli (mobility & spin). Following UPDATE 1.5: Jonathan Hamon no longer applies Hamon ripple procs onto Stand M1 swings, and Zeppeli Hamon Stand hybrids receive Sendo Hamon Overdrive instead of Sendo Wave Kick (whereas pure Zeppeli fighters retain Wave Kick). Additionally, sub-abilities deal 50% damage if cast mid-Stand barrage.",
+        "content": "Choose Jonathan (raw overdrive burst), Caesar (bubbles & lenses), or Zeppeli (mobility & spin). Following UPDATE 1.5: Jonathan Hamon no longer applies Hamon ripple procs onto Stand M1 swings, and Zeppeli Hamon Stand hybrids receive Sendo Hamon Overdrive instead of Sendo Wave Kick (whereas pure Zeppeli fighters retain Wave Kick). Additionally, sub-abilities deal 50% damage if cast mid-Stand barrage. Dec 8–10 updates: Zeppeli Hamon wall climb toggles with Ctrl while charged, and per the Dec 10 late hotfix Zeppeli's Kick only guard breaks while Hamon is charged.",
         "tips": [
           "Pure (Standless) Hamon builds keep the full +10% breathing damage resistance and full dash bonuses after UPDATE 1.5."
         ]
@@ -1140,7 +1140,7 @@ export const guides: Guide[] = [
     "category": "Progression",
     "description": "Master Vampire in UPDATE 1.5: Ancient Stone Mask (Train Shop/DIO), hybrid regen & dash nerfs, Vampiric Retaliation change, Vaporization Freeze execute & Shadow Cloak.",
     "readingTime": "6 min read",
-    "updatedDate": "2026-12-04",
+    "updatedDate": "2026-12-19",
     "tableOfContents": [
       {
         "id": "stone-mask",
@@ -1178,7 +1178,7 @@ export const guides: Guide[] = [
       {
         "id": "blood-meter",
         "title": "Blood Bar Drain Rate & M2 Siphon Mechanics",
-        "content": "Vampires manage a Blood Reserve scaling up to 250 with Ability. In UPDATE 1.5 (Nov 29), Vampire regeneration and dash buffs were reduced/halved while using an active Stand, Vampiric Retaliation no longer breaks guard, and Vaporization Freezing Technique received updated visuals/audio alongside a 10% slower startup and the ability to execute low-HP opponents if knocked back during the freeze.",
+        "content": "Vampires manage a Blood Reserve scaling up to 250 with Ability. In UPDATE 1.5 (Nov 29), Vampire regeneration and dash buffs were reduced/halved while using an active Stand, Vampiric Retaliation no longer breaks guard, and Vaporization Freezing Technique received updated visuals/audio alongside a 10% slower startup and the ability to execute low-HP opponents if knocked back during the freeze. [Ranked Only / Experimental — Dec 10]: Feeding from corpses in Ranked Mode still grants Blood, but no longer restores HP (open-world behavior remains unchanged).",
         "table": {
           "headers": [
             "Vampire Ability",
@@ -2010,7 +2010,7 @@ export const guides: Guide[] = [
     "category": "Combat & Moves",
     "description": "Master UPDATE 2 combat mechanics in STAND OUT: M2 brief hyperarmor punishable on whiff, anti-backpedaling sprint slow, Pure Stand Weapon Slot, Parry rewards, and 40s Universal Evasive.",
     "readingTime": "10 min read",
-    "updatedDate": "2026-12-10",
+    "updatedDate": "2026-12-19",
     "tableOfContents": [
       {
         "id": "perfect-block",
@@ -2047,6 +2047,10 @@ export const guides: Guide[] = [
       {
         "id": "dec-8-10-combat-hotfixes",
         "title": "Dec 8–10 Combat, Weapon Swap, Spawn Protection & Pilot AI Rules"
+      },
+      {
+        "id": "dec-10-12-late-hotfixes",
+        "title": "Dec 10–12 Late Balance & Bug Fixes (NR Tilt, Zeppeli Kick, Yo-Yo Ma)"
       }
     ],
     "sections": [
@@ -2108,7 +2112,8 @@ export const guides: Guide[] = [
         "content": "UPDATE 1.5 fundamentally reshaped Stand barrages and team attacks. Barrage clashes still deal 25% chip damage, but all standard barrages now ragdoll cleanly on finisher knockback—eliminating effortless infinite exit-camping. Furthermore, firing sub-ability skills during active Stand barrages (like SPTW + Caesar Bubbles) halves sub-ability damage (50%). Meanwhile, Tandem barrages track much tighter but are now blockable unless you hold the input down for a guard-breaking M2 variant.",
         "tips": [
           "Tap vs. Hold Tandem skills: tap for reliable tracking pressure or hold down cleanly to crack blocking turtles with the guard-break M2 variant.",
-          "Stat buffs and debuffs now suffer diminishing falloff when stacked—nerfing extreme Cinderella / Yellow Temperance resistance stacking."
+          "Stat buffs and debuffs now suffer diminishing falloff when stacked—nerfing extreme Cinderella / Yellow Temperance resistance stacking.",
+          "[Ranked Only / Experimental — Dec 11–12] Barrage pilot tech: in Ranked Mode, when a barrage hits only ONE target, your other moves cannot hit that target during the barrage. Multi-target barrages retain original behavior."
         ]
       },
       {
@@ -2162,7 +2167,8 @@ export const guides: Guide[] = [
         "steps": [
           "Keybind & Cost: Press X (D-Pad Left on Console) while in hitstun, ragdoll, or neutral to spend 1 EX Bar and knock attackers away.",
           "Current Cooldown: 40 seconds globally across open world, Ranked, and NPCs (following UPDATE 1.5 follow-up tuning).",
-          "EX Economy Rebalance: Getting comboed fills EX gradually toward your 1-Bar Evasive threshold, shifting neutral toward baiting and punishing opponent Evasive windows."
+          "EX Economy Rebalance: Getting comboed fills EX gradually toward your 1-Bar Evasive threshold, shifting neutral toward baiting and punishing opponent Evasive windows.",
+          "Ranked Mode Difference [Ranked Only / Experimental — Dec 10–12]: Ranked is testing an EXP-bar-based Evasive with a slightly longer cooldown, reset on death, and proper full-bar consumption. Main-game open-world Evasive remains on the standard 40s / 1 EX Bar cooldown."
         ],
         "tips": [
           "Wait out an opponent's Evasive cooldown—and watch NPC bosses carefully so your heavy combo doesn't get burst mid-string!"
@@ -2180,6 +2186,17 @@ export const guides: Guide[] = [
         ],
         "tips": [
           "Explore all 81 verified buffs, debuffs, elemental effects, and limb injury thresholds in our new Status Effects Wiki (/status-effects/)."
+        ]
+      },
+      {
+        "id": "dec-10-12-late-hotfixes",
+        "title": "Dec 10–12 Late Balance & Bug Fixes",
+        "content": "Before shifting development focus toward the upcoming Steel Block Run & Christmas Event (/steel-block-run/), Studio Umbra shipped additional UPDATE 2 late hotfixes and Dec 11–12 balance changes:",
+        "steps": [
+          "November Rain Tilt (F): Now blockable (Dec 10 late hotfix).",
+          "Zeppeli's Kick: Only guard breaks when Hamon is charged (Dec 10 late hotfix).",
+          "Yo-Yo Ma Throwable Stun: Hitting Yo-Yo Ma with throwables knocks it out/stuns it for 5–15 seconds depending on the throwable size (Dec 11–12).",
+          "Fixes & QoL: Fixed lingering IHE M2, Mandom causing Death 13 invisibility, MATTEKUDASAI throwable bug, multiplayer Angelo quest conflict, and enabled Freecam during emotes."
         ]
       }
     ]
@@ -2746,9 +2763,9 @@ export const guides: Guide[] = [
     "slug": "ranked-mode",
     "title": "Stand Out 1v1 Ranked Mode Guide: UPDATE 2 ELO, Shop & Dolly Dagger",
     "category": "Endgame & Raids",
-    "description": "Competitive 1v1 Ranked Mode in UPDATE 2: 300 ELO matchmaking range, +40% ELO gain, -50% ELO loss, 2x Ranked Win EXP, Rokakakas in Ranked Shop, and restored Dolly Dagger.",
+    "description": "Competitive Ranked Mode in UPDATE 2 (updated Dec 19, 2026): 300 ELO range, 2v2 double win ELO, Dec 10–12 Ranked-only experimental tests (EXP-bar Evasive, Barrage pilot, Beach Boy, Dolly Dagger, Vampire corpses, HDP), and restored Dolly Dagger.",
     "readingTime": "8 min read",
-    "updatedDate": "2026-12-10",
+    "updatedDate": "2026-12-19",
     "tableOfContents": [
       {
         "id": "entry-requirements",
@@ -2777,6 +2794,10 @@ export const guides: Guide[] = [
       {
         "id": "ranked-2v2-hotfixes",
         "title": "Dec 8–10 Ranked 2v2 ELO & Matchmaking Hotfixes"
+      },
+      {
+        "id": "dec-10-12-ranked-experiments",
+        "title": "Dec 10–12 Ranked-Only Experimental Tests & Fixes"
       }
     ],
     "sections": [
@@ -2907,6 +2928,21 @@ export const guides: Guide[] = [
           "2v2 Double Win ELO: Winning a Ranked 2v2 match now awards double ELO to accelerate duo team climbing.",
           "2v2 Loss Scaling & Range: Defeats in Ranked 2v2 deduct slightly more ELO than before, while the 2v2 matchmaking ELO spread was widened so high-ranked duos find matches faster."
         ]
+      },
+      {
+        "id": "dec-10-12-ranked-experiments",
+        "title": "Dec 10–12 Ranked-Only Experimental Tests & Fixes",
+        "content": "Following the Dec 8–10 hotfixes, Studio Umbra rolled out a set of [Ranked Only / Experimental] balance tests on Dec 10–12 UTC. Developers noted these apply strictly to Ranked Mode for testing and feedback—not automatically as permanent open-world rules:",
+        "steps": [
+          "EXP-Bar Ranked Evasive [Ranked Only / Experimental]: Evasive runs off the EXP bar with a slightly increased cooldown (Dec 10). Dec 11–12 fixed it failing to reset on death and ensured it consumes the full bar.",
+          "Ranked Vampire Corpses [Ranked Only / Experimental]: Feeding from corpses in Ranked still grants Blood, but no longer restores HP (Dec 10).",
+          "Barrage Pilot Tech [Ranked Only / Experimental]: If your barrage hits only a single target in Ranked, your other moves can no longer hit that target during the barrage. Multi-target barrages keep their original behavior (Dec 11–12).",
+          "Beach Boy Line Limit [Ranked Only / Experimental]: Beach Boy users can no longer hit their own fishing line inside Ranked Mode (Dec 11–12).",
+          "Dolly Dagger Reflection Cooldown [Ranked Only / Experimental]: Reflection cooldown was increased in Ranked Mode (exact new second count not published) (Dec 11–12).",
+          "Heaven's Door Prime Self-Write Cooldown [Ranked Only / Experimental]: Self-write cooldown now starts after the write finishes instead of on initial press (Dec 11–12).",
+          "Bug Fixes: Fixed an infinite forcefield bug in Ranked and applied a tentative fix for the mobile Ranked UI (Dec 10 late)."
+        ],
+        "warning": "Do not assume Ranked-only tests apply in open-world servers unless confirmed in a future global patch note."
       }
     ]
   },
@@ -4753,7 +4789,7 @@ export const guides: Guide[] = [
     "category": "Combat & Moves",
     "description": "Everything released in Roblox STAND OUT UPDATE 2 (Dec 5) and December 6 hotfixes: Weather Report, Manhattan Transfer, Level 100 (300 SP), Tropical Underworld, Dio's Castle, Part 6 Arrow & Codes.",
     "readingTime": "10 min read",
-    "updatedDate": "2026-12-10",
+    "updatedDate": "2026-12-19",
     "tableOfContents": [
       {
         "id": "headline-content",
@@ -4774,6 +4810,10 @@ export const guides: Guide[] = [
       {
         "id": "dec-8-10-hotfixes",
         "title": "Dec 8–10 Post-UPDATE 2 Hotfix Batches (Ongoing Tuning)"
+      },
+      {
+        "id": "dec-10-12-and-sbr-preview",
+        "title": "Dec 10–12 Late Hotfixes & Upcoming Steel Block Run Preview"
       }
     ],
     "sections": [
@@ -4829,6 +4869,15 @@ export const guides: Guide[] = [
           "Weather Report & Cloud Suit: Lowered Frog Rain damage, lengthened Dense Air cooldown slightly, added lightning/water audio cues to Atmospheric Propulsion, extended Heavy Weather Snail duration (+ Evasive allowed while Snail), fixed KC Time Skip canceling Disperse, and fixed Cloud Suit scope/Time Erase/Mandom clothing bugs.",
           "Ranked 2v2, Invasions & Combat: Ranked 2v2 wins give double ELO (widened range, slightly higher loss penalty); Invasion wins always pay 2 Elimination Tickets; combat locks weapon swapping (unequipping still works); added M1 unreloaded gun setting; fixed early Spawn Protection expiry; NPCs target Stand Users over overhead piloted Stands.",
           "Ghost Research & Stand Fixes: Added Yellow Temperance, Tubular Bells, and Smoke on the Water to Ghost Research; Zeppeli Hamon wall climb toggles via Ctrl (+50% pose/cam fix); MATTEKUDASAI uses spec moves on netted foes; Kizz stickers work on unlimited targets; applied ~10 Death 13 fixes and resolved Crazy Diamond, Manhattan Transfer, The Hand, Bankey, World quick-TS knives, Six Pistols, Big Mouth, Tower of Gray, Notorious B.I.G, CTR Ocarina, JoJosapiens, Pluck/Ihe, Valentine, and Dio's Castle issues."
+        ]
+      },
+      {
+        "id": "dec-10-12-and-sbr-preview",
+        "title": "Dec 10–12 Late Hotfixes & Upcoming Steel Block Run Preview",
+        "content": "The live Roblox game remains [UPD 2] STAND OUT as of December 19, 2026. Final Dec 10–12 hotfixes wrapped up balance tweaks (November Rain Tilt blockable, Zeppeli Kick charged guard break, Yo-Yo Ma 5–15s throwable stun, Ranked-only experimental tests, Freecam during emotes, and Angelo/MATTEKUDASAI/IHE/Death 13 fixes).",
+        "steps": [
+          "Next Content Drop (Preview — Not Live Yet): Official Roblox event \"STEEL BLOCK RUN — AND CHRISTMAS EVENT!\" is expected around Christmas 2026 (description reads DATE TBA; tentative listing Dec 25, 2026 00:05 UTC).",
+          "Dec 14 Trello Additions (In Development): Tusk, D4C, Wrecking Ball, and Spin were added as name-only cards under Unfinished / In Testing / Reworking. Full preview at /steel-block-run/."
         ]
       }
     ]
