@@ -52,6 +52,18 @@ const { isHome = false } = Astro.props;
                 </a>
               </li>
             ))}
+            {isHome && col.title === 'About & Information' && (
+              <li>
+                <a
+                  href="https://anantawiki.app/"
+                  target="_blank"
+                  rel="noopener"
+                  class="text-emerald-100/70 hover:text-amber-200 transition-colors"
+                >
+                  ANANTA Wiki
+                </a>
+              </li>
+            )}
           </ul>
         </div>
       ))}
