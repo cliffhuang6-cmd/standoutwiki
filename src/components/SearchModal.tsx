@@ -102,11 +102,16 @@ export default function SearchModal() {
 
     // Key Systems
     const systems = [
-      { title: 'Steel Block Run & Christmas Event (Preview)', url: '/steel-block-run/', desc: 'Upcoming Steel Ball Run update, Christmas Event, Cooking, snowmen & release window' },
-      { title: 'Tusk (In Development — Part 7)', url: '/steel-block-run/#tusk', desc: 'Dec 14 Trello Unfinished/Testing Pinnacle preview card (not live yet)' },
-      { title: 'Dirty Deeds Done Dirt Cheap / D4C (In Development)', url: '/steel-block-run/#d4c', desc: 'Dec 14 Trello Unfinished/Testing Pinnacle preview card (not live yet)' },
-      { title: 'Wrecking Ball (In Development — Part 7)', url: '/steel-block-run/#wrecking-ball', desc: 'Dec 14 Trello Unfinished/Testing Part 7 weapon/ability concept' },
-      { title: 'Spin (In Development — Part 7 Style)', url: '/steel-block-run/#spin', desc: 'Dec 14 Trello Unfinished/Testing Part 7 rotational style concept' },
+      { title: 'Steel Block Run (SBR) & Christmas Event Guide', url: '/steel-block-run/', desc: 'LIVE UPDATE 3 guide: San Diego–NY race, Corpse Parts, SBR Bucks, Santa Hubert & Snowblocks' },
+      { title: 'Tusk (Acts 1–4 — Pinnacle)', url: '/stands/tusk/', desc: 'SBR UPDATE live Part 7 Stand: Wheelchair, Nails, Infinite Spin & Gyro Zeppeli quests' },
+      { title: 'D4C (Dirty Deeds Done Dirt Cheap — Pinnacle)', url: '/stands/d4c/', desc: 'SBR UPDATE live Part 7 Stand with quest-locked Love Train' },
+      { title: '20th Century Boy (Part 7)', url: '/stands/20th-century-boy/', desc: 'SBR UPDATE live Stand: Hit Me!, Dynamite/Scatter, Quickdraw & Too Reliable' },
+      { title: 'Civil War (Part 7)', url: '/stands/civil-war/', desc: 'SBR UPDATE live Part 7 Stand (Trello kit doc pending)' },
+      { title: 'Scary Monsters: Prime (Part 7)', url: '/stands/scary-monsters-prime/', desc: 'SBR UPDATE live Stand; use Opal Roka for Super Creeps' },
+      { title: 'Scary Monsters: Super Creeps (Mythical)', url: '/stands/scary-monsters-super-creeps/', desc: 'Opal Roka dinosaur variant: Missing Link, Silver Bullet & Full Transformations' },
+      { title: 'Spin Sub-Ability (Gyro Zeppeli)', url: '/sub-abilities/#spin', desc: 'LIVE SBR UPDATE fighting style: 1,000 Dalas, 4-trial quest, Spinsengan & Rejuvenation' },
+      { title: 'Candy Cane Hammer (Christmas Weapon)', url: '/items/#candy-cane-hammer', desc: 'Seasonal weapon: Jingle Smash, Santa’s Gift throw & Sweet Tooth 10 HP heal' },
+      { title: 'Wrecking Ball (In Development — Part 7)', url: '/steel-block-run/', desc: 'Trello Unfinished/Testing Part 7 weapon/ability concept' },
       { title: 'Status Effects Wiki (81 Effects)', url: '/status-effects/', desc: 'Searchable Buffs, Debuffs, Elemental, Crowd Control & Injuries' },
       { title: 'To Become A Fashionista Quest', url: '/guides/to-become-a-fashionista/', desc: 'Meryl Mei Qi 13-step Builder & original accessory guide' },
       { title: 'Ghost Research Guide (+10% Buff)', url: '/guides/ghost-research/', desc: 'BDTH targets incl. Yellow Temperance, Tubular Bells & Smoke' },
@@ -210,7 +215,7 @@ export default function SearchModal() {
               {filtered.length === 0 ? (
                 <div className="p-8 text-center text-slate-500">
                   <p className="text-base font-semibold">No results found for "{query}"</p>
-                  <p className="text-sm mt-1 text-slate-400">Try searching for "Steel Block Run", "Tusk", "D4C", "Weather Report", or "300KLIKESWOW".</p>
+                  <p className="text-sm mt-1 text-slate-400">Try searching for "Steel Block Run", "Tusk", "D4C", "Spin", "Scary Monsters", or "ITSCHRISTMAS".</p>
                 </div>
               ) : (
                 filtered.map((item) => (

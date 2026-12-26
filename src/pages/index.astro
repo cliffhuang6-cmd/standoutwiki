@@ -16,7 +16,7 @@ import { siteConfig } from '../data/site';
 
 const playableStands = stands.filter((s) => s.status !== 'Historical' && s.status !== 'Rework Pending');
 const historicalStands = stands.filter((s) => s.status === 'Historical');
-const featuredPriority = ['weather-report', 'manhattan-transfer', 'white-album', 'six-pistols', 'star-platinum', 'king-crimson', 'crazy-diamond', 'dolly-dagger'];
+const featuredPriority = ['tusk', 'd4c', 'scary-monsters-super-creeps', '20th-century-boy', 'weather-report', 'star-platinum', 'king-crimson', 'crazy-diamond'];
 const featuredStands = featuredPriority
   .map((slug) => playableStands.find((s) => s.slug === slug))
   .filter((s): s is (typeof stands)[number] => Boolean(s));
@@ -25,10 +25,10 @@ const latestUpdate = updateLogs[0];
 ---
 
 <Layout
-  title="Stand Out Roblox Wiki – Stands, Codes, Tier List & Steel Block Run Preview (UPDATE 2)"
-  description={`Stand Out Roblox Wiki – Complete database for Roblox STAND OUT UPDATE 2 & Steel Block Run Christmas preview. View ${playableStands.length} live playable Stands (${stands.length} documented), Dec 10–12 hotfixes, Tusk/D4C/Spin/Wrecking Ball dev tracker, ${activeCodes.length} working codes (288K/300K likes), Level 100 Build Maker & Raids.`}
+  title="Stand Out Roblox Wiki – SBR UPDATE (Update 3), Stands, Codes & Tier List"
+  description={`Stand Out Roblox Wiki – Complete database for [SBR] STAND OUT (UPDATE 3, Dec 24–26, 2026). Explore ${playableStands.length} live playable Stands (${stands.length} documented) incl. Tusk Act 1–4, D4C, Scary Monsters, 20th Century Boy & Civil War, Spin Sub-Ability, Santa's Mayhem Christmas Event & ${activeCodes.length} active codes (299.9K/300K likes).`}
   canonicalPath=""
-  dateModified="2026-12-19"
+  dateModified="2026-12-26"
 >
   <!-- Hero Section -->
   <section class="relative bg-gradient-to-b from-emerald-950 via-teal-950 to-slate-900 text-white py-12 md:py-20 overflow-hidden border-b border-emerald-900/50">
@@ -40,7 +40,7 @@ const latestUpdate = updateLogs[0];
           <!-- Live status badge -->
           <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs font-bold mb-5 backdrop-blur-md">
             <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-            <span>Updated Dec 19, 2026 • UPDATE 2 Live • Steel Block Run Preview</span>
+            <span>Updated Dec 26, 2026 • [SBR] STAND OUT (UPDATE 3) LIVE</span>
           </div>
 
           <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight text-white">
@@ -48,16 +48,16 @@ const latestUpdate = updateLogs[0];
           </h1>
 
           <p class="mt-4 text-base sm:text-lg text-slate-300 leading-relaxed font-medium">
-            Comprehensive game database for Studio Umbra's JoJo action RPG—live game remains <strong>UPDATE 2</strong> with Dec 10–12 hotfixes, plus full preview coverage for the upcoming <strong>Steel Block Run &amp; Christmas Event</strong> (Tusk, D4C, Wrecking Ball &amp; Spin in dev). Explore <strong>{playableStands.length} live playable Stands</strong> ({stands.length} documented), <strong>81 Status Effects</strong>, active codes (288K/300K likes), and Level 100 (300 SP) tools.
+            Complete game database for Studio Umbra’s JoJo action RPG—now updated for the <strong>December 24–26 SBR UPDATE (Update 3)</strong>! Explore <strong>{playableStands.length} live playable Stands</strong> ({stands.length} documented) including <strong>Tusk Act 1–4</strong>, <strong>D4C</strong>, <strong>20th Century Boy</strong>, <strong>Civil War</strong>, and <strong>Scary Monsters</strong>, the new <strong>Spin</strong> Sub-Ability, <strong>Santa’s Mayhem</strong> Christmas Event, active codes (<code>ITSCHRISTMAS</code> &amp; <code>STEELBLOCKRUN</code>; 299.9K/300K likes), and Level 100 (300 SP) tools.
           </p>
 
           <!-- Call-to-Action Buttons -->
           <div class="mt-7 flex flex-wrap items-center gap-3">
             <a
               href="/steel-block-run/"
-              class="px-5 py-3 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-black text-sm shadow-lg shadow-sky-900/30 transition-all"
+              class="px-5 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-sm shadow-lg shadow-amber-900/30 transition-all"
             >
-              Steel Block Run &amp; Xmas Preview →
+              Steel Block Run Guide (LIVE) →
             </a>
             <a
               href="/stands/"
@@ -239,20 +239,30 @@ const latestUpdate = updateLogs[0];
         </a>
       </div>
 
-      <!-- Featured Upcoming Event Banner + UPDATE 2 December 2026 Highlights Strip -->
-      <a href="/steel-block-run/" class="mt-6 p-5 sm:p-6 bg-gradient-to-r from-slate-900 via-sky-950 to-slate-900 text-white rounded-2xl border border-sky-700/60 hover:border-sky-400 transition-all flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-md">
-        <div class="space-y-1">
-          <div class="flex flex-wrap items-center gap-2 text-[10px] font-black uppercase tracking-wider">
-            <span class="px-2 py-0.5 rounded bg-sky-500/20 text-sky-200 border border-sky-400/30">Upcoming Preview • Not Live Yet</span>
-            <span class="text-amber-300">Expected Around Christmas 2026 (Date TBA)</span>
+      <!-- Featured Live SBR UPDATE 3 Banner -->
+      <a href="/steel-block-run/" class="mt-6 p-5 sm:p-6 bg-gradient-to-r from-slate-900 via-orange-950/70 to-slate-900 text-white rounded-2xl border border-amber-500/50 hover:border-amber-400 transition-all flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-md">
+        <div class="flex items-center gap-4">
+          <img
+            src="/images/guides/sbr-update-3-banner.webp"
+            alt="STAND OUT UPDATE 3 Steel Block Run"
+            width="160"
+            height="90"
+            loading="lazy"
+            class="hidden sm:block w-36 h-auto rounded-xl border border-white/15 shrink-0"
+          />
+          <div class="space-y-1">
+            <div class="flex flex-wrap items-center gap-2 text-[10px] font-black uppercase tracking-wider">
+              <span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-200 border border-emerald-400/30">LIVE NOW • UPDATE 3</span>
+              <span class="text-amber-300">Dec 24–26, 2026</span>
+            </div>
+            <div class="text-lg sm:text-xl font-black tracking-tight">Steel Block Run &amp; Santa’s Mayhem Christmas Event</div>
+            <p class="text-xs text-slate-300 leading-relaxed max-w-2xl">
+              Full live guide: entry &amp; 4-stage race, <strong>Corpse Parts</strong> &amp; <strong>SBR Bucks</strong>, <strong>Tusk Act 1–4</strong>, <strong>D4C</strong>, <strong>20th Century Boy</strong>, <strong>Civil War</strong>, <strong>Scary Monsters</strong>, <strong>Spin</strong> Sub-Ability, <strong>Snowblocks</strong> &amp; free <strong>Pick Any Beta Stand Chip</strong>!
+            </p>
           </div>
-          <div class="text-lg sm:text-xl font-black tracking-tight">Steel Block Run &amp; Christmas Event Preview</div>
-          <p class="text-xs text-slate-300 leading-relaxed max-w-2xl">
-            Official Part 7 preview hub: <strong>Tusk</strong>, <strong>D4C</strong>, <strong>Wrecking Ball</strong> &amp; <strong>Spin</strong> (Dec 14 Trello cards, <em>In Development</em>), upcoming <strong>Cooking</strong> system, snow-covered map, free gifts, community accessories &amp; 8 snowmen objective.
-          </p>
         </div>
-        <span class="px-4 py-2.5 rounded-xl bg-sky-500 text-slate-950 font-black text-xs shrink-0 text-center">
-          View Preview Hub &rarr;
+        <span class="px-4 py-2.5 rounded-xl bg-amber-500 text-slate-950 font-black text-xs shrink-0 text-center">
+          Open SBR Guide &rarr;
         </span>
       </a>
 

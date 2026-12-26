@@ -2,26 +2,50 @@ import type { Code } from '../types';
 
 export const codes: Code[] = [
   {
+    code: 'ITSCHRISTMAS',
+    reward: '5x Bizarre Arrows & 5,000 Dalas',
+    status: 'Active',
+    isNew: true,
+    isNewServerOnly: false,
+    addedDate: '2026-12-25',
+    lastCheckedDate: '2026-12-26',
+    evidenceSource: 'Official Developer Trello (Active Codes List & 12/24/26 SBR UPDATE Changelog)',
+    notes: 'New Christmas & SBR UPDATE (Update 3) code listed on the official Trello on December 25, 2026. Grants 5 Bizarre Arrows and 5,000 Dalas—ideal for rolling Pinnacle Stands.'
+  },
+  {
+    code: 'STEELBLOCKRUN',
+    reward: '1x Corpse Part & 50 SBR Bucks',
+    status: 'Active',
+    isNew: true,
+    isNewServerOnly: false,
+    addedDate: '2026-12-25',
+    lastCheckedDate: '2026-12-26',
+    evidenceSource: 'Official Developer Trello (Active Codes List & 12/24/26 SBR UPDATE Changelog)',
+    notes: 'New Steel Block Run (SBR UPDATE / Update 3) code listed on the official Trello on December 25, 2026. Grants 1 Corpse Part and 50 SBR Bucks. Requires main storyline completion to redeem.'
+  },
+  {
     code: '300KLIKESWOW',
     reward: '4x Lucky Arrows, 2,500 Dalas & 30 Minutes of 2x Dalas',
-    status: 'Active',
+    status: 'Expired',
     isNew: false,
     isNewServerOnly: false,
     addedDate: '2026-12-06',
-    lastCheckedDate: '2026-12-19',
-    evidenceSource: 'Official Developer Trello (Codes List & 06/12/2026 UPDATE 2 Card)',
-    notes: 'Existing UPDATE 2 code released December 5, 2026 UTC (not a new Christmas code). Re-verified active on December 19, 2026. The Roblox game page still displays "NEXT CODE AT 300K LIKES!" at 287,960 upvotes (12,040 remaining).'
+    expiryDate: '2026-12-25',
+    lastCheckedDate: '2026-12-26',
+    evidenceSource: 'Official Developer Trello (Moved below Expired Codes divider on Dec 25, 2026)',
+    notes: 'UPDATE 2 promo code released December 5, 2026 UTC. Moved to Expired Codes on the official Trello when the SBR UPDATE (Update 3) launched. Note: the actual Roblox 300K likes milestone stood at 299,902 / 300,000 on December 26, 2026 (98 likes remaining).'
   },
   {
     code: 'WEATHERREPORT',
     reward: '2x Bizarre Arrows & 30 Minutes of 2x EXP',
-    status: 'Active',
+    status: 'Expired',
     isNew: false,
     isNewServerOnly: false,
     addedDate: '2026-12-06',
-    lastCheckedDate: '2026-12-19',
-    evidenceSource: 'Official Developer Trello (Codes List & 06/12/2026 UPDATE 2 Card)',
-    notes: 'Existing UPDATE 2 code released December 5, 2026 UTC (not a new Christmas code). Re-verified active on December 19, 2026—grants 2 Bizarre Arrows and 30m 2x EXP toward the Level 100 / 300 SP cap.'
+    expiryDate: '2026-12-25',
+    lastCheckedDate: '2026-12-26',
+    evidenceSource: 'Official Developer Trello (Moved below Expired Codes divider on Dec 25, 2026)',
+    notes: 'UPDATE 2 promo code released December 5, 2026 UTC. Moved to Expired Codes on the official Trello when the SBR UPDATE (Update 3) launched.'
   },
   {
     code: 'IMSORRYBANDITS',

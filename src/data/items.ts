@@ -21,7 +21,7 @@ export const items: Item[] = [
     "name": "Lucky Arrow",
     "category": "Arrow",
     "description": "An enriched, polished Stand Arrow that completely filters out Rare Stands. Guarantees Epic rarity or higher, matching the odds of at least one Pinnacle in 3 standard rolls (1.5%).",
-    "obtainMethod": "Crafted at Big Chop's Workbench with 3x Mysterious Arrows, purchased from Train/Highway Star Shops (17 Tokens), Nijimura House Shop (21 Tokens), 77 Rings Shop (40 Tokens), Number One quest, and active promo code 300KLIKESWOW (+4 Lucky Arrows; legacy 300KMEMBERS! expired in UPDATE 2).",
+    "obtainMethod": "Crafted at Big Chop's Workbench with 3x Mysterious Arrows, purchased from Train/Highway Star Shops (17 Tokens), Nijimura House Shop (21 Tokens), 77 Rings Shop (40 Tokens), Number One quest, and former code 300KLIKESWOW (expired Dec 25, 2026).",
     "image": "/images/arrows/lucky-arrow.webp",
     "rarity": "Legendary",
     "sellPrice": "$25,000 Dalas",
@@ -36,7 +36,7 @@ export const items: Item[] = [
     "name": "Bizarre Arrow",
     "category": "Arrow",
     "description": "The premier summon artifact in STAND OUT. Delivers a 4.4% Pinnacle rate (matching 9 regular arrows) and completely excludes both Rare and Epic pools.",
-    "obtainMethod": "Crafted at Big Chop's Workbench with 9x Mysterious Arrows, purchased from Train/Highway Star Shops (33 Tokens), Nijimura House Shop (63 Tokens), 77 Rings Shop (80 Tokens), Number One quest, and active promo code WEATHERREPORT (+2 Bizarre Arrows; legacy IMSORRYBANDITS / 300KMEMBERS! expired in UPDATE 2).",
+    "obtainMethod": "Crafted at Big Chop's Workbench with 9x Mysterious Arrows, purchased from Train/Highway Star Shops (33 Tokens), Nijimura House Shop (63 Tokens), 77 Rings Shop (80 Tokens), Number One quest, and active promo code ITSCHRISTMAS (+5 Bizarre Arrows; legacy WEATHERREPORT expired Dec 25, 2026).",
     "image": "/images/arrows/bizarre-arrow.webp",
     "rarity": "Pinnacle",
     "sellPrice": "$75,000 Dalas",
@@ -341,7 +341,7 @@ export const items: Item[] = [
     "name": "Mysterious Geode",
     "category": "Arrow",
     "description": "A heavy obsidian-like crystal stone, warm to the touch. Crush it to awaken exclusively from the 9 Part 9 (The JOJOLands) Arrow Stands at equal ~11.11% odds per Stand.",
-    "obtainMethod": "Crafted at Big Chop's Garden Workbench using 15x Arrow Parts.",
+    "obtainMethod": "No longer craftable as of the Dec 24, 2026 SBR UPDATE (Update 3). Now drops from Eliminations, daily quests, and bounties.",
     "image": "/images/items/mysterious-rock.webp",
     "rarity": "Rare",
     "sellPrice": "$1,500 Dalas",
@@ -397,7 +397,7 @@ export const items: Item[] = [
     "name": "2x EXP Booster (1 Hour)",
     "category": "Consumable",
     "description": "Experience booster granting double EXP gains to help push toward the UPDATE 2 Level 100 cap (300 SP). Note: Standalone 2x boosters were removed from the Robux Shop in UPDATE 1.5 (November 29, 2026) due to Roblox platform rules, though active boosters remain obtainable via codes, Starter Pack, and Rokakaka crafting.",
-    "obtainMethod": "Active promo code WEATHERREPORT (30 minutes 2x EXP in UPDATE 2), Starter Pack (399 Robux), Ranked Shop, or Rokakaka booster crafting (standalone Robux shop purchase removed Nov 29).",
+    "obtainMethod": "Former promo code WEATHERREPORT (expired Dec 25, 2026), Starter Pack (399 Robux), Ranked Shop, or Rokakaka booster crafting (standalone Robux shop purchase removed Nov 29).",
     "image": "/images/items/2x-exp-booster.webp",
     "rarity": "Epic",
     "sellPrice": "$5,000 Dalas",
@@ -411,7 +411,7 @@ export const items: Item[] = [
     "name": "2x Dalas Coin Booster (1 Hour)",
     "category": "Consumable",
     "description": "Dalas coin booster doubling eligible income. Note: Standalone 2x boosters were removed from the Robux Shop in UPDATE 1.5 (November 29, 2026), while UPDATE 2 promo code rewards (300KLIKESWOW), Starter Pack, and Roka booster crafting keep the buff active.",
-    "obtainMethod": "Active promo code 300KLIKESWOW (30 minutes 2x Dalas in UPDATE 2), Starter Pack (399 Robux), or Rokakaka booster crafting (standalone Robux shop purchase removed Nov 29).",
+    "obtainMethod": "Former promo code 300KLIKESWOW (expired Dec 25, 2026), Starter Pack (399 Robux), or Rokakaka booster crafting (standalone Robux shop purchase removed Nov 29).",
     "image": "/images/items/2x-coins-booster.webp",
     "rarity": "Epic",
     "sellPrice": "$5,000 Dalas",
@@ -509,6 +509,79 @@ export const items: Item[] = [
       "Dedicated Weapon Slot spear (usable alongside Pure Stands): Spear Strikes M1 deal 3 / 3 / 4 base damage (7.2 / 7.2 / 9.6 at full Strength), and M2 deals 6 base (14.4 max).",
       "Ihe Stab (17s CD): Thrusts the spear into a target and wrenches it back out for 6 base damage (14.4 max Strength) with knockback and ragdoll; blockable and parriable.",
       "Ihe Throw (24s CD): Hurls the spear (4 base -> 9.6 max) to impale the first enemy hit (returns automatically if left, or walk over misses to reclaim); hold Rip-out nearby to yank it free for 5.5 base (13.2 max) ragdoll damage. Dec 8–10 hotfixes fixed Pluck/Ihe overlap with weapon Stands and blocked swapping weapons while in combat."
+    ]
+  },
+  {
+    "slug": "corpse-part",
+    "name": "Corpse Part",
+    "category": "Arrow",
+    "description": "Key Part 7 relic introduced in the December 24, 2026 SBR UPDATE (Update 3). Used to roll Part 7 Stands (including Tusk Act 1 and D4C) and required for Tusk’s Act 1–3 Gyro Zeppeli evolution questline.",
+    "obtainMethod": "Free code STEELBLOCKRUN (1x Corpse Part + 50 SBR Bucks; storyline completion required), Steel Block Run race rewards, or purchased from Lucy Steel in the SBR hub using SBR Bucks.",
+    "image": "/images/guides/steel-block-run.webp",
+    "rarity": "Pinnacle",
+    "sellPrice": "Not Listed",
+    "uses": [
+      "Primary summoning relic for Part 7 Steel Block Run Stands such as Tusk Act 1 and D4C.",
+      "Required to be merged during Steel Block Run races to progress Gyro Zeppeli’s Tusk Act 1, Act 2, and Act 3 quest steps.",
+      "Claim 1 free Corpse Part with active promo code STEELBLOCKRUN (requires storyline completion)."
+    ]
+  },
+  {
+    "slug": "sbr-bucks",
+    "name": "SBR Bucks",
+    "category": "Consumable",
+    "description": "Dedicated currency for the Steel Block Run (SBR) mode launched December 24, 2026. Spent inside the SBR hub (such as Lucy Steel’s shop) for Corpse Parts and event supplies.",
+    "obtainMethod": "Earned by participating in and placing in Steel Block Run stages, plus 50 free SBR Bucks from active promo code STEELBLOCKRUN (requires storyline completion).",
+    "image": "/images/guides/sbr-update-3-banner.webp",
+    "rarity": "Special Currency",
+    "sellPrice": "Currency",
+    "uses": [
+      "Currency for Steel Block Run vendors including Lucy Steel (Corpse Parts).",
+      "Rewards accumulate across SBR race participation and final standings."
+    ]
+  },
+  {
+    "slug": "snowblocks",
+    "name": "Snowblocks",
+    "category": "Consumable",
+    "description": "Limited-time Christmas Event currency introduced in Santa’s Mayhem (Dec 24, 2026 SBR UPDATE). Earned by participating in world events, bosses, and holiday activities.",
+    "obtainMethod": "Earned from world events, bosses, and Christmas Event activities during Santa’s Mayhem (official 12/24/26 changelog).",
+    "image": "/images/guides/christmas-event-banner.webp",
+    "rarity": "Event Currency",
+    "sellPrice": "Event Only",
+    "uses": [
+      "Traded at Santa Hubert (Christmas Event NPC) for limited-time holiday rewards.",
+      "Can be used alongside gifting options at Santa Hubert to send nice or naughty gifts to friends."
+    ]
+  },
+  {
+    "slug": "pick-any-beta-stand-chip",
+    "name": "Pick Any Beta Stand Chip",
+    "category": "Stand Chip",
+    "description": "Special limited-time holiday reward offered by Santa Hubert during the Christmas Event (Santa’s Mayhem, Dec 24, 2026). Lets players pick a Stand chip from the beta-era roster.",
+    "obtainMethod": "Available for a limited time at Santa Hubert during the Christmas Event (confirmed verbatim in the official 12/24/26 SBR UPDATE changelog).",
+    "image": "/images/guides/christmas-event-banner.webp",
+    "rarity": "Limited Event",
+    "sellPrice": "Untradable / Limited",
+    "uses": [
+      "Official 12/24/26 changelog: \"GET A PICK ANY BETA STAND CHIP AT SANTA HUBERT ! MERRY CHRISTMAS ! (LIMITED TIME)\".",
+      "Does not grant newly launched SBR/Part 7 Stands such as Tusk or D4C."
+    ]
+  },
+  {
+    "slug": "candy-cane-hammer",
+    "name": "Candy Cane Hammer",
+    "category": "Consumable",
+    "description": "A giant candy cane hammer wrapped in Christmas lights, added as a Weapon in the December 24, 2026 SBR UPDATE (Update 3). Features Jingle Smash, Santa’s Gift throw, and the Sweet Tooth self-heal passive.",
+    "obtainMethod": "Christmas Event weapon (official Trello Weapons card added Dec 25, 2026; check Santa Hubert during Santa’s Mayhem).",
+    "image": "/images/items/candy-cane-hammer.webp",
+    "rarity": "Seasonal Weapon",
+    "sellPrice": "Event Weapon",
+    "uses": [
+      "Hammer Strikes: M1 deals 2.75 base (5.83 max Str); M2 deals 8 base (16.96 max Str) and breaks walls/props. 80% Strength / 20% Ability scaling. M1s & Santa’s Gift deal +50% posture damage (up to +125% with Strength).",
+      "Jingle Smash: Charged upward swing (11–31 dmg, +50% at full charge with hyperarmor). Breaks guard and launches grounded foes; Perfect Block stops it.",
+      "Santa’s Gift: Throw hammer through foes (7–22 dmg, 80% Str / 20% Abil); walk over to reclaim.",
+      "Passive (Sweet Tooth): Heavy/last M1/Jingle Smash/Santa’s Gift break candy chunks off (up to 3 missing, -10% dmg each). Pick up and eat chunks to heal 10 HP and restore the piece immediately."
     ]
   }
 ];

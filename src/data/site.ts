@@ -52,7 +52,7 @@ export const siteConfig: {
       label: 'Stands',
       href: '/stands/',
       children: [
-        { label: 'All Stands Database', href: '/stands/', desc: '59 documented Stands (56 live) + 18 unreleased dev cards' },
+        { label: 'All Stands Database', href: '/stands/', desc: '65 documented Stands (62 live incl. Part 7 SBR) + watchlist' },
         { label: 'Best Stands by Role', href: '/best-stands/', desc: 'Top PvP 1v1, Raids, PvE & Starter recommendations' },
         { label: 'Stand Evolution Guide', href: '/guides/evolve-stands/', desc: 'SPTW & TWAU awakening requirements' },
         { label: 'Arrows & Drop Rates', href: '/stand-arrows/', desc: 'Mysterious, Lucky, Bizarre & Focus rates' },
@@ -75,14 +75,14 @@ export const siteConfig: {
       href: '/items/',
       children: [
         { label: 'Status Effects Wiki (81)', href: '/status-effects/', desc: 'Buffs, Debuffs, Elemental & Limb Injury database' },
-        { label: 'Items & Materials (35)', href: '/items/', desc: 'Part 6 Arrow, Ihe, Pluck, Consumables & Boss drops' },
+        { label: 'Items & Materials (40)', href: '/items/', desc: 'Corpse Part, SBR Bucks, Candy Cane Hammer, Part 6 Arrow & Ihe' },
         { label: 'Catalog & Supporter Perks', href: '/catalog/', desc: '7 Creator ranks, Builder rule & Heaven\'s Door Prime' },
         { label: 'Stats & Ability Scaling', href: '/stats/', desc: 'Max Level 100 scaling, 300 SP & Archive caps' },
         { label: 'Quests & NPC Directory (87)', href: '/quests/', desc: 'Fashionista, Clean Business, 54 Chapters & Bounties' },
         { label: 'Rokakaka Mutations', href: '/rokakaka/', desc: 'Stand reset mechanics & 33 mutations' },
         { label: 'Accessories & Sets', href: '/accessories/', desc: 'Dec 9 Trello stats, 2-piece sets & Back Ointment' },
         { label: 'Gardening System', href: '/gardening/', desc: 'Crops, soil, watering & greenhouse' },
-        { label: 'Sub-Abilities & Styles', href: '/sub-abilities/', desc: 'Hamon (Zeppeli Ctrl), Vampire & Stand Proud' },
+        { label: 'Sub-Abilities & Styles', href: '/sub-abilities/', desc: 'Spin (Gyro Zeppeli), Hamon, Vampire & Stand Proud' },
         { label: 'Badges Database (3)', href: '/badges/', desc: 'LEGENDARY Top 10, BETA #3 & DAY ONE badges' },
         { label: 'Gang System & Territory', href: '/gang-wars/', desc: 'Shotgun traps, 3rd Plot, baseless raids & perks' },
         { label: 'Gamepasses & Shop', href: '/gamepasses/', desc: 'Part 6 Bundle, Robux Slot 3 & Builder Quest' }
@@ -103,7 +103,7 @@ export const siteConfig: {
       label: 'Guides',
       href: '/guides/',
       children: [
-        { label: 'Steel Block Run & Xmas', href: '/steel-block-run/', desc: 'Upcoming Part 7 preview: Tusk, D4C, Spin & Wrecking Ball' },
+        { label: 'Steel Block Run & Xmas', href: '/steel-block-run/', desc: 'LIVE UPDATE 3 guide: SBR mode, Tusk, D4C, Spin & Santa Hubert' },
         { label: 'Guides Hub (49)', href: '/guides/', desc: 'All walkthroughs and progression guides' },
         { label: 'Fashionista Quest (Meryl)', href: '/guides/to-become-a-fashionista/', desc: '13-step IKO IKO Builder & Pink Dark Boy guide' },
         { label: 'Ghost Research (+10%)', href: '/guides/ghost-research/', desc: 'Yellow Temperance, Tubular Bells & Smoke targets' },
@@ -154,7 +154,7 @@ export const siteConfig: {
         { label: 'Stand Out Codes', href: '/codes/' },
         { label: 'Stand Out Badges (3)', href: '/badges/' },
         { label: 'Status Effects Wiki (81)', href: '/status-effects/' },
-        { label: 'Items & Materials (35)', href: '/items/' },
+        { label: 'Items & Materials (40)', href: '/items/' },
         { label: 'Catalog Ranks & Rewards', href: '/catalog/' },
         { label: 'Stats & Ability Scaling', href: '/stats/' },
         { label: 'Quests & NPC Directory', href: '/quests/' },

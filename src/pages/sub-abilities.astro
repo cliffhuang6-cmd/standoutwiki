@@ -7,10 +7,10 @@ import AdNative from '../components/ads/AdNative.astro';
 ---
 
 <Layout
-  title="Stand Out Sub-Abilities, Pure Stand Mode & Weapons | Stand Out Wiki"
-  description="Master Sub-Abilities & Pure Stand combat in Roblox STAND OUT (updated Dec 19, 2026). Compare Hamon (Zeppeli Kick & Ctrl climb), Vampire (Ranked corpse change), Stand Proud, and upcoming Spin / Rock Human cards."
+  title="Stand Out Sub-Abilities – Spin (NEW), Hamon, Vampire & Pure Stand | Stand Out Wiki"
+  description="Master all live Sub-Abilities in Roblox STAND OUT (updated Dec 26, 2026 SBR UPDATE): Gyro Zeppeli's new Spin fighting style (full moveset & questline), Hamon (Jonathan Dec 24 balance), Vampire & Stand Proud."
   canonicalPath="sub-abilities"
-  dateModified="2026-12-19"
+  dateModified="2026-12-26"
   breadcrumbs={[{ label: 'Sub-Abilities' }]}
   schemaType="CollectionPage"
 >
@@ -39,8 +39,43 @@ import AdNative from '../components/ads/AdNative.astro';
       </div>
     </div>
 
-    <!-- The Two Core Disciplines -->
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+    <!-- The Three Core Disciplines -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+      <!-- Spin Card (NEW - LIVE) -->
+      <div class="bg-white rounded-3xl border-2 border-emerald-400 p-7 shadow-sm flex flex-col justify-between hover:border-emerald-500 transition-all">
+        <div>
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-900 flex items-center justify-center font-black text-2xl">
+              🌀
+            </div>
+            <span class="px-2.5 py-0.5 rounded-full bg-emerald-600 text-white text-[10px] font-black uppercase">NEW • LIVE</span>
+          </div>
+          <span class="text-xs font-black uppercase tracking-wider text-emerald-700">Part 7 Rotational Art</span>
+          <h2 class="text-2xl font-black text-slate-900 mt-1">Spin (Gyro Zeppeli)</h2>
+          <p class="text-xs text-slate-600 leading-relaxed mt-2.5">
+            Added in the <strong>Dec 24, 2026 SBR UPDATE</strong>. Learn Spin from <strong>Gyro Zeppeli</strong> in San Diego for <strong>1,000 Dalas</strong> plus 4 training trials. Harness twin steel blocks for ranged pokes, Environmental bursts, healing, and <em>Spinsengan</em>.
+          </p>
+          <div class="mt-4 space-y-1.5 text-xs text-slate-700">
+            <div class="flex items-center gap-2 font-semibold">
+              <span class="text-emerald-500 font-bold">✓</span>
+              <span>+15% fist/Stand M1 dmg &amp; +80% block dmg at full Spin</span>
+            </div>
+            <div class="flex items-center gap-2 font-semibold">
+              <span class="text-emerald-500 font-bold">✓</span>
+              <span>Spin Rejuvenation heals 15 HP &amp; cuts 10s off Infinite Spin</span>
+            </div>
+          </div>
+        </div>
+        <div class="mt-6 pt-4 border-t border-slate-100">
+          <a
+            href="#spin"
+            class="block w-full py-3 bg-emerald-600 hover:bg-emerald-500 text-white text-center font-extrabold text-xs rounded-xl shadow-xs transition-colors"
+          >
+            Jump to Full Spin Moveset ↓
+          </a>
+        </div>
+      </div>
+
       <!-- Hamon Card -->
       <div class="bg-white rounded-3xl border border-slate-200 p-8 shadow-sm flex flex-col justify-between hover:border-amber-400 transition-all">
         <div>
@@ -110,6 +145,75 @@ import AdNative from '../components/ads/AdNative.astro';
       </div>
     </div>
 
+    <!-- FULL LIVE SPIN SECTION -->
+    <section id="spin" class="bg-slate-900 text-white rounded-3xl border border-emerald-700/60 p-6 md:p-8 shadow-xl mb-14 scroll-mt-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start mb-6">
+        <div class="lg:col-span-8">
+          <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-xs font-black uppercase tracking-wider mb-3">
+            LIVE IN SBR UPDATE • Official Trello Data
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-black">Spin Sub-Ability Guide (Gyro Zeppeli)</h2>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mt-2">
+            <em>“Hey, don’t touch it! It’s still spinning!”</em> — Passed down in Gyro Zeppeli’s family for generations. Visit <strong>Gyro Zeppeli</strong> in <strong>San Diego</strong> (Steel Block Run hub), pay <strong>1,000 Dalas</strong>, and complete his 4-trial questline to unlock Spin permanently.
+          </p>
+          <div class="mt-4 p-4 rounded-2xl bg-slate-800/80 border border-slate-700 text-xs text-slate-200 space-y-1.5">
+            <div class="font-black text-emerald-300 uppercase tracking-wider text-[11px] mb-1">4-Stage Unlock Questline</div>
+            <p><strong>1. The Block:</strong> Touch Gyro’s spinning block in San Diego and hit 5 key strikes in a row.</p>
+            <p><strong>2. The Cork:</strong> Keep a cork spinning in your palm for 3 minutes (prompt every 6s; miss resets).</p>
+            <p><strong>3. Don’t Tell The Muscles:</strong> Draw closed squares for 10 horse charges (leave open on the 2 fakes).</p>
+            <p><strong>4. Final Test:</strong> Complete 1 Bounty Board quest + knock out 1 rider in SBR using only Gyro’s steel blocks (prompt every 30s).</p>
+          </div>
+        </div>
+        <div class="lg:col-span-4">
+          <div class="rounded-2xl overflow-hidden border border-white/15 bg-slate-950">
+            <img
+              src="/images/guides/spin-sub-ability.webp"
+              alt="Spin Sub-Ability pose in Roblox STAND OUT SBR UPDATE"
+              width="750"
+              height="747"
+              loading="lazy"
+              class="w-full h-auto object-cover"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs leading-relaxed">
+        <div class="p-4 rounded-2xl bg-slate-800/90 border border-slate-700">
+          <h3 class="font-black text-emerald-300 text-sm">Spin Charge</h3>
+          <p class="text-slate-300 mt-1">Hold for 6 swipes (~3s) to fill the bar (drains over 32.5s). Full bar: blocks hit <strong>+80% harder</strong>, fly <strong>3x faster</strong> with slight aim correction, bigger Environmental Spin, and up to <strong>+15%</strong> fist/Stand M1 damage.</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-slate-800/90 border border-slate-700">
+          <h3 class="font-black text-emerald-300 text-sm">Throw Block (2.2s CD per hand)</h3>
+          <p class="text-slate-300 mt-1">Damage: <strong>2.5–4.5</strong> (up to <strong>10.6</strong> at max Ability); scales with distance up to 200 studs (<strong>4–7.2</strong>, up to <strong>17</strong> at max Ability). Headshots deal <strong>+50% damage</strong>. Recall stuck blocks with M3 after 3s.</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-slate-800/90 border border-slate-700">
+          <h3 class="font-black text-emerald-300 text-sm">Guided Spin (Ctrl, Stand off)</h3>
+          <p class="text-slate-300 mt-1">Bend the block’s flight path right after throwing; press Ctrl again to recall. Uses the same blocks and deals the same damage as Throw Block.</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-slate-800/90 border border-slate-700">
+          <h3 class="font-black text-emerald-300 text-sm">Environmental Spin (&gt;20% Spin)</h3>
+          <p class="text-slate-300 mt-1">Bursts terrain to ragdoll foes (even around corners/downed) or twists/slams loose props &amp; Diamond Walls. Burst deals 0 dmg; slam deals <strong>9</strong> (up to <strong>21.3</strong> at max Ability). Perfect Block stops it.</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-slate-800/90 border border-slate-700">
+          <h3 class="font-black text-emerald-300 text-sm">Spin Rejuvenation</h3>
+          <p class="text-slate-300 mt-1">Tap to throw (heals whoever it hits for <strong>15 HP</strong>, incl. enemies!) or hold to heal yourself <strong>15 HP</strong>. Fixes injuries/missing limbs (40% self / 100% hit part / 50% adjacent / 25% rest) and <strong>cuts 10s off Tusk Act 4’s Infinite Spin</strong>.</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-slate-800/90 border border-emerald-700/60">
+          <h3 class="font-black text-amber-300 text-sm">EX: Spin Infusion</h3>
+          <p class="text-slate-300 mt-1">M1s gain <strong>+1 base damage</strong> even at empty Spin; up to <strong>+30% more</strong> as Spin fills while twisting hit limbs. Free toggle off.</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-slate-800/90 border border-emerald-700/60">
+          <h3 class="font-black text-amber-300 text-sm">EX: Spinsengan</h3>
+          <p class="text-slate-300 mt-1">Unblockable close-range grab (Perfect Block stops it) with hyperarmor until recovery. Damage: <strong>7–11</strong> (up to <strong>26</strong> at max Ability). Chain with Environmental Spin!</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-slate-800/90 border border-emerald-700/60">
+          <h3 class="font-black text-amber-300 text-sm">EX: Spin Counter</h3>
+          <p class="text-slate-300 mt-1">1s counter stance against enemies within 14 studs—pulls them in and punches Spin into them for combo follow-ups. Damage: <strong>7–11</strong> (up to <strong>23.6</strong> at max Ability). Doesn’t work on bosses/hyperarmor.</p>
+        </div>
+      </div>
+    </section>
+
     <AdNative pageType="longSystemGuide" className="my-10" />
 
     <!-- Pure Stand Mode & Weapon Slot + Pluck Updates (UPDATE 2) -->
@@ -119,9 +223,9 @@ import AdNative from '../components/ads/AdNative.astro';
         <span>•</span>
         <span>Pure Stand Mode + Weapon Slot</span>
       </div>
-      <h2 class="text-2xl font-black text-slate-900">Pure Stand Mode, Dedicated Weapon Slot &amp; Sub-Ability Updates</h2>
+      <h2 class="text-2xl font-black text-slate-900">Pure Stand Mode, Dedicated Weapon Slot &amp; Dec 24 Sub-Ability Changes</h2>
       <p class="text-xs text-slate-600 leading-relaxed mt-2">
-        <strong>UPDATE 2 (Dec 5–10, 2026)</strong> completely changed build flexibility by separating weapons like <strong>Pluck</strong> and the <strong>Ihe</strong> spear into a dedicated <strong>Weapon Slot</strong> (note Dec 8–10 hotfixes blocked swapping weapons mid-combat and fixed Pluck/Ihe overlapping with weapon Stands) alongside <strong>Universal Stand Mode</strong> and <strong>Stand Proud</strong> (5% Normal / 10% Hard Mode drop or <strong>90 Tokens</strong> in Tropical Underworld Shop: <strong>30 HP Heal, +20% Damage, +15% Damage Resistance, 13% CDR, +15% Dash</strong> for 30s + 25s/bar; Dec 8–10 fixed Stand Proud on Notorious B.I.G.). Meanwhile, <strong>Zeppeli Hamon</strong> gained a <strong>Ctrl wall-climb toggle</strong> while charged, and status interactions link directly to our <a href="/status-effects/" class="underline font-bold text-sky-700">81 Status Effects Wiki</a> and <a href="/guides/pure-stand-mode/" class="underline font-bold text-purple-700">Pure Stand Mode Guide</a>.
+        <strong>Dec 24 SBR UPDATE Balance Notes:</strong> On <strong>Jonathan Hamon</strong>, <em>Scarlet Overdrive</em> is now perfect blockable, and <em>Sunlight Yellow Overdrive</em> waits <strong>0.3 seconds</strong> before gaining armor (matching Stand barrages). On <strong>Vampire</strong>, Body Steal works properly on dead corpses and costs <strong>1 less EX</strong>. On <strong>Pluck</strong>, Silver Metal Overdrive guard-break stun was fixed to stop unintended combo extensions and ability base damage was slightly lowered. Status interactions link directly to our <a href="/status-effects/" class="underline font-bold text-sky-700">81 Status Effects Wiki</a> and <a href="/guides/pure-stand-mode/" class="underline font-bold text-purple-700">Pure Stand Mode Guide</a>.
       </p>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6 text-xs text-slate-600 leading-relaxed">
@@ -169,19 +273,10 @@ import AdNative from '../components/ads/AdNative.astro';
       <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-xs font-bold mb-3 border border-amber-200">
         <span>Trello &amp; Rumor Verification</span>
         <span>•</span>
-        <span>Status as of Dec 19, 2026</span>
+        <span>Status as of Dec 26, 2026</span>
       </div>
-      <h2 class="text-2xl font-black text-slate-900 mb-4">Upcoming &amp; Unconfirmed Sub-Abilities (Spin, Rock Human &amp; Cyborg)</h2>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs text-slate-600 leading-relaxed">
-        <div class="p-5 rounded-2xl bg-sky-50/70 border border-sky-200">
-          <div class="flex items-center justify-between mb-2">
-            <h3 class="font-extrabold text-sm text-slate-900">Spin (Part 7)</h3>
-            <span class="px-2 py-0.5 rounded bg-sky-200 text-sky-900 font-bold text-[10px] uppercase">In Development</span>
-          </div>
-          <p>
-            Added to the official Trello <em>"Unfinished / In Testing / Reworking"</em> list on December 14, 2026 alongside Tusk, D4C, and Wrecking Ball. Currently a name-only card with no confirmed trainer, moveset, or release date. <a href="/steel-block-run/#spin" class="text-sky-800 font-bold underline">View Spin preview →</a>
-          </p>
-        </div>
+      <h2 class="text-2xl font-black text-slate-900 mb-4">Other Tracked &amp; Unconfirmed Sub-Abilities (Rock Human &amp; Cyborg)</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs text-slate-600 leading-relaxed">
 
         <div class="p-5 rounded-2xl bg-amber-50/60 border border-amber-200">
           <div class="flex items-center justify-between mb-2">
@@ -199,7 +294,7 @@ import AdNative from '../components/ads/AdNative.astro';
             <span class="px-2 py-0.5 rounded bg-slate-200 text-slate-700 font-bold text-[10px] uppercase">Not Confirmed in STAND OUT</span>
           </div>
           <p>
-            Despite frequent community searches, <strong>Cyborg does not exist on the official STAND OUT Trello or in UPDATE 2 patch notes as of December 19, 2026</strong>. Players searching for Cyborg are often confusing STAND OUT with other Roblox JoJo titles (such as <em>Bizarre Lineage</em> or <em>YBA</em>).
+            Despite frequent community searches, <strong>Cyborg does not exist on the official STAND OUT Trello or in UPDATE 2 patch notes as of December 26, 2026</strong>. Players searching for Cyborg are often confusing STAND OUT with other Roblox JoJo titles (such as <em>Bizarre Lineage</em> or <em>YBA</em>).
           </p>
         </div>
       </div>

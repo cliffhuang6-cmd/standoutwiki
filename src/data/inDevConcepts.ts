@@ -23,30 +23,28 @@ export interface InDevConcept {
  * probability calculators, or the live playable Stand count.
  */
 export const inDevConcepts: InDevConcept[] = [
-  // --- Dec 14, 2026 Part 7 Additions (4 name-only Trello cards) ---
+  // --- Dec 2026 Rework & Part 7 Watchlist (Tusk, D4C, Spin & Steel Block Run LAUNCHED Dec 24!) ---
   {
-    id: 'tusk',
-    name: 'Tusk',
+    id: 'yellow-temperance-revamp',
+    name: 'Yellow Temperance Revamp',
     category: 'Stand',
-    jojoPart: 'Part 7 — Steel Ball Run',
-    status: 'In Development',
-    addedOrUpdated: '2026-12-14',
-    tag: 'Dec 14 Trello Preview • Pinnacle',
-    rarityPreview: 'Pinnacle (Preview Card)',
-    note: 'Name-only card added to the official Unfinished / In Testing / Reworking list on December 14, 2026 ahead of the Steel Block Run & Christmas preview. No moveset, damage, drop rate, or obtainment method is confirmed yet.',
-    href: '/steel-block-run/#tusk',
+    jojoPart: 'Part 3 — Stardust Crusaders',
+    status: 'In Testing',
+    addedOrUpdated: '2026-12-20',
+    tag: 'Reworked Dec 24 • Trello Doc Pending',
+    note: 'Official 12/24/26 SBR UPDATE changelog confirms Yellow Temperance was reworked. Studio Umbra’s Trello "Yellow Temperance Revamp" card still has no published move text as of Dec 26, 2026.',
+    href: '/stands/yellow-temperance/',
   },
   {
-    id: 'd4c',
-    name: 'Dirty Deeds Done Dirt Cheap (D4C)',
+    id: '200-balloons-revamp',
+    name: '200 Balloons Revamp (Maybe)',
     category: 'Stand',
-    jojoPart: 'Part 7 — Steel Ball Run',
-    status: 'In Development',
-    addedOrUpdated: '2026-12-14',
-    tag: 'Dec 14 Trello Preview • Pinnacle',
-    rarityPreview: 'Pinnacle (Preview Card)',
-    note: 'Name-only card added to the official Unfinished / In Testing / Reworking list on December 14, 2026 alongside the Steel Block Run & Christmas Event preview. Not yet playable or rollable.',
-    href: '/steel-block-run/#d4c',
+    jojoPart: 'Part 9 — The JOJOLands',
+    status: 'In Testing',
+    addedOrUpdated: '2026-12-20',
+    tag: 'Dec 20 Trello Watchlist',
+    note: 'Placeholder card added to the official Unfinished / In Testing / Reworking list on December 20, 2026. Marked "(Maybe)" with no confirmed changes yet.',
+    href: '/stands/200-balloons/',
   },
   {
     id: 'wrecking-ball',
@@ -56,33 +54,11 @@ export const inDevConcepts: InDevConcept[] = [
     status: 'In Development',
     addedOrUpdated: '2026-12-14',
     tag: 'Dec 14 Trello Preview • Part 7',
-    note: 'Name-only Part 7 concept card added on December 14, 2026 to Unfinished / In Testing / Reworking. Final item/ability classification, moves, and unlock method remain unconfirmed.',
-    href: '/steel-block-run/#wrecking-ball',
-  },
-  {
-    id: 'spin',
-    name: 'Spin',
-    category: 'Sub-Ability',
-    jojoPart: 'Part 7 — Steel Ball Run',
-    status: 'In Development',
-    addedOrUpdated: '2026-12-14',
-    tag: 'Dec 14 Trello Preview • Part 7 Style',
-    note: 'Name-only Part 7 rotational style card added on December 14, 2026 to Unfinished / In Testing / Reworking. Trainers, quest steps, and skill interactions are not yet published.',
-    href: '/steel-block-run/#spin',
-  },
-
-  // --- Previously Tracked Trello Cards (14 baseline cards) ---
-  {
-    id: 'steel-block-run',
-    name: 'Steel Block Run',
-    category: 'Event / Mode',
-    jojoPart: 'Part 7 — Steel Ball Run',
-    status: 'In Testing',
-    addedOrUpdated: '2026-12-07',
-    tag: 'Official Roblox Event • Date TBA',
-    note: 'Renamed from Steel Ball Run to Steel Block Run on the official Trello board (Dec 7) and listed on Roblox as the upcoming holiday event ("STEEL BLOCK RUN — AND CHRISTMAS EVENT!"). Exact launch time remains TBA.',
+    note: 'Name-only Part 7 concept card added on December 14, 2026 to Unfinished / In Testing / Reworking. Not listed as released in the 12/24/26 SBR UPDATE changelog; final classification remains unconfirmed.',
     href: '/steel-block-run/',
   },
+
+  // --- Previously Tracked Trello Cards ---
   {
     id: 'hierophant-green',
     name: 'Hierophant Green',

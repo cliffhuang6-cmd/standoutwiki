@@ -37,7 +37,7 @@ export default function TierListFilter() {
   const [rarityFilter, setRarityFilter] = useState<string>('All');
   const [searchQuery, setSearchQuery] = useState<string>('');
 
-  const rarities = ['All', 'Pinnacle', 'Exclusive', 'Mythical', 'Legendary', 'Epic', 'Rare', 'Evolution', 'Alternative Universe', 'Quest', 'Historical'];
+  const rarities = ['All', 'Pinnacle', 'Exclusive', 'Mythical', 'Legendary', 'Epic', 'Rare', 'Evolution', 'Alternative Universe', 'Quest', 'Unconfirmed', 'Historical'];
 
   const filteredStands = useMemo(() => {
     return stands.filter((s) => {
@@ -228,7 +228,7 @@ export default function TierListFilter() {
 
       {/* Editorial Disclaimer Footer */}
       <div className="text-xs text-slate-500 bg-slate-50 p-4 rounded-xl border border-slate-200">
-        <span className="font-bold text-slate-700">Editorial Ranking Notice:</span> These rankings represent the independent analysis of competitive Stand Out tournament players and data mining of frame advantage, hitboxes, and damage scaling. Rankings reflect current November 2026 balance patches. They are not official developer pronouncements.
+        <span className="font-bold text-slate-700">Editorial Ranking Notice:</span> These rankings represent the independent analysis of competitive Stand Out tournament players and official Trello data. Provisional placements reflect the <strong>December 24, 2026 SBR UPDATE (Update 3)</strong>—including Tusk, D4C, Scary Monsters, 20th Century Boy, Civil War, and Dolly Dagger/Crazy Diamond/Yellow Temperance adjustments. They are not official developer pronouncements.
       </div>
     </div>
   );

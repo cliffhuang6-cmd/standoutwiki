@@ -5237,6 +5237,10 @@ export const stands: Stand[] = [
     "combatRole": "Tank",
     "passives": [
       {
+        "name": "SBR UPDATE Rework (Dec 24, 2026)",
+        "description": "Official 12/24/26 (SBR UPDATE) changelog confirms Yellow Temperance was reworked. Studio Umbra’s official Trello currently holds a placeholder \"Yellow Temperance Revamp\" card with no published move text yet—legacy skills below remain documented for reference until updated Trello stats post."
+      },
+      {
         "name": "Trapped Breath",
         "description": "Living Armor holds 100 air and uses 5 each second. Hits cost another 1.25 air for each point of damage taken. With no air left you lose 12% of your max health each second. Hold Living Armor to open or close the mask; tap to remove the suit. Taking..."
       },
@@ -5344,6 +5348,10 @@ export const stands: Stand[] = [
     ],
     "faqs": [
       {
+        "q": "Was Yellow Temperance reworked in the SBR UPDATE?",
+        "a": "Yes. The official 12/24/26 (SBR UPDATE) changelog confirms Yellow Temperance was reworked. However, the developer Trello \"Yellow Temperance Revamp\" card does not yet publish updated numerical values or full ability text, so this page marks exact new figures as pending official documentation."
+      },
+      {
         "q": "How do I obtain Yellow Temperance in STAND OUT?",
         "a": "Can be awakened using Mysterious Arrows, Lucky Arrows, or Bizarre Arrows. Focus rollable via Part 3 focus items."
       },
@@ -5352,7 +5360,9 @@ export const stands: Stand[] = [
         "a": "Yellow Temperance functions primarily as an authentic Tank Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-12-10"
+    "verifiedDate": "2026-12-26",
+    "seoTitle": "Yellow Temperance Stand Out – Dec 24 Rework, Moveset & Build",
+    "seoDescription": "Yellow Temperance guide for Roblox STAND OUT (SBR UPDATE / Update 3): confirmed Dec 24, 2026 rework status, legacy Assimilation & Living Armor reference kit, and Ghost Research target notes."
   },
   {
     "slug": "yo-yo-ma",
@@ -6923,6 +6933,10 @@ export const stands: Stand[] = [
       {
         "name": "Nov 24 / UPDATE 1.5 Polish",
         "description": "Crazy Diamond's Wall Creation is no longer interrupted or cancelled by stun, and Crazy Diamond is now target-rollable at 5.0% Pinnacle odds via the new Mysterious Arrow [Part 4]."
+      },
+      {
+        "name": "Dec 24 SBR Balance Adjustments",
+        "description": "SBR UPDATE (Update 3) lowered the scaling on holding down Shining Kick (base damage stays the same; only charged damage was reduced) and slightly lowered Rage M1 damage."
       }
     ],
     "moveset": [
@@ -6957,7 +6971,7 @@ export const stands: Stand[] = [
         "type": "Attack",
         "cooldown": "28s",
         "damage": "Buffed Leg-Break Kick",
-        "description": "Hold to kick farther, increasing leg-break chance; a 1-second hold knocks enemies off their feet (damage buffed in Update 1). Aim at airborne enemies to chase and launch them. Tracks nearby foes during Rage and shatters Diamond Walls into shorter-range shards."
+        "description": "Hold to kick farther, increasing leg-break chance; a 1-second hold knocks enemies off their feet (damage buffed in Update 1). Aim at airborne enemies to chase and launch them. Tracks nearby foes during Rage and shatters Diamond Walls into shorter-range shards. [Dec 24 SBR Balance]: Reduced scaling on holding down Shining Kick—base damage stays the same, only charged-up damage was lowered."
       },
       {
         "key": "Y",
@@ -7012,7 +7026,7 @@ export const stands: Stand[] = [
         "type": "Awakening / EX",
         "exCost": "5 Bars",
         "cooldown": "12s",
-        "description": "Forces the nearest opponent within 24 studs to insult your hair and triggers Rage Mode (1 EX bar drained every 12s). Doubles light attack damage/healing, boosts heavy Stand punches and eligible base moves by 15%, speeds up base cooldowns by 20% on foot, and grants immunity to Heaven's Door book transmutation."
+        "description": "Forces the nearest opponent within 24 studs to insult your hair and triggers Rage Mode (1 EX bar drained every 12s). Doubles light attack damage/healing, boosts heavy Stand punches and eligible base moves by 15%, speeds up base cooldowns by 20% on foot, and grants immunity to Heaven's Door book transmutation. [Dec 24 SBR Balance]: Rage M1 damage was lowered slightly."
       }
     ],
     "abilityScaling": [
@@ -7053,9 +7067,13 @@ export const stands: Stand[] = [
       {
         "q": "How do you revive players with Crazy Diamond?",
         "a": "Toggle Restoration Mode with G and hit a downed ally who is bleeding out using light attacks or Dora Barrage to bring them back onto their feet."
+      },
+      {
+        "q": "Was Crazy Diamond nerfed in the SBR UPDATE (Dec 24, 2026)?",
+        "a": "Yes, slightly: Studio Umbra reduced the scaling on holding down Shining Kick (base damage stayed unchanged; only the charged-up damage was lowered) and lowered Rage M1 damage slightly."
       }
     ],
-    "verifiedDate": "2026-12-10",
+    "verifiedDate": "2026-12-26",
     "seoTitle": "Crazy Diamond Stand Out – Pinnacle Rarity, Moveset, Rage & 300 SP Build",
     "seoDescription": "Crazy Diamond (Pinnacle Stand) guide in Roblox STAND OUT: 0.5%–4.4% arrow rates, Restoration ally/bleedout healing, Nov 24 Diamond Wall stun fix, Yo Angelo & Rage mode + Lv100 build.",
     "showcaseImages": [
@@ -7093,7 +7111,7 @@ export const stands: Stand[] = [
       }
     ],
     "combatGuide": {
-      "quickSummary": "Crazy Diamond is an S+ all-rounder that switches seamlessly between ruthless guardbreaking combos, un-cancellable Diamond Wall traps (Nov 24 fix), and team-saving bleedout revives—remember Josuke can NEVER heal himself.",
+      "quickSummary": "Crazy Diamond is an S+ all-rounder that switches seamlessly between ruthless guardbreaking combos, un-cancellable Diamond Wall traps (Nov 24 fix), and team-saving bleedout revives—remember Josuke can NEVER heal himself. Adjusted slightly in Dec 24 SBR UPDATE (lower charged Shining Kick scaling and Rage M1 damage) while keeping its S+ brawler/healer identity.",
       "bestCombos": [
         {
           "name": "Wall-Shatter Guardbreak",
@@ -7839,7 +7857,7 @@ export const stands: Stand[] = [
     "jojoPart": "Part 5: Golden Wind (Purple Haze Feedback)",
     "rarity": "Exclusive",
     "tier": {
-      "pvp": "S+",
+      "pvp": "A+",
       "raid": "A",
       "farming": "B"
     },
@@ -7856,6 +7874,10 @@ export const stands: Stand[] = [
       {
         "name": "Damage Redirection",
         "description": "While an enemy face is captured in the blade via Capture Reflection or Shed the Blame, 70% of all incoming damage suffered by Vittorio is instantly transferred to that enemy."
+      },
+      {
+        "name": "Dec 24 SBR Counter & M1 Nerf",
+        "description": "M1 damage reduced. Counter is no longer frame 1, no longer has 0 endlag, and counter cooldown is now always 25 seconds (previously 15s on miss, 40s on hit)."
       }
     ],
     "moveset": [
@@ -7864,7 +7886,7 @@ export const stands: Stand[] = [
         "name": "Dagger Combo",
         "type": "Attack",
         "damage": "5-Hit Bleed Combo",
-        "description": "With the dagger in hand, land your 5th M1 to inflict 3 seconds of Bleed. When unarmed, attacks become rapid fist strikes."
+        "description": "With the dagger in hand, land your 5th M1 to inflict 3 seconds of Bleed. When unarmed, attacks become rapid fist strikes. [Dec 24 SBR Balance]: M1 damage was reduced."
       },
       {
         "key": "E",
@@ -7894,8 +7916,8 @@ export const stands: Stand[] = [
         "key": "Y",
         "name": "Steadier Than Hands",
         "type": "Utility",
-        "cooldown": "22s",
-        "description": "Drive Dolly Dagger into the ground below your right arm. While within 12 studs, incoming attack damage is returned to whoever dealt it (leaving attackers at least 1 HP). Press again within 45 studs to trigger Phantasmagoria Burst: a bright flash strikes and briefly blinds nearby enemies while the returning dagger slices everyone in its path. Enemies can kick the planted dagger loose before the flash. [Ranked Only / Experimental — Dec 11–12]: Reflection cooldown is increased in Ranked Mode (exact new second count not published).",
+        "cooldown": "25s (flat)",
+        "description": "Drive Dolly Dagger into the ground below your right arm. While within 12 studs, incoming attack damage is returned to whoever dealt it (leaving attackers at least 1 HP). Press again within 45 studs to trigger Phantasmagoria Burst: a bright flash strikes and briefly blinds nearby enemies while the returning dagger slices everyone in its path. Enemies can kick the planted dagger loose before the flash. [Ranked Only / Experimental — Dec 11–12]: Reflection cooldown is increased in Ranked Mode (exact new second count not published). [Dec 24 SBR Balance]: Counter is no longer frame 1, no longer has 0 endlag, and counter cooldown is now a flat 25 seconds always (previously 15s on miss and 40s on hit).",
         "specialEffects": "12-stud melee reflect + Phantasmagoria Burst reactivation (45-stud blind & slash)"
       },
       {
@@ -7912,7 +7934,7 @@ export const stands: Stand[] = [
         "exCost": "2 Bars",
         "cooldown": "20s",
         "damage": "70% Damage Reflection",
-        "description": "Capture a face first, then spend 2 EX bars. For 12 seconds, the reflected enemy suffers 70% of each combat hit meant for Vittorio. [Ranked Only / Experimental — Dec 11–12]: Reflection cooldown is increased in Ranked Mode (exact new second count not published)."
+        "description": "Capture a face first, then spend 2 EX bars. For 12 seconds, the reflected enemy suffers 70% of each combat hit meant for Vittorio. [Ranked Only / Experimental — Dec 11–12]: Reflection cooldown is increased in Ranked Mode (exact new second count not published). [Dec 24 SBR Balance]: Dolly Dagger M1 damage was reduced and its counter was changed to a flat 25s cooldown without frame-1 or 0-endlag properties."
       }
     ],
     "abilityScaling": [
@@ -7938,7 +7960,8 @@ export const stands: Stand[] = [
       "Requires reaching 1850 ELO in Ranked Mode Beta to unlock",
       "[Ranked Only / Experimental] Reflection cooldown increased inside Ranked Mode (Dec 11–12 test; exact seconds unpublished)",
       "Fighting unarmed while dagger is planted or embedded removes dagger skills",
-      "Reflected damage cannot directly deliver the final finishing blow"
+      "Reflected damage cannot directly deliver the final finishing blow",
+      "[Dec 24 SBR Balance] Reduced M1 damage; counter is no longer frame 1 or 0-endlag and uses a flat 25s cooldown."
     ],
     "faqs": [
       {
@@ -7956,11 +7979,15 @@ export const stands: Stand[] = [
       {
         "q": "Does Capture Reflection + Shed the Blame (2 EX) kill opponents from reflect alone?",
         "a": "No—both Steadier Than Hands and Shed the Blame pass 70% of incoming combat hits to the captured target (leaving at least 1 HP), so you still need to land a dagger poke or Swift Stabs bleed to finish them off."
+      },
+      {
+        "q": "How was Dolly Dagger changed in the SBR UPDATE (Dec 24, 2026)?",
+        "a": "Official 12/24/26 patch notes reduced Dolly Dagger’s M1 damage, removed frame-1 activation and 0 endlag from its counter, and changed the counter cooldown to a flat 25 seconds always (down from 40s on hit, up from 15s on miss)."
       }
     ],
-    "verifiedDate": "2026-12-19",
-    "seoTitle": "Dolly Dagger Stand Out – 1,850 ELO Unlock, 70% Reflection & Build",
-    "seoDescription": "Complete Dolly Dagger (Exclusive Stand) guide for Roblox STAND OUT: unlock at 1,850 ELO in 1v1 Ranked, Shed the Blame 70% damage reflection mechanics, Steadier Than Hands, combos & 300 SP Vampire build.",
+    "verifiedDate": "2026-12-26",
+    "seoTitle": "Dolly Dagger Stand Out – Dec 24 Counter Nerf, 1,850 ELO & Build",
+    "seoDescription": "Updated Dolly Dagger guide for Roblox STAND OUT (SBR UPDATE): Dec 24 counter nerf (no longer frame 1 / 0 endlag, flat 25s CD), lower M1 damage, 1,850 ELO unlock & build.",
     "showcaseImages": [
       {
         "src": "/images/stands/dolly-dagger-pose.webp",
@@ -8475,6 +8502,773 @@ export const stands: Stand[] = [
       }
     ],
     "verifiedDate": "2026-11-23"
+  },
+  {
+    "slug": "tusk",
+    "name": "Tusk",
+    "canonicalUser": "Johnny Joestar",
+    "jojoPart": "Part 7: Steel Ball Run",
+    "rarity": "Pinnacle",
+    "tier": {
+      "pvp": "Z",
+      "raid": "S+",
+      "farming": "S"
+    },
+    "status": "Playable",
+    "obtainMethod": "Added in the SBR UPDATE (Update 3, Dec 24, 2026). Rolled via Corpse Parts earned in Steel Block Run (also 1x free from code STEELBLOCKRUN or purchasable from Lucy Steel with SBR Bucks). Official Trello lists Tusk under Pinnacle rarity; Acts 2, 3, and 4 are quest-locked through Gyro Zeppeli in San Diego.",
+    "lore": "Movere crus. Tusk is the Stand of Johnny Joestar. In its first act, it gives Johnny the ability to spin his nails and fire them like bullets, regrowing them soon after. Complete Gyro Zeppeli’s quests across the Steel Block Run to unlock Acts 2, 3, and the Infinite Spin power of Act 4.",
+    "image": "/images/stands/tusk.webp",
+    "poseImage": "/images/stands/tusk-act-4.webp",
+    "seoTitle": "Tusk Act 1–4 Stand Out – Moveset, Gyro Questline & Build | Stand Out Wiki",
+    "seoDescription": "Complete Tusk (Acts 1–4, Pinnacle) guide in Roblox STAND OUT SBR UPDATE: Wheelchair & Nail mechanics, full official Trello moveset, Infinite Spin, Dimension Breaker & Gyro Zeppeli evolution quests.",
+    "showcaseImages": [
+      {
+        "src": "/images/stands/tusk-act-1.webp",
+        "alt": "Tusk Act 1 pose in Roblox STAND OUT",
+        "title": "Tusk Act 1",
+        "caption": "Starting Act: spinning nail shots, Nail Glide, and Nail Fissure (3 EX).",
+        "width": 597,
+        "height": 487
+      },
+      {
+        "src": "/images/stands/tusk-act-2.webp",
+        "alt": "Tusk Act 2 pose in Roblox STAND OUT",
+        "title": "Tusk Act 2",
+        "caption": "Unlocks Golden Rectangle charge shots, sliding Wormholes, Nail Slicers & Nail Barrage.",
+        "width": 600,
+        "height": 556
+      },
+      {
+        "src": "/images/stands/tusk-act-3.webp",
+        "alt": "Tusk Act 3 pose in Roblox STAND OUT",
+        "title": "Tusk Act 3",
+        "caption": "Adds Wormhole Ambush, Wormhole Arm, Wormhole Travel & Slow Dancer horse awakening.",
+        "width": 639,
+        "height": 462
+      },
+      {
+        "src": "/images/stands/tusk-act-4.webp",
+        "alt": "Tusk Act 4 pose in Roblox STAND OUT",
+        "title": "Tusk Act 4",
+        "caption": "60s awakened form ignoring damage resistance, piercing Love Train & moving in Time Stop.",
+        "width": 720,
+        "height": 510
+      }
+    ],
+    "combatRole": "Zoner",
+    "passives": [
+      {
+        "name": "Wheelchair (Paraplegia)",
+        "description": "You start each life unable to walk (low jump, no crouch/swim). Use the wheelchair item from your inventory (no skills while seated) or fight on horseback. Recover by letting a healing Stand restore half your max HP in one life or filling blood to 100+ as a Vampire. After recovery, each unblocked gunshot has a 5% chance to re-inflict Paraplegia (shotgun counts once). You can walk freely while the Act 4 timer is active."
+      },
+      {
+        "name": "Fingernails Resource",
+        "description": "Check the bar under Nail Shot for remaining nails (up to 5). After 1.9s without spending a nail, one regrows; the rest regrow every 1.3 seconds. Switching Acts does not reset the timer."
+      },
+      {
+        "name": "Act Change & Gyro Questline",
+        "description": "Switch between Tusk Acts 1–4. To use Acts 2, 3, and 4 in the main game, complete Gyro Zeppeli’s respective Steel Block Run questlines in San Diego."
+      },
+      {
+        "name": "Act 4 Awakening (60s)",
+        "description": "With Act 3 equipped and your horse at maximum momentum (golden rectangles), awaken Act 4 for 60 seconds (walk freely with any Act during the timer). Act 4 ignores damage resistance and can pilot-move inside Time Stop for 2s (3s at 301 Ability)."
+      }
+    ],
+    "moveset": [
+      {
+        "key": "LMB / Skill",
+        "name": "Nail Shot (Act 1)",
+        "type": "Attack",
+        "damage": "Spinning Nails (up to 5 spread)",
+        "description": "Raise your arm and fire spinning nails with light attack. Hold to shoot up to 5 nails in a spread (longer hold fires more nails). Tap again to lower your arm."
+      },
+      {
+        "key": "LMB / Skill",
+        "name": "Nail Shot / Golden Rectangle (Acts 2 & 3)",
+        "type": "Attack",
+        "blockable": false,
+        "description": "Hold up to 10s to charge the Golden Rectangle—goes through block and breaks through walls. Nails mark targets for 4s (5s re-shoot delay). Missed nails hitting surfaces become sliding wormholes (5s duration, 3 hits, damage bypasses block, chase marked foes)."
+      },
+      {
+        "key": "Skill",
+        "name": "Nail Sever",
+        "type": "Heavy",
+        "blockable": false,
+        "specialEffects": "Superarmor, Bleed, Leg-break chance",
+        "description": "Spend 1 nail on a heavy block-breaking slash with superarmor. Launches enemies away, inflicts bleed, and may break a leg."
+      },
+      {
+        "key": "Skill",
+        "name": "Nail Slicers (Act 2)",
+        "type": "Attack",
+        "description": "Slash eight times in front of you (usable even at 0 nails). The final hit marks your opponent for 4 seconds."
+      },
+      {
+        "key": "Skill",
+        "name": "Nail Ripple",
+        "type": "Attack",
+        "blockable": false,
+        "parriable": true,
+        "range": "40 studs",
+        "specialEffects": "3s Bleed, Airborne Knockup",
+        "description": "Slam the ground to send three ripples in a fan (0 nail cost). Bypasses block (perfect blockable), knocks enemies airborne, and inflicts 3s of bleed."
+      },
+      {
+        "key": "Skill",
+        "name": "Nail Barrage (Act 2)",
+        "type": "Barrage",
+        "blockable": true,
+        "description": "Rapidly fire all remaining nails. Blockable and does not create wormholes."
+      },
+      {
+        "key": "Skill",
+        "name": "Nail Glide (Acts 1 & 2)",
+        "type": "Movement",
+        "description": "Glide across the ground (requires 1+ nail). Fire Nail Shot while gliding and cross wormholes for a speed boost."
+      },
+      {
+        "key": "Skill",
+        "name": "Wormhole Ambush (Act 3 / 1 EX in Act 4)",
+        "type": "Movement",
+        "specialEffects": "5s Bleed, 5% limb-loss chance",
+        "description": "Open a wormhole underfoot and emerge where aimed (hold to preview). One enemy caught at the entrance travels with you for heavy damage, 5s bleed, and a 5% limb-loss chance (costs 1 nail)."
+      },
+      {
+        "key": "Skill",
+        "name": "Wormhole Arm (Act 3)",
+        "type": "Utility",
+        "description": "Send your arm through a wormhole for up to 6 seconds to shoot from afar, punch an enemy directly 3 times, or shoot yourself to teleport to the arm. Enemies can hit the arm to hurt and recall you."
+      },
+      {
+        "key": "Skill",
+        "name": "Wormhole Travel (Act 3)",
+        "type": "Movement",
+        "range": "60 studs vertical climb",
+        "description": "Spend 1 nail to sink into a wormhole and move safely for up to 5 seconds. Climb walls up to 60 studs, shred enemies standing on the hole, and pull loose objects or corpses."
+      },
+      {
+        "key": "LMB (Act 4)",
+        "name": "Nail Shot (Act 4)",
+        "type": "Attack",
+        "damage": "15 base damage per nail",
+        "blockable": false,
+        "description": "Fire Golden Rectangle nails instantly without charging. Each nail deals 15 base damage, travels 35% faster, and bypasses block. Pilot Tusk to fire from the Stand’s own hand."
+      },
+      {
+        "key": "Skill (Act 4)",
+        "name": "ORA Barrage",
+        "type": "Barrage",
+        "range": "60 studs",
+        "blockable": true,
+        "description": "Send Tusk after a target within 60 studs for a rapid barrage ending in a launching uppercut. You stay free to move and fight."
+      },
+      {
+        "key": "Skill (Act 4)",
+        "name": "Dimension Breaker",
+        "type": "Attack",
+        "range": "35 studs",
+        "blockable": false,
+        "parriable": true,
+        "specialEffects": "Ends Love Train, Time Erase & Turtle room",
+        "description": "Drop into a wormhole behind an enemy within 35 studs, spinning them for 2.5s (1.25s if turned and blocked; stoppable with Perfect Block). Tears straight through Love Train, counters, dodges, Fixation, King Crimson’s TE double, Mr. President’s turtle, and open Ghost Room doors."
+      },
+      {
+        "key": "Skill (Act 4)",
+        "name": "Infinite Spin",
+        "type": "Attack",
+        "blockable": false,
+        "parriable": true,
+        "specialEffects": "30s DoT, Executes <8% HP",
+        "description": "Grab and inflict Infinite Spin for 30 seconds (escalating damage over time; executes anyone below 8% HP). Uncleanseable, though Spin Rejuvenation cuts 10s off the duration."
+      },
+      {
+        "key": "EX",
+        "name": "Herbal Tea",
+        "type": "Awakening / EX",
+        "exCost": "2 Bars",
+        "description": "Regrow all 5 nails and heal 15 HP over 8 seconds, doubling nail regrowth speed for 6 seconds. Interrupted if taking 5% max HP damage."
+      },
+      {
+        "key": "EX",
+        "name": "Slow Dancer & Equine Memory",
+        "type": "Awakening / EX",
+        "exCost": "1 Bar",
+        "description": "Whistle for your Slot 1 SBR horse Slow Dancer to build golden-rectangle momentum for Act 4. Equine Memory (second EX slot) lets your horse auto-gallop to a pinned map location."
+      },
+      {
+        "key": "EX",
+        "name": "Nail Fissure (Act 1)",
+        "type": "Awakening / EX",
+        "exCost": "3 Bars",
+        "range": "120 studs",
+        "blockable": false,
+        "description": "Slam the floor to tear a massive block-breaking ripple 120 studs ahead, launching enemies and inflicting 5s bleed."
+      },
+      {
+        "key": "EX",
+        "name": "Wormhole Bullets (Act 3)",
+        "type": "Awakening / EX",
+        "exCost": "1 Bar",
+        "description": "Requires 2 nails. Fire a nail beside an enemy to open a wormhole; tap for auto-tracking second shot or hold to aim manually."
+      },
+      {
+        "key": "EX",
+        "name": "Nail of Destiny (Act 4)",
+        "type": "Awakening / EX",
+        "exCost": "4 Bars",
+        "range": "100 studs",
+        "blockable": false,
+        "description": "Hold to rise up to 15 studs and fire a block-ignoring golden nail up to 100 studs (drills breakable walls/props). On hit, Tusk triggers a full aerial beatdown slamming the opponent to the ground."
+      }
+    ],
+    "abilityScaling": [
+      "Time Stop movement in Act 4 pilot increases from 2 seconds to 3 seconds at 301 Ability (official Trello).",
+      "Exact per-skill damage ratios beyond Nail Shot Act 4 (15 base damage) are not yet published on the official Trello card."
+    ],
+    "recommendedBuild": {
+      "points": {
+        "health": 100,
+        "damage": 80,
+        "ability": 120
+      },
+      "subAbility": "Spin (Gyro Zeppeli)",
+      "synergyNotes": "Pair Tusk with Spin for thematic Steel Ball Run synergy and Spin Rejuvenation/infusion pressure. Balance Health and Ability to sustain Act 4 Time Stop movement windows."
+    },
+    "pros": [
+      "Four evolving Acts with unmatched versatility from Act 1 zoning to Act 4 boss execution",
+      "Dimension Breaker directly hard-counters Love Train, Time Erase, and turtle/room camping",
+      "Infinite Spin executes below 8% HP and ignores standard cleansing",
+      "Act 4 ignores damage resistance and can pilot-move briefly inside Time Stop"
+    ],
+    "cons": [
+      "Starts every life paraplegic until healed by a Stand (50% max HP) or Vampire blood (100+)",
+      "Acts 2, 3, and 4 require completing Gyro Zeppeli’s Steel Block Run questline",
+      "Act 4 lasts 60 seconds and requires Slow Dancer max momentum to activate"
+    ],
+    "faqs": [
+      {
+        "q": "How do you evolve Tusk from Act 1 to Act 4 in Stand Out?",
+        "a": "Talk to Gyro Zeppeli in San Diego (Steel Block Run hub). Act 1 starts with defeating Andre, Benjamin, and L.A. Boom Boom; Act 2 requires merging a Corpse Part, surviving 5 min in SBR, dealing 15 damage with wormhole holes, and tracing 5 golden shapes; Act 3 requires riding with a Corpse Part until someone speaks and shooting your feet; Act 4 requires defeating Funny Valentine in New York (final SBR stage)."
+      },
+      {
+        "q": "Does Tusk Act 4 bypass D4C Love Train?",
+        "a": "Yes! According to the official Trello, Dimension Breaker tears straight through Love Train (ending it), ignores counters, dodges, and Fixation, and can also eject players from Mr. President’s turtle."
+      },
+      {
+        "q": "How do you stop Infinite Spin?",
+        "a": "Standard cleansing does not remove Infinite Spin. Only Spin Rejuvenation reduces its 30-second timer by 10 seconds."
+      }
+    ],
+    "verifiedDate": "2026-12-26"
+  },
+  {
+    "slug": "d4c",
+    "name": "D4C",
+    "canonicalUser": "Funny Valentine",
+    "jojoPart": "Part 7: Steel Ball Run",
+    "rarity": "Pinnacle",
+    "tier": {
+      "pvp": "Z",
+      "raid": "S",
+      "farming": "A+"
+    },
+    "status": "Playable",
+    "obtainMethod": "Released live in the SBR UPDATE (Update 3, Dec 24, 2026). Official Trello labels D4C as Pinnacle / Part 7. Acquired via Corpse Parts in Steel Block Run (also 1x free from code STEELBLOCKRUN or from Lucy Steel using SBR Bucks). Love Train is quest-locked per the official 12/24/26 changelog.",
+    "lore": "Dirty Deeds Done Dirt Cheap (D4C), the Pinnacle Part 7 Stand of President Funny Valentine. Confirmed live in the December 24, 2026 SBR UPDATE alongside its quest-locked Love Train progression.",
+    "image": "/images/stands/d4c.webp",
+    "seoTitle": "D4C Stand Out – Pinnacle Part 7 Stand, Love Train & Status | Stand Out Wiki",
+    "seoDescription": "Verified D4C (Dirty Deeds Done Dirt Cheap) guide for Roblox STAND OUT SBR UPDATE: Pinnacle rarity, Corpse Part obtainment, Love Train quest-lock & official Trello documentation status.",
+    "combatRole": "Disruption",
+    "passives": [
+      {
+        "name": "SBR UPDATE Live Status (Docs Pending)",
+        "description": "Official 12/24/26 (SBR UPDATE) changelog confirms D4C is LIVE with Love Train quest-locked. Studio Umbra’s official Trello board has not yet filled out D4C’s individual moveset card (currently a name-only Pinnacle/Part 7 card under Unfinished / In Testing / Reworking). We do not publish unverified damage or cooldown numbers."
+      },
+      {
+        "name": "Love Train (Quest-Locked)",
+        "description": "Official 12/24/26 changelog confirms Love Train is unlocked via quest. Tusk Act 4’s Dimension Breaker card explicitly confirms it tears through Love Train and ends it."
+      }
+    ],
+    "moveset": [
+      {
+        "key": "TBA",
+        "name": "Official Moveset Documentation Pending",
+        "type": "Utility",
+        "description": "Official Trello card for D4C currently has no published ability text, keybinds, cooldowns, or damage values. Check back once Studio Umbra updates the official D4C Trello card—we refuse to fabricate unverified frame data."
+      },
+      {
+        "key": "Quest",
+        "name": "Love Train (Confirmed Quest-Locked)",
+        "type": "Awakening / EX",
+        "specialEffects": "Countered by Tusk Act 4 Dimension Breaker",
+        "description": "Confirmed quest-locked evolution/ability in the official 12/24/26 SBR UPDATE changelog. Official Tusk Act 4 Trello notes confirm Dimension Breaker tears straight through Love Train and ends it."
+      }
+    ],
+    "abilityScaling": [
+      "Official stat scaling percentages for D4C are not yet published on the Studio Umbra Trello card."
+    ],
+    "recommendedBuild": {
+      "points": {
+        "health": 100,
+        "damage": 100,
+        "ability": 100
+      },
+      "subAbility": "Spin or Hamon (Flexible)",
+      "synergyNotes": "Provisional balanced 300 SP split pending official Trello Ability vs. Strength scaling documentation."
+    },
+    "pros": [
+      "Confirmed Pinnacle-tier Part 7 flagship Stand released in SBR UPDATE (Update 3)",
+      "Features quest-locked Love Train confirmed in official 12/24/26 patch notes",
+      "Core target for Corpse Part rolls alongside Tusk"
+    ],
+    "cons": [
+      "Official Trello card lacks complete move descriptions, cooldowns, and damage ratios as of Dec 26, 2026",
+      "Love Train requires completing its in-game quest lock",
+      "Confirmed hard-countered by Tusk Act 4’s Dimension Breaker"
+    ],
+    "faqs": [
+      {
+        "q": "Is D4C live in Stand Out right now?",
+        "a": "Yes! Official 12/24/26 (SBR UPDATE) patch notes confirm D4C is playable live with Love Train quest-locked."
+      },
+      {
+        "q": "Why aren’t exact D4C cooldowns and damage numbers listed here?",
+        "a": "As of December 26, 2026, Studio Umbra’s official Trello D4C card contains no moveset description yet. Per our editorial accuracy policy, we never invent unverified damage or cooldown figures."
+      },
+      {
+        "q": "What counters D4C Love Train?",
+        "a": "According to the official Tusk Trello card, Tusk Act 4’s Dimension Breaker tears straight through Love Train and ends it."
+      }
+    ],
+    "verifiedDate": "2026-12-26"
+  },
+  {
+    "slug": "20th-century-boy",
+    "name": "20th Century Boy",
+    "canonicalUser": "Magent Magent",
+    "jojoPart": "Part 7: Steel Ball Run",
+    "rarity": "Unconfirmed",
+    "tier": {
+      "pvp": "A+",
+      "raid": "A",
+      "farming": "B"
+    },
+    "status": "Playable",
+    "obtainMethod": "Released live in the SBR UPDATE (Update 3, Dec 24, 2026) and listed on the official Trello under Stands (Arrow) with Part 7 label (no rarity label posted yet on Trello). Available through SBR/Corpse Part Part 7 content.",
+    "lore": "Once I decide to settle a grudge, I make sure it’s settled. The Stand of Magent Magent, an assassin working for President Funny Valentine. When Magent kneels and plants his hands on the ground, his suit diverts the force of attacks into the earth or air.",
+    "image": "/images/stands/20th-century-boy.webp",
+    "seoTitle": "20th Century Boy Stand Out – Moveset, Stances, Dynamite & Build | Stand Out Wiki",
+    "seoDescription": "Official Trello moveset guide for 20th Century Boy in Roblox STAND OUT SBR UPDATE: Hit Me!, Dynamite/Scatter, Quickdraw, Too Reliable shotgun, Absolute Defense, Force Release & Nothing to Lose.",
+    "combatRole": "Tank",
+    "passives": [
+      {
+        "name": "Force Stances (Neutral / Ground / Knockback)",
+        "description": "Switch between Neutral (the ONLY stance that stores Force), Ground (farther blast reach), and Knockback (heavier knockback), even while kneeling."
+      },
+      {
+        "name": "Rarity Label Pending on Trello",
+        "description": "Listed under Stands (Arrow) with the Part 7 label on Dec 25, 2026, with no official rarity label assigned on Trello yet."
+      }
+    ],
+    "moveset": [
+      {
+        "key": "Skill",
+        "name": "Hit Me!",
+        "type": "Counter",
+        "description": "Kneel and take zero damage from hits without spending EX. Absorbed hits grant EX; rapid hits like barrages keep you down longer (except in Knockback stance). Catch a direct hit while kneeling to counter it. Light finishers and guard breaks shorten the kneel."
+      },
+      {
+        "key": "Skill",
+        "name": "Dynamite (Hold: Scatter)",
+        "type": "Attack",
+        "damage": "12–24 per blast (80% Abil / 20% Str)",
+        "range": "10-stud (tap) / 15-stud x3 (hold 0.16s)",
+        "description": "Throw a dynamite bundle (4s fuse after landing) or hold 0.16s to scatter 3 bundles in a triangle (5s fuse). Shoot your own bundles with Quickdraw or Too Reliable to detonate early—your own blasts can launch you and break terrain."
+      },
+      {
+        "key": "Skill",
+        "name": "Quickdraw",
+        "type": "Attack",
+        "damage": "8–16 (80% Str / 20% Abil)",
+        "description": "Fire a single pistol shot pushing targets back. Tracks your dynamite bundles in air, on ground, or on walls—shoot through enemies to detonate bundles behind them toward you."
+      },
+      {
+        "key": "Skill",
+        "name": "Too Reliable",
+        "type": "Attack",
+        "damage": "7–12 (one shell) / 14–24 (both) | +35% within 9 studs",
+        "specialEffects": "Bleeding, Self-recoil launch",
+        "description": "Draw a double-barrel shotgun (8s timer; 80% Str / 20% Abil). Tap M1 twice to fire sequentially or R/M2 for both barrels at once (knocks foes down & launches you backward; aim down to launch higher). Up close, press M1 again to punch. Detonates dynamite."
+      },
+      {
+        "key": "Skill",
+        "name": "Change Stance",
+        "type": "Utility",
+        "description": "Toggle between Neutral (stores Force), Ground, and Knockback stances at any time—even while kneeling."
+      },
+      {
+        "key": "EX",
+        "name": "Absolute Defense [TOGGLE]",
+        "type": "Awakening / EX",
+        "exCost": "EX drain (16–24s w/ Ability)",
+        "description": "Stay kneeling while you have EX. EX only drains in combat (never underwater; always drains in Ranked). Absorbed hits grant EX; light finishers and guard breaks cost a quarter bar. Full EX duration scales from 16s to 24s with Ability."
+      },
+      {
+        "key": "EX",
+        "name": "Force Release",
+        "type": "Awakening / EX",
+        "exCost": "1 Bar",
+        "damage": "8–30 (by stored Force)",
+        "range": "10–22 studs",
+        "description": "While defending, spend all stored Force (built in Neutral from enemy hits or own dynamite) to release a terrain-breaking shockwave. Usable while carried or thrown before landing."
+      },
+      {
+        "key": "EX",
+        "name": "Nothing to Lose",
+        "type": "Awakening / EX",
+        "exCost": "3 Bars",
+        "damage": "25–45 in Neutral (scales w/ Ability)",
+        "range": "20 (Neutral) / 32 (Ground) / 24 (Knockback) studs",
+        "description": "Light a belt of dynamite. Kneel within 2 seconds or take 25% of the blast and launch upward. Tears through tall walls and overhead props."
+      }
+    ],
+    "abilityScaling": [
+      "Dynamite / Scatter: 12–24 damage, 80% Ability / 20% Strength.",
+      "Quickdraw: 8–16 damage, 80% Strength / 20% Ability.",
+      "Too Reliable: 7–12 single / 14–24 double shell (+35% within 9 studs), 80% Strength / 20% Ability.",
+      "Absolute Defense duration scales from 16s to 24s with Ability.",
+      "Nothing to Lose deals 25–45 damage in Neutral, scaling with Ability."
+    ],
+    "recommendedBuild": {
+      "points": {
+        "health": 90,
+        "damage": 70,
+        "ability": 140
+      },
+      "subAbility": "Spin (Gyro Zeppeli)",
+      "synergyNotes": "Ability maximizes Dynamite, Absolute Defense duration (up to 24s), and Nothing to Lose blast damage."
+    },
+    "pros": [
+      "Exceptional tanking and counter-play via zero-EX Hit Me! and Absolute Defense",
+      "Explosive Dynamite + Quickdraw/Too Reliable self-detonation combos",
+      "Force Release breaks out of carries and throws mid-air"
+    ],
+    "cons": [
+      "Mis-timing Nothing to Lose without kneeling hits yourself for 25% damage",
+      "Ranked Mode causes Absolute Defense EX to drain continuously",
+      "Official rarity label is not yet posted on Trello"
+    ],
+    "faqs": [
+      {
+        "q": "Which stance stores Force for Force Release?",
+        "a": "Only Neutral stance stores Force from enemy hits or your own dynamite blasts. Ground increases blast reach (32 studs on Nothing to Lose), and Knockback emphasizes launch distance."
+      },
+      {
+        "q": "What is 20th Century Boy’s rarity in Stand Out?",
+        "a": "As of December 26, 2026, the official Trello card lists 20th Century Boy under Stands (Arrow) with the Part 7 tag, without an official rarity label posted yet."
+      }
+    ],
+    "verifiedDate": "2026-12-26"
+  },
+  {
+    "slug": "civil-war",
+    "name": "Civil War",
+    "canonicalUser": "Axl RO",
+    "jojoPart": "Part 7: Steel Ball Run",
+    "rarity": "Unconfirmed",
+    "tier": {
+      "pvp": "A",
+      "raid": "A",
+      "farming": "B"
+    },
+    "status": "Playable",
+    "obtainMethod": "Confirmed LIVE in the official 12/24/26 (SBR UPDATE) changelog. Official Trello card currently sits under Unfinished / In Testing / Reworking with Part 7 label and no rarity or moveset description yet.",
+    "lore": "This... is the sin you took on. Civil War is the Part 7 Stand of Axl RO, released in the December 24, 2026 SBR UPDATE (Update 3).",
+    "image": "/images/stands/civil-war.webp",
+    "seoTitle": "Civil War Stand Out – SBR Update Status & Details | Stand Out Wiki",
+    "seoDescription": "Civil War guide for Roblox STAND OUT (SBR UPDATE / Update 3): confirmed live Part 7 Stand status, official preview image, and Trello documentation update status.",
+    "combatRole": "Disruption",
+    "passives": [
+      {
+        "name": "Official Trello Kit Pending",
+        "description": "Official 12/24/26 changelog confirms Civil War is live in-game, but Studio Umbra’s Trello card currently contains only an in-game screenshot and the Part 7 label (0 description). Exact moveset, rarity, damage, and cooldowns are pending official Trello publication."
+      }
+    ],
+    "moveset": [
+      {
+        "key": "TBA",
+        "name": "Official Moveset Documentation Pending",
+        "type": "Utility",
+        "description": "Confirmed live in the 12/24/26 SBR UPDATE changelog. Official Trello card has not yet posted ability text, keybinds, damage values, or cooldowns. We will sync the full kit immediately when published."
+      }
+    ],
+    "abilityScaling": [
+      "Official scaling values are not yet published on Studio Umbra’s Trello board."
+    ],
+    "recommendedBuild": {
+      "points": {
+        "health": 100,
+        "damage": 100,
+        "ability": 100
+      },
+      "subAbility": "Spin (Provisional)",
+      "synergyNotes": "Provisional balanced 300 SP allocation pending official Trello ability scaling data."
+    },
+    "pros": [
+      "Confirmed playable Part 7 Stand in SBR UPDATE (Update 3)",
+      "Official in-game visual confirmed on Trello card"
+    ],
+    "cons": [
+      "Exact moveset, rarity tier, and scaling numbers are not yet published on official Trello"
+    ],
+    "faqs": [
+      {
+        "q": "Is Civil War released in Stand Out?",
+        "a": "Yes. The official 12/24/26 (SBR UPDATE) changelog explicitly lists Civil War under NEW STANDS."
+      },
+      {
+        "q": "When will Civil War’s full moveset be added?",
+        "a": "As soon as Studio Umbra fills out Civil War’s official Trello card. We do not publish fabricated damage or cooldown numbers."
+      }
+    ],
+    "verifiedDate": "2026-12-26"
+  },
+  {
+    "slug": "scary-monsters-prime",
+    "name": "Scary Monsters: Prime",
+    "canonicalUser": "Diego Brando",
+    "jojoPart": "Part 7: Steel Ball Run",
+    "rarity": "Unconfirmed",
+    "tier": {
+      "pvp": "S",
+      "raid": "S",
+      "farming": "S"
+    },
+    "status": "Playable",
+    "obtainMethod": "Released live in the SBR UPDATE (Update 3, Dec 24, 2026). Use an Opal Roka on Scary Monsters: Prime to obtain Scary Monsters: Super Creeps (confirmed directly on the official Super Creeps Trello card). Official Trello card (\"Scary Monsters\") currently has no rarity label or moveset description.",
+    "lore": "Diego Brando’s base dinosaur-infection Stand released in the December 24, 2026 SBR UPDATE. Can be swapped into Scary Monsters: Super Creeps using an Opal Rokakaka.",
+    "image": "/images/stands/scary-monsters-prime.webp",
+    "seoTitle": "Scary Monsters: Prime Stand Out – Opal Roka to Super Creeps | Stand Out Wiki",
+    "seoDescription": "Scary Monsters: Prime guide for Roblox STAND OUT (SBR UPDATE): confirmed live status, Opal Roka evolution path into Scary Monsters: Super Creeps, and official Trello status.",
+    "combatRole": "Offense",
+    "passives": [
+      {
+        "name": "Opal Roka Path → Super Creeps",
+        "description": "Official Scary Monsters: Super Creeps Trello card explicitly states: \"Obtained from using a Opal Roka on Scary Monsters: Prime.\""
+      },
+      {
+        "name": "Official Trello Kit Pending",
+        "description": "Confirmed live in the 12/24/26 SBR UPDATE changelog. Studio Umbra’s \"Scary Monsters\" Trello card currently has only a Part 7 label and 1 preview image (0 description)."
+      }
+    ],
+    "moveset": [
+      {
+        "key": "TBA",
+        "name": "Official Moveset Documentation Pending",
+        "type": "Utility",
+        "description": "Confirmed live in the 12/24/26 SBR UPDATE changelog. Exact Prime-variant keybinds, damage values, and cooldowns are pending official Trello publication. See Scary Monsters: Super Creeps for the fully documented Opal variant."
+      }
+    ],
+    "abilityScaling": [
+      "Official Prime-variant scaling values are not yet published on Studio Umbra’s Trello board."
+    ],
+    "recommendedBuild": {
+      "points": {
+        "health": 90,
+        "damage": 120,
+        "ability": 90
+      },
+      "subAbility": "Spin or Hamon (Provisional)",
+      "synergyNotes": "Provisional melee-leaning 300 SP split pending official Prime card documentation."
+    },
+    "pros": [
+      "Confirmed playable Part 7 Stand in SBR UPDATE (Update 3)",
+      "Unlocks Scary Monsters: Super Creeps (Mythical) via an Opal Rokakaka"
+    ],
+    "cons": [
+      "Official Trello card lacks rarity label and full Prime moveset text as of Dec 26, 2026"
+    ],
+    "faqs": [
+      {
+        "q": "How do you get Scary Monsters: Super Creeps from Prime?",
+        "a": "Use an Opal Rokakaka while Scary Monsters: Prime is equipped, as confirmed verbatim on the official Scary Monsters: Super Creeps Trello card."
+      }
+    ],
+    "verifiedDate": "2026-12-26"
+  },
+  {
+    "slug": "scary-monsters-super-creeps",
+    "name": "Scary Monsters: Super Creeps",
+    "canonicalUser": "Diego Brando",
+    "jojoPart": "Part 7: Steel Ball Run",
+    "rarity": "Mythical",
+    "tier": {
+      "pvp": "Z",
+      "raid": "S+",
+      "farming": "S+"
+    },
+    "status": "Playable",
+    "obtainMethod": "Obtained exclusively by using an Opal Rokakaka on Scary Monsters: Prime (confirmed directly on the official Trello card, Dec 25, 2026). Listed under Mythical / Part 7 / PHYSICAL.",
+    "lore": "Everything will belong to me, Dio! Scary Monsters: Super Creeps is the Mythical Opal variant of Diego Brando’s dinosaur Stand, featuring Base claw moves, Missing Link half-dinosaur form, Silver Bullet mounted dinosaur combat, and Full Transformations (Raptor, Triceratops, and Pterodactyl).",
+    "image": "/images/stands/scary-monsters-super-creeps.webp",
+    "seoTitle": "Scary Monsters: Super Creeps Stand Out – Mythical Moveset & Forms | Stand Out Wiki",
+    "seoDescription": "Complete official Trello guide for Scary Monsters: Super Creeps (Mythical, Opal Roka) in Roblox STAND OUT: Missing Link, Silver Bullet Unbridled, Raptor, Triceratops & Pterodactyl movesets.",
+    "combatRole": "Offense",
+    "passives": [
+      {
+        "name": "Opal Roka Variant (Mythical)",
+        "description": "Obtained by using an Opal Roka on Scary Monsters: Prime. Officially labeled Mythical / Part 7 / PHYSICAL on Trello."
+      },
+      {
+        "name": "Missing Link & Full Transformation",
+        "description": "Missing Link (2 EX to start, spends 1 then drains) shifts into half-dinosaur (+10% damage, faster movement, swaps Predator’s Tail -> Snapping Leap and Hunting Pounce -> Jaw Lock). Full Transformation offers 5 dinosaur forms (size grows up to 1.6x at 226 Ability)."
+      }
+    ],
+    "moveset": [
+      {
+        "key": "Skill",
+        "name": "Rending Assault",
+        "type": "Attack",
+        "damage": "70% Str / 30% Abil",
+        "blockable": true,
+        "parriable": true,
+        "description": "Slash 7 times with claws, then launch enemies. First 7 slashes are blockable; final hit breaks guard (only Perfect Block stops it)."
+      },
+      {
+        "key": "Skill",
+        "name": "Predator’s Tail / Crushing Sweep (Hold)",
+        "type": "Attack",
+        "damage": "70% Str / 30% Abil",
+        "parriable": true,
+        "description": "Swing tail forward (leaves open for follow-up). Hold to spin full tail around front/sides—breaks guard and knocks down (only Perfect Block stops it)."
+      },
+      {
+        "key": "Skill",
+        "name": "Hunting Pounce",
+        "type": "Attack",
+        "damage": "70% Str / 30% Abil",
+        "blockable": true,
+        "description": "Leap at your target with raptor claws, stabbing, slashing, and throwing them away. Stopped by blocking the leap or interrupting."
+      },
+      {
+        "key": "Skill",
+        "name": "Call of The Pack",
+        "type": "Utility",
+        "damage": "70% Str / 30% Abil (Raptor HP: 10% user HP)",
+        "description": "Summon 2 small raptors for 10 seconds to hunt your aimed target (then last-hit enemy). Raptors can be killed."
+      },
+      {
+        "key": "Missing Link",
+        "name": "Snapping Leap (replaces Predator’s Tail)",
+        "type": "Attack",
+        "damage": "70% Str / 30% Abil",
+        "blockable": true,
+        "parriable": true,
+        "specialEffects": "Bleed, Multi-target chain",
+        "description": "Dash from enemy to enemy biting each closest unbitten target. Every bite is blockable; Perfect Block ends the chain."
+      },
+      {
+        "key": "Missing Link",
+        "name": "Jaw Lock (replaces Hunting Pounce)",
+        "type": "Attack",
+        "damage": "70% Str / 30% Abil",
+        "blockable": false,
+        "parriable": true,
+        "specialEffects": "Bleed, Stands target upright",
+        "description": "Grab the first enemy ahead through block, yank and bite their shoulder leaving them bleeding and open."
+      },
+      {
+        "key": "EX",
+        "name": "Predatory Instinct",
+        "type": "Awakening / EX",
+        "exCost": "1 Bar",
+        "range": "60–150 studs (with Ability)",
+        "description": "Sense players (yellow) and NPCs (blue) through walls for 8s. Usable in half-dinosaur form or on Silver Bullet."
+      },
+      {
+        "key": "EX",
+        "name": "Silver Bullet & Equine Memory",
+        "type": "Awakening / EX",
+        "exCost": "1 Bar",
+        "description": "Whistle for Silver Bullet (uses Slot 2 SBR horse appearance). Gallop 10s to fill momentum. Equine Memory auto-gallops to map pins for free."
+      },
+      {
+        "key": "EX",
+        "name": "Missing Link [TOGGLE]",
+        "type": "Awakening / EX",
+        "exCost": "1 Bar (requires 2 EX to start)",
+        "description": "Half-dinosaur form: +10% damage, faster speed, upgraded M1/heavy/throw speed, and swaps skills 2 & 3. EX drain scales with Ability."
+      },
+      {
+        "key": "Silver Bullet EX",
+        "name": "Unbridled",
+        "type": "Awakening / EX",
+        "exCost": "2 Bars",
+        "damage": "70% Str / 30% Abil",
+        "description": "Turn Silver Bullet into a dinosaur for 20s! Charged leap 16–32 studs high, 1.2s wall-claw grip (45-stud wall jump / 22-stud climb), and M1 lunge bite every 2.5s (no fall damage). Perfect Block throws you off."
+      },
+      {
+        "key": "Raptor Form",
+        "name": "Ravaging Assault / Above You / Tailspin / Primal Uppercut",
+        "type": "Attack",
+        "damage": "60% Str / 40% Abil",
+        "description": "Full Transformation Raptor kit: Ravaging Assault (block-bypass bite grab), Above You (unblockable/un-PBlockable ground slam), Tailspin (4-hit spin stun), and Primal Uppercut (guard-breaking tail launch into Tailspin)."
+      },
+      {
+        "key": "Triceratops Form",
+        "name": "Stampede",
+        "type": "Attack",
+        "damage": "60% Str / 40% Abil",
+        "blockable": false,
+        "parriable": true,
+        "description": "Lower horns and charge straight ahead, throwing everyone aside. Flashes red and breaks guards (Perfect Block stops it)."
+      },
+      {
+        "key": "Pterodactyl Form",
+        "name": "Take Wing (replaces Above You)",
+        "type": "Movement",
+        "damage": "60% Str / 40% Abil",
+        "blockable": false,
+        "description": "Fly for up to 6 seconds (hold jump to climb). Press again to dive-bomb a marked square bypassing both blocks and Perfect Blocks."
+      }
+    ],
+    "abilityScaling": [
+      "Base & Missing Link moves scale 70% Strength / 30% Ability.",
+      "Raptor, Triceratops & Pterodactyl Full Transformation moves scale 60% Strength / 40% Ability.",
+      "Full Transformation size grows up to 1.6x at 226 Ability; EX drain scales with Ability.",
+      "Predatory Instinct detection range scales from 60 to 150 studs with Ability.",
+      "Call of The Pack raptor HP equals 10% of user’s max HP."
+    ],
+    "recommendedBuild": {
+      "points": {
+        "health": 80,
+        "damage": 130,
+        "ability": 90
+      },
+      "subAbility": "Spin (Gyro Zeppeli)",
+      "synergyNotes": "70/30 Strength-favored scaling rewards high Damage while Ability grows dinosaur size, Predatory Instinct range, and EX duration."
+    },
+    "pros": [
+      "Massive kit depth with Base, Missing Link, Silver Bullet Unbridled & 5 Full Transformations",
+      "Unblockable / un-PBlockable dive threats via Above You & Pterodactyl Take Wing",
+      "Wall-clinging mounted chase mobility with Unbridled"
+    ],
+    "cons": [
+      "Requires obtaining Scary Monsters: Prime AND spending an Opal Rokakaka",
+      "EX-hungry toggles (Missing Link & Full Transformation require 2 EX to start)",
+      "Getting Perfect Blocked on Unbridled throws you off your mount"
+    ],
+    "faqs": [
+      {
+        "q": "How do you get Scary Monsters: Super Creeps?",
+        "a": "Use an Opal Rokakaka while Scary Monsters: Prime is equipped. Official Trello labels Super Creeps as Mythical / Part 7 / PHYSICAL."
+      },
+      {
+        "q": "What forms does Full Transformation have?",
+        "a": "Official Trello notes 5 dinosaur transformations, highlighting unique abilities for Raptor (Ravaging Assault, Above You, Tailspin, Primal Uppercut), Triceratops (Stampede), and Pterodactyl (Take Wing)."
+      }
+    ],
+    "verifiedDate": "2026-12-26"
   }
 ];
 

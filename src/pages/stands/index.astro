@@ -9,18 +9,18 @@ import { inDevConcepts, inDevSummary } from '../../data/inDevConcepts';
 const playableStands = stands.filter(s => s.status !== 'Historical' && s.status !== 'Rework Pending');
 const reworkPendingStands = stands.filter(s => s.status === 'Rework Pending');
 const historicalStands = stands.filter(s => s.status === 'Historical');
-const featuredInDevCards = inDevConcepts.filter(c => c.addedOrUpdated === '2026-12-14' || c.id === 'steel-block-run' || c.id === 'hierophant-green' || c.id === 'metallica' || c.id === 'made-in-heaven');
+const featuredInDevCards = inDevConcepts.filter(c => c.addedOrUpdated >= '2026-12-14' || c.id === 'hierophant-green' || c.id === 'metallica' || c.id === 'made-in-heaven');
 const otherInDevCards = inDevConcepts.filter(c => !featuredInDevCards.some(f => f.id === c.id));
 
 ---
 
 <Layout
-  title="All Stands – Stand Out Database & Roster (UPDATE 2) | Stand Out Wiki"
-  description={`Complete Stand database for Roblox STAND OUT (UPDATE 2). Browse ${playableStands.length} live playable Stands, ${historicalStands.length} historical vaulted kits (${stands.length} documented), and ${inDevSummary.total} unreleased Trello dev cards (${inDevSummary.stands} Stand concepts incl. Tusk & D4C).`}
+  title="All Stands – Stand Out Database & Roster (SBR UPDATE 3) | Stand Out Wiki"
+  description={`Complete Stand database for Roblox [SBR] STAND OUT (UPDATE 3). Browse ${playableStands.length} live playable Stands (incl. Tusk Act 1–4, D4C, 20th Century Boy, Civil War & Scary Monsters), ${historicalStands.length} historical vaulted kits (${stands.length} documented), and ${inDevSummary.total} unreleased Trello dev cards.`}
   canonicalPath="stands"
   breadcrumbs={[{ label: 'Stands' }]}
   schemaType="CollectionPage"
-  dateModified="2026-12-19"
+  dateModified="2026-12-26"
 >
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-16">
     <!-- Header -->
@@ -40,7 +40,7 @@ const otherInDevCards = inDevConcepts.filter(c => !featuredInDevCards.some(f => 
       </h1>
 
       <p class="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
-        Explore every Stand implemented in Roblox <strong>STAND OUT</strong> through <strong>UPDATE 2</strong> (including <strong>Weather Report</strong>, <strong>Manhattan Transfer</strong>, and the reworked &amp; restored Ranked exclusive <strong>Dolly Dagger</strong>). Browse complete movesets, Ability/Strength scaling, EX bar costs, and Level 100 / 300 SP builds.
+        Explore every Stand implemented in Roblox <strong>[SBR] STAND OUT</strong> through the <strong>December 24–26 SBR UPDATE (Update 3)</strong>—including <strong>Tusk (Acts 1–4)</strong>, <strong>D4C</strong>, <strong>20th Century Boy</strong>, <strong>Civil War</strong>, <strong>Scary Monsters: Prime</strong>, and <strong>Scary Monsters: Super Creeps (Opal)</strong>, plus updated Dec 24 notes for <strong>Yellow Temperance</strong>, <strong>Crazy Diamond</strong>, and <strong>Dolly Dagger</strong>.
       </p>
     </div>
 

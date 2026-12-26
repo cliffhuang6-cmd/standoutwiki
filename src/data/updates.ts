@@ -2,6 +2,37 @@ import type { UpdateLog } from '../types';
 
 export const updateLogs: UpdateLog[] = [
   {
+    date: '2026-12-24',
+    title: 'SBR UPDATE (Update 3) – Steel Block Run Mode, Part 7 Stands, Spin & Christmas Event',
+    summary: 'Massive holiday and Steel Block Run launch ([SBR] STAND OUT — UPDATE 3). Opens the Steel Block Run racing mode via the main menu (storyline completion required), releases 6 new live Part 7 Stands (Tusk, D4C, 20th Century Boy, Civil War, Scary Monsters: Prime, and Scary Monsters: Super Creeps), adds Spin Sub-Ability, launches Santa\'s Mayhem Christmas Event with Snowblocks & limited-time Pick Any Beta Stand Chip, rotates promo codes to ITSCHRISTMAS & STEELBLOCKRUN, and delivers sweeping balance changes.',
+    changes: [
+      '[Steel Block Run Mode — LIVE] Added Steel Block Run (SBR) mode accessible via the main menu (requires main storyline completion). Introduces Corpse Parts, SBR Bucks, multi-stage racing (San Diego to New York), mounts, and Part 7 progression. Full guide at /steel-block-run/.',
+      '[New Playable Stands — Part 7 Roster] Tusk (Pinnacle — Acts 1–4 quest-locked via Gyro Zeppeli), D4C (Pinnacle — Love Train quest-locked), 20th Century Boy (full defensive/dynamite kit on Trello), Civil War (live; Trello kit doc pending), Scary Monsters: Prime (live; Trello kit doc pending), and Scary Monsters: Super Creeps (Mythical — obtained via Opal Roka on Scary Monsters: Prime).',
+      '[Yellow Temperance Reworked] Official 12/24/26 changelog confirms Yellow Temperance reworked (updated Trello revamp card still pending full ability text).',
+      '[New Sub-Ability: Spin] Added Spin, obtainable from Gyro Zeppeli in San Diego for 1,000 Dalas plus the 4-stage Spin Training questline (The Block, The Cork, Don\'t Tell The Muscles, Final Test). Full moveset at /sub-abilities/.',
+      '[Christmas Event: Santa\'s Mayhem] Earn Snowblocks from world events, bosses, and event activities; trade them at Santa Hubert for rewards, send nice or naughty gifts to friends, and claim a limited-time Pick Any Beta Stand Chip at Santa Hubert. Added the Candy Cane Hammer weapon (Sweet Tooth passive).',
+      '[New Promo Codes & Rotation] Active: ITSCHRISTMAS (5 Bizarre Arrows, 5,000 Dalas) and STEELBLOCKRUN (1 Corpse Part, 50 SBR Bucks). Moved to Expired on Dec 25: 300KLIKESWOW and WEATHERREPORT.',
+      '[Crazy Diamond Balance] Reduced the scaling on holding down Shining Kick (base damage unchanged; charged damage lowered). Lowered Rage M1 damage slightly.',
+      '[Dolly Dagger Balance] M1 damage reduced; counter is no longer frame 1 and no longer has 0 endlag; counter cooldown changed to a flat 25 seconds always (was 15s on miss, 40s on hit).',
+      '[Jonathan Hamon Balance] Scarlet Overdrive is now perfect blockable. Sunlight Yellow Overdrive now waits 0.3 seconds before gaining armor (matching Stand barrages).',
+      '[Pluck Balance] Fixed the guard-break version of Silver Metal Overdrive having more stun than ragdoll duration (removed unintended combo extension). Lowered base damage slightly on Pluck abilities.',
+      '[The Hand Balance] Bring to Me now costs 2 EX. Bringing a throwable and an enemy at the same time now sends the throwable straight into the enemy for immediate damage instead of placing it in your hand.',
+      '[TWAU Balance] You can now perfect block Barbed Wire to remove it from the ground.',
+      '[Ihe & The Hustle Balance] Ihe M2 given more endlag. The Hustle: endlag on Path of Violence slightly increased and Throat Grab damage slightly decreased.',
+      '[Bankey Balance] M2 now uses the shared M2 sound and visual cue. Dash now reveals you when using abilities or M2s inside it (matching Vampire dash logic).',
+      '[Lyin\' Eyes Balance] Yes Or No is no longer blockable (you must answer it correctly to counter it), radius increased, and hitstun increased. Gun can now be reloaded without holstering and redrawing. Stress Test hitbox size increased.',
+      '[Heaven\'s Door Prime Balance] Increased Fire Command damage, blindness duration, and cooldown reveal duration. Added a universal cooldown for commands with higher individual cooldowns by command strength (ending 15s heal spam). Manga is no longer 360° (must face target). Pen Barrage damage nerfed slightly.',
+      '[Mandom Balance] Rewind skill is now instant; revolver shoots faster (updated gun logic); True Man\'s World EX cost lowered to 4 (auto-activates at old 5 EX bars); removed some endlag around Ol\' Reliable and rewinding; Caesar Hamon and True Man\'s World now work together.',
+      '[Misc, Shop & Inventory] Vampire Body Steal works properly on dead corpses and EX cost reduced by 1. Added new shop bundles. Mysterious Rock is no longer craftable (now drops from Eliminations, daily quests, and bounties). Added accessory/outfit Loadouts, clearer "ON" vanity indicators, and 2 more D\'Arby Stand Storage slots (1 free, 1 paid). Bruford got his sword ("no more HUSTLING").'
+    ],
+    bugFixes: [
+      'Fixed some "pilot techs" across Stands.',
+      'Fixed Vampire Body Steal targeting dead corpses.',
+      'Fixed Silver Metal Overdrive guard-break stun exceeding ragdoll duration.',
+      'Fixed Caesar Hamon and True Man\'s World compatibility.'
+    ]
+  },
+  {
     date: '2026-12-14',
     title: 'Steel Block Run & Christmas Event Preview (Part 7, Cooking & Snow Event)',
     summary: 'Preview announcement and Trello update ahead of the holiday release (expected around Christmas 2026; official Roblox event reads DATE TBA with a provisional Dec 25, 2026 00:05 UTC listing). Live game build remains [UPD 2] STAND OUT—this preview is NOT live yet.',

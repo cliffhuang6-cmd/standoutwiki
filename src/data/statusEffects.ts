@@ -46,8 +46,8 @@ export const statusEffects: StatusEffect[] = [
     "slug": "advised",
     "name": "Advised",
     "category": "Buff",
-    "summary": "Deal 30% more damage to the marked enemy for 20 seconds.",
-    "details": "Deal 30% more damage to the marked enemy for 20 seconds. Finish a Tuurururu call to mark the nearest fighter within 80 studs for 30% more attack damage against them for 20 seconds, showing their name and remaining time in the status, with another completed call selecting again and refreshing duration, ending if either fighter dies or leaves, you lose King Crimson or return to stage 0. King Crimson (Doppio)",
+    "summary": "Deal 10% more damage to the marked enemy for 20 seconds.",
+    "details": "Finish a Tuurururu call to mark the nearest fighter within 80 studs for 10% more attack damage against them for 20 seconds, showing their name and remaining time in the status, with another completed call selecting again and refreshing duration, ending if either fighter dies or leaves, you lose King Crimson or return to stage 0.",
     "duration": "20 seconds",
     "sources": [
       {
@@ -56,7 +56,7 @@ export const statusEffects: StatusEffect[] = [
       }
     ],
     "image": "/images/status-effects/advised.webp",
-    "updatedDate": "2026-12-09"
+    "updatedDate": "2026-12-25"
   },
   {
     "slug": "assimilation",

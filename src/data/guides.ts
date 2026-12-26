@@ -305,7 +305,7 @@ export const guides: Guide[] = [
       {
         "id": "boosters",
         "title": "EXP Boosters & Server Multipliers",
-        "content": "EXP Boosters stack multiplicatively with weekend server events. Redeem active UPDATE 2 code WEATHERREPORT for 30 minutes of 2x EXP (and farm Raids benefiting from UPDATE 2's +15% Normal / +5% Hard EXP buffs, or 2x Ranked Win EXP) to accelerate the climb to Level 100.",
+        "content": "EXP Boosters stack multiplicatively with weekend server events. Former UPDATE 2 code WEATHERREPORT (30m 2x EXP) expired on Dec 25, 2026 (and farm Raids benefiting from UPDATE 2's +15% Normal / +5% Hard EXP buffs, or 2x Ranked Win EXP) to accelerate the climb to Level 100.",
         "tips": [
           "Joining a recognized Gang provides an additional standing 10% guild EXP buff on all mob eliminations."
         ]
@@ -496,7 +496,7 @@ export const guides: Guide[] = [
           "Train Raid Shop & Highway Star Shop: Purchase 1x Lucky Arrow for 17 Raid Tokens.",
           "Nijimura House Shop (25+): Purchase 1x Lucky Arrow for 21 Tokens.",
           "77 Rings Shop (45+): Purchase 1x Lucky Arrow for 40 Tokens.",
-          "Free Quests & Codes: Claim +1 Lucky Arrow from Side Quest 'Number One' (Bricky) and +4 Lucky Arrows from active UPDATE 2 code 300KLIKESWOW (legacy 300KMEMBERS! expired)."
+          "Free Quests & Codes: Claim +1 Lucky Arrow from Side Quest 'Number One' (Bricky) note: UPDATE 2 code 300KLIKESWOW (+4 Lucky Arrows) expired on Dec 25, 2026."
         ]
       },
       {
@@ -595,7 +595,7 @@ export const guides: Guide[] = [
       {
         "id": "raid-obtainment",
         "title": "Raid Shops, Quests & Active Codes",
-        "content": "Bizarre Arrows drop across major Raid token vendors (Level 25+ Nijimura House through Level 45+ 77 Rings) and side quests. You can currently claim +2 free Bizarre Arrows directly via active UPDATE 2 promo code WEATHERREPORT (legacy IMSORRYBANDITS and 300KMEMBERS! expired in UPDATE 2).",
+        "content": "Bizarre Arrows drop across major Raid token vendors (Level 25+ Nijimura House through Level 45+ 77 Rings) and side quests. You can currently claim +5 free Bizarre Arrows and 5,000 Dalas via active SBR UPDATE code ITSCHRISTMAS (WEATHERREPORT expired Dec 25, 2026).",
         "steps": [
           "Passione Train Raid (40+) & Highway Star Shop: Purchase for 33 Raid Tokens (cheapest shop price).",
           "Nijimura House Raid Shop (25+): Purchase for 63 Tokens while farming Part 4 materials.",
@@ -4775,7 +4775,7 @@ export const guides: Guide[] = [
         "title": "Day-One Action Checklist & Working Codes",
         "content": "Historical Note: UPDATE 1.5 launched Nov 29 (now superseded by Dec 5–6 UPDATE 2, though Time Stop, Barrage & Hybrid foundations still apply). Follow this reference checklist while noting that UPDATE 1.5 codes listed below expired in UPDATE 2:",
         "steps": [
-          "[EXPIRED IN UPDATE 2] Historical Nov 29 Codes were IMSORRYBANDITS, 300KMEMBERS!, and COOLPATCHBRO — redeem current UPDATE 2 codes 300KLIKESWOW and WEATHERREPORT instead.",
+          "[EXPIRED IN UPDATE 2] Historical Nov 29 Codes were IMSORRYBANDITS, 300KMEMBERS!, and COOLPATCHBRO — both 300KLIKESWOW and WEATHERREPORT also expired on Dec 25, 2026—redeem ITSCHRISTMAS and STEELBLOCKRUN instead.",
           "Clear 'Affordable Bamboozle' (behind Rohan's Villa) for +8 First Clear Mysterious Arrows + 1 free Part 4 Focus Arrow, and 'Number One' (Bricky) for Angelo's Eye + Lucky & Bizarre Arrows.",
           "Wait for a Thunderstorm to complete 'The Honored One' near Bobby for Six Eyes + Crumpled Tinfoil Hat (and craft Doom Repeller), and clear 'Seal The Deal' at The Shore for Joseal Badge.",
           "Farm Nijimura House Raid (25+) tokens for Part 4 Focus Arrows, or spend Tarkus's Helmet (+12% DR buff!) in 77 Rings Raid (45+)."
@@ -4855,7 +4855,7 @@ export const guides: Guide[] = [
         "title": "Day-One UPDATE 2 Checklist & Active Codes",
         "content": "Complete these priority actions first in any fresh UPDATE 2 server:",
         "steps": [
-          "Redeem the 2 active UPDATE 2 codes in Phone -> Gifts: 300KLIKESWOW (4 Lucky Arrows, 2,500 Dalas, 30m 2x Dalas) and WEATHERREPORT (2 Bizarre Arrows, 30m 2x EXP). Legacy IMSORRYBANDITS, 300KMEMBERS!, and COOLPATCHBRO are now expired.",
+          "[EXPIRED Dec 25, 2026] UPDATE 2 codes 300KLIKESWOW and WEATHERREPORT are now expired. Redeem SBR UPDATE codes ITSCHRISTMAS and STEELBLOCKRUN instead. Legacy IMSORRYBANDITS, 300KMEMBERS!, and COOLPATCHBRO are now expired.",
           "Push past Level 75 toward Level 100 using Weather Report's 2x EXP timer + buffed Raids (+15% Normal / +5% Hard) or 2x Ranked Win EXP.",
           "Farm Tropical Underworld (50+) for Pure Stand Mode & Ihe spear, challenge Dio's Castle (65+) with a squad or solo, and hunt Weather Report World Boss for your 3-EX Heavy Weather set.",
           "Visit beach seals once to test your 1% Sailor Hat / Sailor Scarf roll, and visit Valentine behind the Docks clocktower to shuttle loot between slots for 1,000 Dalas."
@@ -4874,7 +4874,7 @@ export const guides: Guide[] = [
       {
         "id": "dec-10-12-and-sbr-preview",
         "title": "Dec 10–12 Late Hotfixes & Upcoming Steel Block Run Preview",
-        "content": "The live Roblox game remains [UPD 2] STAND OUT as of December 19, 2026. Final Dec 10–12 hotfixes wrapped up balance tweaks (November Rain Tilt blockable, Zeppeli Kick charged guard break, Yo-Yo Ma 5–15s throwable stun, Ranked-only experimental tests, Freecam during emotes, and Angelo/MATTEKUDASAI/IHE/Death 13 fixes).",
+        "content": "Historical note: as of December 24–26, 2026, the game has upgraded to [SBR] STAND OUT (UPDATE 3 / Steel Block Run). Final Dec 10–12 hotfixes wrapped up balance tweaks (November Rain Tilt blockable, Zeppeli Kick charged guard break, Yo-Yo Ma 5–15s throwable stun, Ranked-only experimental tests, Freecam during emotes, and Angelo/MATTEKUDASAI/IHE/Death 13 fixes).",
         "steps": [
           "Next Content Drop (Preview — Not Live Yet): Official Roblox event \"STEEL BLOCK RUN — AND CHRISTMAS EVENT!\" is expected around Christmas 2026 (description reads DATE TBA; tentative listing Dec 25, 2026 00:05 UTC).",
           "Dec 14 Trello Additions (In Development): Tusk, D4C, Wrecking Ball, and Spin were added as name-only cards under Unfinished / In Testing / Reworking. Full preview at /steel-block-run/."
@@ -5208,7 +5208,7 @@ export const guides: Guide[] = [
       {
         "id": "lucky-bizarre-vs-part6",
         "title": "Part 6 Arrow vs. Lucky & Bizarre Arrows",
-        "content": "Both Weather Report (Pinnacle) and Manhattan Transfer (Legendary) also live inside the standard general Arrow pool—meaning Mysterious Arrows, Lucky Arrows (34.0% Legendary / 22.1% Mythical / 1.5% Pinnacle across the full pool), and Bizarre Arrows (57.9% Legendary / 37.7% Mythical / 4.4% Pinnacle—such as +2 free from active code WEATHERREPORT!) can roll them too. Remember that Arrow tables distinguish disclosed rarity-tier totals (1.5% / 4.4% Pinnacle) from individual Stand odds.",
+        "content": "Both Weather Report (Pinnacle) and Manhattan Transfer (Legendary) also live inside the standard general Arrow pool—meaning Mysterious Arrows, Lucky Arrows (34.0% Legendary / 22.1% Mythical / 1.5% Pinnacle across the full pool), and Bizarre Arrows (57.9% Legendary / 37.7% Mythical / 4.4% Pinnacle—such as +5 free from active code ITSCHRISTMAS; WEATHERREPORT expired Dec 25!) can roll them too. Remember that Arrow tables distinguish disclosed rarity-tier totals (1.5% / 4.4% Pinnacle) from individual Stand odds.",
         "tips": [
           "Test expected multi-roll odds cleanly inside our Arrow Odds Calculator (includes a Part 6 transparency panel!)."
         ]

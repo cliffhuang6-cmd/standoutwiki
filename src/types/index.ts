@@ -1,4 +1,4 @@
-export type Rarity = 'Rare' | 'Epic' | 'Legendary' | 'Mythical' | 'Pinnacle' | 'Evolution' | 'Quest' | 'Alternative Universe' | 'Exclusive' | 'Historical';
+export type Rarity = 'Rare' | 'Epic' | 'Legendary' | 'Mythical' | 'Pinnacle' | 'Evolution' | 'Quest' | 'Alternative Universe' | 'Exclusive' | 'Historical' | 'Unconfirmed';
 export type StandStatus = 'Playable' | 'Evolution' | 'Quest' | 'In Testing' | 'Rework Pending' | 'Unreleased' | 'Alternative Universe' | 'Historical';
 export type TierRank = 'Z' | 'S+' | 'S' | 'A+' | 'A' | 'B' | 'C';
 
