@@ -80,10 +80,10 @@ export const siteConfig: {
         { label: 'Stats & Ability Scaling', href: '/stats/', desc: 'Max Level 100 scaling, 300 SP & Archive caps' },
         { label: 'Quests & NPC Directory (87)', href: '/quests/', desc: 'Fashionista, Clean Business, 54 Chapters & Bounties' },
         { label: 'Rokakaka Mutations', href: '/rokakaka/', desc: 'Stand reset mechanics & 33 mutations' },
-        { label: 'Accessories & Sets', href: '/accessories/', desc: 'Dec 9 Trello stats, 2-piece sets & Back Ointment' },
+        { label: 'Accessories & Sets', href: '/accessories/', desc: '13 Saint\'s Corpse, Ringo Set & 121 accessories synced Dec 27' },
         { label: 'Gardening System', href: '/gardening/', desc: 'Crops, soil, watering & greenhouse' },
         { label: 'Sub-Abilities & Styles', href: '/sub-abilities/', desc: 'Spin (Gyro Zeppeli), Hamon, Vampire & Stand Proud' },
-        { label: 'Badges Database (3)', href: '/badges/', desc: 'LEGENDARY Top 10, BETA #3 & DAY ONE badges' },
+        { label: 'Badges Database (4)', href: '/badges/', desc: 'Active WELCOME & LEGENDARY + retired BETA #3 & DAY ONE' },
         { label: 'Gang System & Territory', href: '/gang-wars/', desc: 'Shotgun traps, 3rd Plot, baseless raids & perks' },
         { label: 'Gamepasses & Shop', href: '/gamepasses/', desc: 'Part 6 Bundle, Robux Slot 3 & Builder Quest' }
       ]
@@ -152,7 +152,7 @@ export const siteConfig: {
       title: 'Game Systems & Items',
       links: [
         { label: 'Stand Out Codes', href: '/codes/' },
-        { label: 'Stand Out Badges (3)', href: '/badges/' },
+        { label: 'Stand Out Badges (4)', href: '/badges/' },
         { label: 'Status Effects Wiki (81)', href: '/status-effects/' },
         { label: 'Items & Materials (40)', href: '/items/' },
         { label: 'Catalog Ranks & Rewards', href: '/catalog/' },

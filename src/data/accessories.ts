@@ -1691,5 +1691,251 @@ export const accessorySets = [
     setName: "Merchant Set",
     pieces: ["Merchant Hat", "Merchant Pants", "Merchant Jacket"],
     effect: "Trader's Eye: Reveal dropped items by rarity glow starting at 80 studs (+80 studs per Merchant piece, up to 240 studs)."
+  },
+  {
+    "slug": "saint-s-head",
+    "name": "Saint's Head",
+    "bonuses": {
+      "special": "Main-Game: Ticket to Ride: Prevent the extra impact of a wall splat once every 60 seconds | SBR Merged: Ticket to Ride: Glance off a tree/rock without falling"
+    },
+    "setBonus": {
+      "setName": "Saint's Corpse (All 13)",
+      "requiredPieces": [
+        "All 13 Saint's Corpse accessories"
+      ],
+      "effect": "Unlocks D4C's hidden 3rd EX skill: LOVE TRAIN! (confirmed on official Lucy Steel Trello card)."
+    },
+    "dropsFrom": "Lucy Steel (2 Corpse Parts each in SBR hub) or low chance from winning Steel Block Run",
+    "image": "/images/accessories/saint-s-head.webp"
+  },
+  {
+    "slug": "saint-s-heart",
+    "name": "Saint's Heart",
+    "bonuses": {
+      "special": "Main-Game: Second Heart: Once per life, refill your guard temporarily when an ordinary hit empties it | SBR Merged: Second Heart: Exhausting a sprint refills your stamina, once every 90 seconds"
+    },
+    "setBonus": {
+      "setName": "Saint's Corpse (All 13)",
+      "requiredPieces": [
+        "All 13 Saint's Corpse accessories"
+      ],
+      "effect": "Unlocks D4C's hidden 3rd EX skill: LOVE TRAIN! (confirmed on official Lucy Steel Trello card)."
+    },
+    "dropsFrom": "Lucy Steel (2 Corpse Parts each in SBR hub) or low chance from winning Steel Block Run",
+    "image": "/images/accessories/saint-s-heart.webp"
+  },
+  {
+    "slug": "saint-s-left-arm",
+    "name": "Saint's Left Arm",
+    "bonuses": {
+      "special": "Main-Game: Hold Fast: Your M1s to someone’s back slows them by 25% for 2 seconds, so they can’t run from you | SBR Merged: Golden Rotation: Reverse a drift once without losing charge"
+    },
+    "setBonus": {
+      "setName": "Saint's Corpse (All 13)",
+      "requiredPieces": [
+        "All 13 Saint's Corpse accessories"
+      ],
+      "effect": "Unlocks D4C's hidden 3rd EX skill: LOVE TRAIN! (confirmed on official Lucy Steel Trello card)."
+    },
+    "dropsFrom": "Lucy Steel (2 Corpse Parts each in SBR hub) or low chance from winning Steel Block Run",
+    "image": "/images/accessories/saint-s-left-arm.webp"
+  },
+  {
+    "slug": "saint-s-left-ear",
+    "name": "Saint's Left Ear",
+    "bonuses": {
+      "special": "Main-Game: Ear to the Ground: See rivals who walk/run within 600 studs on your phone’s map | SBR Merged: Ear to the Ground: See rivals on the move within 2,000 studs on your Course Map"
+    },
+    "setBonus": {
+      "setName": "Saint's Corpse (All 13)",
+      "requiredPieces": [
+        "All 13 Saint's Corpse accessories"
+      ],
+      "effect": "Unlocks D4C's hidden 3rd EX skill: LOVE TRAIN! (confirmed on official Lucy Steel Trello card)."
+    },
+    "dropsFrom": "Lucy Steel (2 Corpse Parts each in SBR hub) or low chance from winning Steel Block Run",
+    "image": "/images/accessories/saint-s-left-ear.webp"
+  },
+  {
+    "slug": "saint-s-left-eye",
+    "name": "Saint's Left Eye",
+    "bonuses": {
+      "special": "Main-Game: Read the Rival: See the guard meters above the two nearest, visible enemies within 80 studs | SBR Merged: Read the Rival: Read the stamina of the two closest, visible rivals within 120 studs"
+    },
+    "setBonus": {
+      "setName": "Saint's Corpse (All 13)",
+      "requiredPieces": [
+        "All 13 Saint's Corpse accessories"
+      ],
+      "effect": "Unlocks D4C's hidden 3rd EX skill: LOVE TRAIN! (confirmed on official Lucy Steel Trello card)."
+    },
+    "dropsFrom": "Lucy Steel (2 Corpse Parts each in SBR hub) or low chance from winning Steel Block Run",
+    "image": "/images/accessories/saint-s-left-eye.webp"
+  },
+  {
+    "slug": "saint-s-left-leg",
+    "name": "Saint's Left Leg",
+    "bonuses": {
+      "special": "Main-Game: Approaching You: Sprint 15% faster towards an enemy in sight within 60 studs whose back is turned to you | SBR Merged: Walk on Water: Sprint onto water and walk on it for 12 seconds"
+    },
+    "setBonus": {
+      "setName": "Saint's Corpse (All 13)",
+      "requiredPieces": [
+        "All 13 Saint's Corpse accessories"
+      ],
+      "effect": "Unlocks D4C's hidden 3rd EX skill: LOVE TRAIN! (confirmed on official Lucy Steel Trello card)."
+    },
+    "dropsFrom": "Lucy Steel (2 Corpse Parts each in SBR hub) or low chance from winning Steel Block Run",
+    "image": "/images/accessories/saint-s-left-leg.webp"
+  },
+  {
+    "slug": "saint-s-pelvis",
+    "name": "Saint's Pelvis",
+    "bonuses": {
+      "special": "Main-Game: Perfect Balance: Take no damage from a hard landing and stay on your feet, once every 30 seconds | SBR Merged: Perfect Balance: Steer during slides and take no damage from a fall, once every 30 seconds"
+    },
+    "setBonus": {
+      "setName": "Saint's Corpse (All 13)",
+      "requiredPieces": [
+        "All 13 Saint's Corpse accessories"
+      ],
+      "effect": "Unlocks D4C's hidden 3rd EX skill: LOVE TRAIN! (confirmed on official Lucy Steel Trello card)."
+    },
+    "dropsFrom": "Lucy Steel (2 Corpse Parts each in SBR hub) or low chance from winning Steel Block Run",
+    "image": "/images/accessories/saint-s-pelvis.webp"
+  },
+  {
+    "slug": "saint-s-ribcage",
+    "name": "Saint's Ribcage",
+    "bonuses": {
+      "special": "Main-Game: Sacred Guard: Stop three shots to your back per life, spending one charge per volley of torso hits | SBR Merged: Sacred Guard: Stop three body shots from behind per stage"
+    },
+    "setBonus": {
+      "setName": "Saint's Corpse (All 13)",
+      "requiredPieces": [
+        "All 13 Saint's Corpse accessories"
+      ],
+      "effect": "Unlocks D4C's hidden 3rd EX skill: LOVE TRAIN! (confirmed on official Lucy Steel Trello card)."
+    },
+    "dropsFrom": "Lucy Steel (2 Corpse Parts each in SBR hub) or low chance from winning Steel Block Run",
+    "image": "/images/accessories/saint-s-ribcage.webp"
+  },
+  {
+    "slug": "saint-s-right-arm",
+    "name": "Saint's Right Arm",
+    "bonuses": {
+      "special": "Main-Game: Haymaker: Your M2 sends people flying 50% further | SBR Merged: Echo: Sprint to repeat a rival’s orange or purple boost"
+    },
+    "setBonus": {
+      "setName": "Saint's Corpse (All 13)",
+      "requiredPieces": [
+        "All 13 Saint's Corpse accessories"
+      ],
+      "effect": "Unlocks D4C's hidden 3rd EX skill: LOVE TRAIN! (confirmed on official Lucy Steel Trello card)."
+    },
+    "dropsFrom": "Lucy Steel (2 Corpse Parts each in SBR hub) or low chance from winning Steel Block Run",
+    "image": "/images/accessories/saint-s-right-arm.webp"
+  },
+  {
+    "slug": "saint-s-right-ear",
+    "name": "Saint's Right Ear",
+    "bonuses": {
+      "special": "Main-Game: I Heard That: Whoever hurts you glows red through walls and on your map for 8 seconds | SBR Merged: I Heard That: The last two to hurt or shoot at you glow red through walls and on your map"
+    },
+    "setBonus": {
+      "setName": "Saint's Corpse (All 13)",
+      "requiredPieces": [
+        "All 13 Saint's Corpse accessories"
+      ],
+      "effect": "Unlocks D4C's hidden 3rd EX skill: LOVE TRAIN! (confirmed on official Lucy Steel Trello card)."
+    },
+    "dropsFrom": "Lucy Steel (2 Corpse Parts each in SBR hub) or low chance from winning Steel Block Run",
+    "image": "/images/accessories/saint-s-right-ear.webp"
+  },
+  {
+    "slug": "saint-s-right-eye",
+    "name": "Saint's Right Eye",
+    "bonuses": {
+      "special": "Main-Game: Nowhere to Hide: See the nearest three rivals within 150 studs glow through walls | SBR Merged: Nowhere to Hide: See the nearest three rivals within 600 studs glow through walls"
+    },
+    "setBonus": {
+      "setName": "Saint's Corpse (All 13)",
+      "requiredPieces": [
+        "All 13 Saint's Corpse accessories"
+      ],
+      "effect": "Unlocks D4C's hidden 3rd EX skill: LOVE TRAIN! (confirmed on official Lucy Steel Trello card)."
+    },
+    "dropsFrom": "Lucy Steel (2 Corpse Parts each in SBR hub) or low chance from winning Steel Block Run",
+    "image": "/images/accessories/saint-s-right-eye.webp"
+  },
+  {
+    "slug": "saint-s-right-leg",
+    "name": "Saint's Right Leg",
+    "bonuses": {
+      "special": "Main-Game: Don’t Look Back: Dash 30% farther to reach an enemy in sight of 60 studs whose back is turned to you | SBR Merged: Breakaway: Pass a rival for three seconds of free sprint"
+    },
+    "setBonus": {
+      "setName": "Saint's Corpse (All 13)",
+      "requiredPieces": [
+        "All 13 Saint's Corpse accessories"
+      ],
+      "effect": "Unlocks D4C's hidden 3rd EX skill: LOVE TRAIN! (confirmed on official Lucy Steel Trello card)."
+    },
+    "dropsFrom": "Lucy Steel (2 Corpse Parts each in SBR hub) or low chance from winning Steel Block Run",
+    "image": "/images/accessories/saint-s-right-leg.webp"
+  },
+  {
+    "slug": "saint-s-spine",
+    "name": "Saint's Spine",
+    "bonuses": {
+      "special": "Main-Game: Stand Tall: Get back on your feet the momenta knockdown drops you, once every 30 seconds | SBR Merged: Iron Seat: Stay in the saddle when a shot, bite, or a cactus would throw you off"
+    },
+    "setBonus": {
+      "setName": "Saint's Corpse (All 13)",
+      "requiredPieces": [
+        "All 13 Saint's Corpse accessories"
+      ],
+      "effect": "Unlocks D4C's hidden 3rd EX skill: LOVE TRAIN! (confirmed on official Lucy Steel Trello card)."
+    },
+    "dropsFrom": "Lucy Steel (2 Corpse Parts each in SBR hub) or low chance from winning Steel Block Run",
+    "image": "/images/accessories/saint-s-spine.webp"
+  },
+  {
+    "slug": "ringo-roadagain-jacket",
+    "name": "Ringo Roadagain Jacket",
+    "bonuses": {
+      "health": 7,
+      "damage": 13,
+      "ability": 6
+    },
+    "setBonus": {
+      "setName": "Ringo Roadagain Set",
+      "requiredPieces": [
+        "Ringo Roadagain Jacket",
+        "Ringo Roadagain Pants"
+      ],
+      "effect": "+7 Strength, +7% Rewind cooldown reduction, +10% Bullet damage, -1 Mandom EX cost (1 bar)."
+    },
+    "dropsFrom": "San Diego OUTFITTER ($1,000 for the Ringo Roadagain set, official Trello)",
+    "image": "/images/accessories/ringo-roadagain-jacket.webp"
+  },
+  {
+    "slug": "ringo-roadagain-pants",
+    "name": "Ringo Roadagain Pants",
+    "bonuses": {
+      "health": 5,
+      "damage": 10,
+      "ability": 3
+    },
+    "setBonus": {
+      "setName": "Ringo Roadagain Set",
+      "requiredPieces": [
+        "Ringo Roadagain Jacket",
+        "Ringo Roadagain Pants"
+      ],
+      "effect": "+7 Strength, +7% Rewind cooldown reduction, +10% Bullet damage, -1 Mandom EX cost (1 bar)."
+    },
+    "dropsFrom": "San Diego OUTFITTER ($1,000 for the Ringo Roadagain set, official Trello)",
+    "image": "/images/accessories/ringo-roadagain-pants.webp"
   }
 ];

@@ -515,9 +515,9 @@ export const items: Item[] = [
     "slug": "corpse-part",
     "name": "Corpse Part",
     "category": "Arrow",
-    "description": "Key Part 7 relic introduced in the December 24, 2026 SBR UPDATE (Update 3). Used to roll Part 7 Stands (including Tusk Act 1 and D4C) and required for Tusk’s Act 1–3 Gyro Zeppeli evolution questline.",
-    "obtainMethod": "Free code STEELBLOCKRUN (1x Corpse Part + 50 SBR Bucks; storyline completion required), Steel Block Run race rewards, or purchased from Lucy Steel in the SBR hub using SBR Bucks.",
-    "image": "/images/guides/steel-block-run.webp",
+    "description": "Use in main-game to awaken a Part 7 Stand, with an official Trello-confirmed 10% combined chance of obtaining the Pinnacle Stands Tusk or D4C. Also traded at Lucy Steel (2 Corpse Parts per Saint’s Corpse accessory) and required for Tusk Acts 1–3.",
+    "obtainMethod": "Winning Steel Block Run, Santa Hubert’s presents, Christmas/SBR packs, purchasing from Lucy Steel for 3,500 SBR Bucks, or free code STEELBLOCKRUN (1x Corpse Part + 50 SBR Bucks; storyline required).",
+    "image": "/images/items/corpse-part.webp",
     "rarity": "Pinnacle",
     "sellPrice": "Not Listed",
     "uses": [

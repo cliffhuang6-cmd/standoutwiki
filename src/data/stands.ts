@@ -8515,7 +8515,7 @@ export const stands: Stand[] = [
       "farming": "S"
     },
     "status": "Playable",
-    "obtainMethod": "Added in the SBR UPDATE (Update 3, Dec 24, 2026). Rolled via Corpse Parts earned in Steel Block Run (also 1x free from code STEELBLOCKRUN or purchasable from Lucy Steel with SBR Bucks). Official Trello lists Tusk under Pinnacle rarity; Acts 2, 3, and 4 are quest-locked through Gyro Zeppeli in San Diego.",
+    "obtainMethod": "Added in the SBR UPDATE (Update 3, Dec 24, 2026). Rolled via Corpse Parts used in main-game—official Trello Corpse Part card confirms a 10% combined chance for Pinnacle Stands Tusk or D4C (Corpse Parts: win SBR, Santa Hubert presents, packs, 3,500 SBR Bucks at Lucy Steel, or 1x free via code STEELBLOCKRUN). Acts 2–4 are quest-locked through Gyro Zeppeli in San Diego.",
     "lore": "Movere crus. Tusk is the Stand of Johnny Joestar. In its first act, it gives Johnny the ability to spin his nails and fire them like bullets, regrowing them soon after. Complete Gyro Zeppeli’s quests across the Steel Block Run to unlock Acts 2, 3, and the Infinite Spin power of Act 4.",
     "image": "/images/stands/tusk.webp",
     "poseImage": "/images/stands/tusk-act-4.webp",
@@ -8759,7 +8759,7 @@ export const stands: Stand[] = [
         "a": "Standard cleansing does not remove Infinite Spin. Only Spin Rejuvenation reduces its 30-second timer by 10 seconds."
       }
     ],
-    "verifiedDate": "2026-12-26"
+    "verifiedDate": "2026-12-27"
   },
   {
     "slug": "d4c",
@@ -8773,74 +8773,150 @@ export const stands: Stand[] = [
       "farming": "A+"
     },
     "status": "Playable",
-    "obtainMethod": "Released live in the SBR UPDATE (Update 3, Dec 24, 2026). Official Trello labels D4C as Pinnacle / Part 7. Acquired via Corpse Parts in Steel Block Run (also 1x free from code STEELBLOCKRUN or from Lucy Steel using SBR Bucks). Love Train is quest-locked per the official 12/24/26 changelog.",
-    "lore": "Dirty Deeds Done Dirt Cheap (D4C), the Pinnacle Part 7 Stand of President Funny Valentine. Confirmed live in the December 24, 2026 SBR UPDATE alongside its quest-locked Love Train progression.",
+    "obtainMethod": "Released live in the SBR UPDATE (Update 3, Dec 24, 2026) under Stands (Arrow) with Pinnacle / Part 7 / PHYSICAL / SPACE labels. Rolled via Corpse Parts (official Trello confirms a 10% chance to awaken Pinnacle Stands Tusk or D4C; Corpse Parts cost 3,500 SBR Bucks from Lucy Steel, drop from winning SBR, Santa Hubert presents, packs, or free code STEELBLOCKRUN). To unlock the 3rd EX skill LOVE TRAIN!, trade Corpse Parts (2 each) at Lucy Steel for all 13 Saint’s Corpse accessories.",
+    "lore": "The Stand of Funny Valentine. Caught between his flag and the ground, Valentine can slip into a parallel world and bring people or objects back with him. There are countless Valentines, but only one Dirty Deeds Done Dirt Cheap.",
     "image": "/images/stands/d4c.webp",
-    "seoTitle": "D4C Stand Out – Pinnacle Part 7 Stand, Love Train & Status | Stand Out Wiki",
-    "seoDescription": "Verified D4C (Dirty Deeds Done Dirt Cheap) guide for Roblox STAND OUT SBR UPDATE: Pinnacle rarity, Corpse Part obtainment, Love Train quest-lock & official Trello documentation status.",
+    "seoTitle": "D4C Stand Out – Full Moveset, Love Train (5 EX) & 13 Saint’s Corpse | Stand Out Wiki",
+    "seoDescription": "Complete official Dec 27 Trello guide for D4C (Pinnacle, Part 7) in Roblox STAND OUT: Parallel Worlds, Self & Enemy Clones, Barrage (44 hits), Quick Draw, Flag Grab, Love Train 172.8-stud sheet & Lucy Steel unlock.",
     "combatRole": "Disruption",
     "passives": [
       {
-        "name": "SBR UPDATE Live Status (Docs Pending)",
-        "description": "Official 12/24/26 (SBR UPDATE) changelog confirms D4C is LIVE with Love Train quest-locked. Studio Umbra’s official Trello board has not yet filled out D4C’s individual moveset card (currently a name-only Pinnacle/Part 7 card under Unfinished / In Testing / Reworking). We do not publish unverified damage or cooldown numbers."
+        "name": "Parallel Worlds",
+        "description": "Dimension Dive and Flag Grab drop you into an empty copy of the street; only people who came with you can touch you there. Deal +10% damage, take -10% damage, and earn +20% EX faster (posing gives no EX). Ends when someone dies or gets >360 studs away. Love Train ends when crossing over; Tusk Act 4 can pull you out of a dive."
       },
       {
-        "name": "Love Train (Quest-Locked)",
-        "description": "Official 12/24/26 changelog confirms Love Train is unlocked via quest. Tusk Act 4’s Dimension Breaker card explicitly confirms it tears through Love Train and ends it."
+        "name": "Self Clones (Clone Mode: Self)",
+        "description": "Summoned via Clone Summon: targets whoever hits you (or aimed foe), carries your revolver for Quick Draw (~50% headshots), and emotes with you out of combat. Has 25 HP / 40s duration (scales to 35 HP / 80s at 266 Ability). Holds back last M1/M2 during your combo."
+      },
+      {
+        "name": "Enemy Clones (Clone Mode: Enemy)",
+        "description": "Copy an aimed enemy within 80 studs. Follows you until the target comes within 24 studs, then lunges and explodes (12 base damage, scales with Strength, perfect blockable). Leaves after 40–80s (with Ability) if no opening."
+      },
+      {
+        "name": "Clone Mode Toggle",
+        "description": "Switch between copying yourself (default on every life) or copying an aimed enemy."
       }
     ],
     "moveset": [
       {
-        "key": "TBA",
-        "name": "Official Moveset Documentation Pending",
-        "type": "Utility",
-        "description": "Official Trello card for D4C currently has no published ability text, keybinds, cooldowns, or damage values. Check back once Studio Umbra updates the official D4C Trello card—we refuse to fabricate unverified frame data."
+        "key": "E",
+        "name": "Barrage",
+        "type": "Barrage",
+        "damage": "44 punches (~Star Platinum dmg) | 80% Str / 20% Abil",
+        "blockable": true,
+        "parriable": true,
+        "description": "Throws 44 punches in just under 3 seconds. Final hit breaks guard (only Perfect Block stops it). Only move usable while piloting D4C."
       },
       {
-        "key": "Quest",
-        "name": "Love Train (Confirmed Quest-Locked)",
+        "key": "Skill",
+        "name": "Quick Draw",
+        "type": "Attack",
+        "damage": "8 base / 12 headshot | 80% Str / 20% Abil",
+        "range": "120 studs",
+        "specialEffects": "0.85s unblocked stun, half walkspeed while aiming",
+        "description": "Draw your revolver and fire one shot up to 120 studs. Tap to shoot instantly or hold up to 4 seconds to aim (no jumping while aiming)."
+      },
+      {
+        "key": "Skill [3]",
+        "name": "Clone Summon",
+        "type": "Utility",
+        "range": "80 studs (Enemy clone)",
+        "description": "Summon a Self Clone or Enemy Clone (up to 2 clones active at once, any mix). Takes ~2.5s before moving. Clones follow you into Dimension Dive / Flag Grab and remain out when D4C is stowed."
+      },
+      {
+        "key": "Skill",
+        "name": "Dimension Dive",
+        "type": "Movement",
+        "description": "Wrap yourself in the flag and enter a parallel world for 10s (0.75s startup, interruptible; anyone touching you comes along). Tap again to return early. Hold to peek into the normal world—head hits deal 3x damage!"
+      },
+      {
+        "key": "EX",
+        "name": "Parallel Assault",
+        "type": "Counter",
+        "exCost": "2 Bars",
+        "range": "18 studs",
+        "damage": "28 base | 80% Str / 20% Abil",
+        "description": "0.6s counter window (catches piloted Stands; ranged shots still hit). Drags attacker down, spawns two doubles to beat them, then launches. Invincible during attack; steps out at 1 of 3 random spots with 0.35s endlag."
+      },
+      {
+        "key": "EX",
+        "name": "Flag Grab",
+        "type": "Attack",
+        "exCost": "2 Bars",
+        "range": "13 studs",
+        "damage": "5 base | 80% Str / 20% Abil",
+        "blockable": false,
+        "parriable": true,
+        "description": "Throw the flag over an enemy up to 13 studs, pulling them into a 10s parallel world duel (up to 30 studs apart, no outside interference). Goes through guard (Perfect Block or dodge to stop). Hold to peek, tap to exit early."
+      },
+      {
+        "key": "EX (3rd / Quest)",
+        "name": "LOVE TRAIN! (Unlock via Lucy Steel — All 13 Saint’s Corpse)",
         "type": "Awakening / EX",
-        "specialEffects": "Countered by Tusk Act 4 Dimension Breaker",
-        "description": "Confirmed quest-locked evolution/ability in the official 12/24/26 SBR UPDATE changelog. Official Tusk Act 4 Trello notes confirm Dimension Breaker tears straight through Love Train and ends it."
+        "exCost": "5 Bars",
+        "range": "100-stud redirect / 172.8-stud sheet",
+        "damage": "20 direct cut / 6 bounce (every 0.8s)",
+        "description": "30s golden light barrier (1.2s startup, interruptible). Incoming attacks redirect 50% to attacker / 50% to random player or NPC within 100 studs (never party/clones). Must step out to attack; stowing D4C ends it. Recast to deploy a 172.8-stud bendable (1.4x once), rideable sheet for 30s that reflects attacks & blocks projectiles (Perfect Block stops sheet). Golden Spin / Tusk Act 4 bypasses both light & sheet!"
       }
     ],
     "abilityScaling": [
-      "Official stat scaling percentages for D4C are not yet published on the Studio Umbra Trello card."
+      "Barrage, Quick Draw, Parallel Assault & Flag Grab all scale 80% Strength / 20% Ability.",
+      "Self Clones scale from 25 HP / 40s duration up to 35 HP / 80s duration at 266 Ability.",
+      "Enemy Clones wait 40–80s (with Ability) and deal 12 base explosion damage scaling with Strength."
     ],
     "recommendedBuild": {
       "points": {
-        "health": 100,
-        "damage": 100,
+        "health": 80,
+        "damage": 120,
         "ability": 100
       },
       "subAbility": "Spin or Hamon (Flexible)",
-      "synergyNotes": "Provisional balanced 300 SP split pending official Trello Ability vs. Strength scaling documentation."
+      "synergyNotes": "Strength maximizes D4C’s 80/20 moveset (Barrage, Quick Draw, Parallel Assault, Flag Grab & Enemy Clone blasts), while Ability pushes clone HP/lifetime toward 35 HP / 80s."
     },
     "pros": [
-      "Confirmed Pinnacle-tier Part 7 flagship Stand released in SBR UPDATE (Update 3)",
-      "Features quest-locked Love Train confirmed in official 12/24/26 patch notes",
-      "Core target for Corpse Part rolls alongside Tusk"
+      "Full Parallel World 1v1 isolation (+10% DMG, -10% taken, +20% EX gain)",
+      "Autonomous Self & Enemy Clones (up to 2 active simultaneously)",
+      "Love Train! (5 EX) redirects hits, statuses, knockback & stuns plus deploys a 172.8-stud rideable barrier sheet",
+      "Parallel Assault (2 EX) invincible counter dealing 28 base damage"
     ],
     "cons": [
-      "Official Trello card lacks complete move descriptions, cooldowns, and damage ratios as of Dec 26, 2026",
-      "Love Train requires completing its in-game quest lock",
-      "Confirmed hard-countered by Tusk Act 4’s Dimension Breaker"
+      "Love Train! requires buying/collecting all 13 Saint’s Corpse accessories via Lucy Steel (2 Corpse Parts each)",
+      "Golden Spin & Tusk Act 4 explicitly bypass Love Train light and barrier sheet",
+      "Peeking during Dimension Dive exposes your head to 3x damage"
     ],
     "faqs": [
       {
-        "q": "Is D4C live in Stand Out right now?",
-        "a": "Yes! Official 12/24/26 (SBR UPDATE) patch notes confirm D4C is playable live with Love Train quest-locked."
+        "q": "How do you unlock D4C’s Love Train! (3rd EX move)?",
+        "a": "Official Trello (Lucy Steel card): Spend 2 Corpse Parts per accessory at Lucy Steel in the SBR hub to collect all 13 Saint’s Corpse accessories. Having all 13 unlocks D4C’s hidden Love Train! 5-EX ability."
       },
       {
-        "q": "Why aren’t exact D4C cooldowns and damage numbers listed here?",
-        "a": "As of December 26, 2026, Studio Umbra’s official Trello D4C card contains no moveset description yet. Per our editorial accuracy policy, we never invent unverified damage or cooldown figures."
+        "q": "What is the chance of rolling D4C or Tusk from a Corpse Part?",
+        "a": "Per the official Trello Corpse Part card (Dec 26, 2026): using a Corpse Part in the main game gives a 10% combined chance to awaken the Pinnacle Stands Tusk or D4C."
       },
       {
-        "q": "What counters D4C Love Train?",
-        "a": "According to the official Tusk Trello card, Tusk Act 4’s Dimension Breaker tears straight through Love Train and ends it."
+        "q": "What counters Love Train?",
+        "a": "Golden Spin—including Tusk Act 4—goes straight through Love Train’s light barrier and dimensional sheet, and can pull D4C out of a Dimension Dive."
       }
     ],
-    "verifiedDate": "2026-12-26"
+    "verifiedDate": "2026-12-27",
+    "showcaseImages": [
+      {
+        "src": "/images/stands/d4c.webp",
+        "alt": "D4C Dirty Deeds Done Dirt Cheap pose in Roblox STAND OUT",
+        "title": "D4C Pose (Pinnacle)",
+        "caption": "Official Trello pose for D4C — Pinnacle / Part 7 / PHYSICAL / SPACE.",
+        "width": 564,
+        "height": 574
+      },
+      {
+        "src": "/images/stands/d4c-render.webp",
+        "alt": "D4C in-game model render in Roblox STAND OUT",
+        "title": "D4C Model & Parallel Worlds",
+        "caption": "Full Dec 27 Trello card includes Clones, Dimension Dive, and 5-EX Love Train!",
+        "width": 650,
+        "height": 242
+      }
+    ]
   },
   {
     "slug": "20th-century-boy",

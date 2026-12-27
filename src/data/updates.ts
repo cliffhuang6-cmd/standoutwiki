@@ -2,6 +2,18 @@ import type { UpdateLog } from '../types';
 
 export const updateLogs: UpdateLog[] = [
   {
+    date: '2026-12-27',
+    title: 'Post-SBR Trello & Roblox API Sync: 350K Likes Goal, Full D4C Kit, 13 Saint\'s Corpse & WELCOME Badge',
+    summary: 'Follow-up official data sync capturing Studio Umbra’s December 26–27 Trello documentation expansion and Roblox API updates. No new promo codes have been released since ITSCHRISTMAS and STEELBLOCKRUN.',
+    changes: [
+      '[Roblox Milestone Target Updated: 350K Likes] Official game description changed from "NEXT CODE AT 300K LIKES!" to "NEXT CODE AT 350K LIKES!". Checked Dec 27, 2026 (04:43 UTC): 302,075 / 350,000 upvotes (47,925 remaining), 104M+ visits. No new milestone promo code confirmed yet.',
+      '[Badges Update — WELCOME Added / Legacy Retired] Added official WELCOME badge (ID: 945463728227204, "JOINED THE GAME", created Dec 24, 2026 15:40 UTC, 621K+ awarded). Direct Badge API confirms BETA #3 (ID: 162729236690171) and DAY ONE (ID: 709598997617936) were disabled at 15:37 UTC on Dec 24, 2026—retained on /badges/ as historical records.',
+      '[Full D4C Official Trello Card] Published Dec 27 (03:47 UTC) under Stands (Arrow) with Pinnacle / Part 7 / PHYSICAL / SPACE labels. Full kit documented: Parallel Worlds, Self & Enemy Clones, Barrage (44 hits), Quick Draw (120 studs), Clone Summon, Dimension Dive, Parallel Assault (2 EX), Flag Grab (2 EX), and Love Train! (5 EX, 172.8-stud bendable sheet).',
+      '[Corpse Part & Lucy Steel Official Rules] Official Trello Corpse Part card confirms 10% chance to awaken Pinnacle Stands (Tusk or D4C) when used in main-game, plus drops from winning SBR, Santa Hubert’s presents, packs, or Lucy Steel for 3,500 SBR Bucks. Lucy Steel trades any Saint’s Corpse accessory for 2 Corpse Parts; collecting all 13 unlocks D4C’s Love Train.',
+      '[13 Saint\'s Corpse Accessories + Ringo Roadagain Set] Added all 13 Saint’s Corpse accessories (Head, Eyes, Ears, Arms, Heart, Ribcage, Spine, Pelvis, Legs) with both Main-Game and SBR Merged passives, plus the San Diego OUTFITTER’s Ringo Roadagain Jacket & Pants Set ($1,000; +7 Strength, +7% Rewind CDR, +10% Bullet DMG, -1 Mandom EX cost).'
+    ]
+  },
+  {
     date: '2026-12-24',
     title: 'SBR UPDATE (Update 3) – Steel Block Run Mode, Part 7 Stands, Spin & Christmas Event',
     summary: 'Massive holiday and Steel Block Run launch ([SBR] STAND OUT — UPDATE 3). Opens the Steel Block Run racing mode via the main menu (storyline completion required), releases 6 new live Part 7 Stands (Tusk, D4C, 20th Century Boy, Civil War, Scary Monsters: Prime, and Scary Monsters: Super Creeps), adds Spin Sub-Ability, launches Santa\'s Mayhem Christmas Event with Snowblocks & limited-time Pick Any Beta Stand Chip, rotates promo codes to ITSCHRISTMAS & STEELBLOCKRUN, and delivers sweeping balance changes.',

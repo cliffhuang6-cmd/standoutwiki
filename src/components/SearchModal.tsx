@@ -104,7 +104,8 @@ export default function SearchModal() {
     const systems = [
       { title: 'Steel Block Run (SBR) & Christmas Event Guide', url: '/steel-block-run/', desc: 'LIVE UPDATE 3 guide: San Diego–NY race, Corpse Parts, SBR Bucks, Santa Hubert & Snowblocks' },
       { title: 'Tusk (Acts 1–4 — Pinnacle)', url: '/stands/tusk/', desc: 'SBR UPDATE live Part 7 Stand: Wheelchair, Nails, Infinite Spin & Gyro Zeppeli quests' },
-      { title: 'D4C (Dirty Deeds Done Dirt Cheap — Pinnacle)', url: '/stands/d4c/', desc: 'SBR UPDATE live Part 7 Stand with quest-locked Love Train' },
+      { title: 'D4C (Dirty Deeds Done Dirt Cheap — Pinnacle)', url: '/stands/d4c/', desc: 'Full Dec 27 Trello kit: Parallel Worlds, Clones, Flag Grab & 5-EX Love Train!' },
+      { title: '13 Saint\'s Corpse Accessories & Ringo Set', url: '/steel-block-run/#saints-corpse', desc: 'Lucy Steel (2 Corpse Parts each, all 13 unlock Love Train) & $1,000 Ringo Roadagain Set' },
       { title: '20th Century Boy (Part 7)', url: '/stands/20th-century-boy/', desc: 'SBR UPDATE live Stand: Hit Me!, Dynamite/Scatter, Quickdraw & Too Reliable' },
       { title: 'Civil War (Part 7)', url: '/stands/civil-war/', desc: 'SBR UPDATE live Part 7 Stand (Trello kit doc pending)' },
       { title: 'Scary Monsters: Prime (Part 7)', url: '/stands/scary-monsters-prime/', desc: 'SBR UPDATE live Stand; use Opal Roka for Super Creeps' },
@@ -134,7 +135,7 @@ export default function SearchModal() {
       { title: 'Stand Storage & D\'Arby', url: '/stand-storage/', desc: 'New storage slots, 2 Stand slots & Stand Chips' },
       { title: 'Quests & NPC Directory', url: '/quests/', desc: 'Storyline, Fashionista, Clean Business, Side Quests & Bounties' },
       { title: 'Accessories & Sets', url: '/accessories/', desc: 'Synced Dec 9 Trello stats & 2-piece set bonuses' },
-      { title: 'Stand Out Badges (3)', url: '/badges/', desc: 'LEGENDARY Top 10, BETA #3 & DAY ONE official badges' },
+      { title: 'Stand Out Badges (4 Tracked)', url: '/badges/', desc: 'Active WELCOME & LEGENDARY + retired BETA #3 & DAY ONE official badges' },
       { title: 'UPDATE 2 & Hotfixes Guide', url: '/guides/update-2/', desc: 'Weather Report, Manhattan Transfer, Level 100 & Dec 8–10 fixes' },
       { title: 'Gang System & Territory', url: '/gang-wars/', desc: 'Shotgun Traps, Base Customization, 3rd Plot & wars' }
     ];

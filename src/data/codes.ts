@@ -33,7 +33,7 @@ export const codes: Code[] = [
     expiryDate: '2026-12-25',
     lastCheckedDate: '2026-12-26',
     evidenceSource: 'Official Developer Trello (Moved below Expired Codes divider on Dec 25, 2026)',
-    notes: 'UPDATE 2 promo code released December 5, 2026 UTC. Moved to Expired Codes on the official Trello when the SBR UPDATE (Update 3) launched. Note: the actual Roblox 300K likes milestone stood at 299,902 / 300,000 on December 26, 2026 (98 likes remaining).'
+    notes: 'UPDATE 2 promo code released December 5, 2026 UTC. Moved to Expired Codes on the official Trello when the SBR UPDATE (Update 3) launched. Note: by December 27, 2026, Roblox likes crossed 302,075 and the official game description raised the next milestone target to 350K Likes.'
   },
   {
     code: 'WEATHERREPORT',
