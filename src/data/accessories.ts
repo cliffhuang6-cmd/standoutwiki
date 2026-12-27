@@ -1601,96 +1601,6 @@ export const accessories: Accessory[] = [
     },
     "setBonus": null,
     "dropsFrom": "Bounty: Trust Me on This One (Hey Ya, UPDATE 2)"
-  }
-];
-
-export const accessoriesBySlug = new Map(accessories.map((a) => [a.slug, a]));
-
-export const accessorySets = [
-  {
-    setName: "Weather Report Set",
-    pieces: ["Weather Report's Jacket", "Weather Report's Pants"],
-    effect: "Reduces Heavy Weather EX cost from 4 EX Bars to 3 EX Bars (+10% total Elemental Damage across both pieces)."
-  },
-  {
-    setName: "Dio Brando (Part 1) Set",
-    pieces: ["Dio Brando's Jacket (Part 1)", "Dio Brando's Pants (Part 1)"],
-    effect: "+13 Ability, Blood Bank +15 (doubles as 77 Rings & Dio's Castle Part 1 drops)."
-  },
-  {
-    setName: "Johngalli A Set",
-    pieces: ["Johngalli A Shirt", "Johngalli A Pants"],
-    effect: "Stand pilot range +20% (pairs naturally with Manhattan Transfer)."
-  },
-  {
-    setName: "Risotto / Metallica Set",
-    pieces: ["Metallica Jacket", "Metallica Pants"],
-    effect: "Bleed damage +15%, Hunter's pay +10%, Invader's token +1 token."
-  },
-  {
-    setName: "Bruford Set",
-    pieces: ["Bruford's Armor", "Bruford's Leggings"],
-    effect: "Pluck M1 swing speed +15% (+10% total Blade Damage across pieces)."
-  },
-  {
-    setName: "Doobie Set",
-    pieces: ["Doobie's Jacket", "Doobie's Pants"],
-    effect: "Snake Bite set bonus (Full Doobie set from Dio's Castle)."
-  },
-  {
-    setName: "Sailor Set",
-    pieces: ["Sailor Hat", "Sailor Scarf"],
-    effect: "Water attack damage +7%, Soaked duration +15% (1% seal-petting drops)."
-  },
-  {
-    setName: "Ungalo Set",
-    pieces: ["Ungalo Shirt", "Ungalo Pants"],
-    effect: "Status effect avoid chance +3%."
-  },
-  {
-    setName: "Stardust Crusader Set",
-    pieces: ["Jotaro's Jacket", "Jotaro's Pants"],
-    effect: "+15 Ability, +10% EX Charge Rate, and +1 second of Time Stop (note Part 3 Jotaro stats nerfed 35% in UPDATE 2)."
-  },
-  {
-    setName: "DIO's World Set",
-    pieces: ["DIO's Jacket", "DIO's Pants"],
-    effect: "+20 Ability points (Extends Time-Stop duration) — note Part 3 DIO stats nerfed 35% in UPDATE 2."
-  },
-  {
-    setName: "D'Arby Set",
-    pieces: ["D'Arby's Jacket", "D'Arby's Pants"],
-    effect: "+10% Money and Dalas earned."
-  },
-  {
-    setName: "SWAT Tactical Set",
-    pieces: ["SWAT Jacket", "SWAT Pants"],
-    effect: "+5% Flat Damage Resistance from all incoming strikes."
-  },
-  {
-    setName: "Mangaka Elite Set",
-    pieces: ["Rohan's Jacket", "Rohan's Pants"],
-    effect: "+10 Ability and +5% Dalas earned."
-  },
-  {
-    setName: "Pucci's Disciple Set",
-    pieces: ["Enrico's Jacket", "Enrico's Pants"],
-    effect: "+15% Walkspeed & sprint agility."
-  },
-  {
-    setName: "Harvest Greed Set",
-    pieces: ["Shigechi's Jacket", "Shigechi's Pants"],
-    effect: "+10% Money and loot yield."
-  },
-  {
-    setName: "Ningbo Set",
-    pieces: ["Ningbo's Jacket", "Ningbo's Pants"],
-    effect: "+15% Fire and thermal burn resistance."
-  },
-  {
-    setName: "Merchant Set",
-    pieces: ["Merchant Hat", "Merchant Pants", "Merchant Jacket"],
-    effect: "Trader's Eye: Reveal dropped items by rarity glow starting at 80 studs (+80 studs per Merchant piece, up to 240 studs)."
   },
   {
     "slug": "saint-s-head",
@@ -1937,5 +1847,105 @@ export const accessorySets = [
     },
     "dropsFrom": "San Diego OUTFITTER ($1,000 for the Ringo Roadagain set, official Trello)",
     "image": "/images/accessories/ringo-roadagain-pants.webp"
+  }
+];
+
+export const accessoriesBySlug = new Map(accessories.map((a) => [a.slug, a]));
+
+export const accessorySets = [
+  {
+    setName: "Weather Report Set",
+    pieces: ["Weather Report's Jacket", "Weather Report's Pants"],
+    effect: "Reduces Heavy Weather EX cost from 4 EX Bars to 3 EX Bars (+10% total Elemental Damage across both pieces)."
+  },
+  {
+    setName: "Dio Brando (Part 1) Set",
+    pieces: ["Dio Brando's Jacket (Part 1)", "Dio Brando's Pants (Part 1)"],
+    effect: "+13 Ability, Blood Bank +15 (doubles as 77 Rings & Dio's Castle Part 1 drops)."
+  },
+  {
+    setName: "Johngalli A Set",
+    pieces: ["Johngalli A Shirt", "Johngalli A Pants"],
+    effect: "Stand pilot range +20% (pairs naturally with Manhattan Transfer)."
+  },
+  {
+    setName: "Risotto / Metallica Set",
+    pieces: ["Metallica Jacket", "Metallica Pants"],
+    effect: "Bleed damage +15%, Hunter's pay +10%, Invader's token +1 token."
+  },
+  {
+    setName: "Bruford Set",
+    pieces: ["Bruford's Armor", "Bruford's Leggings"],
+    effect: "Pluck M1 swing speed +15% (+10% total Blade Damage across pieces)."
+  },
+  {
+    setName: "Doobie Set",
+    pieces: ["Doobie's Jacket", "Doobie's Pants"],
+    effect: "Snake Bite set bonus (Full Doobie set from Dio's Castle)."
+  },
+  {
+    setName: "Sailor Set",
+    pieces: ["Sailor Hat", "Sailor Scarf"],
+    effect: "Water attack damage +7%, Soaked duration +15% (1% seal-petting drops)."
+  },
+  {
+    setName: "Ungalo Set",
+    pieces: ["Ungalo Shirt", "Ungalo Pants"],
+    effect: "Status effect avoid chance +3%."
+  },
+  {
+    setName: "Stardust Crusader Set",
+    pieces: ["Jotaro's Jacket", "Jotaro's Pants"],
+    effect: "+15 Ability, +10% EX Charge Rate, and +1 second of Time Stop (note Part 3 Jotaro stats nerfed 35% in UPDATE 2)."
+  },
+  {
+    setName: "DIO's World Set",
+    pieces: ["DIO's Jacket", "DIO's Pants"],
+    effect: "+20 Ability points (Extends Time-Stop duration) — note Part 3 DIO stats nerfed 35% in UPDATE 2."
+  },
+  {
+    setName: "D'Arby Set",
+    pieces: ["D'Arby's Jacket", "D'Arby's Pants"],
+    effect: "+10% Money and Dalas earned."
+  },
+  {
+    setName: "SWAT Tactical Set",
+    pieces: ["SWAT Jacket", "SWAT Pants"],
+    effect: "+5% Flat Damage Resistance from all incoming strikes."
+  },
+  {
+    setName: "Mangaka Elite Set",
+    pieces: ["Rohan's Jacket", "Rohan's Pants"],
+    effect: "+10 Ability and +5% Dalas earned."
+  },
+  {
+    setName: "Pucci's Disciple Set",
+    pieces: ["Enrico's Jacket", "Enrico's Pants"],
+    effect: "+15% Walkspeed & sprint agility."
+  },
+  {
+    setName: "Harvest Greed Set",
+    pieces: ["Shigechi's Jacket", "Shigechi's Pants"],
+    effect: "+10% Money and loot yield."
+  },
+  {
+    setName: "Ningbo Set",
+    pieces: ["Ningbo's Jacket", "Ningbo's Pants"],
+    effect: "+15% Fire and thermal burn resistance."
+  },
+  {
+    setName: "Merchant Set",
+    pieces: ["Merchant Hat", "Merchant Pants", "Merchant Jacket"],
+    effect: "Trader's Eye: Reveal dropped items by rarity glow starting at 80 studs (+80 studs per Merchant piece, up to 240 studs)."
+  },
+  {
+    setName: "Saint's Corpse (All 13)",
+    pieces: ["All 13 Saint's Corpse accessories"],
+    effect: "Unlocks D4C's hidden 3rd EX skill: LOVE TRAIN! (confirmed on official Lucy Steel Trello card)."
+  },
+  {
+    setName: "Ringo Roadagain Set",
+    pieces: ["Ringo Roadagain Jacket", "Ringo Roadagain Pants"],
+    effect: "+7 Strength, +7% Rewind cooldown reduction, +10% Bullet damage, -1 Mandom EX cost (1 bar)."
   }
 ];
