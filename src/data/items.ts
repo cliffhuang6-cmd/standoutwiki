@@ -440,15 +440,15 @@ export const items: Item[] = [
     "slug": "opal-rokakaka",
     "name": "Opal Rokakaka",
     "category": "Consumable",
-    "description": "A rare iridescent mutation of the legendary Rokakaka fruit. Triggers genetic stand evolutions on max-level Time Stop powerhouses.",
-    "obtainMethod": "Extremely rare 3.0% base botanical harvest mutation (3.5% with Mysterious Fertilizer), or elite 77 Rings raid clear.",
+    "description": "An iridescent Rokakaka mutation allowing bidirectional swaps between specific base and alternate Stand versions (10% chance at F grade rising with grade; failure keeps your Stand).",
+    "obtainMethod": "Rare botanical harvest mutation from Rokakaka Seeds (~3% base mutation pool).",
     "image": "/images/rokakaka/opal-rokakaka.webp",
     "rarity": "Pinnacle",
     "sellPrice": "$80,000 Dalas",
     "uses": [
-      "Used on Star Platinum (Level 50+, up to the Level 100 cap) to attempt evolution into Star Platinum: The World (SPTW).",
-      "Used on The World (Level 50+, up to the Level 100 cap) for a 10% swap chance to evolve into The World: Alternative Universe (TWAU).",
-      "Provides complete mutation reset without limb petrification penalties."
+      "Bidirectionally swaps Star Platinum ↔ Star Platinum: The World (SPTW).",
+      "Bidirectionally swaps The World ↔ The World: Alternative Universe (TWAU).",
+      "Bidirectionally swaps Scary Monsters: Prime ↔ Scary Monsters: Super Creeps (Mythical). Failure keeps your Stand."
     ]
   },
   {
@@ -523,7 +523,7 @@ export const items: Item[] = [
     "uses": [
       "Primary summoning relic for Part 7 Steel Block Run Stands such as Tusk Act 1 and D4C.",
       "Required to be merged during Steel Block Run races to progress Gyro Zeppeli’s Tusk Act 1, Act 2, and Act 3 quest steps.",
-      "Claim 1 free Corpse Part with active promo code STEELBLOCKRUN (requires storyline completion)."
+      "Claim 2 Corpse Parts with active code 300KLIKESWOWREALEU (Lv25+) and 1 Corpse Part with STEELBLOCKRUN (storyline required)."
     ]
   },
   {

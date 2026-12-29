@@ -44,12 +44,12 @@ const coreRokas = [
     name: 'Opal Roka',
     slug: 'opal-roka',
     img: '/images/rokakaka/opal-roka.webp',
-    badge: 'Evolution Catalyst • Rare',
+    badge: 'Bidirectional Swap • 10%+ F→SSS',
     badgeColor: 'bg-teal-100 text-teal-900 border-teal-200',
-    effect: 'Awakens Star Platinum → Star Platinum: The World (SPTW) or The World → The World: Alternative Universe (TWAU).',
-    removeTarget: 'S-Tier Opal has 0% Stand-wipe risk',
-    obtain: 'High-grade Rokakaka mutations, endgame raids, and milestone promo codes; requires Level 50+ to consume.',
-    useCase: 'Use Good/S-tier grades whenever possible—lower-grade Opals carry a small chance to wipe your Stand instead of evolving.',
+    effect: 'Bidirectionally swaps SP ↔ SPTW, TW ↔ TWAU, and Scary Monsters: Prime ↔ Super Creeps (official Dec 27 Trello).',
+    removeTarget: '10% at F grade (rises w/ grade) • Failure keeps Stand',
+    obtain: 'High-grade Rokakaka mutations, endgame raids, and milestone promo codes.',
+    useCase: 'If the swap fails, nothing happens (your Stand is kept). Works in both directions at the same grade-scaled chance.',
   },
   {
     name: 'Amethyst Roka',
@@ -85,8 +85,8 @@ const rokaFaqs = [
     a: 'Emerald Roka removes your Stand (Normal 60%, Good 85%, Perfect 100%) while keeping your Sub-Ability. Sapphire Roka gives a 50% chance to remove your Sub-Ability (Hamon/Vampire) while keeping your Stand intact. Pure Roka refunds all allocated Stat Points (up to 300 SP at Level 100) without removing either your Stand or Sub-Ability.',
   },
   {
-    q: 'How do you get higher-grade Rokakakas and avoid Opal Roka Stand wipes?',
-    a: 'Use Mysterious Fertilizer and grow seeds inside a 3x Gang Base Rokakaka Greenhouse or Fruit Company faction base for faster cycles and stronger harvest grades. Higher quality improves Emerald removal odds (100% at Perfect) and reduces Opal failure risk (S-tier Opal has a 0% Stand-wipe chance).',
+    q: 'How does Opal Roka work on failure and can it swap Stands back?',
+    a: 'Per the official Trello Opal Roka card (Dec 27, 2026), Opal Roka swaps bidirectionally between Star Platinum ↔ SPTW, The World ↔ TWAU, and Scary Monsters: Prime ↔ Super Creeps. It grants a 10% chance at F grade that increases with higher fruit grades. If the roll fails, nothing happens—your Stand is retained.',
   },
   {
     q: 'Can Emerald, Sapphire, or Opal Rokas be brewed into throwable Splash Potions?',
@@ -111,11 +111,11 @@ const faqSchema = {
 
 <Layout
   title="Stand Out Rokakaka Guide – How to Get, Types & All 33 Roka Mutations | Stand Out Wiki"
-  description="How to get Rokakaka in Roblox STAND OUT and what every Roka does. Compare Emerald, Sapphire, Opal, Amethyst & Peridot Roka grades, 3% mutation odds, and use the 33 Mutation Mixer."
+  description="How to get Rokakaka in Roblox STAND OUT (synced Dec 29, 2026). Compare Emerald, Sapphire, bidirectional Opal Roka (SP↔SPTW, TW↔TWAU, Scary Monsters Prime↔Super Creeps), 3% mutation odds & 33 Mutation Mixer."
   canonicalPath="rokakaka"
   breadcrumbs={[{ label: 'Rokakaka & Mutations' }]}
   schemaType="CollectionPage"
-  dateModified="2026-12-10"
+  dateModified="2026-12-29"
 >
   <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
 

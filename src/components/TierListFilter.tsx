@@ -228,7 +228,7 @@ export default function TierListFilter() {
 
       {/* Editorial Disclaimer Footer */}
       <div className="text-xs text-slate-500 bg-slate-50 p-4 rounded-xl border border-slate-200">
-        <span className="font-bold text-slate-700">Editorial Ranking Notice:</span> Covers all <strong>62 live playable Stands</strong> (3 Historical kits hidden unless filtered). Placements for the December 24–27, 2026 <strong>SBR UPDATE (Update 3)</strong> additions—including Tusk, D4C (full Dec 27 Trello kit synced), Scary Monsters, 20th Century Boy, and Civil War—are <strong>provisional editorial placements</strong> pending long-term post-patch tournament data and full official Trello cards for Civil War, Scary Monsters: Prime, and Yellow Temperance Revamp. They are not official developer pronouncements.
+        <span className="font-bold text-slate-700">Editorial Ranking Notice:</span> Covers all <strong>62 live playable Stands</strong> (3 Historical kits hidden unless filtered). Placements for the December 24–29, 2026 <strong>SBR UPDATE (Update 3)</strong> additions—including Tusk, D4C (Dec 27 Trello kit), Civil War (Dec 28 Legendary Trello kit), Scary Monsters, and 20th Century Boy—are <strong>provisional editorial placements</strong> pending long-term tournament data and official Trello cards for Scary Monsters: Prime and Yellow Temperance Revamp. They are not official developer pronouncements.
       </div>
     </div>
   );

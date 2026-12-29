@@ -2,6 +2,17 @@ import type { Code } from '../types';
 
 export const codes: Code[] = [
   {
+    code: '300KLIKESWOWREALEU',
+    reward: '2x Corpse Parts (Requires Level 25+)',
+    status: 'Active',
+    isNew: true,
+    isNewServerOnly: false,
+    addedDate: '2026-12-27',
+    lastCheckedDate: '2026-12-29',
+    evidenceSource: 'Official Developer Trello (Active Codes Card https://trello.com/c/10lxre8d)',
+    notes: 'True 300K Likes celebration code added December 27, 2026. Official Trello title states "2 Corpse Parts, must be LVL 25+" (does not explicitly label them Bound on Trello; some community outlets report them as Bound/untradeable).'
+  },
+  {
     code: 'ITSCHRISTMAS',
     reward: '5x Bizarre Arrows & 5,000 Dalas',
     status: 'Active',

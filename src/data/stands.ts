@@ -3423,44 +3423,54 @@ export const stands: Stand[] = [
     ],
     "moveset": [
       {
-        "key": "LMB",
+        "key": "Hold",
+        "name": "Burrow [HOLD]",
+        "type": "Movement",
+        "cooldown": "28s",
+        "description": "Dive into the earth and tunnel through the ground. Release to erupt out of the ground."
+      },
+      {
+        "key": "Skill",
         "name": "Unearth",
         "type": "Attack",
         "cooldown": "45s",
-        "damage": "Combative Strike",
-        "description": "Dig a warrior from the ground's memory to guard you and attack nearby enemies. Dec 6 hotfix fixed Under World summoning the updated Hawaiian Volcano Warrior NPC properly."
+        "description": "Dig a warrior from the ground’s memory to guard you and attack nearby enemies. (Dec 6 hotfix fixed summoning the updated Hawaiian Volcano Warrior NPC.)"
       },
       {
-        "key": "E",
+        "key": "Skill",
         "name": "Prop Memory",
-        "type": "Attack",
+        "type": "Utility",
         "cooldown": "29s",
-        "damage": "Combative Strike",
-        "description": "Let Under World dig up a random usable object from the ground’s memory. (Gasoline, Table, Chair, Sign) [Tora! Tora! Tora! / Aim Drop [HOLD] / Drop [TAP AGAIN]: Tap to dig up an Aichi D3A, steer by turning, then tap again to drop three incendiary bombs. Hold to send it bombing where you’re aiming. ]"
+        "description": "Dig up a random usable object from the ground’s memory (Gasoline, Table, Chair, or Sign)."
       },
       {
-        "key": "R",
-        "name": "Pilot Mode",
+        "key": "Skill",
+        "name": "Tora! Tora! Tora! / Aim Drop [HOLD]",
         "type": "Attack",
-        "cooldown": "16s",
-        "damage": "Combative Strike",
-        "description": "Summon your stand, then use Ctrl to enter or leave pilot control. EX [Awakening Moves]"
+        "cooldown": "23s",
+        "description": "Tap to dig up an Aichi D3A, steer by turning, and tap again to drop 3 incendiary bombs. Hold to send it bombing where you aim."
       },
       {
-        "key": "T",
-        "name": "Underground Illusion Chamber [1 Bar]",
+        "key": "Ctrl",
+        "name": "Pilot Mode",
+        "type": "Utility",
+        "description": "Summon Under World, then press Ctrl to enter or exit pilot control."
+      },
+      {
+        "key": "EX",
+        "name": "Underground Illusion Chamber",
         "type": "Awakening / EX",
+        "exCost": "1 Bar",
         "cooldown": "75s",
-        "damage": "High Impact / EX",
         "description": "Dig a chamber beneath the battlefield. Use again while nearby to recreate a volcanic eruption inside."
       },
       {
-        "key": "Y",
-        "name": "Zero Hour [1 Bar]",
+        "key": "EX",
+        "name": "Zero Hour",
         "type": "Awakening / EX",
+        "exCost": "2 Bars",
         "cooldown": "24s",
-        "damage": "High Impact / EX",
-        "description": "Dig up an A6M Zero for a strafing run, firing its machine guns across a long strip of ground."
+        "description": "Dig up an A6M Zero for a strafing run, firing its machine guns across a long strip of ground. (Verified 2 EX Bars / 24s base cooldown on Dec 27 official Trello.)"
       }
     ],
     "abilityScaling": [
@@ -3496,7 +3506,7 @@ export const stands: Stand[] = [
         "a": "Under World functions primarily as an authentic Zoner Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-11-16"
+    "verifiedDate": "2026-12-29"
   },
   {
     "slug": "walking-heart",
@@ -3526,43 +3536,53 @@ export const stands: Stand[] = [
     ],
     "moveset": [
       {
-        "key": "LMB",
-        "name": "## Spike Extension",
-        "type": "Attack",
-        "cooldown": "24s",
-        "damage": "Combative Strike",
-        "description": "Extend your heels to reach higher surfaces and enable wall and ceiling movement. With your heels extended, you can walk on walls and ceilings. Watch which way you are facing as you move around an edge."
+        "key": "Skill",
+        "name": "Spike Extension",
+        "type": "Movement",
+        "cooldown": "2s",
+        "description": "Extend your heels to reach higher surfaces and enable wall and ceiling movement. Watch which way you face around edges."
       },
       {
-        "key": "E",
+        "key": "Skill",
         "name": "Heel Barrage",
         "type": "Barrage",
         "cooldown": "23s",
-        "damage": "Multi-Hit Rapid DMG",
-        "description": "Rapid-fire kicks with spiked heels. [Spike Creation / Charge Stomp [HOLD]: Stomp the ground to create a field of deadly spikes. (The spike can then be grabbed and thrown.) VARIATION: Charge Stomp [HOLD] ]"
+        "description": "Rapid-fire kicks with spiked heels."
       },
       {
-        "key": "R",
+        "key": "Hold",
+        "name": "Spike Creation / Charge Stomp [HOLD]",
+        "type": "Attack",
+        "cooldown": "28s",
+        "description": "Stomp the ground to create a field of deadly spikes (which can be grabbed and thrown). Hold for Charge Stomp variation."
+      },
+      {
+        "key": "Skill",
         "name": "Ground Impale",
         "type": "Attack",
         "cooldown": "12s",
-        "damage": "Combative Strike",
-        "description": "Target an opponent near your aim to raise a ground spike and impale them. Aims within 14 studs of the cursor; if no target is found, chooses the closest opponent within 10 studs of you. The strike position is fixed when activated, so opponents can jump or dash away during startup. Breaks guards, but"
+        "blockable": false,
+        "parriable": true,
+        "range": "14 studs of cursor / 10 studs nearest",
+        "description": "Raise a ground spike to impale a target (fixed strike position during startup; jump or dash to evade). Breaks guards, but can be perfect blocked by facing the incoming spike."
       },
       {
-        "key": "T",
-        "name": "Stomp EX [3 Bars]",
+        "key": "EX",
+        "name": "Spike Creation EX",
         "type": "Awakening / EX",
+        "exCost": "3 Bars",
         "cooldown": "45s",
-        "damage": "High Impact / EX",
-        "description": "Stomp the ground and erupt a field of spikes in front of you. (All erupted spikes can be thrown.)"
+        "description": "Stomp the ground and erupt a field of spikes in front of you (all erupted spikes can be thrown). Verified 3 EX Bars / 45s base cooldown on Dec 27 official Trello."
       },
       {
-        "key": "Y",
-        "name": "Impale EX [3 Bars]",
+        "key": "EX",
+        "name": "Impale EX",
         "type": "Awakening / EX",
+        "exCost": "3 Bars",
         "cooldown": "28s",
-        "damage": "High Impact / EX",
+        "blockable": false,
+        "parriable": true,
+        "specialEffects": "4s Bleed, up to 3 targets",
         "description": "Extend your heel to impale up to three opponents, carry them outward, and pull them back. Inflicts bleed for 4 seconds. Breaks guard, but can be parried. A miss retracts faster."
       }
     ],
@@ -3599,7 +3619,7 @@ export const stands: Stand[] = [
         "a": "Walking Heart functions primarily as an authentic Offense Stand with dedicated tools for competitive battles."
       }
     ],
-    "verifiedDate": "2026-11-16"
+    "verifiedDate": "2026-12-29"
   },
   {
     "slug": "glory-days",
@@ -9051,63 +9071,149 @@ export const stands: Stand[] = [
     "name": "Civil War",
     "canonicalUser": "Axl RO",
     "jojoPart": "Part 7: Steel Ball Run",
-    "rarity": "Unconfirmed",
+    "rarity": "Legendary",
     "tier": {
       "pvp": "A",
       "raid": "A",
       "farming": "B"
     },
     "status": "Playable",
-    "obtainMethod": "Confirmed LIVE in the official 12/24/26 (SBR UPDATE) changelog. Official Trello card currently sits under Unfinished / In Testing / Reworking with Part 7 label and no rarity or moveset description yet.",
-    "lore": "This... is the sin you took on. Civil War is the Part 7 Stand of Axl RO, released in the December 24, 2026 SBR UPDATE (Update 3).",
+    "obtainMethod": "Released live in the SBR UPDATE (Update 3, Dec 24, 2026). Officially moved to Stands (Arrow) on December 28, 2026 with Legendary / Part 7 / SOUL labels. Obtainable via SBR Part 7 pools and Corpse Parts.",
+    "lore": "People must sacrifice something in order to advance. Axl RO was a lookout in the war who hid when the enemy came instead of warning the town. His Stand brings back what people threw away and wraps them in it—hoping someone else will carry his sins.",
     "image": "/images/stands/civil-war.webp",
-    "seoTitle": "Civil War Stand Out – SBR Update Status & Details | Stand Out Wiki",
-    "seoDescription": "Civil War guide for Roblox STAND OUT (SBR UPDATE / Update 3): confirmed live Part 7 Stand status, official preview image, and Trello documentation update status.",
+    "seoTitle": "Civil War Stand Out – Legendary Moveset, 66-Stud Yard & Sin You Took On | Stand Out Wiki",
+    "seoDescription": "Complete official Dec 28 Trello guide for Civil War (Legendary, Part 7) in Roblox STAND OUT: Film, Falling apart, 66-stud Yard, Membrane Crush, The Unlit Lamp (3 EX) & The Sin You Took On (3 EX).",
     "combatRole": "Disruption",
     "passives": [
       {
-        "name": "Official Trello Kit Pending",
-        "description": "Official 12/24/26 changelog confirms Civil War is live in-game, but Studio Umbra’s Trello card currently contains only an in-game screenshot and the Part 7 label (0 description). Exact moveset, rarity, damage, and cooldowns are pending official Trello publication."
+        "name": "Film",
+        "description": "Lost things, dug trash, and the dead leave up to 3 pieces of Film on enemies. Each piece slows by 8%, obscures sight, and grants a little EX. Deals no damage until crushed."
+      },
+      {
+        "name": "Falling Apart",
+        "description": "Any close-range attack breaks Civil War apart for 3 seconds (you lose no HP; shots pass straight through). While broken, no trash rises and no new Film lands. Once reformed, cannot be broken again for 7 seconds."
+      },
+      {
+        "name": "What They Left Behind",
+        "description": "Civil War remembers server actions: props picked up, kicked, or thrown (and items used/discarded) return as lost things, plus graves for killed fighters. They Come Back raises enemies’ kills (players before NPCs) or your own last kills if they have none."
+      },
+      {
+        "name": "The Yard (66 Studs Wide)",
+        "description": "66-stud-wide zone growing with Ability. Enemies inside cause lost things to rise (every 2nd is something they held; every 4th is large and deals +3 dmg). Called lost things rattle 0.6s and pierce up to 3 enemies (blockable without breaking guard; smashable with a punch; big ones are throwable). Film stays on inside the Yard and traps wearers until Civil War breaks or 30s pass out of combat (outside, 1 piece falls off every 2.5s)."
       }
     ],
     "moveset": [
       {
-        "key": "TBA",
-        "name": "Official Moveset Documentation Pending",
+        "key": "1",
+        "name": "Left Behind",
         "type": "Utility",
-        "description": "Confirmed live in the 12/24/26 SBR UPDATE changelog. Official Trello card has not yet posted ability text, keybinds, damage values, or cooldowns. We will sync the full kit immediately when published."
+        "description": "Raise a lost thing behind an enemy or at your aim (recalls items they used/threw this server). Keep up to 3 out at once; the next replaces the farthest."
+      },
+      {
+        "key": "2",
+        "name": "It Comes Back",
+        "type": "Attack",
+        "damage": "100% Strength scaling",
+        "description": "Call a lost thing to fly through an enemy toward you. Inside your Yard, 2+ can strike other enemies simultaneously. With no enemy near, it lands at your feet."
+      },
+      {
+        "key": "3",
+        "name": "Membrane Crush",
+        "type": "Attack",
+        "damage": "7 / 15 / 24 (for 1 / 2 / 3 Film pieces)",
+        "range": "40 studs (Hold: entire Yard)",
+        "blockable": true,
+        "specialEffects": "3 pieces knock down",
+        "description": "Crush Film around an enemy within 40 studs (blocking preserves their Film). Hold to crush every enemy wearing Film inside your Yard."
+      },
+      {
+        "key": "4",
+        "name": "Out Of The Trash",
+        "type": "Movement",
+        "damage": "9 damage",
+        "range": "Anywhere in Yard / 40 studs forward",
+        "specialEffects": "Applies Film & stun",
+        "description": "Dive underground and emerge at a targeted lost thing inside your Yard (or 40 studs forward with nothing targeted). Trash trailing you deals 9 dmg, applies Film, and stuns. Interrupted if hit during dive."
+      },
+      {
+        "key": "EX1",
+        "name": "Sacrifice",
+        "type": "Awakening / EX",
+        "exCost": "2 Bars",
+        "range": "90 studs",
+        "damage": "Knife (100% Abil) + 5 lost things (100% Str)",
+        "blockable": true,
+        "description": "Throw your knife up to 90 studs. On hit, 5 lost things fly from across your Yard to strike sequentially. Fight with weak fists until retrieving the knife or 10 seconds pass."
+      },
+      {
+        "key": "EX2",
+        "name": "They Come Back",
+        "type": "Awakening / EX",
+        "exCost": "1 Bar",
+        "damage": "6 per grab",
+        "blockable": true,
+        "specialEffects": "Up to 6 raised attackers (10s), applies Film",
+        "description": "Raise the last people your enemies killed this server for 10s (2 chase your aimed target, 1 chases each other enemy in Yard, up to 6). Each grabs once for 6 dmg, knocks back, and applies Film. Stopped by blocking or any hit."
+      },
+      {
+        "key": "EX3",
+        "name": "The Unlit Lamp",
+        "type": "Awakening / EX",
+        "exCost": "3 Bars",
+        "damage": "17.5 + 5 per Film piece (consumes Film)",
+        "blockable": false,
+        "specialEffects": "Darkens screen, applies Weakness",
+        "description": "Raise a dark lamp anywhere in your Yard that darkens enemy screens and detonates after 4s—unblockable, hitting everyone inside and applying Weakness. Enemies can light it for 1s or deal 19 damage within 2s to stop it."
+      },
+      {
+        "key": "EX4",
+        "name": "The Sin You Took On",
+        "type": "Awakening / EX",
+        "exCost": "3 Bars",
+        "specialEffects": "Cleanse self, 20% reflect (10s), Self/Ally/Enemy Revive (40% HP)",
+        "description": "Pour sin into every enemy in your Yard and clear all your own status effects. Enemies gain 1 Film and take back 20% of damage dealt to you for 10s (you cannot guard). Everyone downed in your Yard stands up at 40% HP (anyone raised or who downs you gets 3 Film and cannot hurt that target for 10s). Getting killed during the 10s revives you! Refunds 2 EX if no enemy takes your sin."
       }
     ],
     "abilityScaling": [
-      "Official scaling values are not yet published on Studio Umbra’s Trello board."
+      "The Yard (66 studs wide base) expands with Ability.",
+      "It Comes Back & Sacrifice lost things scale 100% with Strength.",
+      "Sacrifice knife scales 100% with Ability.",
+      "Membrane Crush: 7 / 15 / 24 damage (1/2/3 Film). The Unlit Lamp: 17.5 + 5 per Film."
     ],
     "recommendedBuild": {
       "points": {
-        "health": 100,
-        "damage": 100,
+        "health": 90,
+        "damage": 110,
         "ability": 100
       },
-      "subAbility": "Spin (Provisional)",
-      "synergyNotes": "Provisional balanced 300 SP allocation pending official Trello ability scaling data."
+      "subAbility": "Spin (Gyro Zeppeli)",
+      "synergyNotes": "100+ Ability expands the 66-stud Yard and boosts Sacrifice’s knife, while 110 Strength boosts It Comes Back and thrown lost-thing damage."
     },
     "pros": [
-      "Confirmed playable Part 7 Stand in SBR UPDATE (Update 3)",
-      "Official in-game visual confirmed on Trello card"
+      "66-stud Yard traps Film-marked enemies inside and spawns endless projectiles",
+      "The Sin You Took On (3 EX) cleanses all debuffs, reflects 20% DMG, and revives yourself or downed fighters at 40% HP",
+      "The Unlit Lamp (3 EX) is unblockable and scales with Film (up to 32.5 DMG at 3 Film) + Weakness"
     ],
     "cons": [
-      "Exact moveset, rarity tier, and scaling numbers are not yet published on official Trello"
+      "Close-range hits break Civil War apart for 3 seconds (halting trash & Film)",
+      "Cannot guard during The Sin You Took On’s 10-second duration",
+      "Enemies can disarm The Unlit Lamp by lighting it (1s) or dealing 19 damage within 2s"
     ],
     "faqs": [
       {
-        "q": "Is Civil War released in Stand Out?",
-        "a": "Yes. The official 12/24/26 (SBR UPDATE) changelog explicitly lists Civil War under NEW STANDS."
+        "q": "What rarity is Civil War in Stand Out?",
+        "a": "Official Trello updated December 28, 2026 moved Civil War to Stands (Arrow) with Legendary / Part 7 / SOUL labels."
       },
       {
-        "q": "When will Civil War’s full moveset be added?",
-        "a": "As soon as Studio Umbra fills out Civil War’s official Trello card. We do not publish fabricated damage or cooldown numbers."
+        "q": "How big is Civil War’s Yard and how do enemies escape?",
+        "a": "The Yard is 66 studs wide at base and expands with Ability. Enemies wearing Film cannot walk out unless Civil War is broken apart (3s) or 30 seconds pass without a fight."
+      },
+      {
+        "q": "How does The Sin You Took On revive work?",
+        "a": "Any downed fighter inside your Yard stands up at 40% HP when cast, and if an enemy in your Yard downs you during the 10-second active window, you revive automatically (getting 2 EX back if no enemy received your sin)."
       }
     ],
-    "verifiedDate": "2026-12-26"
+    "verifiedDate": "2026-12-29"
   },
   {
     "slug": "scary-monsters-prime",
@@ -9121,7 +9227,7 @@ export const stands: Stand[] = [
       "farming": "S"
     },
     "status": "Playable",
-    "obtainMethod": "Released live in the SBR UPDATE (Update 3, Dec 24, 2026). Use an Opal Roka on Scary Monsters: Prime to obtain Scary Monsters: Super Creeps (confirmed directly on the official Super Creeps Trello card). Official Trello card (\"Scary Monsters\") currently has no rarity label or moveset description.",
+    "obtainMethod": "Released live in the SBR UPDATE (Update 3, Dec 24, 2026). Use an Opal Roka to swap bidirectionally between Scary Monsters: Prime and Scary Monsters: Super Creeps (10% chance at F grade rising with grade; failure keeps your Stand).",
     "lore": "Diego Brando’s base dinosaur-infection Stand released in the December 24, 2026 SBR UPDATE. Can be swapped into Scary Monsters: Super Creeps using an Opal Rokakaka.",
     "image": "/images/stands/scary-monsters-prime.webp",
     "seoTitle": "Scary Monsters: Prime Stand Out – Opal Roka to Super Creeps | Stand Out Wiki",
@@ -9170,7 +9276,7 @@ export const stands: Stand[] = [
         "a": "Use an Opal Rokakaka while Scary Monsters: Prime is equipped, as confirmed verbatim on the official Scary Monsters: Super Creeps Trello card."
       }
     ],
-    "verifiedDate": "2026-12-26"
+    "verifiedDate": "2026-12-29"
   },
   {
     "slug": "scary-monsters-super-creeps",
@@ -9184,7 +9290,7 @@ export const stands: Stand[] = [
       "farming": "S+"
     },
     "status": "Playable",
-    "obtainMethod": "Obtained exclusively by using an Opal Rokakaka on Scary Monsters: Prime (confirmed directly on the official Trello card, Dec 25, 2026). Listed under Mythical / Part 7 / PHYSICAL.",
+    "obtainMethod": "Obtained by using an Opal Rokakaka on Scary Monsters: Prime—official Dec 27 Trello confirms the swap is BIDIRECTIONAL (Prime ↔ Super Creeps, 10% chance at F grade rising with grade; nothing happens on failure). Listed under Evolution/Quest/AU Stands (Mythical / Part 7 / PHYSICAL).",
     "lore": "Everything will belong to me, Dio! Scary Monsters: Super Creeps is the Mythical Opal variant of Diego Brando’s dinosaur Stand, featuring Base claw moves, Missing Link half-dinosaur form, Silver Bullet mounted dinosaur combat, and Full Transformations (Raptor, Triceratops, and Pterodactyl).",
     "image": "/images/stands/scary-monsters-super-creeps.webp",
     "seoTitle": "Scary Monsters: Super Creeps Stand Out – Mythical Moveset & Forms | Stand Out Wiki",
@@ -9344,7 +9450,7 @@ export const stands: Stand[] = [
         "a": "Official Trello notes 5 dinosaur transformations, highlighting unique abilities for Raptor (Ravaging Assault, Above You, Tailspin, Primal Uppercut), Triceratops (Stampede), and Pterodactyl (Take Wing)."
       }
     ],
-    "verifiedDate": "2026-12-26"
+    "verifiedDate": "2026-12-29"
   }
 ];
 

@@ -2,6 +2,20 @@ import type { UpdateLog } from '../types';
 
 export const updateLogs: UpdateLog[] = [
   {
+    date: '2026-12-29',
+    title: 'True 300K Likes Code (300KLIKESWOWREALEU), Civil War Full Kit, Opal Roka Bidirectional Swap & Trello Sync',
+    summary: 'Incremental December 27–29, 2026 sync from Studio Umbra’s official Trello and Roblox API. Adds the new active code 300KLIKESWOWREALEU (2 Corpse Parts, Level 25+), full Legendary Civil War moveset, corrected Opal Roka bidirectional swap rules, updated Under World / Walking Heart / Spin / Universal Evasive specs, and tracks Sugar Mountain? & Wrecking Ball strictly as In Testing.',
+    changes: [
+      '[NEW Active Code — 300KLIKESWOWREALEU] Added Dec 27, 2026 on official Trello (trello.com/c/10lxre8d): rewards 2x Corpse Parts (must be Level 25+). Trello does not explicitly specify "Bound" (some third-party outlets report Bound). Active codes are now 3 total: 300KLIKESWOWREALEU, ITSCHRISTMAS, and STEELBLOCKRUN.',
+      '[Roblox Likes Milestone] Official description remains "NEXT CODE AT 350K LIKES!". Checked Dec 29, 2026: 305,244 / 350,000 upvotes (44,756 remaining), 107.9M+ visits, 897K+ favorites.',
+      '[Civil War Full Official Trello Card — Legendary] Moved to Stands (Arrow) on Dec 28 with SOUL / Part 7 / Legendary labels. Full kit documented: Film, Falling apart, What They Left Behind, 66-stud Yard, Left Behind, It Comes Back, Membrane Crush, Out Of The Trash, Sacrifice (2 EX), They Come Back (1 EX), The Unlit Lamp (3 EX), and The Sin You Took On (3 EX).',
+      '[Opal Roka Bidirectional Swap (Dec 27 Trello)] Official card confirms eating an Opal Roka switches bidirectionally between Star Platinum ↔ SPTW, The World ↔ TWAU, and Scary Monsters: Prime ↔ Super Creeps. 10% chance at F grade rising with grade; if it fails, nothing happens (your Stand is kept, no Stand wipe).',
+      '[Under World & Walking Heart Specs Sync] Under World: Zero Hour confirmed at 2 EX Bars (24s CD), Underground Illusion Chamber 1 EX Bar (75s CD), plus Burrow (28s) & Tora! Tora! Tora! (23s). Walking Heart: Spike Extension (2s CD), Spike Creation EX (3 EX / 45s CD), Impale EX (3 EX / 28s CD).',
+      '[Spin & Universal Evasive Updates] Added newly documented Spin move "Force Muscle Spasm" (>30% Spin, 5.3–7.5 up to 17.7 max Ability) plus lore notes from the official "What is Spin?" card (Infinite Rotation & Left-Half Ataxia). Universal Evasive official card updated Dec 29 to 45s base CD (EXP bar in Ranked).',
+      '[In Testing Watchlist — Not Live] Sugar Mountain? (added Dec 28, Part 7, 1 preview image) and Wrecking Ball (updated Dec 28, Part 7) remain strictly inside Unfinished / In Testing / Reworking—NOT released.'
+    ]
+  },
+  {
     date: '2026-12-27',
     title: 'Post-SBR Trello & Roblox API Sync: 350K Likes Goal, Full D4C Kit, 13 Saint\'s Corpse & WELCOME Badge',
     summary: 'Follow-up official data sync capturing Studio Umbra’s December 26–27 Trello documentation expansion and Roblox API updates. No new promo codes have been released since ITSCHRISTMAS and STEELBLOCKRUN.',

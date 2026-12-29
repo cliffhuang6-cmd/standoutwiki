@@ -35,9 +35,10 @@ export const rokaMutations: RokaMutation[] = [
   {
     name: 'Opal Roka',
     slug: 'opal-roka',
-    effect: 'Catalyzes pinnacle Stand evolution: affects Star Platinum (to SPTW) and The World (to TWAU). Grants a 10% chance to evolve to counterpart, 10% chance to lose Stand, otherwise unchanged.',
-    stoneLimbPenalty: 'Full-body petrification during the 10-second transformation cutscene.',
-    specialNotes: 'Requires character to reach Level 50+ before consuming.'
+    effect: 'Bidirectionally swaps between base and alternate Stand forms: Star Platinum ↔ Star Platinum: The World (SPTW), The World ↔ The World: Alternative Universe (TWAU), and Scary Monsters: Prime ↔ Scary Monsters: Super Creeps. Grants a 10% chance at F grade that increases as the fruit grade rises. If the roll fails, nothing happens (your Stand is kept).',
+    removesStand: false,
+    stoneLimbPenalty: 'None on failed roll; swaps cleanly on success.',
+    specialNotes: 'Verified on official Trello (Dec 27, 2026): works in BOTH directions at the same grade-scaled probability (10% at F grade), and failure never wipes your Stand.'
   },
   {
     name: 'Attractive Roka',

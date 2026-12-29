@@ -23,7 +23,29 @@ export interface InDevConcept {
  * probability calculators, or the live playable Stand count.
  */
 export const inDevConcepts: InDevConcept[] = [
-  // --- Dec 2026 Rework & Part 7 Watchlist (Tusk, D4C, Spin & Steel Block Run LAUNCHED Dec 24!) ---
+  // --- Dec 2026 Rework & Part 7 Watchlist (Strictly Unreleased / In Testing) ---
+  {
+    id: 'sugar-mountain',
+    name: 'Sugar Mountain?',
+    category: 'Stand',
+    jojoPart: 'Part 7 — Steel Ball Run',
+    status: 'In Testing',
+    addedOrUpdated: '2026-12-28',
+    tag: 'Dec 28 Trello Testing • Part 7',
+    note: 'Added to the official Unfinished / In Testing / Reworking list on December 28, 2026 with a Part 7 label and 1 preview image (no description or moveset yet). NOT live in-game.',
+    href: '/stands/#upcoming-dev',
+  },
+  {
+    id: 'wrecking-ball',
+    name: 'Wrecking Ball',
+    category: 'Weapon / Ability',
+    jojoPart: 'Part 7 — Steel Ball Run',
+    status: 'In Testing',
+    addedOrUpdated: '2026-12-28',
+    tag: 'Dec 28 Trello Testing • Part 7',
+    note: 'Name-only Part 7 card on the official Unfinished / In Testing / Reworking list (updated December 28, 2026; 0 description). Final classification (Stand, Sub-Ability, or Weapon) remains unconfirmed. NOT live in-game.',
+    href: '/steel-block-run/',
+  },
   {
     id: 'yellow-temperance-revamp',
     name: 'Yellow Temperance Revamp',
@@ -32,7 +54,7 @@ export const inDevConcepts: InDevConcept[] = [
     status: 'In Testing',
     addedOrUpdated: '2026-12-20',
     tag: 'Reworked Dec 24 • Trello Doc Pending',
-    note: 'Official 12/24/26 SBR UPDATE changelog confirms Yellow Temperance was reworked. Studio Umbra’s Trello "Yellow Temperance Revamp" card still has no published move text as of Dec 26, 2026.',
+    note: 'Official 12/24/26 SBR UPDATE changelog confirms Yellow Temperance was reworked. Studio Umbra’s Trello "Yellow Temperance Revamp" card still has no published move text as of Dec 29, 2026.',
     href: '/stands/yellow-temperance/',
   },
   {
@@ -45,17 +67,6 @@ export const inDevConcepts: InDevConcept[] = [
     tag: 'Dec 20 Trello Watchlist',
     note: 'Placeholder card added to the official Unfinished / In Testing / Reworking list on December 20, 2026. Marked "(Maybe)" with no confirmed changes yet.',
     href: '/stands/200-balloons/',
-  },
-  {
-    id: 'wrecking-ball',
-    name: 'Wrecking Ball',
-    category: 'Weapon / Ability',
-    jojoPart: 'Part 7 — Steel Ball Run',
-    status: 'In Development',
-    addedOrUpdated: '2026-12-14',
-    tag: 'Dec 14 Trello Preview • Part 7',
-    note: 'Name-only Part 7 concept card added on December 14, 2026 to Unfinished / In Testing / Reworking. Not listed as released in the 12/24/26 SBR UPDATE changelog; final classification remains unconfirmed.',
-    href: '/steel-block-run/',
   },
 
   // --- Previously Tracked Trello Cards ---
