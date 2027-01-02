@@ -57,6 +57,7 @@ export const siteConfig: {
         { label: 'Stand Evolution Guide', href: '/guides/evolve-stands/', desc: 'SPTW & TWAU awakening requirements' },
         { label: 'Arrows & Drop Rates', href: '/stand-arrows/', desc: 'Mysterious, Lucky, Bizarre & Focus rates' },
         { label: 'Stand Rarity & Pity Math', href: '/stand-rarity/', desc: 'Verified drop percentages & pity math' },
+        { label: 'Alt Colors & Skin Quests (52/157)', href: '/alt-colors/', desc: 'Dec 30 Trello sync: 52 entities, 157 palettes & Candy Cane/PLUCK quests' },
         { label: 'Stand Storage', href: '/stand-storage/', desc: "D'Arby chips & slot management" }
       ]
     },
@@ -75,12 +76,12 @@ export const siteConfig: {
       href: '/items/',
       children: [
         { label: 'Status Effects Wiki (81)', href: '/status-effects/', desc: 'Buffs, Debuffs, Elemental & Limb Injury database' },
-        { label: 'Items & Materials (40)', href: '/items/', desc: 'Corpse Part, SBR Bucks, Candy Cane Hammer, Part 6 Arrow & Ihe' },
+        { label: 'Items & Materials (40)', href: '/items/', desc: 'Corpse Part, SBR Bucks, Candy Cane Hammer (3 skin quests) & Part 6 Arrow' },
         { label: 'Catalog & Supporter Perks', href: '/catalog/', desc: '7 Creator ranks, Builder rule & Heaven\'s Door Prime' },
         { label: 'Stats & Ability Scaling', href: '/stats/', desc: 'Max Level 100 scaling, 300 SP & Archive caps' },
         { label: 'Quests & NPC Directory (87)', href: '/quests/', desc: 'Fashionista, Clean Business, 54 Chapters & Bounties' },
         { label: 'Rokakaka Mutations', href: '/rokakaka/', desc: 'Stand reset mechanics & 33 mutations' },
-        { label: 'Accessories & Sets', href: '/accessories/', desc: '13 Saint\'s Corpse, Ringo Set & 121 accessories synced Dec 27' },
+        { label: 'Accessories & Sets', href: '/accessories/', desc: '13 Saint\'s Corpse, Ringo Set & 121 accessories synced' },
         { label: 'Gardening System', href: '/gardening/', desc: 'Crops, soil, watering & greenhouse' },
         { label: 'Sub-Abilities & Styles', href: '/sub-abilities/', desc: 'Spin (Gyro Zeppeli), Hamon, Vampire & Stand Proud' },
         { label: 'Badges Database (4)', href: '/badges/', desc: 'Active WELCOME & LEGENDARY + retired BETA #3 & DAY ONE' },

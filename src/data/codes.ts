@@ -2,37 +2,73 @@ import type { Code } from '../types';
 
 export const codes: Code[] = [
   {
-    code: '300KLIKESWOWREALEU',
-    reward: '2x Corpse Parts (Requires Level 25+)',
+    code: 'HAPPYNEWYEARS',
+    reward: '1x Corpse Part, 1x Bizarre Arrow & 1x Opal Roka (C Rank)',
     status: 'Active',
     isNew: true,
     isNewServerOnly: false,
+    addedDate: '2027-01-02',
+    lastCheckedDate: '2027-01-02',
+    evidenceSource: 'Official Developer Trello (Active Codes list, updated 2027-01-02T02:51Z)',
+    notes: 'New Year code released alongside [UPD 3.5] STAND OUT on January 2, 2027. Official Trello lists: "1 Corpse Part, 1 Bizarre Arrow, 1 Opal Roka (C Rank)".'
+  },
+  {
+    code: '30KSUBS',
+    reward: '5x Lucky Arrows & 30x Snowblocks',
+    status: 'Active',
+    isNew: true,
+    isNewServerOnly: false,
+    addedDate: '2027-01-02',
+    lastCheckedDate: '2027-01-02',
+    evidenceSource: 'Official Developer Trello (Active Codes list, updated 2027-01-02T02:46Z)',
+    notes: '30,000 YouTube Subscribers celebration code released with [UPD 3.5] STAND OUT on January 2, 2027. Rewards 5 Lucky Arrows and 30 Snowblocks.'
+  },
+  {
+    code: '2027',
+    reward: '27x Mysterious Arrows',
+    status: 'Active',
+    isNew: true,
+    isNewServerOnly: false,
+    addedDate: '2027-01-02',
+    lastCheckedDate: '2027-01-02',
+    evidenceSource: 'Official Developer Trello (Active Codes list, updated 2027-01-02T02:43Z)',
+    notes: 'New Year 2027 celebration code added on official Trello on January 2, 2027. Rewards 27 Mysterious Arrows.'
+  },
+  {
+    code: '300KLIKESWOWREALEU',
+    reward: '2x Corpse Parts (Requires Level 25+)',
+    status: 'Expired',
+    isNew: false,
+    isNewServerOnly: false,
     addedDate: '2026-12-27',
-    lastCheckedDate: '2026-12-29',
-    evidenceSource: 'Official Developer Trello (Active Codes Card https://trello.com/c/10lxre8d)',
-    notes: 'True 300K Likes celebration code added December 27, 2026. Official Trello title states "2 Corpse Parts, must be LVL 25+" (does not explicitly label them Bound on Trello; some community outlets report them as Bound/untradeable).'
+    expiryDate: '2027-01-02',
+    lastCheckedDate: '2027-01-02',
+    evidenceSource: 'Official Developer Trello (Moved below Expired Codes divider 2027-01-02T02:39Z)',
+    notes: 'True 300K Likes celebration code added December 27, 2026. Moved to Expired Codes on the official Trello when [UPD 3.5] STAND OUT launched on January 2, 2027.'
   },
   {
     code: 'ITSCHRISTMAS',
     reward: '5x Bizarre Arrows & 5,000 Dalas',
-    status: 'Active',
-    isNew: true,
+    status: 'Expired',
+    isNew: false,
     isNewServerOnly: false,
     addedDate: '2026-12-25',
-    lastCheckedDate: '2026-12-26',
-    evidenceSource: 'Official Developer Trello (Active Codes List & 12/24/26 SBR UPDATE Changelog)',
-    notes: 'New Christmas & SBR UPDATE (Update 3) code listed on the official Trello on December 25, 2026. Grants 5 Bizarre Arrows and 5,000 Dalas—ideal for rolling Pinnacle Stands.'
+    expiryDate: '2027-01-02',
+    lastCheckedDate: '2027-01-02',
+    evidenceSource: 'Official Developer Trello (Moved below Expired Codes divider 2027-01-02T02:39Z)',
+    notes: 'Christmas & SBR UPDATE (Update 3) code added December 25, 2026. Moved to Expired Codes on the official Trello when [UPD 3.5] STAND OUT launched on January 2, 2027.'
   },
   {
     code: 'STEELBLOCKRUN',
     reward: '1x Corpse Part & 50 SBR Bucks',
-    status: 'Active',
-    isNew: true,
+    status: 'Expired',
+    isNew: false,
     isNewServerOnly: false,
     addedDate: '2026-12-25',
-    lastCheckedDate: '2026-12-26',
-    evidenceSource: 'Official Developer Trello (Active Codes List & 12/24/26 SBR UPDATE Changelog)',
-    notes: 'New Steel Block Run (SBR UPDATE / Update 3) code listed on the official Trello on December 25, 2026. Grants 1 Corpse Part and 50 SBR Bucks. Requires main storyline completion to redeem.'
+    expiryDate: '2027-01-02',
+    lastCheckedDate: '2027-01-02',
+    evidenceSource: 'Official Developer Trello (Moved below Expired Codes divider 2027-01-02T02:39Z)',
+    notes: 'Steel Block Run (Update 3) launch code added December 25, 2026. Moved to Expired Codes on the official Trello when [UPD 3.5] STAND OUT launched on January 2, 2027.'
   },
   {
     code: '300KLIKESWOW',

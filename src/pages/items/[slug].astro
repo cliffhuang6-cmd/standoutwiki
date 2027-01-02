@@ -4,6 +4,7 @@ import AdTopBanner from '../../components/ads/AdTopBanner.astro';
 import AdRectangle from '../../components/ads/AdRectangle.astro';
 import AdNative from '../../components/ads/AdNative.astro';
 import { items } from '../../data/items';
+import { altColorEntities } from '../../data/altColors';
 import type { Item } from '../../types';
 
 export function getStaticPaths() {
@@ -22,6 +23,7 @@ interface Props {
 }
 
 const { item } = Astro.props;
+const altColorEntry = altColorEntities.find((e) => e.href === `/items/${item.slug}/`);
 
 // Related items from same category
 const relatedItems = items
@@ -46,6 +48,7 @@ const categoryBadgeClasses: Record<string, string> = {
     { label: item.name }
   ]}
   schemaType="Article"
+  dateModified={altColorEntry ? '2027-01-02' : '2026-12-27'}
 >
   <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-16">
     <!-- Header Badge & Title -->
@@ -88,7 +91,7 @@ const categoryBadgeClasses: Record<string, string> = {
       <div>
         <div class="text-xs font-bold text-slate-400 uppercase tracking-wider">Verification Status</div>
         <div class="text-xs font-bold text-slate-700 mt-1 flex items-center gap-1">
-          <span class="w-2 h-2 rounded-full bg-emerald-500"></span> Verified Update 1
+          <span class="w-2 h-2 rounded-full bg-emerald-500"></span> Verified Jan 2027
         </div>
       </div>
     </div>
@@ -155,13 +158,36 @@ const categoryBadgeClasses: Record<string, string> = {
           </ul>
         </section>
 
+        <!-- Alt Color Unlock Quests (when published on official Trello) -->
+        {altColorEntry && (
+          <section class="bg-purple-50/70 rounded-3xl border border-purple-200 p-6 sm:p-8 shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <h2 class="text-xl font-black text-purple-950">Alternative Color Scheme Unlock Quests</h2>
+              <span class="px-2.5 py-0.5 rounded-full bg-purple-200 text-purple-900 text-xs font-mono font-bold">
+                {altColorEntry.count} Alts • Synced {altColorEntry.updated}
+              </span>
+            </div>
+            <ol class="space-y-2 text-xs sm:text-sm text-purple-950">
+              {altColorEntry.alts.map((alt) => (
+                <li class="p-3 rounded-xl bg-white border border-purple-100 flex items-start gap-2.5">
+                  <span class="px-2 py-0.5 rounded bg-purple-700 text-white font-mono font-bold text-[11px] shrink-0">{alt.slot}</span>
+                  <span class="font-semibold">{alt.unlockTask || 'Visual preview on Trello (no unlock task text posted yet).'}</span>
+                </li>
+              ))}
+            </ol>
+            <a href="/alt-colors/" class="inline-block mt-4 text-xs font-bold text-purple-800 hover:underline">
+              Browse all 52 entities &amp; 157 Alternative Color Schemes →
+            </a>
+          </section>
+        )}
+
         <!-- Data Transparency Alert -->
         <section class="bg-slate-50 rounded-2xl border border-slate-200 p-5 text-xs text-slate-600 space-y-1">
           <strong class="text-slate-800 block text-[11px] font-black uppercase tracking-wider">
             Data Verification Notice:
           </strong>
           <p>
-            Drop percentages, crafting ratios, and shop prices reflect active UPDATE 2 (December 2026) game servers and official Trello entries. Where exact backend hit probabilities are unpublished by developers, they are marked Not officially published or noted strictly by disclosed rarity tier totals.
+            Drop percentages, crafting ratios, and shop prices reflect active [UPD 3.5] STAND OUT (January 2027) servers and official Trello entries. Where exact backend hit probabilities are unpublished by developers, they are marked Not officially published or noted strictly by disclosed rarity tier totals.
           </p>
         </section>
       </div>

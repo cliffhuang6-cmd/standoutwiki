@@ -6,6 +6,7 @@ import AdRectangle from '../../components/ads/AdRectangle.astro';
 import AdSidebar from '../../components/ads/AdSidebar.astro';
 import AdNative from '../../components/ads/AdNative.astro';
 import { stands } from '../../data/stands';
+import { altColorEntities } from '../../data/altColors';
 import type { Stand } from '../../types';
 
 export function getStaticPaths() {
@@ -38,6 +39,8 @@ const rarityBadgeClasses: Record<string, string> = {
 const relatedStands = stands
   .filter((s) => s.slug !== stand.slug && (s.jojoPart === stand.jojoPart || s.rarity === stand.rarity))
   .slice(0, 4);
+
+const altColorEntry = altColorEntities.find((e) => e.href === `/stands/${stand.slug}/`);
 
 const pageTitle = stand.seoTitle || `${stand.name} – How to Get, Moveset & Build | Stand Out Wiki`;
 const pageDescription =
@@ -720,9 +723,25 @@ const faqSchema =
           <h2 class="text-sm font-black uppercase tracking-wider text-slate-700 mb-2">Useful Tools &amp; Guides</h2>
           <a href="/stand-arrows/" class="block p-2.5 rounded-lg bg-slate-50 hover:bg-emerald-50 font-bold text-slate-800">Stand Arrows &amp; Summon Odds →</a>
           <a href="/rokakaka/" class="block p-2.5 rounded-lg bg-slate-50 hover:bg-emerald-50 font-bold text-slate-800">Rokakaka Reset &amp; Evolutions →</a>
+          <a href="/alt-colors/" class="block p-2.5 rounded-lg bg-purple-50 hover:bg-purple-100 font-bold text-purple-900">Alt Color Schemes (52 / 157) →</a>
           <a href="/tier-list/" class="block p-2.5 rounded-lg bg-slate-50 hover:bg-emerald-50 font-bold text-slate-800">Live PvP &amp; Raid Tier List →</a>
           <a href="/guides/controls/" class="block p-2.5 rounded-lg bg-slate-50 hover:bg-emerald-50 font-bold text-slate-800">PC, Console &amp; Mobile Controls →</a>
         </div>
+
+        {altColorEntry && (
+          <div class="bg-purple-50/70 rounded-2xl border border-purple-200 p-5 shadow-sm text-xs">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <h2 class="text-sm font-black uppercase tracking-wider text-purple-900">Alt Color Schemes</h2>
+              <span class="px-2 py-0.5 rounded-full bg-purple-200 text-purple-900 font-mono font-bold text-[10px]">{altColorEntry.count} Alts</span>
+            </div>
+            <p class="text-purple-950/90 leading-relaxed mb-3">
+              {altColorEntry.note || `Official Trello lists ${altColorEntry.count} cosmetic Alternative Color Scheme previews (last updated ${altColorEntry.updated}). No unlock task text is published on Trello yet.`}
+            </p>
+            <a href="/alt-colors/" class="inline-block font-bold text-purple-800 hover:text-purple-950 underline">
+              View All 52 Entities / 157 Palettes →
+            </a>
+          </div>
+        )}
 
         <!-- Related Stands from same era -->
         {relatedStands.length > 0 && (

@@ -1,0 +1,330 @@
+---
+import Layout from '../layouts/Layout.astro';
+import AdTopBanner from '../components/ads/AdTopBanner.astro';
+import AdNative from '../components/ads/AdNative.astro';
+import { altColorEntities, altColorSummary } from '../data/altColors';
+
+const spotlightNames = [
+  'Candy Cane Hammer',
+  'PLUCK',
+  'Tusk',
+  'D4C',
+  'Scary Monsters: Super Creeps',
+  'November Rain',
+];
+const spotlightEntities = spotlightNames
+  .map((name) => altColorEntities.find((e) => e.name === name))
+  .filter((e): e is (typeof altColorEntities)[number] => Boolean(e));
+
+const questEntities = altColorEntities.filter((e) => e.hasUnlockTasks);
+
+const faqs = [
+  {
+    q: 'How many Alternative Color Schemes are on the official Stand Out Trello?',
+    a: `As of the December 30, 2026 official Trello sync (re-verified January 2, 2027), the Alternative Color Schemes list catalogs ${altColorSummary.totalEntities} entities (${altColorSummary.standEntities} Stands and ${altColorSummary.weaponEntities} Weapons) totaling ${altColorSummary.totalSchemes} cosmetic color schemes (51 entities with 3 schemes each, plus White Album with 4 schemes).`
+  },
+  {
+    q: 'What are the 3 Candy Cane Hammer Alt Color unlock quests?',
+    a: 'Official Trello Alt 1–3 cards list: Alt 1 — "Deal 1,500 damage with the Candy Cane Hammer."; Alt 2 — "Eat 50 chunks of candy off the Candy Cane Hammer."; Alt 3 — "Land 50 fully charged Jingle Smashes."'
+  },
+  {
+    q: 'Do Tusk, D4C, Scary Monsters: Super Creeps, or November Rain have published Alt unlock quests?',
+    a: 'No. As of January 2, 2027, Studio Umbra’s official Trello board publishes visual preview galleries for Tusk (Acts 1–4), D4C (including Alt 3 Special Love Train VFX), Scary Monsters: Super Creeps (Missing Link + 5 Full Transformations), and November Rain, but has NOT posted unlock task requirements for those 4 Stands yet.'
+  },
+  {
+    q: 'What are the 3 PLUCK Alt Color unlock quests?',
+    a: 'Official Trello Alt 1–3 cards for PLUCK require: Alt 1 — "Land 250 light hits with PLUCK."; Alt 2 — "Land 100 heavy hits with PLUCK."; Alt 3 — "Land 50 parries and kill 25 players with PLUCK."'
+  }
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a }
+  }))
+};
+---
+
+<Layout
+  title={`Stand Out Alt Colors (${altColorSummary.totalEntities} Entities / ${altColorSummary.totalSchemes} Schemes) & Unlock Quests | Stand Out Wiki`}
+  description={`Complete December 30, 2026 official Trello Alternative Color Schemes directory for Roblox [UPD 3.5] STAND OUT: ${altColorSummary.totalEntities} entities (${altColorSummary.standEntities} Stands, ${altColorSummary.weaponEntities} Weapons), ${altColorSummary.totalSchemes} cosmetic palettes, exact Candy Cane Hammer & PLUCK unlock quests, plus Tusk, D4C, Super Creeps & November Rain previews.`}
+  canonicalPath="alt-colors"
+  dateModified="2027-01-02"
+  breadcrumbs={[{ label: 'Alternative Color Schemes' }]}
+  schemaType="CollectionPage"
+>
+  <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-16">
+    <!-- Hero Header -->
+    <div class="max-w-4xl mb-8">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-100 text-purple-800 text-xs font-black uppercase tracking-wider mb-3 border border-purple-200">
+        <span>Dec 30, 2026 Official Trello Sync</span>
+        <span>•</span>
+        <span>{altColorSummary.totalEntities} Entities / {altColorSummary.totalSchemes} Palettes</span>
+      </div>
+
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight leading-tight">
+        Stand Out Alternative Color Schemes &amp; Skin Quests
+      </h1>
+
+      <p class="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
+        Verified directly against Studio Umbra’s official Trello <em>Alternative Color Schemes</em> list (re-checked <strong>January 2, 2027</strong>): <strong>{altColorSummary.standEntities} Stands + {altColorSummary.weaponEntities} Weapons = {altColorSummary.totalEntities} entities</strong> and <strong>{altColorSummary.totalSchemes} total color schemes</strong> (51 entities with 3 alts + <strong>White Album</strong> with 4 alts). Only exact official unlock quests published on Trello are listed below—we never fabricate missing requirements.
+      </p>
+    </div>
+
+    <AdTopBanner pageType="longSystemGuide" className="mb-8 mt-0" />
+
+    <!-- Summary Metrics -->
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-10">
+      <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-xs">
+        <div class="text-2xl font-black font-mono text-slate-900">{altColorSummary.totalEntities}</div>
+        <div class="text-xs font-semibold text-slate-500 mt-0.5">Total Entities</div>
+      </div>
+      <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-xs">
+        <div class="text-2xl font-black font-mono text-purple-700">{altColorSummary.totalSchemes}</div>
+        <div class="text-xs font-semibold text-slate-500 mt-0.5">Cosmetic Palettes</div>
+      </div>
+      <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-xs">
+        <div class="text-2xl font-black font-mono text-emerald-700">{questEntities.length}</div>
+        <div class="text-xs font-semibold text-slate-500 mt-0.5">Weapons w/ Exact Quests</div>
+      </div>
+      <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-xs">
+        <div class="text-2xl font-black font-mono text-amber-700">4</div>
+        <div class="text-xs font-semibold text-slate-500 mt-0.5">Dec 30 Stand Updates</div>
+      </div>
+    </div>
+
+    <!-- Verified Unlock Quests Section -->
+    <section class="mb-12" id="unlock-quests">
+      <h2 class="text-2xl font-black text-slate-900 mb-2 flex items-center gap-2">
+        <span>✅ Verified Weapon Alt Color Unlock Quests</span>
+      </h2>
+      <p class="text-xs sm:text-sm text-slate-600 mb-5">
+        Only <strong>Candy Cane Hammer</strong> (added Dec 30, 2026) and <strong>PLUCK</strong> (verified Dec 8, 2026) currently carry explicit unlock task requirements inside Studio Umbra’s official Trello <em>Alternative Color Schemes</em> cards.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {questEntities.map((entity) => (
+          <div class="bg-white rounded-2xl border-2 border-emerald-200 p-6 shadow-sm">
+            <div class="flex items-start justify-between gap-3 mb-4">
+              <div>
+                <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 text-[10px] font-black uppercase tracking-wider">
+                  {entity.category} • {entity.count} Unlock Tasks
+                </span>
+                <h3 class="text-xl font-black text-slate-900 mt-1">
+                  {entity.href ? (
+                    <a href={entity.href} class="hover:text-emerald-700 underline decoration-emerald-200">
+                      {entity.name} →
+                    </a>
+                  ) : entity.name}
+                </h3>
+              </div>
+              <span class="text-[11px] font-mono font-bold text-slate-400">Synced {entity.updated}</span>
+            </div>
+
+            <ol class="space-y-2.5 text-xs sm:text-sm text-slate-700">
+              {entity.alts.map((alt) => (
+                <li class="p-3 rounded-xl bg-emerald-50/70 border border-emerald-100 flex items-start gap-2.5">
+                  <span class="px-2 py-0.5 rounded-md bg-emerald-700 text-white font-mono font-bold text-[11px] shrink-0">
+                    {alt.slot}
+                  </span>
+                  <span class="font-semibold text-slate-900 leading-snug">
+                    {alt.unlockTask || 'Not published on official Trello yet.'}
+                  </span>
+                </li>
+              ))}
+            </ol>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <!-- Dec 30 Stand Preview Spotlights -->
+    <section class="mb-12" id="dec30-stands">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+        <h2 class="text-2xl font-black text-slate-900">Dec 30 Stand Preview Spotlights (Visual Galleries Only)</h2>
+        <span class="px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 text-xs font-bold border border-amber-200">
+          No Unlock Text Posted on Official Trello Yet
+        </span>
+      </div>
+      <p class="text-xs sm:text-sm text-slate-600 mb-5">
+        Studio Umbra expanded or refreshed the following 4 Stand sections on December 30, 2026. Their Alt 1–3 cards contain official preview galleries (including multi-Act, Love Train VFX, and 6 dinosaur form previews), <strong>not</strong> written unlock tasks yet.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        {spotlightEntities.filter((e) => e.category === 'Stand').map((entity) => (
+          <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-xs hover:border-purple-300 transition-colors">
+            <div class="flex items-start justify-between gap-2 mb-2">
+              <h3 class="text-lg font-black text-slate-900">
+                {entity.href ? (
+                  <a href={entity.href} class="hover:text-purple-700 transition-colors">{entity.name} →</a>
+                ) : entity.name}
+              </h3>
+              <span class="px-2 py-0.5 rounded-full bg-purple-100 text-purple-800 text-[10px] font-black font-mono shrink-0">
+                {entity.count} Alts • {entity.updated}
+              </span>
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed mb-3">{entity.note}</p>
+            <div class="grid grid-cols-3 gap-2 text-[11px]">
+              {entity.alts.map((alt) => (
+                <div class="p-2 rounded-lg bg-slate-50 border border-slate-200 text-center">
+                  <div class="font-bold text-slate-900">{alt.slot}</div>
+                  <div class="text-slate-500 font-mono text-[10px]">{alt.attachmentCount} media</div>
+                  {alt.previewNote && (
+                    <div class="text-[10px] text-purple-700 font-semibold mt-0.5 truncate" title={alt.previewNote}>
+                      {alt.previewNote.split('•')[0].trim()}
+                    </div>
+                  )}
+                </div>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <AdNative pageType="longSystemGuide" className="my-8" />
+
+    <!-- Full 52-Entity Directory -->
+    <section class="mb-14" id="directory">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-5">
+        <div>
+          <h2 class="text-2xl font-black text-slate-900">All {altColorSummary.totalEntities} Entities Directory ({altColorSummary.totalSchemes} Color Schemes)</h2>
+          <p class="text-xs text-slate-500 mt-0.5">Filter by category or search any Stand/Weapon name.</p>
+        </div>
+        <input
+          id="alt-search"
+          type="search"
+          placeholder="Search Stand or weapon..."
+          class="w-full sm:w-64 px-3.5 py-2 text-xs rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500"
+        />
+      </div>
+
+      <div class="flex flex-wrap gap-2 mb-5" id="alt-filters">
+        <button data-filter="all" class="alt-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-900 text-white cursor-pointer">All ({altColorSummary.totalEntities})</button>
+        <button data-filter="Stand" class="alt-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 cursor-pointer">Stands ({altColorSummary.standEntities})</button>
+        <button data-filter="Weapon" class="alt-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 cursor-pointer">Weapons ({altColorSummary.weaponEntities})</button>
+        <button data-filter="quests" class="alt-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 cursor-pointer">Has Unlock Quests ({questEntities.length})</button>
+        <button data-filter="dec30" class="alt-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 cursor-pointer">Dec 30 Updated (5)</button>
+      </div>
+
+      <div class="overflow-x-auto bg-white rounded-2xl border border-slate-200 shadow-sm">
+        <table class="w-full text-left border-collapse text-xs">
+          <thead>
+            <tr class="bg-slate-50 border-b border-slate-200 text-slate-600 uppercase tracking-wider text-[11px]">
+              <th class="px-4 py-3 font-black">Entity</th>
+              <th class="px-4 py-3 font-black">Type</th>
+              <th class="px-4 py-3 font-black">Palettes</th>
+              <th class="px-4 py-3 font-black">Official Unlock Quests / Preview Notes</th>
+              <th class="px-4 py-3 font-black">Last Updated</th>
+            </tr>
+          </thead>
+          <tbody id="alt-table-body" class="divide-y divide-slate-100">
+            {altColorEntities.map((entity) => (
+              <tr
+                class="alt-row hover:bg-slate-50/70 transition-colors"
+                data-name={entity.name.toLowerCase()}
+                data-category={entity.category}
+                data-quests={entity.hasUnlockTasks ? 'true' : 'false'}
+                data-dec30={entity.updated >= '2026-12-30' ? 'true' : 'false'}
+              >
+                <td class="px-4 py-3 font-bold text-slate-900 whitespace-nowrap">
+                  {entity.href ? (
+                    <a href={entity.href} class="text-emerald-800 hover:underline">{entity.name}</a>
+                  ) : entity.name}
+                </td>
+                <td class="px-4 py-3">
+                  <span class={`px-2 py-0.5 rounded-full text-[10px] font-bold ${
+                    entity.category === 'Weapon'
+                      ? 'bg-amber-100 text-amber-900'
+                      : 'bg-slate-100 text-slate-700'
+                  }`}>
+                    {entity.category}
+                  </span>
+                </td>
+                <td class="px-4 py-3 font-mono font-bold text-slate-800">{entity.count}</td>
+                <td class="px-4 py-3 text-slate-600 max-w-xl">
+                  {entity.hasUnlockTasks ? (
+                    <ul class="space-y-0.5">
+                      {entity.alts.map((a) => (
+                        <li><strong class="text-slate-800">{a.slot}:</strong> {a.unlockTask}</li>
+                      ))}
+                    </ul>
+                  ) : entity.note ? (
+                    <span>{entity.note}</span>
+                  ) : (
+                    <span class="text-slate-400">Preview images on Trello (no unlock task text posted yet).</span>
+                  )}
+                </td>
+                <td class="px-4 py-3 font-mono text-slate-500 whitespace-nowrap">{entity.updated}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="text-[11px] text-slate-400 mt-3">
+        Note: Official Trello’s Alternative Color Schemes header includes a disclaimer banner (<em>"IF A ALT COLOR LOOKS OFF, IT IS POSSIBLE THAT IT IS A PLACEHOLDER."</em>) which is excluded from the {altColorSummary.totalEntities} entity count. Source: <a href="https://trello.com/b/VDzjwDz2/stand-out-official-trello" target="_blank" rel="noopener noreferrer" class="underline hover:text-slate-600">Official STAND OUT Trello</a>.
+      </p>
+    </section>
+
+    <!-- FAQs -->
+    <section class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+      <h2 class="text-xl font-black text-slate-900 mb-5">Alternative Color Schemes FAQ</h2>
+      <div class="space-y-4">
+        {faqs.map((f) => (
+          <details class="group border border-slate-200 rounded-xl p-4 bg-slate-50/50">
+            <summary class="font-bold text-sm text-slate-900 cursor-pointer list-none flex items-center justify-between gap-2">
+              <span>{f.q}</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <p class="text-xs sm:text-sm text-slate-600 mt-2.5 leading-relaxed">{f.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+  </div>
+
+  <script is:inline>
+    (() => {
+      const searchInput = document.getElementById('alt-search');
+      const buttons = document.querySelectorAll('.alt-filter-btn');
+      const rows = document.querySelectorAll('.alt-row');
+      let activeFilter = 'all';
+
+      const apply = () => {
+        const q = (searchInput?.value || '').trim().toLowerCase();
+        rows.forEach((row) => {
+          const name = row.getAttribute('data-name') || '';
+          const cat = row.getAttribute('data-category') || '';
+          const hasQ = row.getAttribute('data-quests') === 'true';
+          const isD30 = row.getAttribute('data-dec30') === 'true';
+          const matchFilter =
+            activeFilter === 'all' ||
+            (activeFilter === 'Stand' && cat === 'Stand') ||
+            (activeFilter === 'Weapon' && cat === 'Weapon') ||
+            (activeFilter === 'quests' && hasQ) ||
+            (activeFilter === 'dec30' && isD30);
+          const matchQuery = !q || name.includes(q);
+          row.classList.toggle('hidden', !(matchFilter && matchQuery));
+        });
+      };
+
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeFilter = btn.getAttribute('data-filter') || 'all';
+          buttons.forEach((b) => {
+            b.className = 'alt-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 cursor-pointer';
+          });
+          btn.className = 'alt-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-900 text-white cursor-pointer';
+          apply();
+        });
+      });
+
+      searchInput?.addEventListener('input', apply);
+    })();
+  </script>
+</Layout>

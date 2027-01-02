@@ -2,6 +2,31 @@ import type { UpdateLog } from '../types';
 
 export const updateLogs: UpdateLog[] = [
   {
+    date: '2027-01-02',
+    title: '[UPD 3.5] New Year Launch Status, 3 New Codes & Dec 28 / Jan 1 Preview Tracker',
+    summary: 'Live official Roblox API and Trello sync on January 2, 2027. Roblox now lists [UPD 3.5] STAND OUT (310,452 / 350,000 likes), and official Trello rotated in 3 New Year codes (HAPPYNEWYEARS, 30KSUBS, 2027) while adding the "New Year, New Stand Out" event card. Detailed Discord patch notes from Dec 28 & Jan 1 remain labeled Pending Official Trello Changelog Card until published in Updates/Changelogs.',
+    changes: [
+      '[LIVE — Roblox Title & Stats (Jan 2, 2027 05:32Z)] Official Roblox listing updated to "[UPD 3.5] STAND OUT" with 310,452 / 350,000 upvotes (39,548 remaining toward "NEXT CODE AT 350K LIKES!"), 113.09M+ visits, 908.5K+ favorites, and 29,542 concurrent players.',
+      '[LIVE — 3 NEW Active Codes (Official Trello Jan 2, 2027 02:43–02:51Z)] HAPPYNEWYEARS (1 Corpse Part, 1 Bizarre Arrow, 1 C-Rank Opal Roka), 30KSUBS (5 Lucky Arrows, 30 Snowblocks), and 2027 (27 Mysterious Arrows). No 350K Likes milestone code exists yet.',
+      '[EXPIRED — 3 Codes Retired (Jan 2, 2027 02:39Z)] Official Trello moved 300KLIKESWOWREALEU, ITSCHRISTMAS, and STEELBLOCKRUN below the Expired Codes divider.',
+      '[LIVE — Seasonal Event Card] Added "New Year, New Stand Out (New Years)" card to official Trello Seasonal Events (2027-01-02T02:52Z).',
+      '[Trello Testing Watchlist Updates (Dec 31 – Jan 1)] Cards updated inside Unfinished / In Testing / Reworking (not yet moved to Stands Arrow / live Tier List): TATOO YOU! (Jan 1), Sugar Mountain (renamed from Sugar Mountain?, Dec 31), Ball Breaker (Jan 1), Six Pistols Rework (Jan 1), Strength Rework (Jan 1), and Dark Blue Moon (Jan 1).',
+      '[Upcoming / Pending Official Changelog Card — Dec 28 Discord Preview] SBR fixes queued for New Year patch: gun damage falloff, an SBR tutorial, mobile/console lock-on adjusted toward aim assist, finishers speeding up the storm and stage end to stop stalling, plus new D4C & Spin techniques/moves.',
+      '[Upcoming / Pending Official Changelog Card — Jan 1 Update 3.5 Preview] Community-tracked developer stream/Discord notes mention 2 new Stands (Tatoo You! & Sugar Mountain), 2 new SBR stages (Fields with tornadoes/lightning & Tundra with hot springs/town/fog wall), 3 SBR mounts (deer, bear, catfish), a D4C rework (chop combo barrage, ricocheting gun, guard-break EX, wall/rain dimension entry, recallable/reshapable Love Train), Spin & Civil War buffs, Tusk nerf, at least 7 nerfs, no new skins, 50+ bug fixes, and a new shop pack. Next-update roadmap mentions Ball Breaker + Wrecking Ball, then Six Pistols rework & Metallica. Exact damage numbers and Stand kits are NOT published as confirmed stats until official Trello Stand/Changelog cards post.'
+    ]
+  },
+  {
+    date: '2026-12-30',
+    title: 'Trello Alternative Color Schemes Expansion (52 Entities / 157 Palettes) & Candy Cane Hammer Quests',
+    summary: 'Official Trello Alternative Color Schemes sync (09:04–10:32 UTC) cataloged at /alt-colors/: 52 entities (50 Stands + 2 Weapons) totaling 157 cosmetic palettes, plus 3 exact Candy Cane Hammer unlock quests.',
+    changes: [
+      '[52 Entities / 157 Color Schemes Cataloged] Full searchable directory published at /alt-colors/ covering 50 Stands and 2 Weapons (PLUCK & Candy Cane Hammer), matching Trello\'s 157 Alt cards (51 entities × 3 + White Album × 4).',
+      '[Candy Cane Hammer — 3 Exact Unlock Quests] Official Trello Alt 1–3 cards specify: Alt 1 ("Deal 1,500 damage with the Candy Cane Hammer."), Alt 2 ("Eat 50 chunks of candy off the Candy Cane Hammer."), and Alt 3 ("Land 50 fully charged Jingle Smashes.").',
+      '[Dec 30 Stand Preview Updates — No Unlock Text Yet] Tusk (Acts 1–4 preview galleries across Alt 1–3), D4C (Alt 3 adds Special Love Train VFX preview), Scary Monsters: Super Creeps (Missing Link + 5 Full Transformations: Raptor, Spinosaurus, Triceratops, Pterodactyl, Tyrannosaurus), and November Rain (header updated Dec 30). Official Trello publishes visual previews only for these 4 Stands—no unlock task text is posted yet.',
+      '[PLUCK Reference Check] Confirmed PLUCK retains its 3 published unlock quests: 250 light hits (Alt 1), 100 heavy hits (Alt 2), and 50 parries + 25 kills (Alt 3).'
+    ]
+  },
+  {
     date: '2026-12-29',
     title: 'True 300K Likes Code (300KLIKESWOWREALEU), Civil War Full Kit, Opal Roka Bidirectional Swap & Trello Sync',
     summary: 'Incremental December 27–29, 2026 sync from Studio Umbra’s official Trello and Roblox API. Adds the new active code 300KLIKESWOWREALEU (2 Corpse Parts, Level 25+), full Legendary Civil War moveset, corrected Opal Roka bidirectional swap rules, updated Under World / Walking Heart / Spin / Universal Evasive specs, and tracks Sugar Mountain? & Wrecking Ball strictly as In Testing.',

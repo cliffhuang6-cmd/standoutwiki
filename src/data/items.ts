@@ -581,7 +581,10 @@ export const items: Item[] = [
       "Hammer Strikes: M1 deals 2.75 base (5.83 max Str); M2 deals 8 base (16.96 max Str) and breaks walls/props. 80% Strength / 20% Ability scaling. M1s & Santa’s Gift deal +50% posture damage (up to +125% with Strength).",
       "Jingle Smash: Charged upward swing (11–31 dmg, +50% at full charge with hyperarmor). Breaks guard and launches grounded foes; Perfect Block stops it.",
       "Santa’s Gift: Throw hammer through foes (7–22 dmg, 80% Str / 20% Abil); walk over to reclaim.",
-      "Passive (Sweet Tooth): Heavy/last M1/Jingle Smash/Santa’s Gift break candy chunks off (up to 3 missing, -10% dmg each). Pick up and eat chunks to heal 10 HP and restore the piece immediately."
+      "Passive (Sweet Tooth): Heavy/last M1/Jingle Smash/Santa’s Gift break candy chunks off (up to 3 missing, -10% dmg each). Pick up and eat chunks to heal 10 HP and restore the piece immediately.",
+      "Alt Color 1 Unlock (Dec 30 Trello): Deal 1,500 damage with the Candy Cane Hammer.",
+      "Alt Color 2 Unlock (Dec 30 Trello): Eat 50 chunks of candy off the Candy Cane Hammer.",
+      "Alt Color 3 Unlock (Dec 30 Trello): Land 50 fully charged Jingle Smashes."
     ]
   }
 ];

@@ -30,12 +30,12 @@ const faqs = [
     a: 'Return to the main menu in Roblox STAND OUT ([SBR] STAND OUT — UPDATE 3) and select Steel Block Run. Per the official 12/24/26 changelog, main storyline completion is required to enter.'
   },
   {
-    q: 'What are the active Steel Block Run & Christmas codes?',
-    a: 'Three active codes are verified on the official Trello as of December 29, 2026: 300KLIKESWOWREALEU (2 Corpse Parts, requires Level 25+; Trello does not explicitly mark them Bound), ITSCHRISTMAS (5 Bizarre Arrows & 5,000 Dalas), and STEELBLOCKRUN (1 Corpse Part & 50 SBR Bucks — requires storyline completion).'
+    q: 'What are the active Stand Out codes for SBR & New Year rewards?',
+    a: 'As of January 2, 2027 (official Trello), 3 New Year codes are active for [UPD 3.5] STAND OUT: HAPPYNEWYEARS (1 Corpse Part, 1 Bizarre Arrow & 1 C-Rank Opal Roka), 30KSUBS (5 Lucky Arrows & 30 Snowblocks), and 2027 (27 Mysterious Arrows). Earlier codes 300KLIKESWOWREALEU, ITSCHRISTMAS, and STEELBLOCKRUN expired on January 2, 2027.'
   },
   {
     q: 'How do you get Corpse Parts and SBR Bucks?',
-    a: 'Official Trello Corpse Part card confirms you can obtain Corpse Parts by winning Steel Block Run, finding one in Santa Hubert’s presents, Christmas/SBR packs, buying from Lucy Steel for 3,500 SBR Bucks, or redeeming free code STEELBLOCKRUN (1x Corpse Part + 50 SBR Bucks; storyline required). Using a Corpse Part in the main game gives a 10% combined chance to awaken Pinnacle Stands Tusk or D4C.'
+    a: 'Official Trello Corpse Part card confirms you can obtain Corpse Parts by winning Steel Block Run, finding one in Santa Hubert’s presents, Christmas/SBR packs, buying from Lucy Steel for 3,500 SBR Bucks, or redeeming free code HAPPYNEWYEARS (1x Corpse Part + 1x Bizarre Arrow + 1x C-Rank Opal Roka). Using a Corpse Part in the main game gives a 10% combined chance to awaken Pinnacle Stands Tusk or D4C.'
   },
   {
     q: 'How do Lucy Steel’s Saint’s Corpse trades and Love Train unlock work?',
@@ -84,7 +84,7 @@ const faqSchema = {
     { label: 'Steel Block Run Guide (UPDATE 3)' }
   ]}
   schemaType="Article"
-  dateModified="2026-12-29"
+  dateModified="2027-01-02"
 >
   <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
 
@@ -147,11 +147,11 @@ const faqSchema = {
       <!-- Active Codes Callout Strip -->
       <div id="codes" class="mt-8 p-4 rounded-2xl bg-slate-950/75 border border-emerald-500/35 flex flex-col sm:flex-row sm:items-center justify-between gap-4 scroll-mt-24">
         <div class="text-xs leading-relaxed">
-          <span class="font-black uppercase tracking-wider text-emerald-400 block mb-0.5">Active SBR &amp; Christmas Codes (Verified Dec 29, 2026)</span>
+          <span class="font-black uppercase tracking-wider text-emerald-400 block mb-0.5">Active New Year &amp; SBR Codes (Verified Jan 2, 2027 • [UPD 3.5])</span>
           <span class="text-slate-200">
-            <code class="px-1.5 py-0.5 rounded bg-sky-500/20 text-sky-200 font-bold">300KLIKESWOWREALEU</code> (2 Corpse Parts, Lv25+) &nbsp;•&nbsp;
-            <code class="px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-200 font-bold">ITSCHRISTMAS</code> (5 Bizarre Arrows + 5,000 Dalas) &nbsp;•&nbsp;
-            <code class="px-1.5 py-0.5 rounded bg-amber-500/20 text-amber-200 font-bold">STEELBLOCKRUN</code> (1 Corpse Part + 50 SBR Bucks)
+            <code class="px-1.5 py-0.5 rounded bg-sky-500/20 text-sky-200 font-bold">HAPPYNEWYEARS</code> (1 Corpse Part + 1 Bizarre Arrow + 1 C Opal Roka) &nbsp;•&nbsp;
+            <code class="px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-200 font-bold">30KSUBS</code> (5 Lucky Arrows + 30 Snowblocks) &nbsp;•&nbsp;
+            <code class="px-1.5 py-0.5 rounded bg-amber-500/20 text-amber-200 font-bold">2027</code> (27 Mysterious Arrows)
           </span>
         </div>
         <a href="/codes/" class="px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-xs shrink-0 text-center transition-colors">
@@ -167,6 +167,16 @@ const faqSchema = {
     <AdTopBanner pageType="hub" className="mt-0 mb-4" />
 
     <!-- 1. Entry Requirements & Race Gameplay -->
+    <section class="bg-amber-50 rounded-3xl border-2 border-amber-300 p-5 md:p-6 shadow-xs text-xs leading-relaxed">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+        <span class="px-2.5 py-0.5 rounded-full bg-amber-200 text-amber-950 font-black uppercase tracking-wider text-[10px]">Upcoming / Pending Official Trello Card • Dec 28 &amp; Jan 1 Previews</span>
+        <a href="/updates/" class="font-bold text-amber-900 underline">Full UPD 3.5 Tracker →</a>
+      </div>
+      <p class="text-slate-800">
+        Developer previews from <strong>Dec 28, 2026</strong> and <strong>Jan 1, 2027</strong> outline upcoming Steel Block Run additions for <strong>[UPD 3.5] STAND OUT</strong>: <strong>gun damage falloff</strong>, an <strong>SBR tutorial</strong>, mobile/console <strong>aim assist</strong> tuning, <strong>storm &amp; stage-end finisher speedups</strong> to prevent stalling, <strong>2 new SBR stages</strong> (<em>Fields</em> with tornadoes/lightning &amp; <em>Tundra</em> with hot springs/town/fog wall), and <strong>3 SBR mounts</strong> (deer, bear, catfish). These items remain labeled <strong>Preview / Pending Official Trello Changelog Card</strong> until Studio Umbra posts their official cards.
+      </p>
+    </section>
+
     <section id="how-to-enter" class="bg-white rounded-3xl border border-slate-200 p-6 md:p-8 shadow-sm scroll-mt-24">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
         <div class="lg:col-span-7 space-y-4">
@@ -259,7 +269,7 @@ const faqSchema = {
             <li><strong>Winning SBR:</strong> Awarded through Steel Block Run race victories.</li>
             <li><strong>Santa Hubert’s Presents &amp; Packs:</strong> Available in Christmas event presents and Christmas/SBR packs.</li>
             <li><strong>Lucy Steel Vendor:</strong> Buy 1 Corpse Part for <strong>3,500 SBR Bucks</strong>.</li>
-            <li><strong>Free Code:</strong> Redeem <code>STEELBLOCKRUN</code> for <strong>1x Corpse Part + 50 SBR Bucks</strong> (storyline required).</li>
+            <li><strong>Free Code:</strong> Redeem <code>HAPPYNEWYEARS</code> for <strong>1x Corpse Part + 1x Bizarre Arrow + 1x C-Rank Opal Roka</strong> (previous code <code>STEELBLOCKRUN</code> expired Jan 2, 2027).</li>
           </ul>
         </div>
 
@@ -599,8 +609,12 @@ const faqSchema = {
           <span class="text-slate-600 mt-1 block">Full Part 7 roster: Tusk, D4C, 20th Century Boy, Civil War &amp; Scary Monsters.</span>
         </a>
         <a href="/codes/" class="p-4 rounded-2xl bg-white border border-slate-200 hover:border-amber-500 transition-colors">
-          <span class="font-black text-slate-900 block">Active Codes (Dec 26) →</span>
-          <span class="text-slate-600 mt-1 block">Redeem <code>300KLIKESWOWREALEU</code>, <code>ITSCHRISTMAS</code> &amp; <code>STEELBLOCKRUN</code> + 350K tracker.</span>
+          <span class="font-black text-slate-900 block">Active Codes (Jan 2 • UPD 3.5) →</span>
+          <span class="text-slate-600 mt-1 block">Redeem <code>HAPPYNEWYEARS</code>, <code>30KSUBS</code> &amp; <code>2027</code> + 350K tracker.</span>
+        </a>
+        <a href="/alt-colors/" class="p-4 rounded-2xl bg-white border border-slate-200 hover:border-purple-500 transition-colors">
+          <span class="font-black text-slate-900 block">Alt Colors (52 Entities / 157) →</span>
+          <span class="text-slate-600 mt-1 block">3 Candy Cane Hammer quests + Tusk, D4C &amp; Super Creeps previews.</span>
         </a>
         <a href="/sub-abilities/" class="p-4 rounded-2xl bg-white border border-slate-200 hover:border-indigo-500 transition-colors">
           <span class="font-black text-slate-900 block">Spin &amp; Sub-Abilities Hub →</span>

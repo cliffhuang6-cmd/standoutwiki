@@ -102,6 +102,8 @@ export default function SearchModal() {
 
     // Key Systems
     const systems = [
+      { title: 'Alternative Color Schemes (52 Entities / 157 Palettes)', url: '/alt-colors/', desc: 'Dec 30 Trello sync: Candy Cane Hammer & PLUCK 3 unlock quests, Tusk, D4C, Super Creeps & November Rain' },
+      { title: 'New Year Codes & UPD 3.5 Tracker', url: '/codes/', desc: 'Active Jan 2 codes: HAPPYNEWYEARS, 30KSUBS & 2027 (310K/350K likes)' },
       { title: 'Steel Block Run (SBR) & Christmas Event Guide', url: '/steel-block-run/', desc: 'LIVE UPDATE 3 guide: San Diego–NY race, Corpse Parts, SBR Bucks, Santa Hubert & Snowblocks' },
       { title: 'Tusk (Acts 1–4 — Pinnacle)', url: '/stands/tusk/', desc: 'SBR UPDATE live Part 7 Stand: Wheelchair, Nails, Infinite Spin & Gyro Zeppeli quests' },
       { title: 'D4C (Dirty Deeds Done Dirt Cheap — Pinnacle)', url: '/stands/d4c/', desc: 'Full Dec 27 Trello kit: Parallel Worlds, Clones, Flag Grab & 5-EX Love Train!' },
